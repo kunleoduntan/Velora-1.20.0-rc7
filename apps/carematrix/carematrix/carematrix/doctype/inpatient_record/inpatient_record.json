@@ -1,0 +1,372 @@
+{
+ "name": "Inpatient Record",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "chart_tab",
+   "fieldtype": "Tab Break",
+   "label": "Chart"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Patient Admission",
+   "options": "Patient Admission",
+   "required": true,
+   "unique": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "read_only": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Closed",
+    "Transferred"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Active"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "read_only": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "ward_name",
+   "fieldtype": "Data",
+   "label": "Ward Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "bed",
+   "fieldtype": "Link",
+   "label": "Bed",
+   "options": "Bed",
+   "read_only": true
+  },
+  {
+   "fieldname": "acuity_level",
+   "fieldtype": "Data",
+   "label": "Acuity",
+   "read_only": true
+  },
+  {
+   "fieldname": "s_stay",
+   "fieldtype": "Section Break",
+   "label": "Stay"
+  },
+  {
+   "fieldname": "admission_datetime",
+   "fieldtype": "Datetime",
+   "label": "Admitted At",
+   "read_only": true
+  },
+  {
+   "fieldname": "discharge_datetime",
+   "fieldtype": "Datetime",
+   "label": "Discharged At",
+   "read_only": true
+  },
+  {
+   "fieldname": "current_los_hours",
+   "fieldtype": "Float",
+   "label": "Hours in Hospital",
+   "read_only": true
+  },
+  {
+   "fieldname": "current_los_display",
+   "fieldtype": "Data",
+   "label": "Length of Stay",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attending_physician",
+   "fieldtype": "Link",
+   "label": "Attending Physician",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "attending_physician_name",
+   "fieldtype": "Data",
+   "label": "Attending Physician Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Data",
+   "label": "Primary Diagnosis",
+   "read_only": true
+  },
+  {
+   "fieldname": "s_flags",
+   "fieldtype": "Section Break",
+   "label": "Safety Flags"
+  },
+  {
+   "fieldname": "has_allergy",
+   "fieldtype": "Check",
+   "label": "Known Allergy",
+   "read_only": true
+  },
+  {
+   "fieldname": "isolation_required",
+   "fieldtype": "Check",
+   "label": "Isolation Required",
+   "read_only": true
+  },
+  {
+   "fieldname": "dnr_order",
+   "fieldtype": "Check",
+   "label": "DNR Order",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_medication",
+   "fieldtype": "Data",
+   "label": "Last Medication Given",
+   "read_only": true
+  },
+  {
+   "fieldname": "vitals_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vitals"
+  },
+  {
+   "fieldname": "vital_signs",
+   "fieldtype": "Table",
+   "label": "Bedside Vital Signs",
+   "options": "Inpatient Vital Entry"
+  },
+  {
+   "fieldname": "has_vital_alerts",
+   "fieldtype": "Check",
+   "label": "Has Vital Alerts",
+   "read_only": true
+  },
+  {
+   "fieldname": "vital_alerts",
+   "fieldtype": "Text",
+   "label": "Vital Alerts",
+   "read_only": true
+  },
+  {
+   "fieldname": "fluids_tab",
+   "fieldtype": "Tab Break",
+   "label": "Fluid Balance"
+  },
+  {
+   "fieldname": "fluid_balance",
+   "fieldtype": "Table",
+   "label": "Intake / Output",
+   "options": "Inpatient Fluid Entry"
+  },
+  {
+   "fieldname": "total_intake_ml",
+   "fieldtype": "Float",
+   "label": "Total Intake (ml)",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_output_ml",
+   "fieldtype": "Float",
+   "label": "Total Output (ml)",
+   "read_only": true
+  },
+  {
+   "fieldname": "fluid_balance_ml",
+   "fieldtype": "Float",
+   "label": "Balance (ml)",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Notes"
+  },
+  {
+   "fieldname": "general_condition",
+   "fieldtype": "Text",
+   "label": "General Condition"
+  },
+  {
+   "fieldname": "system_assessment",
+   "fieldtype": "Text",
+   "label": "System Assessment"
+  },
+  {
+   "fieldname": "medications_administered",
+   "fieldtype": "Text",
+   "label": "Medications Administered"
+  },
+  {
+   "fieldname": "procedures_performed",
+   "fieldtype": "Text",
+   "label": "Procedures Performed"
+  },
+  {
+   "fieldname": "nursing_notes",
+   "fieldtype": "Text",
+   "label": "Nursing Notes"
+  },
+  {
+   "fieldname": "physician_notes",
+   "fieldtype": "Text",
+   "label": "Physician Notes"
+  }
+ ],
+ "autoname": "series:IPR-.#####",
+ "track_changes": true,
+ "title_field": "patient_name",
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

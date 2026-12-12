@@ -1,0 +1,51 @@
+{
+  "name": "Housekeeping Task Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "task_description",
+      "fieldtype": "Data",
+      "label": "Task Description",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "task_category",
+      "fieldtype": "Select",
+      "label": "Task Category",
+      "options": [
+        "Floor Cleaning",
+        "Surface Disinfection",
+        "Waste Disposal",
+        "Linen Change",
+        "Bathroom Cleaning",
+        "Window Cleaning",
+        "Dusting",
+        "Mopping",
+        "Vacuuming",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "completed",
+      "fieldtype": "Check",
+      "label": "Completed",
+      "in_list_view": true,
+      "default": 0
+    },
+    {
+      "fieldname": "completion_time",
+      "fieldtype": "Data",
+      "label": "Completion Time"
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Data",
+      "label": "Remarks"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

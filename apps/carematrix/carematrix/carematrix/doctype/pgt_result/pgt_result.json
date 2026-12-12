@@ -1,0 +1,183 @@
+{
+  "name": "PGT Result",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "embryo_id",
+      "fieldtype": "Data",
+      "label": "Embryo ID",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "biopsy_date",
+      "fieldtype": "Date",
+      "label": "Biopsy Date"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "biopsy_day",
+      "fieldtype": "Select",
+      "label": "Biopsy Day",
+      "options": [
+        "Day 3",
+        "Day 5",
+        "Day 6"
+      ]
+    },
+    {
+      "fieldname": "cells_biopsied",
+      "fieldtype": "Int",
+      "label": "Number of Cells Biopsied"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break",
+      "label": "Laboratory Details"
+    },
+    {
+      "fieldname": "lab_name",
+      "fieldtype": "Data",
+      "label": "Testing Laboratory"
+    },
+    {
+      "fieldname": "lab_reference_number",
+      "fieldtype": "Data",
+      "label": "Lab Reference Number"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "result_date",
+      "fieldtype": "Date",
+      "label": "Result Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break",
+      "label": "Test Results"
+    },
+    {
+      "fieldname": "test_type",
+      "fieldtype": "Select",
+      "label": "Test Type",
+      "options": [
+        "PGT-A (Aneuploidy Screening)",
+        "PGT-M (Monogenic Disease)",
+        "PGT-SR (Structural Rearrangement)"
+      ]
+    },
+    {
+      "fieldname": "result_status",
+      "fieldtype": "Select",
+      "label": "Result Status",
+      "options": [
+        "Pending",
+        "Completed",
+        "Inconclusive",
+        "No Result"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_5",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "genetic_result",
+      "fieldtype": "Select",
+      "label": "Genetic Result",
+      "options": [
+        "Normal (Euploid)",
+        "Abnormal (Aneuploid)",
+        "Mosaic",
+        "No Diagnosis",
+        "Affected (for PGT-M)",
+        "Unaffected (for PGT-M)",
+        "Carrier (for PGT-M)"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "ploidy_status",
+      "fieldtype": "Select",
+      "label": "Ploidy Status",
+      "options": [
+        "Euploid (46,XX or 46,XY)",
+        "Aneuploid",
+        "Mosaic",
+        "Complex Abnormal"
+      ]
+    },
+    {
+      "fieldname": "section_break_6",
+      "fieldtype": "Section Break",
+      "label": "Detailed Findings"
+    },
+    {
+      "fieldname": "chromosome_abnormalities",
+      "fieldtype": "Text",
+      "label": "Chromosome Abnormalities Detected"
+    },
+    {
+      "fieldname": "specific_findings",
+      "fieldtype": "Text",
+      "label": "Specific Findings/Report"
+    },
+    {
+      "fieldname": "section_break_7",
+      "fieldtype": "Section Break",
+      "label": "Clinical Recommendation"
+    },
+    {
+      "fieldname": "recommendation",
+      "fieldtype": "Select",
+      "label": "Recommendation",
+      "options": [
+        "Recommended for Transfer",
+        "Not Recommended for Transfer",
+        "Discuss with Genetic Counselor",
+        "Patient Decision Required"
+      ]
+    },
+    {
+      "fieldname": "suitable_for_transfer",
+      "fieldtype": "Check",
+      "label": "Suitable for Transfer",
+      "default": 0
+    },
+    {
+      "fieldname": "column_break_7",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "transfer_priority",
+      "fieldtype": "Select",
+      "label": "Transfer Priority",
+      "options": [
+        "High Priority",
+        "Medium Priority",
+        "Low Priority"
+      ],
+      "depends_on": "eval:doc.suitable_for_transfer==1"
+    },
+    {
+      "fieldname": "section_break_8",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Additional Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

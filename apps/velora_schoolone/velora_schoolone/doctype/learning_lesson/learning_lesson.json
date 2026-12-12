@@ -1,0 +1,133 @@
+{
+ "name": "Learning Lesson",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "required": true
+  },
+  {
+   "fieldname": "subject",
+   "fieldtype": "Link",
+   "options": "Subject",
+   "label": "Subject",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "options": "School",
+   "label": "School",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "column_break_lesson",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "school_grade",
+   "fieldtype": "Link",
+   "options": "School Grade",
+   "label": "Target Grade",
+   "in_standard_filter": 1,
+   "description": "Leave blank if usable across multiple grades."
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "options": "Academic Term",
+   "label": "Academic Term"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft",
+   "default": "Draft",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "section_break_lesson",
+   "fieldtype": "Section Break",
+   "label": "Content"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "resources",
+   "fieldtype": "Table",
+   "options": "Learning Lesson Resource",
+   "label": "Resources"
+  },
+  {
+   "fieldname": "section_break_meta",
+   "fieldtype": "Section Break",
+   "label": "Meta",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "created_by_teacher",
+   "fieldtype": "Link",
+   "options": "Teacher",
+   "label": "Created By"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Digital Learning User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Digital Learning Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-LEARNING-LESSON.#####"
+}

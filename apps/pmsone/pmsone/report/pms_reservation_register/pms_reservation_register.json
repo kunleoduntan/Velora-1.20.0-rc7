@@ -1,0 +1,16 @@
+{
+  "name": "PMS Reservation Register",
+  "module": "PMSOne",
+  "type": "summary",
+  "ref_doctype": "Reservation",
+  "group_by": [
+    "property",
+    "docstatus"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

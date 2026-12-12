@@ -1,0 +1,17 @@
+{
+  "name": "Operational Automation Execution Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Automation Execution",
+  "description": "Operational Automation Execution Summary summary report.",
+  "group_by": [
+    "execution_status",
+    "automation_rule"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Executions"
+    }
+  ]
+}

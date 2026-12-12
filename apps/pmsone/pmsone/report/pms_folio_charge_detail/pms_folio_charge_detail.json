@@ -1,0 +1,1 @@
+{"name": "PMS Folio Charge Detail", "module": "PMSOne", "type": "script", "ref_doctype": "Reservation", "filters": [{"fieldname": "property", "fieldtype": "Link", "options": "Hospitality Property", "required": true}]}

@@ -1,0 +1,18 @@
+{
+  "name": "PMS Group Reservation Member",
+  "module": "PMSOne",
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "reservation",
+      "fieldtype": "Link",
+      "label": "Reservation",
+      "required": true,
+      "options": "Reservation"
+    }
+  ],
+  "permissions": [],
+  "istable": true,
+  "is_submittable": false,
+  "hide_from_menu": true
+}

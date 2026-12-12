@@ -1,0 +1,192 @@
+{
+ "name": "Applicant",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "photo",
+   "fieldtype": "Data",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "column_break_photo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "options": "School",
+   "label": "School",
+   "in_standard_filter": 1,
+   "description": "An applicant record belongs to one school; a sibling school in the same group gets its own Applicant record.",
+   "required": true
+  },
+  {
+   "fieldname": "section_break_identity",
+   "fieldtype": "Section Break",
+   "label": "Identity"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "required": true
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "required": true
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_identity",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Male\nFemale\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "required": true
+  },
+  {
+   "fieldname": "nationality",
+   "fieldtype": "Data",
+   "label": "Nationality"
+  },
+  {
+   "fieldname": "section_break_contact",
+   "fieldtype": "Section Break",
+   "label": "Contact"
+  },
+  {
+   "fieldname": "applicant_email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "applicant_phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "column_break_contact",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "state_province",
+   "fieldtype": "Data",
+   "label": "State / Province"
+  },
+  {
+   "fieldname": "section_break_guardians",
+   "fieldtype": "Section Break",
+   "label": "Guardians"
+  },
+  {
+   "fieldname": "guardians",
+   "fieldtype": "Table",
+   "options": "Student Guardian",
+   "label": "Guardians",
+   "description": "Reuses the Student Guardian child table so rows carry over unchanged when the applicant is enrolled."
+  },
+  {
+   "fieldname": "section_break_previous_school",
+   "fieldtype": "Section Break",
+   "label": "Previous School",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "previous_school_name",
+   "fieldtype": "Data",
+   "label": "Previous School Name"
+  },
+  {
+   "fieldname": "previous_grade_completed",
+   "fieldtype": "Data",
+   "label": "Previous Grade / Class Completed"
+  },
+  {
+   "fieldname": "reason_for_transfer",
+   "fieldtype": "Text",
+   "label": "Reason for Transfer"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Admissions User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Admissions Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-APPLICANT.#####"
+}

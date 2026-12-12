@@ -1,0 +1,25 @@
+{
+  "name": "School Outstanding Fees",
+  "module": "SchoolOne",
+  "type": "script",
+  "ref_doctype": "School Fee Bill",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "description": "Current outstanding amounts on approved submitted native ERP invoices; excludes drafts, cancelled invoices, unrelated customer balances and unapplied advances. Requires ERP invoice read access. Not a historical as-of report.",
+  "filters": [
+    {
+      "fieldname": "school",
+      "label": "School",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "academic_term",
+      "label": "Academic Term",
+      "fieldtype": "Link",
+      "options": "Academic Term"
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+ "name": "Virtual Visit",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "visit_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Visit Details"
+  },
+  {
+   "fieldname": "visit_section",
+   "fieldtype": "Section Break",
+   "label": "Visit Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "visit_date",
+   "fieldtype": "Date",
+   "label": "Visit Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "visit_time",
+   "fieldtype": "Data",
+   "label": "Visit Time",
+   "required": true
+  },
+  {
+   "fieldname": "visit_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "Waiting",
+    "In Progress",
+    "Completed",
+    "Cancelled",
+    "No Show"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "visit_type",
+   "fieldtype": "Select",
+   "label": "Visit Type",
+   "options": [
+    "Initial Consultation",
+    "Follow-up",
+    "Urgent Care",
+    "Medication Review",
+    "Post-operative"
+   ]
+  },
+  {
+   "fieldname": "scheduling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scheduling"
+  },
+  {
+   "fieldname": "scheduling_section",
+   "fieldtype": "Section Break",
+   "label": "Scheduling Details"
+  },
+  {
+   "fieldname": "scheduled_by",
+   "fieldtype": "Data",
+   "label": "Scheduled By"
+  },
+  {
+   "fieldname": "scheduling_date",
+   "fieldtype": "Datetime",
+   "label": "Scheduling Date"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "estimated_duration",
+   "fieldtype": "Int",
+   "label": "Estimated Duration (minutes)"
+  },
+  {
+   "fieldname": "access_tab",
+   "fieldtype": "Tab Break",
+   "label": "Access"
+  },
+  {
+   "fieldname": "access_section",
+   "fieldtype": "Section Break",
+   "label": "Access Information"
+  },
+  {
+   "fieldname": "patient_access_code",
+   "fieldtype": "Data",
+   "label": "Patient Access Code"
+  },
+  {
+   "fieldname": "patient_link",
+   "fieldtype": "Data",
+   "label": "Patient Link"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "provider_access_code",
+   "fieldtype": "Data",
+   "label": "Provider Access Code"
+  },
+  {
+   "fieldname": "provider_link",
+   "fieldtype": "Data",
+   "label": "Provider Link"
+  },
+  {
+   "fieldname": "waiting_room_tab",
+   "fieldtype": "Tab Break",
+   "label": "Waiting Room"
+  },
+  {
+   "fieldname": "waiting_section",
+   "fieldtype": "Section Break",
+   "label": "Waiting Room"
+  },
+  {
+   "fieldname": "patient_in_waiting_room",
+   "fieldtype": "Check",
+   "label": "Patient in Waiting Room",
+   "default": 0
+  },
+  {
+   "fieldname": "waiting_room_entry_time",
+   "fieldtype": "Datetime",
+   "label": "Waiting Room Entry Time"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "waiting_time",
+   "fieldtype": "Int",
+   "label": "Waiting Time (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "notifications_sent",
+   "fieldtype": "Text",
+   "label": "Notifications Sent"
+  },
+  {
+   "fieldname": "session_tab",
+   "fieldtype": "Tab Break",
+   "label": "Session"
+  },
+  {
+   "fieldname": "session_section",
+   "fieldtype": "Section Break",
+   "label": "Visit Session"
+  },
+  {
+   "fieldname": "session_started",
+   "fieldtype": "Check",
+   "label": "Session Started",
+   "default": 0
+  },
+  {
+   "fieldname": "session_start_time",
+   "fieldtype": "Datetime",
+   "label": "Session Start Time"
+  },
+  {
+   "fieldname": "session_end_time",
+   "fieldtype": "Datetime",
+   "label": "Session End Time"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_duration",
+   "fieldtype": "Int",
+   "label": "Actual Duration (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "session_id",
+   "fieldtype": "Data",
+   "label": "Session ID"
+  },
+  {
+   "fieldname": "clinical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "reason_for_visit",
+   "fieldtype": "Text",
+   "label": "Reason for Visit",
+   "required": true
+  },
+  {
+   "fieldname": "vital_signs_reported",
+   "fieldtype": "Text",
+   "label": "Vital Signs Reported"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "symptoms_discussed",
+   "fieldtype": "Text",
+   "label": "Symptoms Discussed"
+  },
+  {
+   "fieldname": "visit_summary",
+   "fieldtype": "Text",
+   "label": "Visit Summary"
+  },
+  {
+   "fieldname": "patient_education_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Education"
+  },
+  {
+   "fieldname": "education_section",
+   "fieldtype": "Section Break",
+   "label": "Educational Materials"
+  },
+  {
+   "fieldname": "educational_materials_shared",
+   "fieldtype": "Check",
+   "label": "Educational Materials Shared",
+   "default": 0
+  },
+  {
+   "fieldname": "material_details",
+   "fieldtype": "Text",
+   "label": "Material Details"
+  },
+  {
+   "fieldname": "satisfaction_tab",
+   "fieldtype": "Tab Break",
+   "label": "Satisfaction"
+  },
+  {
+   "fieldname": "satisfaction_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Satisfaction"
+  },
+  {
+   "fieldname": "patient_satisfaction_survey",
+   "fieldtype": "Check",
+   "label": "Patient Satisfaction Survey Sent",
+   "default": 0
+  },
+  {
+   "fieldname": "satisfaction_score",
+   "fieldtype": "Select",
+   "label": "Satisfaction Score",
+   "options": [
+    "1 - Very Dissatisfied",
+    "2 - Dissatisfied",
+    "3 - Neutral",
+    "4 - Satisfied",
+    "5 - Very Satisfied"
+   ]
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "feedback",
+   "fieldtype": "Text",
+   "label": "Patient Feedback"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "visit_charge",
+   "fieldtype": "Currency",
+   "label": "Visit Charge"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invoiced",
+   "fieldtype": "Check",
+   "label": "Invoiced",
+   "default": 0
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Link",
+   "label": "Invoice",
+   "options": "Patient Invoice"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Visit Notes"
+  },
+  {
+   "fieldname": "visit_notes",
+   "fieldtype": "Text",
+   "label": "Visit Notes"
+  }
+ ],
+ "autoname": "series:VVST-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

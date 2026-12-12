@@ -1,0 +1,235 @@
+{
+ "name": "Care Plan Template",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "template_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Template Information"
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "label": "Template Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "applicable_diagnosis",
+   "fieldtype": "Link",
+   "label": "Applicable Diagnosis",
+   "options": "Diagnosis"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "responsible_practitioner",
+   "fieldtype": "Link",
+   "label": "Responsible Practitioner",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "effective_from",
+   "fieldtype": "Date",
+   "label": "Effective From"
+  },
+  {
+   "fieldname": "effective_to",
+   "fieldtype": "Date",
+   "label": "Effective To"
+  },
+  {
+   "fieldname": "care_steps_tab",
+   "fieldtype": "Tab Break",
+   "label": "Care Steps"
+  },
+  {
+   "fieldname": "steps_section",
+   "fieldtype": "Section Break",
+   "label": "Steps / Interventions"
+  },
+  {
+   "fieldname": "step_order",
+   "fieldtype": "Int",
+   "label": "Step Order",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "step_name",
+   "fieldtype": "Data",
+   "label": "Step Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "step_type",
+   "fieldtype": "Select",
+   "label": "Step Type",
+   "options": [
+    "Assessment",
+    "Medication",
+    "Procedure",
+    "Consultation",
+    "Therapy",
+    "Lab Test",
+    "Radiology",
+    "Follow-up"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "step_description",
+   "fieldtype": "Text",
+   "label": "Step Description"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Assigned To",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "due_in_days",
+   "fieldtype": "Int",
+   "label": "Due In (Days)",
+   "description": "Number of days after starting the plan when this step should be done"
+  },
+  {
+   "fieldname": "completion_status",
+   "fieldtype": "Select",
+   "label": "Completion Status",
+   "options": [
+    "Pending",
+    "In Progress",
+    "Completed",
+    "Skipped"
+   ],
+   "default": "Pending"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "additional_notes",
+   "fieldtype": "Text",
+   "label": "Additional Notes"
+  }
+ ],
+ "autoname": "series:CPT-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),ts=require('typescript');
+const m={exports:{}};new Function('exports','module',ts.transpileModule(fs.readFileSync('frontend/src/childFetch.ts','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText)(m.exports,m);
+const {ChildFetches,canApplyChildFetch}=m.exports;
+const f=new ChildFetches();
+const a=f.begin('items');assert.equal(f.size,1);assert.equal(f.begin('items'),undefined);assert.equal(f.pending('items'),true);console.log('PASS table lock prevents overlapping edits');
+const b=f.begin('charges');assert.equal(f.size,2);assert.equal(f.finish('items',a),true);assert.equal(f.pending('charges'),true);console.log('PASS independent table requests');
+f.reset();const c=f.begin('charges');assert.notEqual(b,c);assert.equal(f.finish('charges',b),false);assert.equal(f.pending('charges'),true);console.log('PASS reset/navigation rejects stale completion');
+assert.equal(f.finish('charges',c),true);assert.equal(f.size,0);console.log('PASS final completion releases Save guard');
+const row={item:'A'};assert.equal(canApplyChildFetch(row,row,'item','A'),true);assert.equal(canApplyChildFetch({...row},row,'item','A'),false);assert.equal(canApplyChildFetch(undefined,row,'item','A'),false);console.log('PASS row replacement/deletion cannot receive stale data');
+row.item='B';assert.equal(canApplyChildFetch(row,row,'item','A'),false);console.log('PASS reselected link cannot receive old details');
+console.log('6 child-fetch scenarios passed');

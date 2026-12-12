@@ -1,0 +1,99 @@
+{
+ "name": "Operational Schedule Review",
+ "module": "EnergyOne",
+ "description": "Review and variance record for operational plans.",
+ "track_changes": true,
+ "autoname": "series:OSR-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "review_title",
+   "label": "Review Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_plan",
+   "label": "Operational Plan",
+   "fieldtype": "Link",
+   "options": "Operational Plan",
+   "required": true
+  },
+  {
+   "fieldname": "review_date",
+   "label": "Review Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "review_period",
+   "label": "Review Period",
+   "fieldtype": "Select",
+   "options": "Daily\nWeekly\nMonthly\nAd Hoc",
+   "required": true
+  },
+  {
+   "fieldname": "planned_items",
+   "label": "Planned Items",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "completed_items",
+   "label": "Completed Items",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "deferred_items",
+   "label": "Deferred Items",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "schedule_variance_summary",
+   "label": "Schedule Variance Summary",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "actions",
+   "label": "Actions",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "reviewer",
+   "label": "Reviewer",
+   "fieldtype": "Link",
+   "options": "Employee"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Plans Schedules User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Plans Schedules Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

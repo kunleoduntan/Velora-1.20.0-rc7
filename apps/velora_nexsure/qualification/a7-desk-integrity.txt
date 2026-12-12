@@ -1,0 +1,2 @@
+Visualisation Desk verified (40 manifest assets)
+Desk build integrity verified: 42 assets; full release qualification is separate.

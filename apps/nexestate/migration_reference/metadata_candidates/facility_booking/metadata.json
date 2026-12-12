@@ -1,0 +1,164 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Facility Booking",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Naming Series",
+      "fieldtype": "Select",
+      "options": "BOOK-.YYYY.-",
+      "default": "BOOK-.YYYY.-"
+    },
+    {
+      "fieldname": "booking_type",
+      "label": "Booking Type",
+      "fieldtype": "Link",
+      "options": "Facility Booking Type",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "facility",
+      "label": "Facility",
+      "fieldtype": "Link",
+      "options": "Facility",
+      "read_only": 1,
+      "fetch_from": "booking_type.facility",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "booked_by_type",
+      "label": "Booked By Type",
+      "fieldtype": "Select",
+      "options": "Tenant\nLandlord\nProperty Buyer",
+      "reqd": 1
+    },
+    {
+      "fieldname": "booked_by",
+      "label": "Booked By",
+      "fieldtype": "Dynamic Link",
+      "options": "booked_by_type",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "Schedule",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "booking_date",
+      "label": "Booking Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "start_time",
+      "label": "Start Time",
+      "fieldtype": "Time",
+      "reqd": 1
+    },
+    {
+      "fieldname": "end_time",
+      "label": "End Time",
+      "fieldtype": "Time",
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Pending Approval\nConfirmed\nCancelled\nCompleted",
+      "default": "Pending Approval",
+      "in_list_view": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_2",
+      "label": "Payment",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "rate_charged",
+      "label": "Rate Charged (NGN)",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "deposit_paid",
+      "label": "Deposit Paid (NGN)",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "total_amount",
+      "label": "Total Amount (NGN)",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "cancellation_reason",
+      "label": "Cancellation Reason",
+      "fieldtype": "Small Text",
+      "depends_on": "eval:doc.status=='Cancelled'"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 1,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Facility Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

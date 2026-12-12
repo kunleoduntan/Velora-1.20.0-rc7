@@ -1,0 +1,127 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Intelligence Execution",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 32 Enterprise Operational Automation & Intelligence",
+ "fields": [
+  {
+   "fieldname": "rule",
+   "label": "Rule",
+   "fieldtype": "Link",
+   "options": "Operational Intelligence Rule"
+  },
+  {
+   "fieldname": "trigger_key",
+   "label": "Trigger Key",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "idempotency_key",
+   "label": "Idempotency Key",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "trigger_source_doctype",
+   "label": "Trigger Source Doctype",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "trigger_source_name",
+   "label": "Trigger Source Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "execution_status",
+   "label": "Execution Status",
+   "fieldtype": "Select",
+   "options": "Queued\nRunning\nSucceeded\nFailed\nSkipped"
+  },
+  {
+   "fieldname": "attempt_count",
+   "label": "Attempt Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "started_at",
+   "label": "Started At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "finished_at",
+   "label": "Finished At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "retry_after",
+   "label": "Retry After",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "action_results_json",
+   "label": "Action Results JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "error_details",
+   "label": "Error Details",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

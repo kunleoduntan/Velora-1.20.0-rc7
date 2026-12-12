@@ -1,0 +1,195 @@
+{
+ "name": "Report Card",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": true,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "options": "Student",
+   "label": "Student",
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "required": true
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "options": "Academic Term",
+   "label": "Academic Term",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "options": "Class",
+   "label": "Class",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section",
+   "fieldtype": "Link",
+   "options": "Class Section",
+   "label": "Section",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_report",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nPublished\nCancelled",
+   "default": "Draft",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": true
+  },
+  {
+   "fieldname": "class_position",
+   "fieldtype": "Int",
+   "label": "Position in Class",
+   "read_only": 1,
+   "description": "Not calculated automatically."
+  },
+  {
+   "fieldname": "section_break_subjects",
+   "fieldtype": "Section Break",
+   "label": "Subjects"
+  },
+  {
+   "fieldname": "subjects",
+   "fieldtype": "Table",
+   "options": "Report Card Subject",
+   "label": "Subjects"
+  },
+  {
+   "fieldname": "section_break_summary",
+   "fieldtype": "Section Break",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "overall_average",
+   "fieldtype": "Float",
+   "label": "Overall Average",
+   "read_only": 1
+  },
+  {
+   "fieldname": "overall_grade",
+   "fieldtype": "Data",
+   "label": "Overall Grade",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_attendance",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "days_present",
+   "fieldtype": "Int",
+   "label": "Days Present",
+   "read_only": 1,
+   "description": "Not calculated automatically."
+  },
+  {
+   "fieldname": "days_absent",
+   "fieldtype": "Int",
+   "label": "Days Absent",
+   "read_only": 1,
+   "description": "Not calculated automatically."
+  },
+  {
+   "fieldname": "section_break_comments",
+   "fieldtype": "Section Break",
+   "label": "Comments",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "teacher_comment",
+   "fieldtype": "Text",
+   "label": "Class Teacher Comment"
+  },
+  {
+   "fieldname": "principal_comment",
+   "fieldtype": "Text",
+   "label": "Principal Comment"
+  },
+  {
+   "fieldname": "enrollment",
+   "fieldtype": "Link",
+   "label": "Enrollment",
+   "required": true,
+   "options": "Student Enrollment"
+  },
+  {
+   "fieldname": "approval_state",
+   "fieldtype": "Data",
+   "label": "Approval State",
+   "read_only": true,
+   "description": "Optional configurable Velora workflow state. Do not use publication Status for approval."
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "SchoolOne Assessment User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Assessment Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-REPORT-CARD.#####"
+}

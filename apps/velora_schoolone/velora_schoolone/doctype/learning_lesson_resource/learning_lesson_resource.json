@@ -1,0 +1,33 @@
+{
+  "name": "Learning Lesson Resource",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "learning_resource",
+      "fieldtype": "Link",
+      "options": "Learning Resource",
+      "label": "Resource",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "sequence",
+      "fieldtype": "Int",
+      "label": "Sequence",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "is_required",
+      "fieldtype": "Check",
+      "label": "Required",
+      "default": 1,
+      "in_list_view": 1
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

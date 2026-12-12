@@ -1,0 +1,46 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Landlord Statement Detail",
+  "editable_grid": 1,
+  "fields": [
+    {
+      "fieldname": "property",
+      "label": "Property",
+      "fieldtype": "Link",
+      "options": "Property",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "income",
+      "label": "Income",
+      "fieldtype": "Currency",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "expense",
+      "label": "Expense",
+      "fieldtype": "Currency",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "net_amount",
+      "label": "Net",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "in_list_view": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 1,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": []
+}

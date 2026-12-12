@@ -1,0 +1,373 @@
+{
+ "name": "Supply Consumption",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "consumption_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consumption Details"
+  },
+  {
+   "fieldname": "consumption_section",
+   "fieldtype": "Section Break",
+   "label": "Consumption Information"
+  },
+  {
+   "fieldname": "consumption_date",
+   "fieldtype": "Date",
+   "label": "Consumption Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "consumption_time",
+   "fieldtype": "Data",
+   "label": "Consumption Time"
+  },
+  {
+   "fieldname": "consumption_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Submitted",
+    "Billed",
+    "Cancelled"
+   ],
+   "in_list_view": true,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consumed_by",
+   "fieldtype": "Link",
+   "label": "Consumed By",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "surgery",
+   "fieldtype": "Link",
+   "label": "Surgery",
+   "options": "Surgery"
+  },
+  {
+   "fieldname": "items_tab",
+   "fieldtype": "Tab Break",
+   "label": "Items"
+  },
+  {
+   "fieldname": "items_section",
+   "fieldtype": "Section Break",
+   "label": "Consumed Items"
+  },
+  {
+   "fieldname": "consumption_items",
+   "fieldtype": "Table",
+   "label": "Consumption Items",
+   "options": "Supply Consumption Item",
+   "required": true
+  },
+  {
+   "fieldname": "totals_section",
+   "fieldtype": "Section Break",
+   "label": "Totals"
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Float",
+   "label": "Total Quantity",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_cost",
+   "fieldtype": "Currency",
+   "label": "Total Cost",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "free_issue_reason",
+   "fieldtype": "Select",
+   "label": "Reason (if not billed)",
+   "options": [
+    "Charity",
+    "Staff Benefit",
+    "Sample",
+    "Programme (Government or NGO)",
+    "Donation Given",
+    "Hospital Use",
+    "Other"
+   ],
+   "depends_on": null
+  },
+  {
+   "fieldname": "free_issue_account",
+   "fieldtype": "Data",
+   "label": "Free Issue Account (override)",
+   "depends_on": null,
+   "description": "Leave blank to use the account in CareMatrix Settings. Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "billed",
+   "fieldtype": "Check",
+   "label": "Billed",
+   "default": 0,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Link",
+   "label": "Invoice",
+   "options": "Patient Invoice",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_status",
+   "fieldtype": "Select",
+   "label": "Billing Status",
+   "options": [
+    "Not Billed",
+    "Billed",
+    "Paid"
+   ],
+   "read_only": 1
+  },
+  {
+   "fieldname": "stock_tab",
+   "fieldtype": "Tab Break",
+   "label": "Stock"
+  },
+  {
+   "fieldname": "stock_section",
+   "fieldtype": "Section Break",
+   "label": "Stock Information"
+  },
+  {
+   "fieldname": "source_warehouse",
+   "fieldtype": "Data",
+   "label": "Source Warehouse",
+   "description": "Optional ERP reference: Warehouse. Validate in the active backend."
+  },
+  {
+   "fieldname": "stock_updated",
+   "fieldtype": "Check",
+   "label": "Stock Updated",
+   "default": 0,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "delivery_note",
+   "fieldtype": "Data",
+   "label": "Delivery Note",
+   "read_only": 1,
+   "description": "Optional ERP reference: Delivery Note. Validate in the active backend."
+  },
+  {
+   "fieldname": "erp_stock_entry",
+   "fieldtype": "Data",
+   "label": "ERPNext Stock Entry",
+   "read_only": 1,
+   "description": "Optional ERP reference: Stock Entry. Validate in the active backend."
+  },
+  {
+   "fieldname": "stock_entry_type",
+   "fieldtype": "Data",
+   "label": "Stock Entry Type",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "consumption_notes",
+   "fieldtype": "Text",
+   "label": "Consumption Notes"
+  }
+ ],
+ "autoname": "series:SCON-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Biomedical Engineer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Storekeeper",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name",
+ "is_submittable": true
+}

@@ -1,0 +1,1 @@
+(function(){ const c=velora.calc; function preview(frm){if(!c.draft(frm,'CareMatrix Stock Movement'))return; c.set(frm,{movement_value:c.numeric(frm.doc.unit_cost)&&c.numeric(frm.doc.quantity)?c.round(c.n(frm.doc.quantity)*c.n(frm.doc.unit_cost)):null});} velora.ui.form.on('CareMatrix Stock Movement',{preview,quantity:preview,unit_cost:preview});})();

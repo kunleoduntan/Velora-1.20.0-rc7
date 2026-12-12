@@ -1,0 +1,17 @@
+{
+  "name": "Integrity Profile Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Integrity Profile",
+  "description": "Operational integrity profile status by criticality and condition.",
+  "group_by": [
+    "criticality",
+    "integrity_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

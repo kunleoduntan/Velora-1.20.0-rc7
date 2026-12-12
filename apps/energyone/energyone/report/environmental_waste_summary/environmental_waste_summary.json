@@ -1,0 +1,17 @@
+{
+  "name": "Environmental Waste Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Environmental Waste Record",
+  "description": "Environmental Waste Summary summary report.",
+  "group_by": [
+    "waste_category",
+    "handling_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Waste Records"
+    }
+  ]
+}

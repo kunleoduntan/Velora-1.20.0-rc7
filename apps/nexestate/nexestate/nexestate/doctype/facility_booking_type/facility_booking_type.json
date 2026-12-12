@@ -1,0 +1,77 @@
+{
+  "name": "Facility Booking Type",
+  "module": "NexEstate",
+  "autoname": "field:booking_type_name",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "booking_type_name",
+      "fieldtype": "Data",
+      "label": "Booking Type Name",
+      "required": true,
+      "unique": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "facility",
+      "fieldtype": "Link",
+      "label": "Facility",
+      "options": "NexEstate Facility",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "rate_per_slot",
+      "fieldtype": "Currency",
+      "label": "Rate per Booking (NGN)"
+    },
+    {
+      "fieldname": "deposit_required",
+      "fieldtype": "Currency",
+      "label": "Deposit Required (NGN)"
+    },
+    {
+      "fieldname": "requires_approval",
+      "fieldtype": "Check",
+      "label": "Requires Approval",
+      "default": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Availability Window"
+    },
+    {
+      "fieldname": "available_from_time",
+      "fieldtype": "Data",
+      "label": "Available From"
+    },
+    {
+      "fieldname": "available_to_time",
+      "fieldtype": "Data",
+      "label": "Available To"
+    },
+    {
+      "fieldname": "max_duration_hours",
+      "fieldtype": "Float",
+      "label": "Max Duration (hours)",
+      "default": 4
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

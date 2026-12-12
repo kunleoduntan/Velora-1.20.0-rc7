@@ -1,0 +1,94 @@
+{
+ "name": "Fee Structure",
+ "module": "SchoolOne",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "academic_session",
+   "fieldtype": "Link",
+   "label": "Academic Session",
+   "required": true,
+   "options": "Academic Session"
+  },
+  {
+   "fieldname": "school_grade",
+   "fieldtype": "Link",
+   "label": "School Grade",
+   "required": true,
+   "options": "School Grade"
+  },
+  {
+   "fieldname": "campus",
+   "fieldtype": "Link",
+   "label": "Campus",
+   "required": true,
+   "options": "Campus"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "required": false,
+   "options": "Fee Structure Item"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "required": false,
+   "default": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Fees And Billing User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Fees And Billing Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "autoname": "series:SCH-FEE-STRUCTURE.#####"
+}

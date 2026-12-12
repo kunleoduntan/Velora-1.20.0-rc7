@@ -1,0 +1,164 @@
+{
+ "name": "Regulatory Inspection",
+ "module": "EnergyOne",
+ "description": "Regulatory inspection schedule, findings, corrective actions and closure.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "regulatory_body",
+   "fieldtype": "Link",
+   "label": "Regulatory Body",
+   "options": "Regulatory Body",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "label": "Inspection Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "inspection_type",
+   "fieldtype": "Select",
+   "label": "Inspection Type",
+   "options": "Routine\nSpecial\nIncident Follow-up\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "inspection_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Scheduled\nIn Progress\nCompleted\nCancelled",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Select",
+   "label": "Result",
+   "options": "Satisfactory\nFindings\nMajor Findings\nPending"
+  },
+  {
+   "fieldname": "finding_summary",
+   "fieldtype": "Text",
+   "label": "Findings"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Text",
+   "label": "Corrective Action"
+  },
+  {
+   "fieldname": "action_due_date",
+   "fieldtype": "Date",
+   "label": "Action Due Date"
+  },
+  {
+   "fieldname": "closure_date",
+   "fieldtype": "Date",
+   "label": "Closure Date"
+  },
+  {
+   "fieldname": "inspector_reference",
+   "fieldtype": "Data",
+   "label": "Inspector Reference"
+  },
+  {
+   "fieldname": "evidence_reference",
+   "fieldtype": "Data",
+   "label": "Evidence Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Regulatory Compliance Compliance User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Regulatory Compliance Compliance Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Regulatory Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Regulatory Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:RINS-.YYYY.-.#####"
+}

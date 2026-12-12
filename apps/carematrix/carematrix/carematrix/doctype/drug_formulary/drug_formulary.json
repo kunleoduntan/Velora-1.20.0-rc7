@@ -1,0 +1,383 @@
+{
+ "name": "Drug Formulary",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "formulary_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Formulary Details"
+  },
+  {
+   "fieldname": "formulary_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "formulary_name",
+   "fieldtype": "Data",
+   "label": "Formulary Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "formulary_code",
+   "fieldtype": "Data",
+   "label": "Formulary Code",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "formulary_type",
+   "fieldtype": "Select",
+   "label": "Formulary Type",
+   "options": [
+    "Hospital Formulary",
+    "Insurance Formulary",
+    "National Formulary",
+    "Restricted Formulary"
+   ]
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date",
+   "required": true
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiry Date"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Formulary Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "scope",
+   "fieldtype": "Text",
+   "label": "Scope of Formulary"
+  },
+  {
+   "fieldname": "medications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medications"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Included Medications"
+  },
+  {
+   "fieldname": "included_medications",
+   "fieldtype": "Text",
+   "label": "Included Medications List"
+  },
+  {
+   "fieldname": "tiers_tab",
+   "fieldtype": "Tab Break",
+   "label": "Formulary Tiers"
+  },
+  {
+   "fieldname": "tier_section",
+   "fieldtype": "Section Break",
+   "label": "Tier 1 - Preferred Generic"
+  },
+  {
+   "fieldname": "tier_1_description",
+   "fieldtype": "Text",
+   "label": "Tier 1 Description"
+  },
+  {
+   "fieldname": "tier_1_medications",
+   "fieldtype": "Text",
+   "label": "Tier 1 Medications"
+  },
+  {
+   "fieldname": "tier_2_section",
+   "fieldtype": "Section Break",
+   "label": "Tier 2 - Preferred Brand"
+  },
+  {
+   "fieldname": "tier_2_description",
+   "fieldtype": "Text",
+   "label": "Tier 2 Description"
+  },
+  {
+   "fieldname": "tier_2_medications",
+   "fieldtype": "Text",
+   "label": "Tier 2 Medications"
+  },
+  {
+   "fieldname": "tier_3_section",
+   "fieldtype": "Section Break",
+   "label": "Tier 3 - Non-Preferred"
+  },
+  {
+   "fieldname": "tier_3_description",
+   "fieldtype": "Text",
+   "label": "Tier 3 Description"
+  },
+  {
+   "fieldname": "tier_3_medications",
+   "fieldtype": "Text",
+   "label": "Tier 3 Medications"
+  },
+  {
+   "fieldname": "restrictions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Restrictions"
+  },
+  {
+   "fieldname": "restrictions_section",
+   "fieldtype": "Section Break",
+   "label": "Utilization Restrictions"
+  },
+  {
+   "fieldname": "prior_authorization_required",
+   "fieldtype": "Text",
+   "label": "Medications Requiring Prior Authorization"
+  },
+  {
+   "fieldname": "step_therapy_required",
+   "fieldtype": "Text",
+   "label": "Step Therapy Requirements"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quantity_limits",
+   "fieldtype": "Text",
+   "label": "Quantity Limits"
+  },
+  {
+   "fieldname": "age_restrictions",
+   "fieldtype": "Text",
+   "label": "Age Restrictions"
+  },
+  {
+   "fieldname": "policies_tab",
+   "fieldtype": "Tab Break",
+   "label": "Policies"
+  },
+  {
+   "fieldname": "policy_section",
+   "fieldtype": "Section Break",
+   "label": "Formulary Policies"
+  },
+  {
+   "fieldname": "substitution_policy",
+   "fieldtype": "Text",
+   "label": "Substitution Policy"
+  },
+  {
+   "fieldname": "generic_substitution_allowed",
+   "fieldtype": "Check",
+   "label": "Generic Substitution Allowed",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "therapeutic_interchange_allowed",
+   "fieldtype": "Check",
+   "label": "Therapeutic Interchange Allowed",
+   "default": 0
+  },
+  {
+   "fieldname": "exception_process",
+   "fieldtype": "Text",
+   "label": "Exception Process"
+  },
+  {
+   "fieldname": "coverage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Coverage"
+  },
+  {
+   "fieldname": "coverage_section",
+   "fieldtype": "Section Break",
+   "label": "Coverage Information"
+  },
+  {
+   "fieldname": "insurance_coverage_details",
+   "fieldtype": "Text",
+   "label": "Insurance Coverage Details"
+  },
+  {
+   "fieldname": "copay_structure",
+   "fieldtype": "Text",
+   "label": "Copay Structure"
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Approval & Review"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Data",
+   "label": "Reviewed By"
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Date",
+   "label": "Review Date"
+  },
+  {
+   "fieldname": "next_review_date",
+   "fieldtype": "Date",
+   "label": "Next Review Date"
+  }
+ ],
+ "autoname": "field:formulary_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Pharmacy & Medication Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Pharmacy & Medication Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Pharmacy & Medication Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Pharmacy & Medication Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

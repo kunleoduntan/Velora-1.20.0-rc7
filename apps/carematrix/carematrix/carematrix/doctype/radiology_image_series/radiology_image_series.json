@@ -1,0 +1,45 @@
+{
+  "name": "Radiology Image Series",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "series_number",
+      "fieldtype": "Int",
+      "label": "Series",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "series_description",
+      "fieldtype": "Data",
+      "label": "Description",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "image_count",
+      "fieldtype": "Int",
+      "label": "Images",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "kvp",
+      "fieldtype": "Float",
+      "label": "kVp",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "mas",
+      "fieldtype": "Float",
+      "label": "mAs"
+    },
+    {
+      "fieldname": "slice_thickness",
+      "fieldtype": "Float",
+      "label": "Slice (mm)"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

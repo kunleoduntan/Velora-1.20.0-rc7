@@ -1,0 +1,28 @@
+{
+  "name": "PMS Property and Room Category Forecast",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Hospitality Property",
+  "roles": [
+    "PMSOne Manager",
+    "PMSOne Auditor"
+  ],
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": false
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "required": true
+    }
+  ]
+}

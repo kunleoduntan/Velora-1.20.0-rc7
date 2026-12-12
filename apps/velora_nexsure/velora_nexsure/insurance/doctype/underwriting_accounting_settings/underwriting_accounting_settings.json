@@ -1,0 +1,117 @@
+{
+ "name": "Underwriting Accounting Settings",
+ "module": "NexSure",
+ "autoname": "field:configuration_name",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "configuration_name",
+   "label": "Configuration Name",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true,
+   "default": "Default"
+  },
+  {
+   "fieldname": "premium_advance_account",
+   "label": "Premium Advance Account",
+   "fieldtype": "Data",
+   "description": "Existing ERP account identifier"
+  },
+  {
+   "fieldname": "return_premium_payable_account",
+   "label": "Return Premium Payable Account",
+   "fieldtype": "Data",
+   "description": "Existing ERP account identifier"
+  },
+  {
+   "fieldname": "claims_expense_account",
+   "label": "Claims Expense Account",
+   "fieldtype": "Data",
+   "description": "Existing ERP account identifier"
+  },
+  {
+   "fieldname": "claims_liability_account",
+   "label": "Claims Liability Account",
+   "fieldtype": "Data",
+   "description": "Existing ERP account identifier"
+  },
+  {
+   "fieldname": "collection_bank_account",
+   "label": "Default Collection Bank Account",
+   "fieldtype": "Data",
+   "description": "Optional default only; select another authorised bank on the transaction."
+  },
+  {
+   "fieldname": "claims_bank_account",
+   "label": "Default Claims Bank Account",
+   "fieldtype": "Data",
+   "description": "Optional default only; select another authorised bank on the transaction."
+  },
+  {
+   "fieldname": "standard_accounts_sec",
+   "label": "Standard Accounts",
+   "fieldtype": "Section Break",
+   "description": "Apply the NexSure chart pack first (Migration Centre, Chart packs). Then tick the box and save: the premium advance, return premium payable, claims expense and claims liability accounts are found by name and mapped. Anything already mapped is left alone. The two bank accounts are chosen by you."
+  },
+  {
+   "fieldname": "apply_standard_accounts",
+   "label": "Find and Map the Standard Accounts When I Save",
+   "fieldtype": "Check",
+   "default": 0,
+   "description": "Maps only the empty fields. The box clears itself after saving."
+  },
+  {
+   "fieldname": "account_setup_note",
+   "label": "What the Last Account Setup Did",
+   "fieldtype": "Text",
+   "read_only": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Insurance Configuration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Insurance Configuration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "name": "Treasury Transfer",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "fiscal_year",
+   "label": "Financial Year",
+   "fieldtype": "Link",
+   "options": "Financial Year",
+   "required": true
+  },
+  {
+   "fieldname": "posting_date",
+   "label": "Earliest Posting Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "purpose",
+   "label": "Purpose",
+   "fieldtype": "Select",
+   "options": [
+    "Sweep to Main Account",
+    "Funding of Sub-Account",
+    "Inter-Fund Transfer",
+    "Other"
+   ],
+   "required": true,
+   "default": "Sweep to Main Account"
+  },
+  {
+   "fieldname": "from_account",
+   "label": "From Treasury Account",
+   "fieldtype": "Link",
+   "options": "Treasury Account",
+   "required": true
+  },
+  {
+   "fieldname": "to_account",
+   "label": "To Treasury Account",
+   "fieldtype": "Link",
+   "options": "Treasury Account",
+   "required": true
+  },
+  {
+   "fieldname": "amount",
+   "label": "Amount",
+   "fieldtype": "Currency",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "transfer_reference",
+   "label": "Shared Native Transfer Reference",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "approval_reference",
+   "label": "Approval Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Text",
+   "required": true
+  }
+ ],
+ "track_changes": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Revenue And Treasury User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Revenue And Treasury Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:GOV-TT-.########"
+}

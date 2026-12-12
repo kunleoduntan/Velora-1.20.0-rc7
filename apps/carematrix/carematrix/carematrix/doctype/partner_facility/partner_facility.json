@@ -1,0 +1,348 @@
+{
+ "name": "Partner Facility",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "facility_name",
+   "fieldtype": "Data",
+   "label": "Facility Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "facility_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": [
+    "Laboratory",
+    "Imaging Centre",
+    "Laboratory & Imaging"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Laboratory"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "in_standard_filter": true,
+   "default": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_recommended",
+   "fieldtype": "Check",
+   "label": "Recommended to Patients",
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "description": "Shown first when staff choose a partner"
+  },
+  {
+   "fieldname": "recommendation_rank",
+   "fieldtype": "Int",
+   "label": "Rank (1 = first choice)",
+   "depends_on": "is_recommended"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City / Area",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "contact_sec",
+   "fieldtype": "Section Break",
+   "label": "Contact & Location"
+  },
+  {
+   "fieldname": "contact_person",
+   "fieldtype": "Data",
+   "label": "Contact Person"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "Mobile / WhatsApp"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "location_notes",
+   "fieldtype": "Text",
+   "label": "Directions / Landmarks"
+  },
+  {
+   "fieldname": "opening_hours",
+   "fieldtype": "Data",
+   "label": "Opening Hours"
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website"
+  },
+  {
+   "fieldname": "quality_sec",
+   "fieldtype": "Section Break",
+   "label": "Accreditation & Licence"
+  },
+  {
+   "fieldname": "accreditation_body",
+   "fieldtype": "Data",
+   "label": "Accreditation Body"
+  },
+  {
+   "fieldname": "accreditation_number",
+   "fieldtype": "Data",
+   "label": "Accreditation Number"
+  },
+  {
+   "fieldname": "accreditation_expiry",
+   "fieldtype": "Date",
+   "label": "Accreditation Expiry"
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "licence_number",
+   "fieldtype": "Data",
+   "label": "Regulatory Licence No."
+  },
+  {
+   "fieldname": "licence_expiry",
+   "fieldtype": "Date",
+   "label": "Licence Expiry"
+  },
+  {
+   "fieldname": "terms_sec",
+   "fieldtype": "Section Break",
+   "label": "Agreement & Commercial Terms"
+  },
+  {
+   "fieldname": "agreement_type",
+   "fieldtype": "Select",
+   "label": "Agreement",
+   "options": [
+    "Referral only (no agreement)",
+    "Service agreement",
+    "Preferred provider"
+   ],
+   "default": "Referral only (no agreement)"
+  },
+  {
+   "fieldname": "agreement_start",
+   "fieldtype": "Date",
+   "label": "Agreement Start"
+  },
+  {
+   "fieldname": "agreement_end",
+   "fieldtype": "Date",
+   "label": "Agreement End"
+  },
+  {
+   "fieldname": "cb4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "handling_fee_percent",
+   "fieldtype": "Float",
+   "label": "Hospital Handling Fee %",
+   "description": "Added when the hospital bills the patient on the partner's behalf"
+  },
+  {
+   "fieldname": "payment_terms",
+   "fieldtype": "Data",
+   "label": "Payment Terms"
+  },
+  {
+   "fieldname": "services_sec",
+   "fieldtype": "Section Break",
+   "label": "Logistics"
+  },
+  {
+   "fieldname": "offers_home_collection",
+   "fieldtype": "Check",
+   "label": "Offers Home Collection"
+  },
+  {
+   "fieldname": "accepts_sample_pickup",
+   "fieldtype": "Check",
+   "label": "Collects Samples from the Hospital"
+  },
+  {
+   "fieldname": "logistics_notes",
+   "fieldtype": "Text",
+   "label": "Logistics Notes"
+  },
+  {
+   "fieldname": "tests_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tests Offered"
+  },
+  {
+   "fieldname": "lab_tests",
+   "fieldtype": "Table",
+   "label": "Laboratory Tests",
+   "options": "Partner Lab Test"
+  },
+  {
+   "fieldname": "insurers_tab",
+   "fieldtype": "Tab Break",
+   "label": "Accepted Insurers"
+  },
+  {
+   "fieldname": "accepted_insurers",
+   "fieldtype": "Table",
+   "label": "Accepted Insurers / HMOs",
+   "options": "Partner Accepted Insurer",
+   "description": "Leave empty if not recorded"
+  },
+  {
+   "fieldname": "imaging_tab",
+   "fieldtype": "Tab Break",
+   "label": "Imaging Services"
+  },
+  {
+   "fieldname": "imaging_services",
+   "fieldtype": "Table",
+   "label": "Imaging Examinations",
+   "options": "Partner Imaging Service"
+  }
+ ],
+ "autoname": "field:facility_name",
+ "track_changes": true,
+ "title_field": "facility_name",
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true
+  },
+  {
+   "role": "Laboratory Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "name": "Integrity Failure Analysis",
+ "module": "EnergyOne",
+ "description": "Operational failure mode and root-cause analysis.",
+ "track_changes": true,
+ "autoname": "series:IFA-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "analysis_title",
+   "label": "Analysis Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "integrity_profile",
+   "label": "Integrity Profile",
+   "fieldtype": "Link",
+   "options": "Operational Integrity Profile"
+  },
+  {
+   "fieldname": "failure_date",
+   "label": "Failure Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "failure_mode",
+   "label": "Failure Mode",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "root_cause",
+   "label": "Root Cause",
+   "fieldtype": "Select",
+   "options": "Corrosion\nErosion\nFatigue\nOverpressure\nMechanical Wear\nElectrical\nHuman Factors\nExternal Damage\nUnknown\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "operational_impact",
+   "label": "Operational Impact",
+   "fieldtype": "Select",
+   "options": "None\nMinor\nModerate\nMajor\nCritical",
+   "required": true
+  },
+  {
+   "fieldname": "downtime_hours",
+   "label": "Downtime Hours",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "investigation_summary",
+   "label": "Investigation Summary",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "corrective_actions",
+   "label": "Corrective Actions",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "investigator",
+   "label": "Investigator",
+   "fieldtype": "Link",
+   "options": "Employee"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

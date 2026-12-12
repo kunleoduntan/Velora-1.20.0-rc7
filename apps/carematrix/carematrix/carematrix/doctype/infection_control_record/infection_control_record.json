@@ -1,0 +1,652 @@
+{
+ "name": "Infection Control Record",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "infection_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Infection Information"
+  },
+  {
+   "fieldname": "infection_type",
+   "fieldtype": "Select",
+   "label": "Infection Type",
+   "options": [
+    "CLABSI (Central Line-Associated Bloodstream Infection)",
+    "CAUTI (Catheter-Associated Urinary Tract Infection)",
+    "VAP (Ventilator-Associated Pneumonia)",
+    "SSI (Surgical Site Infection)",
+    "MRSA (Methicillin-Resistant Staphylococcus Aureus)",
+    "VRE (Vancomycin-Resistant Enterococci)",
+    "C. difficile (Clostridioides Difficile)",
+    "CRE (Carbapenem-Resistant Enterobacteriaceae)",
+    "ESBL (Extended-Spectrum Beta-Lactamase)",
+    "Healthcare-Associated Pneumonia (HAP)",
+    "Sepsis",
+    "Bloodstream Infection (BSI)",
+    "Urinary Tract Infection (UTI)",
+    "Respiratory Tract Infection",
+    "Skin and Soft Tissue Infection",
+    "Gastrointestinal Infection",
+    "Eye/Ear/Nose/Throat Infection",
+    "Reproductive Tract Infection",
+    "Bone/Joint Infection",
+    "Cardiovascular Infection",
+    "CNS Infection",
+    "Other HAI",
+    "Community-Acquired Infection"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "infection_subtype",
+   "fieldtype": "Data",
+   "label": "Infection Subtype / Details"
+  },
+  {
+   "fieldname": "causative_organism",
+   "fieldtype": "Data",
+   "label": "Causative Organism"
+  },
+  {
+   "fieldname": "organism_details",
+   "fieldtype": "Text",
+   "label": "Organism Details"
+  },
+  {
+   "fieldname": "antibiotic_resistance",
+   "fieldtype": "Data",
+   "label": "Antibiotic Resistance Pattern"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "onset_date",
+   "fieldtype": "Date",
+   "label": "Onset Date",
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "onset_time",
+   "fieldtype": "Data",
+   "label": "Onset Time"
+  },
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "resolution_date",
+   "fieldtype": "Date",
+   "label": "Resolution / Clearance Date"
+  },
+  {
+   "fieldname": "duration_days",
+   "fieldtype": "Int",
+   "label": "Duration (Days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "record_status",
+   "fieldtype": "Select",
+   "label": "Record Status",
+   "options": [
+    "Draft",
+    "Submitted",
+    "Under Investigation",
+    "Resolved",
+    "Closed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward / Unit",
+   "options": "Ward",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "room_number",
+   "fieldtype": "Data",
+   "label": "Room Number"
+  },
+  {
+   "fieldname": "bed_number",
+   "fieldtype": "Data",
+   "label": "Bed Number"
+  },
+  {
+   "fieldname": "facility",
+   "fieldtype": "Data",
+   "label": "Facility",
+   "description": "Optional ERP reference: Branch. Validate in the active backend."
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "fetch_from": "patient.patient_name"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": [
+    "Male",
+    "Female",
+    "Other",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "admission_date",
+   "fieldtype": "Date",
+   "label": "Admission Date"
+  },
+  {
+   "fieldname": "epidemiology_tab",
+   "fieldtype": "Tab Break",
+   "label": "Epidemiology"
+  },
+  {
+   "fieldname": "total_cases",
+   "fieldtype": "Int",
+   "label": "Total Cases (This Episode)"
+  },
+  {
+   "fieldname": "total_patient_days",
+   "fieldtype": "Int",
+   "label": "Total Patient Days (Denominator)"
+  },
+  {
+   "fieldname": "infection_rate_per_1000",
+   "fieldtype": "Float",
+   "label": "Infection Rate / 1000 Patient-Days",
+   "read_only": true
+  },
+  {
+   "fieldname": "risk_level",
+   "fieldtype": "Select",
+   "label": "Risk Level",
+   "options": [
+    "Low",
+    "Moderate",
+    "High",
+    "Critical"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "alert_required",
+   "fieldtype": "Check",
+   "label": "Alert Required",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "procedure_related_cases",
+   "fieldtype": "Int",
+   "label": "Procedure-Related Cases"
+  },
+  {
+   "fieldname": "total_procedures",
+   "fieldtype": "Int",
+   "label": "Total Procedures (Denominator)"
+  },
+  {
+   "fieldname": "procedure_related_rate",
+   "fieldtype": "Float",
+   "label": "Procedure-Related Rate",
+   "read_only": true
+  },
+  {
+   "fieldname": "is_outbreak",
+   "fieldtype": "Check",
+   "label": "Is Outbreak",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "outbreak_id",
+   "fieldtype": "Link",
+   "label": "Linked Outbreak Record",
+   "options": "Infection Outbreak"
+  },
+  {
+   "fieldname": "clinical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Presentation"
+  },
+  {
+   "fieldname": "symptoms",
+   "fieldtype": "Text",
+   "label": "Symptoms"
+  },
+  {
+   "fieldname": "diagnosis_method",
+   "fieldtype": "Select",
+   "label": "Diagnosis Method",
+   "options": [
+    "Clinical Diagnosis",
+    "Culture & Sensitivity",
+    "PCR Testing",
+    "Rapid Antigen Test",
+    "Serology",
+    "Imaging",
+    "Biopsy",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "label": "Severity",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical",
+    "Fatal"
+   ]
+  },
+  {
+   "fieldname": "column_break_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "treatment_protocol",
+   "fieldtype": "Text",
+   "label": "Treatment Protocol"
+  },
+  {
+   "fieldname": "treatment_start_date",
+   "fieldtype": "Date",
+   "label": "Treatment Start Date"
+  },
+  {
+   "fieldname": "treatment_end_date",
+   "fieldtype": "Date",
+   "label": "Treatment End Date"
+  },
+  {
+   "fieldname": "treatment_outcome",
+   "fieldtype": "Select",
+   "label": "Treatment Outcome",
+   "options": [
+    "Resolved",
+    "Improved",
+    "Unchanged",
+    "Worsened",
+    "Expired",
+    "Lost to Follow-up"
+   ]
+  },
+  {
+   "fieldname": "microbiology_tab",
+   "fieldtype": "Tab Break",
+   "label": "Microbiology"
+  },
+  {
+   "fieldname": "specimen_type",
+   "fieldtype": "Select",
+   "label": "Specimen Type",
+   "options": [
+    "Blood",
+    "Urine",
+    "Sputum",
+    "Wound Swab",
+    "Tissue",
+    "Cerebrospinal Fluid",
+    "Stool",
+    "Respiratory Culture",
+    "Bronchoalveolar Lavage",
+    "Catheter Tip",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "specimen_collection_date",
+   "fieldtype": "Date",
+   "label": "Specimen Collection Date"
+  },
+  {
+   "fieldname": "lab_reference",
+   "fieldtype": "Data",
+   "label": "Lab Reference / Accession Number"
+  },
+  {
+   "fieldname": "culture_results",
+   "fieldtype": "Text",
+   "label": "Culture Results"
+  },
+  {
+   "fieldname": "column_break_27",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sensitivity_pattern",
+   "fieldtype": "Text",
+   "label": "Sensitivity Pattern"
+  },
+  {
+   "fieldname": "resistance_pattern",
+   "fieldtype": "Text",
+   "label": "Resistance Pattern"
+  },
+  {
+   "fieldname": "microbiology_notes",
+   "fieldtype": "Text",
+   "label": "Microbiology Notes"
+  },
+  {
+   "fieldname": "control_measures_tab",
+   "fieldtype": "Tab Break",
+   "label": "Control Measures"
+  },
+  {
+   "fieldname": "isolation_required",
+   "fieldtype": "Check",
+   "label": "Isolation Required",
+   "default": 0
+  },
+  {
+   "fieldname": "isolation_type",
+   "fieldtype": "Select",
+   "label": "Isolation Type",
+   "options": [
+    "Contact Precautions",
+    "Droplet Precautions",
+    "Airborne Precautions",
+    "Protective Environment",
+    "Strict Isolation",
+    "Cohort Isolation"
+   ]
+  },
+  {
+   "fieldname": "isolation_start_date",
+   "fieldtype": "Date",
+   "label": "Isolation Start Date"
+  },
+  {
+   "fieldname": "isolation_end_date",
+   "fieldtype": "Date",
+   "label": "Isolation End Date"
+  },
+  {
+   "fieldname": "column_break_31",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "control_measures",
+   "fieldtype": "Text",
+   "label": "Control Measures Implemented"
+  },
+  {
+   "fieldname": "ipc_intervention",
+   "fieldtype": "Text",
+   "label": "IPC Intervention"
+  },
+  {
+   "fieldname": "intervention_date",
+   "fieldtype": "Date",
+   "label": "Intervention Date"
+  },
+  {
+   "fieldname": "intervention_by",
+   "fieldtype": "Data",
+   "label": "Intervention By"
+  },
+  {
+   "fieldname": "outbreak_management_section",
+   "fieldtype": "Section Break",
+   "label": "Outbreak Management"
+  },
+  {
+   "fieldname": "contact_tracing_completed",
+   "fieldtype": "Check",
+   "label": "Contact Tracing Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "contacts_identified",
+   "fieldtype": "Int",
+   "label": "Contacts Identified"
+  },
+  {
+   "fieldname": "contacts_tested",
+   "fieldtype": "Int",
+   "label": "Contacts Tested"
+  },
+  {
+   "fieldname": "contacts_positive",
+   "fieldtype": "Int",
+   "label": "Contacts Positive"
+  },
+  {
+   "fieldname": "column_break_36",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "environmental_sampling",
+   "fieldtype": "Check",
+   "label": "Environmental Sampling Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "sampling_results",
+   "fieldtype": "Text",
+   "label": "Sampling Results"
+  },
+  {
+   "fieldname": "decontamination_performed",
+   "fieldtype": "Check",
+   "label": "Decontamination Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "decontamination_date",
+   "fieldtype": "Date",
+   "label": "Decontamination Date"
+  },
+  {
+   "fieldname": "investigation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigation & RCA"
+  },
+  {
+   "fieldname": "investigation_lead",
+   "fieldtype": "Data",
+   "label": "Investigation Lead"
+  },
+  {
+   "fieldname": "investigation_findings",
+   "fieldtype": "Text",
+   "label": "Investigation Findings"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Text",
+   "label": "Root Cause Analysis"
+  },
+  {
+   "fieldname": "column_break_39",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "corrective_actions",
+   "fieldtype": "Text",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "preventive_measures",
+   "fieldtype": "Text",
+   "label": "Preventive Measures"
+  },
+  {
+   "fieldname": "lessons_learned",
+   "fieldtype": "Text",
+   "label": "Lessons Learned"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "supporting_documents",
+   "fieldtype": "Table",
+   "label": "Supporting Documents",
+   "options": "Evidence Attachments"
+  },
+  {
+   "fieldname": "dashboard_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard"
+  }
+ ],
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "autoname": "series:ICR-.#####",
+ "title_field": "patient_name"
+}

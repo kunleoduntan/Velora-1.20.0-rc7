@@ -1,0 +1,132 @@
+{
+ "name": "PMS External Booking Evidence",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "required": true,
+   "options": "Hospitality Property",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reservation",
+   "fieldtype": "Link",
+   "label": "Reservation",
+   "required": true,
+   "options": "Reservation",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "channel_mapping",
+   "fieldtype": "Link",
+   "label": "Channel Mapping",
+   "required": true,
+   "options": "PMS Channel Mapping"
+  },
+  {
+   "fieldname": "external_reference",
+   "fieldtype": "Data",
+   "label": "External Reference",
+   "required": true
+  },
+  {
+   "fieldname": "received_date",
+   "fieldtype": "Date",
+   "label": "Received Date",
+   "required": true
+  },
+  {
+   "fieldname": "source_sha256",
+   "fieldtype": "Data",
+   "label": "Source Sha256",
+   "required": true
+  },
+  {
+   "fieldname": "review_evidence",
+   "fieldtype": "Text",
+   "label": "Review Evidence",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "PMSOne Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true
+  },
+  {
+   "role": "PMSOne Front Desk",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Operational Controls And Migration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Operational Controls And Migration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": true,
+ "hide_from_menu": false,
+ "autoname": "series:PMS-EBE-.#####"
+}

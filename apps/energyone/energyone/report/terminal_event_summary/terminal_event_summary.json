@@ -1,0 +1,48 @@
+{
+  "name": "Terminal Operational Events",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Terminal Operational Log",
+  "description": "Terminal and depot operational event counts by facility, category and status.",
+  "group_by": [
+    "operational_facility",
+    "event_category"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Events"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "event_category",
+      "label": "Event Category",
+      "fieldtype": "Select",
+      "options": [
+        "Operations",
+        "Loading",
+        "Unloading",
+        "Inspection",
+        "Maintenance",
+        "Safety",
+        "Equipment Failure",
+        "Shutdown",
+        "Environmental",
+        "Other"
+      ]
+    },
+    {
+      "fieldname": "operational_status",
+      "label": "Event Status",
+      "fieldtype": "Select",
+      "options": [
+        "Open",
+        "In Progress",
+        "Completed",
+        "Escalated",
+        "Cancelled"
+      ]
+    }
+  ]
+}

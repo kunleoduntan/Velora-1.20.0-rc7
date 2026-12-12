@@ -1,0 +1,33 @@
+{
+  "name": "Quiz Question",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "question",
+      "fieldtype": "Link",
+      "options": "Question",
+      "label": "Question",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "sequence",
+      "fieldtype": "Int",
+      "label": "Sequence",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "marks",
+      "fieldtype": "Float",
+      "label": "Marks",
+      "in_list_view": 1,
+      "description": "Defaults from the Question but can be overridden per quiz."
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

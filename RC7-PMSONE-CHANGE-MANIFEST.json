@@ -1,0 +1,1704 @@
+{
+  "base_archive": "Velora-1.20.0-rc7-audit-fixes (2).zip",
+  "base_sha256": "72e6ae259795e557bf36c6f729fa7ac1acd8102b24bd232463c1f9f66d164e6b",
+  "changed": [
+    {
+      "path": "velora/api/app_extensions.py",
+      "before": "7c7b38b4982a1f3b5ee580e586fe4bfc3cde0b566f85ce17a87f301d777833bd",
+      "after": "ba39ed8963a6c4ae02541f939840af5586557182f125df7937e5d15784b3af59"
+    },
+    {
+      "path": "velora/api/app.py",
+      "before": "46ac2221a3d15bd51c9e5936e2529f23d901ea22f116c4f792c9d1e31b48e846",
+      "after": "4f303cd5516e9c6da8f27257cef843a7f251ee02bc7fa88b743d10b37deca2c2"
+    },
+    {
+      "path": "velora/permissions.py",
+      "before": "e24020c4582667ed11529ae62e873549c6c0cc5afc2e31c622549fb4cda78ee1",
+      "after": "e8f6b7ce7f357732ca1e869c4d8004a34cb2a4fc10ad6554b7a2a3c4b2ee8de1"
+    },
+    {
+      "path": "deploy/repair-desk.sh",
+      "before": "bcf2d63f07b0d57e4d03544dfc9cb34a1c7d60d7f22fa28fa6cfffd7a278c46a",
+      "after": "a0542dc56f8963399b17f8dc53e9c916ea7e86bf3ef3a0a67787e61258f2bef8"
+    },
+    {
+      "path": "frontend/src/components/FieldControl.tsx",
+      "before": "fc79feb9d00c8d40d128f8a54df1ff9fc70ad9b097daa3027a044e22f075fbeb",
+      "after": "253f6e7a8457f6eb8af27fb33b8a74101400b28c595f29ee8c6120a420942367"
+    },
+    {
+      "path": "frontend/src/components/ListView.tsx",
+      "before": "231afe034d163151bbed7ec3ce594bada7abaf2914d6858845ae0a24e1486b92",
+      "after": "d6d89e233d7dbe4eac71aa49510f656539c2b29cbe8a9b82e1f984622f9d913b"
+    },
+    {
+      "path": "frontend/src/components/ShortcutHub.tsx",
+      "before": "33ab7a445206819fcdd366e80e924a79cabd8c470b0bcf6e7d22006246abc146",
+      "after": "a7ede942ae7988b91752717d4d32179801465e995ce4b29e00c47d0ecfa79e20"
+    },
+    {
+      "path": "frontend/src/components/HubOverview.tsx",
+      "before": "08c5948e6a751cefb4300afa59c8d5c4768672d55f5ff2078bb69989c822619b",
+      "after": "d22a69298ebbcdb481fb5c5b6b1d8395078075896c031a32a63e6809d41d4eb5"
+    },
+    {
+      "path": "frontend/src/components/LeaveManagementCentre.tsx",
+      "before": "d99f0ecf432a2acca72edfc30f78c2166d229254514869c87709424c9ba2ad9f",
+      "after": "674bb794e78cb0035e47e34a5c7359f1343005b1afc22b9d32e5c6383abf3ea4"
+    },
+    {
+      "path": "frontend/src/components/VisualisationCentre.tsx",
+      "before": "131d1ff8a3481fa5925be1f2c53fdfd20ad0e3ebd3444933c0eba485c88c399f",
+      "after": "2bf156bc4ffe373c67a3746e6fdef94447148e2825139a39ac399c9367ad7489"
+    },
+    {
+      "path": "frontend/src/components/AppHub.tsx",
+      "before": "6451a08773c71cd5c0bb26e38483b5ef48595292b0590d08056b3c5a679ffcb6",
+      "after": "2c1e5695f757734de32933f1f3b9dbb710f32bca0e72cc663f869cc76f0ad4bf"
+    },
+    {
+      "path": "frontend/src/components/LinkField.tsx",
+      "before": "5a5e92d0683811e7ffa945b6749aac53c13972d2797470e1bc987d32012d71ea",
+      "after": "c0b128b91444ea16ab2dc08d8b78182384c26f0064aacd63a7644a06df1a04bf"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "before": "5ecd0cfcb7d5081486090c0f128a25d047a1c3c10e0183163ca632ca6e576b91",
+      "after": "6daca0f0ff669b4f396b940626c108f8580b180b3cd0dcf01ef38df815401072"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "before": "ad0994a240a1b4885ba3117504d7e35970eddf9cb16f101f61a89ed28a69ea93",
+      "after": "ec2b84ce03ecf42d3acaba72e1d6b624134e76b32858b37613f9092a5a4f4d06"
+    },
+    {
+      "path": "frontend/src/api.ts",
+      "before": "48b443fb10acacf8db5608773c4af6b7b48725315118bd1c2975244f29eaa7f8",
+      "after": "e374622b0ce2a10278c780c7b436c9b35193d854076bdcc805cfe3faf8c63208"
+    },
+    {
+      "path": "frontend/src/tests/MetadataHub.test.tsx",
+      "before": "1e23f942c875f818a3781e133cff946b2615b19e131c45ff89597d788fe38aa3",
+      "after": "df596b8000ccb69603505025af24f150293df1e5534ac9e3d6dd384ff2944e10"
+    },
+    {
+      "path": "frontend/src/tests/ListView.test.tsx",
+      "before": "347e7e09de20619687f5ea1c68f528b26f6d93c574447b3220415c45e3990f8b",
+      "after": "c3d11b2b585f31042225290cba5406db2be196bce9e62b80c3c3dec6ef54f8a6"
+    },
+    {
+      "path": "frontend/src/tests/LinkField.test.tsx",
+      "before": "24884317d045cf582f7e7fb63daf1c32430df461e14100ebb45749a8e7b30fcf",
+      "after": "985c831a46721b386d1a83c6fe326d001daf3186bd2eb4510c7c9fe4cf0b133a"
+    },
+    {
+      "path": "frontend/src/visualisation.ts",
+      "before": "30282f8ec65a224cd230df126861800185878903c61be3fd189c1e2404b5bd2c",
+      "after": "1e35e2e22cac987927744efb97029a0a100b8564869ee166e485cb13d0d0ce98"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/receipt_refunds.py",
+      "before": "d6adfa15981ec95c398a5ae63e61348c89a99556742199df284124095b48dc4a",
+      "after": "4937716e1ca8a23bdf493b4831bac9299454f78f6540c8d7625844211e89b868"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/doctype/receipt/receipt.py",
+      "before": "5ced26bf19f2f487acbde53247e4049914ad5388bfa36d01a7555b97b2301c87",
+      "after": "e155f7d1b373d239da7d890b3ef310c0e939c571ec6efee82f7ee30ab6fa2d8d"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/doctype/payment/payment.py",
+      "before": "324daf6d48ffe680251f4229bcc430765650b10127f6359e8a4c302802aee954",
+      "after": "4a51a3712d91b4e07b4bdd6a97c2f21685da7dd41e8938ef9aff9528ef960f03"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/doctype/payment/payment.json",
+      "before": "484f79364093a15ba75d898e919f3a70916c49364fd7c45e3852248072bdd4a2",
+      "after": "8db60a2f6fab0671b021c0bb32ab995ea4a597506af3b48b7f8a76d1520fca5b"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/doctype/unapplied_settlement/unapplied_settlement.py",
+      "before": "b242a80bd4769cc370767909d6228c8120b9e470c495ef8646ee5ee9379a2a6c",
+      "after": "247bd533ecb7395c2cdb02423c7776eb02bb8296c2949c8363601be1340aae4d"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/doctype/unapplied_settlement/unapplied_settlement.json",
+      "before": "d842cacec89fb6a119176bb43ca396ba6787379677897e0a70cd12bd16157a68",
+      "after": "14f6db6e69c63d3c59015d0ab4251117ec5798371a7fa6981be48463689e410f"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/cancellation.py",
+      "before": "163e66a50619acd76ead58fb4b9284ce46fda2e9aa604483c9a4ce22cbe98224",
+      "after": "2cc14289b13bcd90d1cd34fda54743bc7acee5097a7291ea0ba7d9f5e5b17da8"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/cash_transactions.py",
+      "before": "138107a8561a6f082dc9abd3f8cc537cdafc5f7a420cbdf039a2b4600768d810",
+      "after": "b6fe22c7d26cc5493dcbe3643e2b4596f0d8168fab746ba26d119b34540ab3f3"
+    }
+  ],
+  "added": [
+    {
+      "path": "apps/pmsone/LICENSE.txt",
+      "after": "a99515aeb891ef89c7f10b5879f4670a8ab711c9577ff4a7531e8931e8c9b71d"
+    },
+    {
+      "path": "apps/pmsone/MIGRATION-REVIEW.md",
+      "after": "f738e443a65603a42406fdd3660b0c427e5bd03cb8d110c19d4d756c3099fb8a"
+    },
+    {
+      "path": "apps/pmsone/OPERATIONS-A4.md",
+      "after": "4c10be225c41bae2f3cc1d655a541b49250bf2bb7bbf81d097e995b201931fe5"
+    },
+    {
+      "path": "apps/pmsone/README.md",
+      "after": "c48a1884f9c6f2b909b1810d2b6a749d17fb7d4280cf4d5489e7fee070cfa46c"
+    },
+    {
+      "path": "apps/pmsone/RELEASE-NOTES-a15.md",
+      "after": "980b12a309e5454ef9ce3d7d4028140118d6c282555fac44430d194499b60069"
+    },
+    {
+      "path": "apps/pmsone/RELEASE-NOTES.md",
+      "after": "1a0b0f584b86fffe6b623908583b5e03d1c860eadc96fbfa347369cbb8d2911b"
+    },
+    {
+      "path": "apps/pmsone/TEST-RESULTS.txt",
+      "after": "4b1a6f2dd9fc2c711444027393372d03660bcfce94fa6af9acccf7a76d08214a"
+    },
+    {
+      "path": "apps/pmsone/migration_inventory.json",
+      "after": "9986da094fdd857b5a4623c1485644d57b6e22ee513a7ebb9aaafc1cbbb92c55"
+    },
+    {
+      "path": "apps/pmsone/pmsone/__init__.py",
+      "after": "5aac0bb3ca5d66d72a6419e5644b711fb0dc7f929142e95538b3dbe65d6470d5"
+    },
+    {
+      "path": "apps/pmsone/pmsone/closure.py",
+      "after": "c473ae9d354b52e712369b74ac8f081d0d256e7fafd801e3d0fd88cf627f116a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/commercial.py",
+      "after": "e964434dbc3e83bcf851ed44f4fc1be80c1c09d6a10ea000952b937bb232a640"
+    },
+    {
+      "path": "apps/pmsone/pmsone/completion.py",
+      "after": "76340afbdd66ecce6490388d353ffd0fc328b28ca8b7987af44afa959eac4b5c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/cost_control.py",
+      "after": "f2a679781e1d89e180febc84c2ee04b682b1d7b0beb85562f7efc40d14485e1c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/deposit_integration.py",
+      "after": "3a84d4ea8f7f911b55b8b1c282ecfc0955f388aa1882a7ab9c9ea75dff077f29"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/check_in/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/check_in/check_in.json",
+      "after": "948affee91082ed055c7c078d0d284bcbfc6a8d20c4f68aab134c39eb61a90e3"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/check_in/check_in.py",
+      "after": "2b602b3242f9f1f0c8761856370cb7aeb981463d8d935da225325b0d72140ae8"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/check_out/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/check_out/check_out.json",
+      "after": "d24f0211875ff327397a93575bc57cbcd30749a064eb76704734f2c74e45ef55"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/check_out/check_out.py",
+      "after": "d86cc8c5c12572bcd0c79a9c7e4175e77a1cf6dffd169a4ca7b503cc1ecfed04"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/event_booking/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/event_booking/event_booking.json",
+      "after": "548d78752b1212c0bef1680aa0840f737f098016bc36286331040e4929837e5f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/event_booking/event_booking.py",
+      "after": "e781fa5fc489b3d2bdaf192ded3d2e891b1b8c69865574cb3545fe519466d32b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/event_venue/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/event_venue/event_venue.json",
+      "after": "109306a803e8eeda32fe707f9b3c94ba2d00aedf3028b33d0e51d5e296725ea5"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/event_venue/event_venue.py",
+      "after": "0ee59e2b2491fa658574d4198db5bd928c7a28f40a0cb30b1b12953e38368ba4"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/guest_profile/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/guest_profile/guest_profile.json",
+      "after": "d0a6f80f30cf1a29b3a264c37137bd780617c74e6eec14cedad1660602bbdebf"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/guest_profile/guest_profile.py",
+      "after": "90f1ea54936622b9dd9227f4fadbcc6e5d1cc9702bc0c38632460a6065ffbee1"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/hospitality_property/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/hospitality_property/hospitality_property.json",
+      "after": "481f16dbd1a7047aab613534093667a28065a93ff8d21e6607629c7ec3a60131"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/hospitality_property/hospitality_property.py",
+      "after": "d12ecdb05fcebc225803fe507ec4e903812bcdffb073e6905fd586d7f4ddb7af"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/hotel_business_date/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/hotel_business_date/hotel_business_date.json",
+      "after": "6b610eba4b3e0cba3d2d1c5e18b12026d498188a185591087bf3b6e94cf0dde9"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/hotel_business_date/hotel_business_date.py",
+      "after": "d8aa1313acd206be44d7c5700affba0e490952ef8597d06914f911b1d9559610"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/housekeeping_task/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/housekeeping_task/housekeeping_task.json",
+      "after": "91682a63a4c1eb41ab7c745c2f4461997895910e448aba73e083f09fe3f6fc80"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/housekeeping_task/housekeeping_task.py",
+      "after": "c90913cdba623ae1d9de54b22074066f0e2d91cbe6a6e32d5dd5bf2cc3c95f9a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/night_audit/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/night_audit/night_audit.json",
+      "after": "013562a091ead430e02b47e9acd4604dca09b8a297ab55d3fd93c43aa59c85e6"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/night_audit/night_audit.py",
+      "after": "3b61dc83ca3ae45f0c7b2572a2c3b5235925781ebad0f9cf3777098009fcca76"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_appointment_fulfilment/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_appointment_fulfilment/pms_appointment_fulfilment.json",
+      "after": "b2bdf69c4241c54cab2f928e4cc3cc1e355c89a97fc7090f88f1e72b86e35033"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_appointment_fulfilment/pms_appointment_fulfilment.py",
+      "after": "d1f6d2f83df11443ceb5530f42630f60079f47ce88a081d52626857b34a7498a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_billing_request/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_billing_request/pms_billing_request.json",
+      "after": "86697ba9814cba08b974bf58aa766fb220eec637f71b259f142d2c6e0e24d520"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_billing_request/pms_billing_request.py",
+      "after": "02e8e1c40c787566c5ade35129ba6cc18721059f9d722091599f0693b22ffb13"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_cash_receipt_check/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_cash_receipt_check/pms_cash_receipt_check.json",
+      "after": "b8cf37a108ca825dc19fe43df7bbb340cc845702dd3958fa2cc079d13793e5b6"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_cash_receipt_check/pms_cash_receipt_check.py",
+      "after": "39e6d303754b09b5e0ee3f6ee004acf5ddc9dd85f6707b41d6ee7281091c531b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_cash_session_line/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_cash_session_line/pms_cash_session_line.json",
+      "after": "0f44de3492ccbdc81475cf292752a2cd2c55d129b0ca1b6d5f2d16a145316d76"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_cash_session_review/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_cash_session_review/pms_cash_session_review.json",
+      "after": "080dc8797a09010b365ba813bbbb6e200415c5b7e3f9c56b63c6000c74ecc538"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_cash_session_review/pms_cash_session_review.py",
+      "after": "f97189601e7e62adcc24bea03ebefeb5cdbc1a8108407fba2c6e6cd7a70c6ca5"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_channel_mapping/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_channel_mapping/pms_channel_mapping.json",
+      "after": "98543de176f0ec502902cf562efc50733ef74b3fbdf11c88ee8cdbde7a34e178"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_channel_mapping/pms_channel_mapping.py",
+      "after": "e70025efb5817c2922e7fe66d43ea9e006e3f97e5823face83f49dcede2c567d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_charge_correction/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_charge_correction/pms_charge_correction.json",
+      "after": "515331c450ee35dc352d3a7e92094b019d822749c1288de4d9bc2ee61c770b02"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_charge_correction/pms_charge_correction.py",
+      "after": "8ade721c035b178fd6fb1b657b7dc0709884c78222071fa0af74085c09571743"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_corporate_billing_instruction/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_corporate_billing_instruction/pms_corporate_billing_instruction.json",
+      "after": "02df294c42300ca739ac2c9da5bb0dc271138b922380dcbe9f18d11a8a58b05b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_corporate_billing_instruction/pms_corporate_billing_instruction.py",
+      "after": "b37a31d75b9b0c78b8894102f33f4ab94ad17de824589879c6821e8657f74412"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_corporate_rate_agreement/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_corporate_rate_agreement/pms_corporate_rate_agreement.json",
+      "after": "6b5729fe316040ed964ac546497943fef0b70c3e2199dfd8bf7c642b584cb295"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_corporate_rate_agreement/pms_corporate_rate_agreement.py",
+      "after": "19642d1648a0fb380f5f31465ca0866533b511b8e5540488092a3cf0e57f54c8"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_dining_booking/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_dining_booking/pms_dining_booking.json",
+      "after": "d578d7c382c6138b76332b06a1b330082e8089093e214272bd17d7f28d9517a8"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_dining_booking/pms_dining_booking.py",
+      "after": "cbc91be89b76a117015da563da1ac71d50310f32d73cbcf7e7fc1b26da2a4100"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_event_package/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_event_package/pms_event_package.json",
+      "after": "bbfe1c2924fd8b3ffdb2d28088ec48de8251a4ac380514265247c13f75ff4cfe"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_event_package/pms_event_package.py",
+      "after": "c388d8c279176077d20aede9d9b31296bd8e1a691a32860fca620e217715d9b2"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_external_booking_evidence/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_external_booking_evidence/pms_external_booking_evidence.json",
+      "after": "c3f43b88afba06cb4869052227157148624ee440d80ae0bae55d093e7a2c1f46"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_external_booking_evidence/pms_external_booking_evidence.py",
+      "after": "1dd9b5d4bee8632bc407a8d7037d4ddb62bc9682e26b045923a01021a621d5c0"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_folio_charge/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_folio_charge/pms_folio_charge.json",
+      "after": "64fc5251df565f570a1d3903b0ff68dbc548f6090b4ef594b852289bd4399f65"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_folio_charge/pms_folio_charge.py",
+      "after": "852978b837364ded340889d00ff653a8aaf28f71d2ec8428b9f613f3b73b2466"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_group_reservation/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_group_reservation/pms_group_reservation.json",
+      "after": "02b257715631412129afee217683a1b78fd6eeebe54d802fed8e8479fe11e1b3"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_group_reservation/pms_group_reservation.py",
+      "after": "b291d61759caf09b830dc390755ceb52fcb202819d34a772401b24be0c78d9e9"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_group_reservation_member/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_group_reservation_member/pms_group_reservation_member.json",
+      "after": "b82c0c105151951eac74c6098c1c2b41295bc2ac7a6ea75bc68a4f678b503f5e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_deposit/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_deposit/pms_guest_deposit.json",
+      "after": "59baabe47527207e39964a5f236f02e8bf7c9a56945731d26709c2d5809f3960"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_deposit/pms_guest_deposit.py",
+      "after": "b6bdd335fb30f0d66131de087f8e0cb54749b538cfd3eaf67a6678a974cd4418"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_feedback/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_feedback/pms_guest_feedback.json",
+      "after": "895afe9a11cfd6375514757cd0a2491a75b0dccbbb643c21f9582d9562a8650e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_feedback/pms_guest_feedback.py",
+      "after": "dea133c1ba12480eb445706db25af66a567eb36e0eb847e2ba34cf8084927645"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_preference/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_preference/pms_guest_preference.json",
+      "after": "42008f9aacbde93924d5b09351a1021da9ca1f380ae5cf7f40ab381fe7bdf13e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_preference/pms_guest_preference.py",
+      "after": "9efe1c74d5dde3a792fb9aea38c9c0f015864d3c280c03e93c59967228fb3c00"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_request/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_request/pms_guest_request.json",
+      "after": "4607b3ebe43bf4f8c18eb8382a8d8c0b81b71f05ecdaa05d962dc506697f121e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_request/pms_guest_request.py",
+      "after": "0bb7346d1bd7e0699b89ba544b26049165e8d78dbfa9b3a1ea9eb1fbd0518cb9"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_request_resolution/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_request_resolution/pms_guest_request_resolution.json",
+      "after": "6a0f850ee9764a1f66acbfcc43d08baa98a63fe08f14954eafebc8aaec68aa28"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_guest_request_resolution/pms_guest_request_resolution.py",
+      "after": "fd7beaec72a4b2312fbf592d41dc3ca23341dac40419a42fd47e3ebae7282f6c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_invoice_reissue/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_invoice_reissue/pms_invoice_reissue.json",
+      "after": "61daa3237c6dd191f543b13a67608f180853dc5eaf081fb3f87da189c641eb18"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_invoice_reissue/pms_invoice_reissue.py",
+      "after": "f5c7b2c6fa09bbc18876f167c2d1badccf4ad23e6dd5b4187bc7995efd196aca"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_consumption/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_consumption/pms_kitchen_consumption.json",
+      "after": "a8e251f44355b4baa0c31f18db34edde29f5f75b128cc52952241ba083eebfd1"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_consumption/pms_kitchen_consumption.py",
+      "after": "80c6f7f7e313bb2f46a879f06cb88a30079a52942222b5b71a8a9301a31dbc8e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_issue_request/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_issue_request/pms_kitchen_issue_request.json",
+      "after": "7ef093d71d99a52eab477ac1c55ba5c0c7d74e062d6321e9ef21f5bcce903a6c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_issue_request/pms_kitchen_issue_request.py",
+      "after": "5a5d5bd09bb8bfdcda4464ab7e1313f327d335021ec5be764d4e44a2c8445158"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_ticket/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_ticket/pms_kitchen_ticket.json",
+      "after": "078c1d35608f4b385ade8762ffa249d09cad44fd47b02d09237293527b6ac63e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_kitchen_ticket/pms_kitchen_ticket.py",
+      "after": "b43828de20863fe728eeaadd0caab101efa4a3753387bf40d98284c058c18e2b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_legacy_record_evidence/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_legacy_record_evidence/pms_legacy_record_evidence.json",
+      "after": "ec855ab8fd1216f986e5e0d6c17f03938aeb6d45f95d43e7f1986ad2fff3a258"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_legacy_record_evidence/pms_legacy_record_evidence.py",
+      "after": "2a257990ba7b520a04860f7a324550ead8c09bde0c53e1e4bcfe326c3936a9dc"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_consumption/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_consumption/pms_linen_consumption.json",
+      "after": "adf827eb7ba0d486b1fef8e0078f21d4d9ed8d2fa2aa2eba039d5820967ef830"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_consumption/pms_linen_consumption.py",
+      "after": "a28727deef749c59dd80b1229daec3c3728ce76e4d62f1cbbb9c921827e839e2"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_dispatch/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_dispatch/pms_linen_dispatch.json",
+      "after": "852bb346c06c47d7fcfecb8aa35cd6bbfe618820a5e05f8eeed629e125b08ace"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_dispatch/pms_linen_dispatch.py",
+      "after": "eda2fef5406f38d66ebe5d928205a0f647856055986f63b3975e8916c86f02c8"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_return/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_return/pms_linen_return.json",
+      "after": "3c47b487d08b16019bbdd5106a92c6ea1482f6ff0f6427168fa960310be46f5d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_linen_return/pms_linen_return.py",
+      "after": "b9ec766f26f298defab0de2e1f44254e27dbc475dd527e725902f0ce7f1f991b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_loyalty_membership/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_loyalty_membership/pms_loyalty_membership.json",
+      "after": "c8106a34eaef7feae5b94f40953f6e24000cf782984fac68d39eb60860b1c321"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_loyalty_membership/pms_loyalty_membership.py",
+      "after": "9ee598a206cc2430eb0a6e486ced2f8490a31a39f95a4fbacf9038c56414bb5b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_loyalty_programme/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_loyalty_programme/pms_loyalty_programme.json",
+      "after": "1f18502ac2bb7ad83e989f59ea027c766e7c14fb9cf993cd9b1dade6543f280b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_loyalty_programme/pms_loyalty_programme.py",
+      "after": "dccef6195245b2699ec40e659488c277cced5ef96bb1885f417c75a7d6ba0a6c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_maintenance_completion/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_maintenance_completion/pms_maintenance_completion.json",
+      "after": "4b3f744b77ef190aa1667e290439e171424fe2f0d3a6bd86c79ae1389bd92bf0"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_maintenance_completion/pms_maintenance_completion.py",
+      "after": "fbad6f888ba6490456bfa18c5c7026a944c37d6615e711ee1c47cc434c4fb861"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_menu_recipe/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_menu_recipe/pms_menu_recipe.json",
+      "after": "c8baa40aadc9a65b6b077d8d5d7c7d112357364bb565ca09aa164a7b5132657c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_menu_recipe/pms_menu_recipe.py",
+      "after": "45664c0816133d5de5f94b1cdb53b7420e044fc19e2f22fed5b4882e60f8ee5e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_no_show/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_no_show/pms_no_show.json",
+      "after": "a91764f948605b0732e8737867c59052a755df2e7f92c95da0f3767cd943ff6a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_no_show/pms_no_show.py",
+      "after": "4b364f94b4da394f821434cafa2c2eb0d03d0db60b0ec6caa749861fbfde5fef"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_operations_console/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_operations_console/pms_operations_console.json",
+      "after": "f60db5fae26d5a2f8cc923a18fe7191076426c42999a2abb91a1a6f9e273db11"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_operations_console/pms_operations_console.py",
+      "after": "c0b62040d81a1fd02367d074ce21991cb709434c20003e052ba5f2b5512591eb"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_property_cost_centre/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_property_cost_centre/pms_property_cost_centre.json",
+      "after": "3e9e037e7693d8ea924e161164937f10ba3736daee5c23db0abe98271f421f04"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_property_cost_centre/pms_property_cost_centre.py",
+      "after": "977e64fb1f579ac428a1c569f1929de967d2b0b953bfa31f8d4134ed4c2f314d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_property_warehouse/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_property_warehouse/pms_property_warehouse.json",
+      "after": "8cdc5a318b2a19afdf3062bd87d067a960632bd93487e1caf3d243bff8a4151e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_property_warehouse/pms_property_warehouse.py",
+      "after": "b2b97b7297601bef35c74c87d83a4cfdf1c8c10ec4bfaaf93de97b2b2bdb7035"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_recipe_ingredient/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_recipe_ingredient/pms_recipe_ingredient.json",
+      "after": "2795c8170526767e0f25b4d48fd8d21dd00e53bbacb5b7532fa357c3e2e03b01"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_room_maintenance/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_room_maintenance/pms_room_maintenance.json",
+      "after": "3241e29bbf4156a5d784b132ac7ef08a95acd9cb55759eb3bd8a7c60eb1c906d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_room_maintenance/pms_room_maintenance.py",
+      "after": "876ee5c0bc81387d28c56deaa800a9fb81970b96064642cb777f63341d6e4da2"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_room_night/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_room_night/pms_room_night.json",
+      "after": "50ee4463f6f668eb890cf82166e2a52f0d46b6ef439a143325f5a5bb7a37cf53"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_room_night/pms_room_night.py",
+      "after": "c062a234b5e13d1fb965f76c3f4a28b50f19004bf0bc94648cd31041635be2c1"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_security_incident/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_security_incident/pms_security_incident.json",
+      "after": "c45189e4fc3ea6991fd58bfc8479fda9f67de2d8254502e51d020fbd866ec8f8"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_security_incident/pms_security_incident.py",
+      "after": "40b665f88f26be80299d992d5d1d00176bfa2d1002eece01f9b1cf8bf63f7b6f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_appointment/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_appointment/pms_service_appointment.json",
+      "after": "3a5404592d04090eaf029d6b8617aa4fba68d7415184bbba1135b90b9db035f1"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_appointment/pms_service_appointment.py",
+      "after": "bc14f44d9e6924c6363fe1a2c74d2c037e96eb334b5427ee31b9c816c4f6566a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_order/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_order/pms_service_order.json",
+      "after": "9d6567793009f141f86432d766fa41833cc157f027f93c258c171522351d2a2a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_order/pms_service_order.py",
+      "after": "726274f889ed5cd9fa598844a4b46b7f4da2ab1e3077c8e820ee21c6e819c583"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_rate/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_rate/pms_service_rate.json",
+      "after": "023c2fb97ab6fd2ea1cf1ff849780bec9dd9496a3cf427556900cdabb8462f74"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_rate/pms_service_rate.py",
+      "after": "3361a260798e06d38907c4f02d063ffcf9b571b5a8cfc5432438d9d6dadf58cf"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_resource/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_resource/pms_service_resource.json",
+      "after": "790ecb07f6b03c434d21fd8a8fd1aa44d551198f719b071a472a5de2501ed5a5"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_service_resource/pms_service_resource.py",
+      "after": "1cac855a188f7f3d60c036065b382414d64002bdcfb0ee65638d960b0e8e452d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_split_billing/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_split_billing/pms_split_billing.json",
+      "after": "3a60665cc2c2fb384ccfa879b3caabe4614c27180de4ad22ff00f724d4b91c1a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_split_billing/pms_split_billing.py",
+      "after": "8226566ec8c1cfacb369b04032ff26c7cd5057999af8a641bfd62536532d9392"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_stay_extension/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_stay_extension/pms_stay_extension.json",
+      "after": "f972c75f458df39f710e1f6737e499d0a44c67142ac0bbdf53e989f54c3f64e8"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_stay_extension/pms_stay_extension.py",
+      "after": "e5c64d89e9b1e26a1360a765a986e4b3af6bfdcdac360aaf37959e4a776122e6"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_tender_check/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_tender_check/pms_tender_check.json",
+      "after": "4d07c7312ddd48f219daf83fa7c31c7b69b32ab3ab43fe8a094d16b0873fb6d1"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_tender_check/pms_tender_check.py",
+      "after": "746fd75b68244013ce0eccea1cf29599862f476626a9534026a853a094bfebfb"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_till_closing/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_till_closing/pms_till_closing.json",
+      "after": "3c5661774d7e4d147253f76d6137eefc4464f2ba671801a2beea58765c347e51"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_till_closing/pms_till_closing.py",
+      "after": "92c4dbbcc1cbe7a08f876ef2d786e6d070f8b4b645aea61bf181d943b51b5cb0"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_till_opening/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_till_opening/pms_till_opening.json",
+      "after": "1b579f816b1633f0623057c628c3cbfce349e096ace711a372f49b48820bed9b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_till_opening/pms_till_opening.py",
+      "after": "cabed6d04c160d41589b51df774fccca829b74db4425902042d470ecb38b4500"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_walk_in_billing/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_walk_in_billing/pms_walk_in_billing.json",
+      "after": "06b530641bab9eec5885382e967f4aee09c6b71424ba5fd32974f86b07594a51"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/pms_walk_in_billing/pms_walk_in_billing.py",
+      "after": "7038c51086b8982ee3b3e34981f93464c9dfd8f196c78ac2b386aa0dc9b066df"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/rate_plan/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/rate_plan/rate_plan.json",
+      "after": "64175d561cc1f42e592b83334878f03b2e8f5ef160d54ac4d6a36d32581616bf"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/rate_plan/rate_plan.py",
+      "after": "3bf08616592eefc8ea70d624f5fa04178080fd173ca130d7c3f41f514549c18b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/rate_plan_season/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/rate_plan_season/rate_plan_season.json",
+      "after": "325b78bdb00d4d3a9e9535932cee77f868829a6598410c81cfff0ea6e888f062"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/rate_restriction/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/rate_restriction/rate_restriction.json",
+      "after": "23ceccc8b35acfaf4986ea59921bac2e30774358218960a9b6a130889fd4744f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/rate_restriction/rate_restriction.py",
+      "after": "ff98999e1e01c0868b3f5e885d6e0ef7623c44b2461d31a12a9b8cd7d9dba08c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/reservation/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/reservation/reservation.json",
+      "after": "bb226306359cdc5358a0a35c608986a1293b31c049533235a84e00ae8c6344b1"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/reservation/reservation.py",
+      "after": "48fd64d4b5e41f54444a25059b05f47c48150b0cfde9230225be8201b7b5ee84"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/reservation_room/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/reservation_room/reservation_room.json",
+      "after": "0e215e27a60482d2173f5a80dc49fb8f324251f04432ca44551f53d0ff4d5e47"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/restaurant_order/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/restaurant_order/restaurant_order.json",
+      "after": "2ff31d384ee4627766b7137911a9b3a1e6861b4db9206cbf28a413a30cc97991"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/restaurant_order/restaurant_order.py",
+      "after": "c5ca5d730ed102fb8197681bb4c1d5820a1e12ad95c6d6fc96fd6eacfde69327"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/restaurant_order_item/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/restaurant_order_item/restaurant_order_item.json",
+      "after": "8e686395da656191fbf3af1b3e2a4302e8df64985d5d0846835bb00bac52b2d3"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/restaurant_table/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/restaurant_table/restaurant_table.json",
+      "after": "b35c568b9cb01c05e550444a16ea9297d5aabedb648b2c56bcf37394023e6b70"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/restaurant_table/restaurant_table.py",
+      "after": "2b7d66281c0a980f8ab5da10cb9c0b3ec1559e66cea03b7391664beae8975579"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room/room.json",
+      "after": "615cccc8848a323966c4fe2ced331add42a66f8254f933f3b53e44c6094f9e6f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room/room.py",
+      "after": "0554e6058603dcc8a94729070c8a5b1c3bf546e3d7846d7ae5f038161dfd8ba9"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_block/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_block/room_block.json",
+      "after": "5bacf0404bbe05631f945c0e915f8b3ee5a8c8f8699e54af8150c72ea896f816"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_block/room_block.py",
+      "after": "651ef48b4e3f86a31803619ce0bbe09d29fb3e238fe4be539301f546baa9aa27"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_inspection/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_inspection/room_inspection.json",
+      "after": "c4dbe9222dac34dc74d0dcbb3e219a7b51f04be682f1d0c6acf6492a5f84cc4e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_inspection/room_inspection.py",
+      "after": "5acd94842c3b0e8ee82eb6c0333d87c9f7540a9c450079550f1d564a9899c536"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_move/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_move/room_move.json",
+      "after": "04a31dd0954e979cc51c1af12ccd23ae1cccabb88dfdf43c69eb040fc00013d6"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_move/room_move.py",
+      "after": "d8fb3ca32742e303cf355f6014347cde35ed9beee49403230aa8cf9a181b9797"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_type/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_type/room_type.json",
+      "after": "8f06fea10de7e5f55dd87d87a003368023d46b71da47074a7f70986d2289145f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/doctype/room_type/room_type.py",
+      "after": "a34c77dea0c68da26f39058694438e29fcd6ef78e112224f7dcd3dccec843fca"
+    },
+    {
+      "path": "apps/pmsone/pmsone/enterprise.py",
+      "after": "18e0fdfe6e16f5c2f911787eb81b31ee9d1a98643067f916affc410d8e291ed9"
+    },
+    {
+      "path": "apps/pmsone/pmsone/evidence.py",
+      "after": "c2ec973f14fa43f480c7d6b93b16433d22e984b0139d7250dd45c8539b5d752c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/finalisation.py",
+      "after": "7a96686adc0644221b8d3895319cd73b163822691ef582e78c87b18497159c32"
+    },
+    {
+      "path": "apps/pmsone/pmsone/guest_commercial.py",
+      "after": "d08b12c332916adf55c49f566d0f7481bc0953e9a20b21073eba14141daf16f5"
+    },
+    {
+      "path": "apps/pmsone/pmsone/hooks.py",
+      "after": "1013f017d96558b9a925d5385f5740385566c662f764d786e81ae48c213a43ad"
+    },
+    {
+      "path": "apps/pmsone/pmsone/hospitality.py",
+      "after": "58787f480d63440e15dd39863cb3fc22c0b5bc176e31046a886834d685e1f16e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/hub_definitions.json",
+      "after": "253f0abbdb5cca785591689276d1e3b61aaa6fb56f1a8974cfcf4100b40f7c68"
+    },
+    {
+      "path": "apps/pmsone/pmsone/management.py",
+      "after": "8cb03de3d1f421085343842d5f319a6fcb1c458d1a75d893684736fa2e4c9c80"
+    },
+    {
+      "path": "apps/pmsone/pmsone/migration_preflight.py",
+      "after": "8e7996e8471f5731c490ddcb0dd27393830e7c791b6a975e23bd4d19eba17d3d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/operations.py",
+      "after": "51d1464bc8a1e619c11fc457e6c2017b716f3976d195a98d20baa2d492dfb20c"
+    },
+    {
+      "path": "apps/pmsone/pmsone/outlets.py",
+      "after": "b2369411545081b7384927378f68eee7aeca6aa5922a8505c4301e1b1d73dde0"
+    },
+    {
+      "path": "apps/pmsone/pmsone/patches.txt",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/public/operations_console.css",
+      "after": "55dd33b12c58a5ed148602713bedb1505a6d8278af1d63a02b7a470960d6c1ae"
+    },
+    {
+      "path": "apps/pmsone/pmsone/public/operations_console.js",
+      "after": "ee0c3de78273a115c1d9e3e471add5300656834f4124f7c837723b9e5d3610e6"
+    },
+    {
+      "path": "apps/pmsone/pmsone/qualification.py",
+      "after": "5e250c93facec7c2e5693b3e3bb283659ccda99d6fc8e7be068633f2a97e267e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_appointment_fulfilment_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_appointment_fulfilment_register/pms_appointment_fulfilment_register.json",
+      "after": "35a277924334147f921bfd355616ac0d21f3b2c3bbf5b716627aec4700bbab75"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_appointment_fulfilment_register/pms_appointment_fulfilment_register.py",
+      "after": "5963f8b35bef1c3d45f110b18f35881657fbfead172e3ae12145e4c35b546d4a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_billing_reconciliation/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_billing_reconciliation/pms_billing_reconciliation.json",
+      "after": "67b78b5fd03233f55791a1f96a12a5953a7b37f949c97006297703dcb397fc42"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_billing_reconciliation/pms_billing_reconciliation.py",
+      "after": "dc033330dd39a246b5559b93c134408da963219f35907036503b3e2b73e48d24"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_calendar_detail/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_calendar_detail/pms_booking_calendar_detail.json",
+      "after": "7716b2f1275204204d1d2203900dc58b33282e46e285c5827b6ac1b0f12c4df4"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_calendar_detail/pms_booking_calendar_detail.py",
+      "after": "f209dc69a2841237c1316a1aa2a68f05bb8410c66a261aef8590f7fc53da4402"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_calendar_matrix/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_calendar_matrix/pms_booking_calendar_matrix.json",
+      "after": "2ffc63591bc64f9a50920c6b2ecf6cb6b2b38b094e16df82af10ca2ddb7e683e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_calendar_matrix/pms_booking_calendar_matrix.py",
+      "after": "4ecfe5c04078247332f1d3eea00321778ba9d33afa6db83d39912044ea130cc2"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_forecast/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_forecast/pms_booking_forecast.json",
+      "after": "143636cdaa409327443cbfd0be2ac825b50918e20aed9ffa6215c2fa76498b0e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_booking_forecast/pms_booking_forecast.py",
+      "after": "725f96e759aa60f6c788985ff416a0394e0953ece8b316480f1e527cd3ca51e0"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_cash_receipt_variances/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_cash_receipt_variances/pms_cash_receipt_variances.json",
+      "after": "2e70a678c5ecc3b139c929f5171f76f0e19366830c8481cff0934e9c65df76af"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_cash_receipt_variances/pms_cash_receipt_variances.py",
+      "after": "a0f6bc542ff8207613249c7c58e9b6e6fbcc04fa7a59f85baf5c9d1ab3955db3"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_cash_session_reviews/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_cash_session_reviews/pms_cash_session_reviews.json",
+      "after": "ede5d8aa1e114e4d5fb42cc09e495f46e3b976ad55522cf735650e8c819bb03b"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_cash_session_reviews/pms_cash_session_reviews.py",
+      "after": "02f2b5871b0d0114da13fbf96576d8f3f2859278220f5324cf158f2ada3f7889"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_current_room_rack/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_current_room_rack/pms_current_room_rack.json",
+      "after": "77aa5880c40f486824c4c76fdf336d477638e6b345a7a7ff1121e3e1cfb8f6ed"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_current_room_rack/pms_current_room_rack.py",
+      "after": "136c90975a6d023f888883e5fab3262bd8a38e6c8144877c5358561f32eb18d9"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_daily_revenue_analysis/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_daily_revenue_analysis/pms_daily_revenue_analysis.json",
+      "after": "bc022cddbb43133099e0cb577246755acf28981d9c969511b8c341fa74a11537"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_daily_revenue_analysis/pms_daily_revenue_analysis.py",
+      "after": "22ddec34fdd8fdb19cfde38adfccc25ef644890eca1785bd22060a8af38745fc"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_deposit_evidence/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_deposit_evidence/pms_deposit_evidence.json",
+      "after": "9fdcabcf9113a48b7b860980db68a492902b2180e3a497a6bdadfadba8632867"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_deposit_evidence/pms_deposit_evidence.py",
+      "after": "fcb86deadab7a1befc50219af1a3f1d65c350a602bd41fce0e7f85839129687d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_erp_cost_centre_performance/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_erp_cost_centre_performance/pms_erp_cost_centre_performance.json",
+      "after": "14bdcd26a12083223d447c7d79823e171e3103bec6c27d1d873a87a80f3af6ae"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_erp_cost_centre_performance/pms_erp_cost_centre_performance.py",
+      "after": "e8efcffd2c856cde27921a6e5e11b269e00075213110dc6309f9afd931ae3c61"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_event_commercial_register/pms_event_commercial_register.json",
+      "after": "19cddaeffac5d55e4c377a6523bc31aba4f33fac933a012c45cb1399d5ceb916"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_event_commercial_register/pms_event_commercial_register.py",
+      "after": "60b3f8eb3ee7d02fb740e0b52cb0e2f5e96d75c7252c1584c961acca45d8e702"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_event_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_event_register/pms_event_register.json",
+      "after": "6f27f1a0f4fa3384a837e5dfad1170b100d7e183ee204bf08b567c53da2546b4"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_external_booking_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_external_booking_register/pms_external_booking_register.json",
+      "after": "0e6405b31d6dc72c4d2acf26b4a5058935867c38a61b008d495ced3cbb273e4a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_external_booking_register/pms_external_booking_register.py",
+      "after": "75d7b8eae58a03fac8cf70cec500aa0a2afc84750188c290ff381877745acefe"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_folio_charge_detail/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_folio_charge_detail/pms_folio_charge_detail.json",
+      "after": "9317c8a06ea8d5ae00cc2a2c3a9a40189372be5f6f003cdd96eaecbdcd4889ef"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_folio_charge_detail/pms_folio_charge_detail.py",
+      "after": "2ea00918e49f5fd42fec06e0b8f2af3f309ea1bef2b84147bec6fb9baf0bf6bf"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_folio_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_folio_register/pms_folio_register.json",
+      "after": "70510c4d4b33c78474548b3ba59001f43cdba211339e99e05e83e1d40f5f2c23"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_folio_register/pms_folio_register.py",
+      "after": "1caaa8a89eb196330a5dc4664be50a9b425d9b0d323b6ce27eeac73743bf6581"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_front_office_exceptions/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_front_office_exceptions/pms_front_office_exceptions.json",
+      "after": "b9e357dd97e6761aa0270f9dec66b42edb89eebc2a1dac92f88adc74edc355d6"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_front_office_exceptions/pms_front_office_exceptions.py",
+      "after": "f1fdebf73960e9096458ea93769db313f55d88883e566739fe5d07fe539e10bb"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_guest_folio_settlement/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_guest_folio_settlement/pms_guest_folio_settlement.json",
+      "after": "1ee6717069a35f5af6b2963b858cfcf6ba2c5089bc3d8794c410d27afc17fd99"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_guest_folio_settlement/pms_guest_folio_settlement.py",
+      "after": "fac3071cd7c4abf1766c13e877344fd5edfd2aaa285d7be1553e55a29cb2b92e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_guest_request_queue/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_guest_request_queue/pms_guest_request_queue.json",
+      "after": "0be9a5b4ed93ae280eb56067b51c70d9c0e4bd9d95099a999ec2eb176c164761"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_guest_resolution_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_guest_resolution_register/pms_guest_resolution_register.json",
+      "after": "5f9bbe8f0ea9065622e38b1a495a595fe87b4b8f1a70e11c56b02c4f572906fb"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_guest_resolution_register/pms_guest_resolution_register.py",
+      "after": "654c02e89dd57ae9b7fede7eaf7506824356bd467fb8d56d3afc77f2d0dd05e0"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_housekeeping_activity/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_housekeeping_activity/pms_housekeeping_activity.json",
+      "after": "c7f64972d3a2aa92ba427d71a04a9a67ded1073487a00e840c443392d4c1744f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_cost_evidence/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_cost_evidence/pms_kitchen_cost_evidence.json",
+      "after": "f4ff7aa7b4d05406e53026f54814514b759364de5cec96dbdabcbd05203ede41"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_cost_evidence/pms_kitchen_cost_evidence.py",
+      "after": "9557b92a176f03cc67b76301ab1f0458ca83f489082324e228d8fe4a24a2d3ee"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_issue_queue/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_issue_queue/pms_kitchen_issue_queue.json",
+      "after": "5b687a4d6179ca825b1e6b0a9bb475fcd415c4ed12383b03fd84254c6e0320dd"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_issue_queue/pms_kitchen_issue_queue.py",
+      "after": "2e2260f826ad256cd9938eb06f9d9f8fcd4bec54465e9b83bebfabaac3917f55"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_preparation_queue/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_preparation_queue/pms_kitchen_preparation_queue.json",
+      "after": "d28bc3da4447453c54ae181cd258936d70e60a64624bdf776ed49ec3595bfea5"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_kitchen_preparation_queue/pms_kitchen_preparation_queue.py",
+      "after": "58db30e3a6cbbfe0c5091e5213e437452bb0c693202b1168f7c0328ef2f9a5b7"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_linen_consumption_cost/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_linen_consumption_cost/pms_linen_consumption_cost.json",
+      "after": "34b4d6509975f314b6de20561991102cb7bfc042e0ef5f354553326a51e067af"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_linen_consumption_cost/pms_linen_consumption_cost.py",
+      "after": "912a75dc8e0fc1e64f4d9609c3a6fceae9cb83a8ac83a135acb821aaa1beaf12"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_linen_custody/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_linen_custody/pms_linen_custody.json",
+      "after": "76cdd04e9a4a512e16b8fb2999bc29f49db4aa30cef5a17227abffee0e7c3ad5"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_linen_custody/pms_linen_custody.py",
+      "after": "f90f514357685ebca2d110505e87a41dc5ec165c199fdeab18333c580d088718"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_loyalty_recognition/pms_loyalty_recognition.json",
+      "after": "76c4b1e795f13822ae7171f66731acc565b7c6df1d87c7362e2e3c106dc9990f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_loyalty_recognition/pms_loyalty_recognition.py",
+      "after": "82e4a549f734733f1d213ff49a32b715d5f2ecdf33977bcaaed1868dc5e6c2e9"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_maintenance_schedule/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_maintenance_schedule/pms_maintenance_schedule.json",
+      "after": "2188c7fb2938787eb892e346175fd2e5c79c55dec32f675812760181ee7efe53"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_maintenance_schedule/pms_maintenance_schedule.py",
+      "after": "1fd8328838b0bf9670bf85f00edff9a6cf5c8d288041360ba150c3f1cf8cbc01"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_night_audit_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_night_audit_register/pms_night_audit_register.json",
+      "after": "57106dddb70f706b7bf0fc86090dd153a593b00333e51c9b2e535007f2f620f4"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_property_and_room_category_forecast/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_property_and_room_category_forecast/pms_property_and_room_category_forecast.json",
+      "after": "fe678260aa6c8e324436d09a54b3796f130dd835562668cdfe67f210b9ca7478"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_property_and_room_category_forecast/pms_property_and_room_category_forecast.py",
+      "after": "c1768ed8da9f850f06df637c9d56bde7df556a922e2566307d13775a3af96dd9"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_property_operations_summary/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_property_operations_summary/pms_property_operations_summary.json",
+      "after": "ba1abd68228f72eeab2ee3364ed30ecf43ed34f594325ab732dfbab3b68e3657"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_property_operations_summary/pms_property_operations_summary.py",
+      "after": "cebe8d964e0e974f53a11548717aee547d0596f68363e605acadd0f9f7b23b50"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_receipt_coverage/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_receipt_coverage/pms_receipt_coverage.json",
+      "after": "5efc76147601712ba781127b8b7ad05455ea942a1a3290efbcdb39239803e5c7"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_receipt_coverage/pms_receipt_coverage.py",
+      "after": "710a1b927a9b81cad650e13289f341e735feef7ab85208d7c443951e433715b2"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_repeat_guest_history/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_repeat_guest_history/pms_repeat_guest_history.json",
+      "after": "78f698ea4ed86512cb3e4c6810d63b4ee9a4475d8570aab9499fe0c861154f69"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_repeat_guest_history/pms_repeat_guest_history.py",
+      "after": "2e5e4043b4934fc93e64f8c0979b1ca14404dc929a8b6d362e465ea2f424621e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_reservation_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_reservation_register/pms_reservation_register.json",
+      "after": "36e3964697cb50f57ae2379311c6f8dbed4b134b4a4701f51d0fea27dba32a7f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_restaurant_food_cost_analysis/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_restaurant_food_cost_analysis/pms_restaurant_food_cost_analysis.json",
+      "after": "a9cfa18caf3a6c2590b647ff149362dc24fef7d1e7b95632f594d64e4c543737"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_restaurant_food_cost_analysis/pms_restaurant_food_cost_analysis.py",
+      "after": "2ebb9dca701ee332bf3bf7dc010e42bccd87b9c2dffaa467bc58990366770a3e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_restaurant_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_restaurant_register/pms_restaurant_register.json",
+      "after": "0f75c79ffeb7621b87c4942f2f61164c7ac42943aafadc37bd494af1ec8a1d9d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_revenue_assurance/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_revenue_assurance/pms_revenue_assurance.json",
+      "after": "368275356f2bb8f17c357a84560b9753dd22f93953d8ba9a1458ec86b75ffd5d"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_revenue_assurance/pms_revenue_assurance.py",
+      "after": "71e9f21723da17f21bd27d209e97130adf81d58f70b83690c7542321a60c804f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_room_availability/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_room_availability/pms_room_availability.json",
+      "after": "30ddb7e348511f1e8d2db4bd12563e7b9a3eb6982035288dea578b068a3772c6"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_room_availability/pms_room_availability.py",
+      "after": "06f5b04061129a315248742dd763e68b0835b402fb239b42fc7722471173fb1f"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_room_status/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_room_status/pms_room_status.json",
+      "after": "be2627ea9c9e5fb348d9b09a8af8eefceca9ff4450d0eccf28b3e78b54b21f85"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_service_activity/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_service_activity/pms_service_activity.json",
+      "after": "1e1d3792b1c792a21b2d762d306b11e2c4663752829b8e890a225291174d7153"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_split_billing_reconciliation/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_split_billing_reconciliation/pms_split_billing_reconciliation.json",
+      "after": "7991ab98cddd528f8e8033f82b8283dbc786bff67668187d75741ad3bb589d6e"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_split_billing_reconciliation/pms_split_billing_reconciliation.py",
+      "after": "e88f5fc1bf63e35249b1277cfd810376d5ab7a96c7b2b395c1770d18aa9612c5"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_stay_extension_register/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_stay_extension_register/pms_stay_extension_register.json",
+      "after": "ecb32b64062144bad1491932ec0460aaf54a6d92ed0ab6737e9b2d68961d0d69"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_stay_extension_register/pms_stay_extension_register.py",
+      "after": "f21307f463577565fac78de8f63a9e9c67e5b8bf6e5604e0d3d377287b106af1"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_tender_reconciliation/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_tender_reconciliation/pms_tender_reconciliation.json",
+      "after": "97d07fec843e63fd3eda3b284c048839b3455fbb9d40ac57e9d9eaa7bc8c00e1"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_tender_reconciliation/pms_tender_reconciliation.py",
+      "after": "3242f8b9e0e7a43540eb85f4666d1b94d0989ecb4a23ce3d67e16cb7c8e65518"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_till_reconciliation/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_till_reconciliation/pms_till_reconciliation.json",
+      "after": "37fc7126e9c1d27777794094749775d2966073b3cc561896bda5c39b12488d2a"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_till_reconciliation/pms_till_reconciliation.py",
+      "after": "52df167610f1b403763196115f6dd26000ed537598ee0795f5342fb8d29ddeeb"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_walk_in_billing_reconciliation/__init__.py",
+      "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_walk_in_billing_reconciliation/pms_walk_in_billing_reconciliation.json",
+      "after": "4a608d097d476dda88216d4d69c29932b02c5d9a0c44827a46867a1ba5bf96b7"
+    },
+    {
+      "path": "apps/pmsone/pmsone/report/pms_walk_in_billing_reconciliation/pms_walk_in_billing_reconciliation.py",
+      "after": "7c534fbbcd77de615625f01d6dec433ef4cd5ae67989c5cdb89e996cee4ad4a2"
+    },
+    {
+      "path": "apps/pmsone/pmsone/revenue_assurance.py",
+      "after": "4f5661a422dcf831f55d6b76f73e44ad68203bfc6f908ace913292d930743595"
+    },
+    {
+      "path": "apps/pmsone/pmsone/setup.py",
+      "after": "5679fa4bc3a2f68edf9baf9510411f8deb975ae15607be670623a42212341264"
+    },
+    {
+      "path": "apps/pmsone/pyproject.toml",
+      "after": "ecfdfe09164cc9b257eb37469cde8f078693f21bf82683c3a27f82ff4ae66008"
+    },
+    {
+      "path": "apps/pmsone/tests/conftest.py",
+      "after": "11af4b4e8fd83b01072646c68d56cc4631c94184e2c45c1eda5ffd8256c3572d"
+    },
+    {
+      "path": "apps/pmsone/tests/test_closure.py",
+      "after": "2b04e363b0ed9e53699b245eee1246e7d859f494f1edd357cd68c7c03460266e"
+    },
+    {
+      "path": "apps/pmsone/tests/test_commercial.py",
+      "after": "ef9e8ed8801d6e394affa05c86d0e3c351b7385f9f037db3975d0c03ff4321ce"
+    },
+    {
+      "path": "apps/pmsone/tests/test_completion.py",
+      "after": "164911b77d0c412f8eddc61bc857c79743781fcdfbbb3be9fd725f38e681cdc2"
+    },
+    {
+      "path": "apps/pmsone/tests/test_cost_control.py",
+      "after": "2c9c79a04993a742be8d3850f27eeb894debd1566416dc3b59334bc44cc7c880"
+    },
+    {
+      "path": "apps/pmsone/tests/test_enterprise.py",
+      "after": "4cbbc12fccea4dd694fbeafc14db6a506f3ab1b7316280d331c562cd98116f68"
+    },
+    {
+      "path": "apps/pmsone/tests/test_erp_integration.py",
+      "after": "5623f956c7d379f71f380c4b196faa638595465bb6dad672e867aad964227a6d"
+    },
+    {
+      "path": "apps/pmsone/tests/test_final_closure.py",
+      "after": "f8b678e717b6aa88e6f9c67fef6f3a42e0610ffaa1aed6d983c7f33bd384fbdf"
+    },
+    {
+      "path": "apps/pmsone/tests/test_front_office.py",
+      "after": "a71bd0bbf0cd804167c786573998fe7e1c69cfc418a60c6df4d950e6a796a952"
+    },
+    {
+      "path": "apps/pmsone/tests/test_guest_commercial.py",
+      "after": "f9bc683ac7c98daec4d1a059d48dce1eb274525a2505952a4d4bf7b125f55760"
+    },
+    {
+      "path": "apps/pmsone/tests/test_hospitality.py",
+      "after": "6d6104f426688ddd9ce3a599de17423ab8ce80a5d3a5f3519628709681ff4362"
+    },
+    {
+      "path": "apps/pmsone/tests/test_management.py",
+      "after": "a8779f8cdc25342f5cad6c59897030206b6a7d1d8ce4cee19f90e0015e4edabb"
+    },
+    {
+      "path": "apps/pmsone/tests/test_operations_console.py",
+      "after": "f90a0c1ec97afcbe647c80f96d45642900e1cfa5528649e2c5faed3b873b4dab"
+    },
+    {
+      "path": "apps/pmsone/tests/test_outlet_pos.py",
+      "after": "e851f5b89fa7e1050a6e2ff846e5714fe90ac36c7e8afa6a3568a4f1e5b4621f"
+    },
+    {
+      "path": "apps/pmsone/tests/test_qualification.py",
+      "after": "c773233eddc36303ac788fd52271ed75f1e59d53b7828d3de75fe36f03f870b8"
+    },
+    {
+      "path": "apps/pmsone/tests/test_revenue_assurance.py",
+      "after": "1d42e5e3caeee3c5b760847279aef1c74f10daae2e8afae3758741657d8bb1fa"
+    },
+    {
+      "path": "apps/pmsone/tests/test_stage1_deposit_integration.py",
+      "after": "39f70d8453ca56360677c2ddac24417770bf7fba751d6f7e08fbac14b0b9c9cc"
+    },
+    {
+      "path": "apps/velora_erp/tests/test_stage1_advance_application.py",
+      "after": "f2962426d7b04fb45e8a8ac9a69b42043a2e6a4cc1e14a9bfa8e180a135af695"
+    },
+    {
+      "path": "apps/velora_erp/tests/test_stage1_advance_refund.py",
+      "after": "d74b95490996f84bf0aade779d54525d8a986cc399dae9e646745d323c527f05"
+    },
+    {
+      "path": "apps/velora_erp/velora_erp/finance/advance_reversal.py",
+      "after": "442f331d4cbf9fe5db0a5c1a9d7119f9e455af855252c0e59253a875fb905d73"
+    },
+    {
+      "path": "tests/test_catalogue_read_efficiency.py",
+      "after": "1b810c1c80015469f047170e6db087c0addabb03a19d8e9a6dc8d7eda290f773"
+    }
+  ],
+  "frontend_build": "not executed; mandatory fresh build"
+}

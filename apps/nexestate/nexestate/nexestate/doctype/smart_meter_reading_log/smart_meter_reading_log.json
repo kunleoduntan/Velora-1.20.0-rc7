@@ -1,0 +1,71 @@
+{
+  "name": "Smart Meter Reading Log",
+  "module": "NexEstate",
+  "autoname": "series:NEX-SMART_METER_READIN.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "device",
+      "fieldtype": "Link",
+      "label": "IoT Device",
+      "options": "IoT Device",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "utility_meter",
+      "fieldtype": "Link",
+      "label": "Utility Meter",
+      "options": "Utility Meter",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "reading_value",
+      "fieldtype": "Float",
+      "label": "Reading Value",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reading_datetime",
+      "fieldtype": "Datetime",
+      "label": "Reading Date/Time",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Ingestion"
+    },
+    {
+      "fieldname": "ingested",
+      "fieldtype": "Check",
+      "label": "Converted to Meter Reading",
+      "read_only": true
+    },
+    {
+      "fieldname": "meter_reading",
+      "fieldtype": "Link",
+      "label": "Meter Reading",
+      "options": "NexEstate Meter Reading",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

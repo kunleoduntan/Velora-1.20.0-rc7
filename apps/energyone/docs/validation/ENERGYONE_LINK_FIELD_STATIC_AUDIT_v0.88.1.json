@@ -1,0 +1,1364 @@
+{
+  "release": "v0.88.1",
+  "doctype_count": 163,
+  "link_field_count": 160,
+  "link_doctype_count": 102,
+  "unique_link_targets": 51,
+  "link_target_counts": {
+    "Mobile Field Operations Task": 1,
+    "Operational Integrity Profile": 4,
+    "Operational Facility": 59,
+    "EnergyOne Employee": 10,
+    "LPG Operational Plant Profile": 2,
+    "Fleet Vehicle Operational Profile": 2,
+    "Production Allocation Period": 2,
+    "Region": 5,
+    "Emergency Response Team": 2,
+    "EnergyOne Release Verification": 1,
+    "Operational KPI Definition": 1,
+    "LPG Cylinder Operational Profile": 1,
+    "Digital Field Operation Session": 2,
+    "Mobile Field Sync Batch": 1,
+    "Operational Meter Point": 3,
+    "Operational Intelligence Rule": 1,
+    "LNG Process Train": 2,
+    "Telemetry Data Point": 2,
+    "Telemetry Device": 2,
+    "Pipeline Segment Operational Profile": 2,
+    "Marine Vessel Port Call": 1,
+    "Marine Terminal Berth": 2,
+    "Gas Processing Train": 2,
+    "Operational Anomaly Model": 1,
+    "Pump": 2,
+    "Fuel Station": 6,
+    "Tank": 6,
+    "EnergyOne Workbench Profile": 3,
+    "Oil & Gas Sector": 2,
+    "Refinery Process Unit": 2,
+    "Terminal Loading Bay": 1,
+    "Operational Plan": 2,
+    "Operational Intelligence Execution": 1,
+    "Depot": 1,
+    "LPG Plant": 1,
+    "Station Shift": 2,
+    "Nozzle": 1,
+    "Fleet Trip Operation": 1,
+    "LNG Facility Profile": 1,
+    "Regulatory Body": 3,
+    "Maintenance Work Order": 1,
+    "Telemetry Alert Rule": 1,
+    "Well Operational Profile": 4,
+    "Operational Anomaly Event": 1,
+    "Operational Automation Rule": 1,
+    "Maintenance Request": 1,
+    "Compliance Obligation": 1,
+    "Regulatory Inspection": 1,
+    "Regulatory Filing": 1,
+    "Facility Type": 1,
+    "Emergency Response Plan": 1
+  },
+  "link_fields": [
+    {
+      "doctype": "Compliance Evidence Record",
+      "fieldname": "filing",
+      "label": "Filing",
+      "target": "Regulatory Filing",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Compliance Evidence Record",
+      "fieldname": "inspection",
+      "label": "Inspection",
+      "target": "Regulatory Inspection",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Compliance Evidence Record",
+      "fieldname": "obligation",
+      "label": "Obligation",
+      "target": "Compliance Obligation",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Compliance Obligation",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Compliance Obligation",
+      "fieldname": "regulatory_body",
+      "label": "Regulatory Body",
+      "target": "Regulatory Body",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Depot",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Depot",
+      "fieldname": "region",
+      "label": "Region",
+      "target": "Region",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Digital Field Operation Session",
+      "fieldname": "facility",
+      "label": "Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Drilling Daily Report",
+      "fieldname": "well",
+      "label": "Well",
+      "target": "Well Operational Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Drilling Operation",
+      "fieldname": "well",
+      "label": "Well",
+      "target": "Well Operational Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Emergency Response Drill",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Emergency Response Drill",
+      "fieldname": "response_plan",
+      "label": "Response Plan",
+      "target": "Emergency Response Plan",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Emergency Response Plan",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Emergency Response Plan",
+      "fieldname": "response_team",
+      "label": "Primary Response Team",
+      "target": "Emergency Response Team",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Emergency Response Team",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Emergency Response Team Member",
+      "fieldname": "team",
+      "label": "Response Team",
+      "target": "Emergency Response Team",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "EnergyOne Employee",
+      "fieldname": "assigned_station",
+      "label": "Assigned Station",
+      "target": "Fuel Station",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "EnergyOne Release Evidence",
+      "fieldname": "release_verification",
+      "label": "Release Verification",
+      "target": "EnergyOne Release Verification",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "EnergyOne Workbench Activity",
+      "fieldname": "profile_reference",
+      "label": "Workbench Profile",
+      "target": "EnergyOne Workbench Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "EnergyOne Workbench Execution",
+      "fieldname": "profile_reference",
+      "label": "Workbench Profile",
+      "target": "EnergyOne Workbench Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "EnergyOne Workbench Widget Assignment",
+      "fieldname": "profile_reference",
+      "label": "Workbench Profile",
+      "target": "EnergyOne Workbench Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Environmental Incident Record",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Environmental Measurement Record",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Environmental Waste Record",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Facility Type",
+      "fieldname": "sector",
+      "label": "Sector",
+      "target": "Oil & Gas Sector",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Fleet Trip Event",
+      "fieldname": "trip",
+      "label": "Trip",
+      "target": "Fleet Trip Operation",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Fleet Trip Operation",
+      "fieldname": "origin_facility",
+      "label": "Origin Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Fleet Trip Operation",
+      "fieldname": "vehicle",
+      "label": "Vehicle",
+      "target": "Fleet Vehicle Operational Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Fleet Vehicle Inspection",
+      "fieldname": "vehicle",
+      "label": "Vehicle",
+      "target": "Fleet Vehicle Operational Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Fleet Vehicle Operational Profile",
+      "fieldname": "operational_facility",
+      "label": "Home Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Fuel Station",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Fuel Station",
+      "fieldname": "region",
+      "label": "Region",
+      "target": "Region",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Gas Processing Daily Report",
+      "fieldname": "gas_processing_train",
+      "label": "Gas Processing Train",
+      "target": "Gas Processing Train",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Gas Processing Train",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Gas Quality Measurement",
+      "fieldname": "gas_processing_train",
+      "label": "Gas Processing Train",
+      "target": "Gas Processing Train",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Gas Quality Measurement",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "HSE Hazard Register",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "HSE Incident",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Criticality Assessment",
+      "fieldname": "assessor",
+      "label": "Assessor",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Criticality Assessment",
+      "fieldname": "integrity_profile",
+      "label": "Integrity Profile",
+      "target": "Operational Integrity Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Failure Analysis",
+      "fieldname": "integrity_profile",
+      "label": "Integrity Profile",
+      "target": "Operational Integrity Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Failure Analysis",
+      "fieldname": "investigator",
+      "label": "Investigator",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Inspection",
+      "fieldname": "inspector",
+      "label": "Inspector",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Inspection",
+      "fieldname": "integrity_profile",
+      "label": "Integrity Profile",
+      "target": "Operational Integrity Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Risk Register",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Risk Register",
+      "fieldname": "integrity_profile",
+      "label": "Integrity Profile",
+      "target": "Operational Integrity Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Integrity Risk Register",
+      "fieldname": "risk_owner",
+      "label": "Risk Owner",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LNG Daily Operations Report",
+      "fieldname": "lng_process_train",
+      "label": "LNG Process Train",
+      "target": "LNG Process Train",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LNG Daily Operations Report",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LNG Facility Profile",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LNG Process Train",
+      "fieldname": "lng_facility_profile",
+      "label": "LNG Facility Profile",
+      "target": "LNG Facility Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LNG Process Train",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LNG Quality Measurement",
+      "fieldname": "lng_process_train",
+      "label": "LNG Process Train",
+      "target": "LNG Process Train",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LNG Quality Measurement",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Cylinder Inspection",
+      "fieldname": "cylinder",
+      "label": "Cylinder",
+      "target": "LPG Cylinder Operational Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Cylinder Operational Profile",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Daily Operations Report",
+      "fieldname": "lpg_plant",
+      "label": "LPG Plant",
+      "target": "LPG Operational Plant Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Daily Operations Report",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Filling Operation",
+      "fieldname": "lpg_plant",
+      "label": "LPG Plant",
+      "target": "LPG Operational Plant Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Filling Operation",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Operational Plant Profile",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Plant",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "LPG Plant",
+      "fieldname": "region",
+      "label": "Region",
+      "target": "Region",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Maintenance Request",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Maintenance Work Order",
+      "fieldname": "maintenance_request",
+      "label": "Maintenance Request",
+      "target": "Maintenance Request",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Maintenance Work Order",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Marine Terminal Berth",
+      "fieldname": "marine_meter_point",
+      "label": "Operational Meter Point",
+      "target": "Operational Meter Point",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Marine Terminal Berth",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Marine Transfer Operation",
+      "fieldname": "marine_terminal_berth",
+      "label": "Marine Terminal Berth",
+      "target": "Marine Terminal Berth",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Marine Transfer Operation",
+      "fieldname": "marine_vessel_port_call",
+      "label": "Vessel Port Call",
+      "target": "Marine Vessel Port Call",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Marine Transfer Operation",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Marine Vessel Port Call",
+      "fieldname": "marine_terminal_berth",
+      "label": "Marine Terminal Berth",
+      "target": "Marine Terminal Berth",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Marine Vessel Port Call",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Meter Reading",
+      "fieldname": "fuel_station",
+      "label": "Fuel Station",
+      "target": "Fuel Station",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Meter Reading",
+      "fieldname": "nozzle",
+      "label": "Nozzle",
+      "target": "Nozzle",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Meter Reading",
+      "fieldname": "pump",
+      "label": "Pump",
+      "target": "Pump",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Meter Reading",
+      "fieldname": "station_shift",
+      "label": "Station Shift",
+      "target": "Station Shift",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Mobile Field Capture Record",
+      "fieldname": "task",
+      "label": "Task",
+      "target": "Mobile Field Operations Task",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Nozzle",
+      "fieldname": "fuel_station",
+      "label": "Fuel Station",
+      "target": "Fuel Station",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Nozzle",
+      "fieldname": "pump",
+      "label": "Pump",
+      "target": "Pump",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Nozzle",
+      "fieldname": "tank",
+      "label": "Tank",
+      "target": "Tank",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Offline Field Data Package",
+      "fieldname": "session",
+      "label": "Session",
+      "target": "Digital Field Operation Session",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Offline Field Sync Conflict",
+      "fieldname": "session",
+      "label": "Session",
+      "target": "Digital Field Operation Session",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Offline Field Sync Conflict",
+      "fieldname": "sync_batch",
+      "label": "Sync Batch",
+      "target": "Mobile Field Sync Batch",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Anomaly Event",
+      "fieldname": "model",
+      "label": "Model",
+      "target": "Operational Anomaly Model",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Anomaly Review",
+      "fieldname": "anomaly_event",
+      "label": "Anomaly Event",
+      "target": "Operational Anomaly Event",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Automation Execution",
+      "fieldname": "automation_rule",
+      "label": "Automation Rule",
+      "target": "Operational Automation Rule",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Equipment Inspection",
+      "fieldname": "maintenance_work_order",
+      "label": "Maintenance Work Order",
+      "target": "Maintenance Work Order",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Equipment Inspection",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Exception Record",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Facility",
+      "fieldname": "facility_type",
+      "label": "Facility Type",
+      "target": "Facility Type",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Facility",
+      "fieldname": "parent_facility",
+      "label": "Parent Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Facility",
+      "fieldname": "region",
+      "label": "Region",
+      "target": "Region",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Facility",
+      "fieldname": "sector",
+      "label": "Sector",
+      "target": "Oil & Gas Sector",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Integrity Profile",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Integrity Profile",
+      "fieldname": "profile_owner",
+      "label": "Profile Owner",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Intelligence Action",
+      "fieldname": "execution",
+      "label": "Execution",
+      "target": "Operational Intelligence Execution",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Intelligence Execution",
+      "fieldname": "rule",
+      "label": "Rule",
+      "target": "Operational Intelligence Rule",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational KPI Result",
+      "fieldname": "facility",
+      "label": "Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational KPI Result",
+      "fieldname": "kpi_definition",
+      "label": "KPI Definition",
+      "target": "Operational KPI Definition",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational KPI Review",
+      "fieldname": "facility",
+      "label": "Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Meter Point",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Plan",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Plan",
+      "fieldname": "planning_owner",
+      "label": "Planning Owner",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Plan Item",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Plan Item",
+      "fieldname": "operational_plan",
+      "label": "Operational Plan",
+      "target": "Operational Plan",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Schedule Review",
+      "fieldname": "operational_plan",
+      "label": "Operational Plan",
+      "target": "Operational Plan",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Operational Schedule Review",
+      "fieldname": "reviewer",
+      "label": "Reviewer",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Permit to Work",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Pipeline Integrity Inspection",
+      "fieldname": "pipeline_segment",
+      "label": "Pipeline Segment",
+      "target": "Pipeline Segment Operational Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Pipeline Operational Log",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Pipeline Operational Log",
+      "fieldname": "pipeline_segment",
+      "label": "Pipeline Segment",
+      "target": "Pipeline Segment Operational Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Pipeline Segment Operational Profile",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Production Allocation Period",
+      "fieldname": "facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Production Allocation Period",
+      "fieldname": "prepared_by",
+      "label": "Prepared By",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Production Allocation Period",
+      "fieldname": "reviewed_by",
+      "label": "Reviewed By",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Production Allocation Reconciliation",
+      "fieldname": "allocation_period",
+      "label": "Allocation Period",
+      "target": "Production Allocation Period",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Production Allocation Reconciliation",
+      "fieldname": "reviewer",
+      "label": "Reviewer",
+      "target": "EnergyOne Employee",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Production Allocation Record",
+      "fieldname": "allocation_period",
+      "label": "Allocation Period",
+      "target": "Production Allocation Period",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Pump",
+      "fieldname": "fuel_station",
+      "label": "Fuel Station",
+      "target": "Fuel Station",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Refinery Daily Operations Report",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Refinery Daily Operations Report",
+      "fieldname": "refinery_process_unit",
+      "label": "Refinery Process Unit",
+      "target": "Refinery Process Unit",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Refinery Process Unit",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Refinery Product Quality Measurement",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Refinery Product Quality Measurement",
+      "fieldname": "refinery_process_unit",
+      "label": "Refinery Process Unit",
+      "target": "Refinery Process Unit",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Region",
+      "fieldname": "parent_region",
+      "label": "Parent Region",
+      "target": "Region",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Regulatory Filing",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Regulatory Filing",
+      "fieldname": "regulatory_body",
+      "label": "Regulatory Body",
+      "target": "Regulatory Body",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Regulatory Inspection",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Regulatory Inspection",
+      "fieldname": "regulatory_body",
+      "label": "Regulatory Body",
+      "target": "Regulatory Body",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Safety Observation",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Station Shift",
+      "fieldname": "fuel_station",
+      "label": "Fuel Station",
+      "target": "Fuel Station",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank",
+      "fieldname": "depot",
+      "label": "Depot",
+      "target": "Depot",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank",
+      "fieldname": "fuel_station",
+      "label": "Fuel Station",
+      "target": "Fuel Station",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank",
+      "fieldname": "lpg_plant",
+      "label": "LPG Plant",
+      "target": "LPG Plant",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank Calibration Record",
+      "fieldname": "tank",
+      "label": "Tank",
+      "target": "Tank",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank Dip",
+      "fieldname": "station_shift",
+      "label": "Station Shift",
+      "target": "Station Shift",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank Dip",
+      "fieldname": "tank",
+      "label": "Tank",
+      "target": "Tank",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank Operational Measurement",
+      "fieldname": "tank",
+      "label": "Tank",
+      "target": "Tank",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank Transfer Operation",
+      "fieldname": "destination_tank",
+      "label": "Destination Tank",
+      "target": "Tank",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank Transfer Operation",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Tank Transfer Operation",
+      "fieldname": "source_tank",
+      "label": "Source Tank",
+      "target": "Tank",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Telemetry Alert Event",
+      "fieldname": "alert_rule",
+      "label": "Alert Rule",
+      "target": "Telemetry Alert Rule",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Telemetry Alert Rule",
+      "fieldname": "data_point",
+      "label": "Data Point",
+      "target": "Telemetry Data Point",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Telemetry Data Point",
+      "fieldname": "device",
+      "label": "Device",
+      "target": "Telemetry Device",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Telemetry Device",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Telemetry Measurement Record",
+      "fieldname": "data_point",
+      "label": "Data Point",
+      "target": "Telemetry Data Point",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Telemetry Measurement Record",
+      "fieldname": "device",
+      "label": "Device",
+      "target": "Telemetry Device",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Terminal Loading Bay",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Terminal Loading Operation",
+      "fieldname": "loading_bay",
+      "label": "Loading Bay",
+      "target": "Terminal Loading Bay",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Terminal Loading Operation",
+      "fieldname": "meter_point",
+      "label": "Meter Point",
+      "target": "Operational Meter Point",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Terminal Loading Operation",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Terminal Meter Reading",
+      "fieldname": "meter_point",
+      "label": "Meter Point",
+      "target": "Operational Meter Point",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Terminal Meter Reading",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Terminal Operational Log",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Terminal Operations Profile",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Well Operational Profile",
+      "fieldname": "operational_facility",
+      "label": "Operational Facility / Well Site",
+      "target": "Operational Facility",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Well Production Daily Report",
+      "fieldname": "well",
+      "label": "Well",
+      "target": "Well Operational Profile",
+      "runtime_tested": false
+    },
+    {
+      "doctype": "Well Test Record",
+      "fieldname": "well",
+      "label": "Well",
+      "target": "Well Operational Profile",
+      "runtime_tested": false
+    }
+  ],
+  "read_only_fields": [
+    {
+      "doctype": "EnergyOne Settings",
+      "fieldname": "erp_integration_detected",
+      "fieldtype": "Check",
+      "default": 0
+    },
+    {
+      "doctype": "EnergyOne Settings",
+      "fieldname": "erp_integration_status",
+      "fieldtype": "Select",
+      "default": "Standalone"
+    },
+    {
+      "doctype": "EnergyOne Settings",
+      "fieldname": "erp_capabilities_summary",
+      "fieldtype": "Text",
+      "default": null
+    },
+    {
+      "doctype": "EnergyOne Settings",
+      "fieldname": "erp_last_detection",
+      "fieldtype": "Datetime",
+      "default": null
+    },
+    {
+      "doctype": "Depot",
+      "fieldname": "operational_facility",
+      "fieldtype": "Link",
+      "default": null
+    },
+    {
+      "doctype": "Depot",
+      "fieldname": "total_storage_capacity",
+      "fieldtype": "Float",
+      "default": null
+    },
+    {
+      "doctype": "Terminal Operations Profile",
+      "fieldname": "loading_bay_count",
+      "fieldtype": "Int",
+      "default": 0
+    },
+    {
+      "doctype": "Terminal Operations Profile",
+      "fieldname": "active_tank_count",
+      "fieldtype": "Int",
+      "default": 0
+    },
+    {
+      "doctype": "Terminal Operations Profile",
+      "fieldname": "operational_storage_capacity",
+      "fieldtype": "Float",
+      "default": null
+    },
+    {
+      "doctype": "Terminal Meter Reading",
+      "fieldname": "meter_movement",
+      "fieldtype": "Float",
+      "default": null
+    },
+    {
+      "doctype": "Terminal Meter Reading",
+      "fieldname": "net_volume",
+      "fieldtype": "Float",
+      "default": null
+    },
+    {
+      "doctype": "Nozzle",
+      "fieldname": "fuel_station",
+      "fieldtype": "Link",
+      "default": null
+    },
+    {
+      "doctype": "Nozzle",
+      "fieldname": "last_closing_meter",
+      "fieldtype": "Float",
+      "default": null
+    },
+    {
+      "doctype": "Terminal Loading Operation",
+      "fieldname": "measured_volume",
+      "fieldtype": "Float",
+      "default": null
+    },
+    {
+      "doctype": "Terminal Loading Operation",
+      "fieldname": "volume_unit",
+      "fieldtype": "Data",
+      "default": null
+    },
+    {
+      "doctype": "Tank",
+      "fieldname": "last_closing_volume",
+      "fieldtype": "Float",
+      "default": null
+    },
+    {
+      "doctype": "Meter Reading",
+      "fieldname": "fuel_station",
+      "fieldtype": "Link",
+      "default": null
+    },
+    {
+      "doctype": "Meter Reading",
+      "fieldname": "pump",
+      "fieldtype": "Link",
+      "default": null
+    },
+    {
+      "doctype": "Meter Reading",
+      "fieldname": "volume_dispensed",
+      "fieldtype": "Float",
+      "default": null
+    },
+    {
+      "doctype": "ERP Integration Mapping",
+      "fieldname": "validated",
+      "fieldtype": "Check",
+      "default": 0
+    },
+    {
+      "doctype": "ERP Integration Mapping",
+      "fieldname": "validation_message",
+      "fieldtype": "Text",
+      "default": null
+    },
+    {
+      "doctype": "LPG Plant",
+      "fieldname": "operational_facility",
+      "fieldtype": "Link",
+      "default": null
+    },
+    {
+      "doctype": "EnergyOne Employee",
+      "fieldname": "employee_name",
+      "fieldtype": "Data",
+      "default": null
+    },
+    {
+      "doctype": "Fuel Station",
+      "fieldname": "operational_facility",
+      "fieldtype": "Link",
+      "default": null
+    },
+    {
+      "doctype": "Operational Facility",
+      "fieldname": "sector",
+      "fieldtype": "Link",
+      "default": null
+    },
+    {
+      "doctype": "Station Shift",
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "default": "Open"
+    },
+    {
+      "doctype": "Station Shift",
+      "fieldname": "opened_by",
+      "fieldtype": "Data",
+      "default": null
+    },
+    {
+      "doctype": "Station Shift",
+      "fieldname": "opened_at",
+      "fieldtype": "Datetime",
+      "default": null
+    },
+    {
+      "doctype": "Station Shift",
+      "fieldname": "closed_by",
+      "fieldtype": "Data",
+      "default": null
+    },
+    {
+      "doctype": "Station Shift",
+      "fieldname": "closed_at",
+      "fieldtype": "Datetime",
+      "default": null
+    }
+  ]
+}

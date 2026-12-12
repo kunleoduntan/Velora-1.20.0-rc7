@@ -1,0 +1,139 @@
+{
+ "doctype": "DocType",
+ "name": "Integration Retry Queue",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Durable retry tracking for failed integration messages",
+ "fields": [
+  {
+   "fieldname": "integration_reference",
+   "label": "Integration Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "source_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "idempotency_key",
+   "label": "Idempotency Key",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "payload_reference",
+   "label": "Payload Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "retry_status",
+   "label": "Retry Status",
+   "fieldtype": "Select",
+   "options": "Pending\nRetrying\nSucceeded\nDead Letter\nCancelled",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attempt_count",
+   "label": "Attempt Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "maximum_attempts",
+   "label": "Maximum Attempts",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "next_retry_at",
+   "label": "Next Retry At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "last_attempt_at",
+   "label": "Last Attempt At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "last_error_code",
+   "label": "Last Error Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "last_error",
+   "label": "Last Error",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "retry_policy_reference",
+   "label": "Retry Policy Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "created_at",
+   "label": "Created At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "resolved_at",
+   "label": "Resolved At",
+   "fieldtype": "Datetime"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Integration Monitoring User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Integration Monitoring Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

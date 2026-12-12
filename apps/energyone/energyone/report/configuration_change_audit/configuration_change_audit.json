@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Configuration Change Audit",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Configuration Change",
+  "description": "Configuration change audit",
+  "type": "summary",
+  "group_by": [
+    "configuration_type",
+    "change_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

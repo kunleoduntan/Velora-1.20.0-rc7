@@ -1,0 +1,37 @@
+{
+  "name": "Restaurant Order Item",
+  "module": "PMSOne",
+  "track_changes": false,
+  "fields": [
+    {
+      "fieldname": "service_rate",
+      "fieldtype": "Link",
+      "label": "Service Rate",
+      "required": true,
+      "options": "PMS Service Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Int",
+      "label": "Quantity",
+      "required": true
+    },
+    {
+      "fieldname": "unit_price",
+      "fieldtype": "Currency",
+      "label": "Unit Price",
+      "read_only": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "read_only": true
+    }
+  ],
+  "permissions": [],
+  "istable": true,
+  "is_submittable": false,
+  "hide_from_menu": false
+}

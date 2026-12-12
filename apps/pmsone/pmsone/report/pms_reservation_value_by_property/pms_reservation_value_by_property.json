@@ -1,0 +1,43 @@
+{
+ "name": "PMS Reservation Value by Property",
+ "module": "PMSOne",
+ "type": "summary",
+ "ref_doctype": "Reservation",
+ "roles": [
+  "System Manager",
+  "PMSOne Hospitality Management Viewer",
+  "PMSOne Hospitality Management Administrator"
+ ],
+ "description": "Booking value per property.",
+ "group_by": [
+  "property"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "total_amount",
+   "label": "Value"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "arrival_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "arrival_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "arrival_date",
+   "op": "<="
+  }
+ ]
+}

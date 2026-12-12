@@ -1,0 +1,624 @@
+{
+ "name": "Radiology Examination",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "examination_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Examination Details"
+  },
+  {
+   "fieldname": "examination_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "examination_code",
+   "fieldtype": "Data",
+   "label": "Examination Code",
+   "unique": true,
+   "in_list_view": true,
+   "description": "Leave blank to generate (REXM-2026-00001)"
+  },
+  {
+   "fieldname": "examination_name",
+   "fieldtype": "Data",
+   "label": "Examination Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "examination_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Plain X-Ray",
+    "Contrast X-Ray",
+    "CT Scan",
+    "MRI",
+    "Ultrasound",
+    "Mammography",
+    "Fluoroscopy",
+    "Nuclear Medicine",
+    "PET Scan",
+    "DEXA Scan",
+    "Interventional Radiology"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "modality",
+   "fieldtype": "Select",
+   "label": "Modality",
+   "options": [
+    "XR",
+    "CT",
+    "MR",
+    "US",
+    "MG",
+    "NM",
+    "PT",
+    "RF",
+    "DX",
+    "CR",
+    "OT"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "body_part",
+   "fieldtype": "Link",
+   "label": "Body Part",
+   "options": "Body Part"
+  },
+  {
+   "fieldname": "examination_type",
+   "fieldtype": "Select",
+   "label": "Examination Type",
+   "options": [
+    "Diagnostic",
+    "Screening",
+    "Interventional",
+    "Therapeutic"
+   ]
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 1
+  },
+  {
+   "fieldname": "display_order",
+   "fieldtype": "Int",
+   "label": "Display Order"
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "clinical_indications",
+   "fieldtype": "Text",
+   "label": "Clinical Indications"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contraindications",
+   "fieldtype": "Text",
+   "label": "Contraindications"
+  },
+  {
+   "fieldname": "clinical_significance",
+   "fieldtype": "Text",
+   "label": "Clinical Significance"
+  },
+  {
+   "fieldname": "preparation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Preparation"
+  },
+  {
+   "fieldname": "preparation_section",
+   "fieldtype": "Section Break",
+   "label": "Preparation Requirements"
+  },
+  {
+   "fieldname": "patient_preparation",
+   "fieldtype": "Text",
+   "label": "Patient Preparation Instructions"
+  },
+  {
+   "fieldname": "fasting_required",
+   "fieldtype": "Check",
+   "label": "Fasting Required",
+   "default": 0
+  },
+  {
+   "fieldname": "contrast_required",
+   "fieldtype": "Check",
+   "label": "Contrast Required",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contrast_type",
+   "fieldtype": "Select",
+   "label": "Contrast Type",
+   "options": [
+    "Iodinated Contrast",
+    "Gadolinium",
+    "Barium",
+    "Oral Contrast",
+    "IV Contrast"
+   ]
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "protocol_tab",
+   "fieldtype": "Tab Break",
+   "label": "Imaging Protocol"
+  },
+  {
+   "fieldname": "protocol_section",
+   "fieldtype": "Section Break",
+   "label": "Standard Protocol"
+  },
+  {
+   "fieldname": "standard_protocol",
+   "fieldtype": "Text",
+   "label": "Standard Protocol"
+  },
+  {
+   "fieldname": "imaging_parameters",
+   "fieldtype": "Text",
+   "label": "Imaging Parameters"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "positioning",
+   "fieldtype": "Text",
+   "label": "Patient Positioning"
+  },
+  {
+   "fieldname": "number_of_views",
+   "fieldtype": "Int",
+   "label": "Number of Views"
+  },
+  {
+   "fieldname": "equipment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Equipment"
+  },
+  {
+   "fieldname": "equipment_section",
+   "fieldtype": "Section Break",
+   "label": "Equipment Requirements"
+  },
+  {
+   "fieldname": "equipment_required",
+   "fieldtype": "Text",
+   "label": "Equipment Required"
+  },
+  {
+   "fieldname": "room_requirements",
+   "fieldtype": "Text",
+   "label": "Room Requirements"
+  },
+  {
+   "fieldname": "turnaround_tab",
+   "fieldtype": "Tab Break",
+   "label": "Turnaround Time"
+  },
+  {
+   "fieldname": "turnaround_section",
+   "fieldtype": "Section Break",
+   "label": "TAT Details"
+  },
+  {
+   "fieldname": "routine_tat",
+   "fieldtype": "Data",
+   "label": "Routine TAT"
+  },
+  {
+   "fieldname": "stat_tat",
+   "fieldtype": "Data",
+   "label": "STAT TAT"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "examination_duration",
+   "fieldtype": "Int",
+   "label": "Examination Duration (minutes)"
+  },
+  {
+   "fieldname": "reporting_time",
+   "fieldtype": "Data",
+   "label": "Reporting Time"
+  },
+  {
+   "fieldname": "radiation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Radiation Safety"
+  },
+  {
+   "fieldname": "radiation_section",
+   "fieldtype": "Section Break",
+   "label": "Radiation Information"
+  },
+  {
+   "fieldname": "involves_radiation",
+   "fieldtype": "Check",
+   "label": "Involves Radiation",
+   "default": 0
+  },
+  {
+   "fieldname": "radiation_dose",
+   "fieldtype": "Data",
+   "label": "Typical Radiation Dose"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pregnancy_warning",
+   "fieldtype": "Check",
+   "label": "Pregnancy Warning",
+   "default": 0
+  },
+  {
+   "fieldname": "pediatric_protocol",
+   "fieldtype": "Text",
+   "label": "Pediatric Protocol"
+  },
+  {
+   "fieldname": "authorization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Authorization"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Authorization Requirements"
+  },
+  {
+   "fieldname": "requires_authorization",
+   "fieldtype": "Check",
+   "label": "Requires Prior Authorization",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_required",
+   "fieldtype": "Check",
+   "label": "Consent Required",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "specialist_required",
+   "fieldtype": "Check",
+   "label": "Specialist Required",
+   "default": 0
+  },
+  {
+   "fieldname": "age_restrictions",
+   "fieldtype": "Data",
+   "label": "Age Restrictions"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "standard_rate",
+   "fieldtype": "Currency",
+   "label": "Standard Rate"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cpt_code",
+   "fieldtype": "Data",
+   "label": "CPT Code"
+  },
+  {
+   "fieldname": "insurance_code",
+   "fieldtype": "Data",
+   "label": "Insurance Code"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "radiologist_notes",
+   "fieldtype": "Text",
+   "label": "Radiologist Notes"
+  },
+  {
+   "fieldname": "technical_notes",
+   "fieldtype": "Text",
+   "label": "Technical Notes"
+  },
+  {
+   "fieldname": "costing_prep_section",
+   "fieldtype": "Section Break",
+   "label": "Costing & Preparation"
+  },
+  {
+   "fieldname": "overhead_cost",
+   "fieldtype": "Currency",
+   "label": "Overhead Cost"
+  },
+  {
+   "fieldname": "contrast_agent_cost",
+   "fieldtype": "Currency",
+   "label": "Contrast Agent Cost"
+  },
+  {
+   "fieldname": "total_cost",
+   "fieldtype": "Currency",
+   "label": "Total Cost",
+   "read_only": true
+  },
+  {
+   "fieldname": "profit_margin",
+   "fieldtype": "Float",
+   "label": "Margin %",
+   "read_only": true
+  },
+  {
+   "fieldname": "preparation_hours",
+   "fieldtype": "Int",
+   "label": "Preparation (hours)"
+  },
+  {
+   "fieldname": "preparation_minutes",
+   "fieldtype": "Int",
+   "label": "Preparation (minutes)"
+  },
+  {
+   "fieldname": "preparation_display",
+   "fieldtype": "Data",
+   "label": "Preparation",
+   "read_only": true
+  },
+  {
+   "fieldname": "fasting_hours",
+   "fieldtype": "Int",
+   "label": "Fasting (hours)",
+   "depends_on": "fasting_required"
+  },
+  {
+   "fieldname": "safety_screening_section",
+   "fieldtype": "Section Break",
+   "label": "Safety Screening"
+  },
+  {
+   "fieldname": "requires_referral",
+   "fieldtype": "Check",
+   "label": "Needs a Referring Doctor"
+  },
+  {
+   "fieldname": "requires_sedation",
+   "fieldtype": "Check",
+   "label": "May Need Sedation"
+  },
+  {
+   "fieldname": "implant_safety_check",
+   "fieldtype": "Check",
+   "label": "Implant / Device Safety Screening (MRI)"
+  },
+  {
+   "fieldname": "radiation_dose_mgy",
+   "fieldtype": "Float",
+   "label": "Typical Dose (mGy)"
+  },
+  {
+   "fieldname": "dlp_reference_level",
+   "fieldtype": "Float",
+   "label": "DLP Reference Level (mGy·cm)",
+   "description": "Studies above this are flagged for review"
+  },
+  {
+   "fieldname": "uses_radiation",
+   "fieldtype": "Check",
+   "label": "Uses Ionising Radiation",
+   "read_only": true
+  },
+  {
+   "fieldname": "comfort_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Comfort"
+  },
+  {
+   "fieldname": "claustrophobia_risk",
+   "fieldtype": "Check",
+   "label": "Claustrophobia Risk"
+  },
+  {
+   "fieldname": "requires_breath_hold",
+   "fieldtype": "Check",
+   "label": "Needs Breath-hold"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:examination_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiology & Imaging Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Radiology & Imaging Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Radiology & Imaging Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Radiology & Imaging Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

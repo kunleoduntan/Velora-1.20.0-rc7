@@ -1,0 +1,10 @@
+{
+  "overlay": "velora-primary-actions-5ac73ef5a8be.css",
+  "overlay_sha256": "5ac73ef5a8bee017d948aacefba49ebab69aa29bcf22bd10043bc945fcce5ceb",
+  "index_before_sha256": "51030c9201c9ff3bb70bdf7cd35d4df638f8c34b0482f721661154532591130c",
+  "index_after_sha256": "b6cf48f5b0cf853615f10ccb893122535f761e4dd6c00dd2397e9013989b901c",
+  "source_before_sha256": "04c656bbba3315991d3f21e8def1b1ba33ce04e3834015f3a482b4f8b8d211ae",
+  "source_after_sha256": "d439af8e1be9279c900a918faccf32c394e1616dd9587e0cf24556161dc4c40b",
+  "base_css": "index-C8elZK6k.css",
+  "base_css_sha256": "97b80f907e6fd005157aee1333016a6b393d031f65f49ed58d784e5563796dd3"
+}

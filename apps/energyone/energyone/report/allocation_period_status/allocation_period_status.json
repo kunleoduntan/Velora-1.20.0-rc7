@@ -1,0 +1,17 @@
+{
+  "name": "Allocation Period Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Production Allocation Period",
+  "description": "Production allocation period status.",
+  "group_by": [
+    "status",
+    "allocation_basis"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Audit Retention Policy Status",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Audit Retention Policy",
+  "description": "Audit retention policies by category and status.",
+  "type": "summary",
+  "group_by": [
+    "event_category",
+    "active"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

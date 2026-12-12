@@ -1,0 +1,96 @@
+{
+ "doctype": "DocType",
+ "name": "Field Experience Checklist",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Reusable field checklist and capture instruction",
+ "fields": [
+  {
+   "fieldname": "checklist_code",
+   "label": "Checklist Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "checklist_name",
+   "label": "Checklist Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "domain",
+   "label": "Domain",
+   "fieldtype": "Select",
+   "options": "Production\nMaintenance\nInspection\nHSE\nIntegrity\nEnvironment\nGeneral"
+  },
+  {
+   "fieldname": "items_json",
+   "label": "Checklist Items JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "version",
+   "label": "Version",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "active",
+   "label": "Active",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

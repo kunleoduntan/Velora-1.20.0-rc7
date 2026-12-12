@@ -1,0 +1,135 @@
+{
+ "name": "PMS Security Incident",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "required": true,
+   "options": "Hospitality Property",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "incident_date",
+   "fieldtype": "Date",
+   "label": "Incident Date",
+   "required": true
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "required": true,
+   "options": [
+    "Safety",
+    "Security",
+    "Property Damage",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "label": "Severity",
+   "required": true,
+   "options": [
+    "Low",
+    "Moderate",
+    "High",
+    "Critical"
+   ]
+  },
+  {
+   "fieldname": "incident_reference",
+   "fieldtype": "Data",
+   "label": "Incident Reference",
+   "required": true
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Text",
+   "label": "Summary",
+   "required": true
+  },
+  {
+   "fieldname": "immediate_action",
+   "fieldtype": "Text",
+   "label": "Immediate Action",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "PMSOne Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true
+  },
+  {
+   "role": "PMSOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Guest Service Completion And Security User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Guest Service Completion And Security Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": true,
+ "hide_from_menu": false,
+ "autoname": "series:PMS-SEC-.#####"
+}

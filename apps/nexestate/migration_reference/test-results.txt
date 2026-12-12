@@ -1,0 +1,11 @@
+test_all_candidates (test_inventory.MigrationTests.test_all_candidates) ... ok
+test_child_references (test_inventory.MigrationTests.test_child_references) ... ok
+test_company_context (test_inventory.MigrationTests.test_company_context) ... ok
+test_counts (test_inventory.MigrationTests.test_counts) ... ok
+test_links (test_inventory.MigrationTests.test_links) ... ok
+test_schedule_inventory (test_inventory.MigrationTests.test_schedule_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.064s
+
+OK

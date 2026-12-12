@@ -1,0 +1,153 @@
+{
+ "name": "Financial Control Exception",
+ "module": "Finance",
+ "autoname": "field:exception_id",
+ "description": "Persistent reconciliation issue. Absence from a later scan is not proof of resolution. Administrator-only by default.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "exception_id",
+   "fieldtype": "Data",
+   "label": "Exception Id",
+   "required": true,
+   "unique": true,
+   "read_only": true
+  },
+  {
+   "fieldname": "scope",
+   "fieldtype": "Data",
+   "label": "Scope",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "account",
+   "fieldtype": "Data",
+   "label": "Account",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "basis",
+   "fieldtype": "Data",
+   "label": "Basis",
+   "read_only": true
+  },
+  {
+   "fieldname": "source_document",
+   "fieldtype": "Data",
+   "label": "Source Document",
+   "read_only": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Open",
+    "Not Observed",
+    "Reconciled"
+   ],
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "last_result",
+   "fieldtype": "Data",
+   "label": "Last Result",
+   "read_only": true
+  },
+  {
+   "fieldname": "first_seen",
+   "fieldtype": "Date",
+   "label": "First Seen",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_seen",
+   "fieldtype": "Date",
+   "label": "Last Seen",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "last_checked",
+   "fieldtype": "Date",
+   "label": "Last Checked",
+   "read_only": true
+  },
+  {
+   "fieldname": "resolved_on",
+   "fieldtype": "Date",
+   "label": "Resolved On",
+   "read_only": true
+  },
+  {
+   "fieldname": "latest_snapshot",
+   "fieldtype": "Link",
+   "label": "Latest Snapshot",
+   "options": "Financial Control Snapshot",
+   "read_only": true
+  },
+  {
+   "fieldname": "evidence",
+   "fieldtype": "JSON",
+   "label": "Evidence",
+   "read_only": true
+  },
+  {
+   "fieldname": "investigation_owner",
+   "label": "Investigation Owner",
+   "fieldtype": "Data",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "investigation_notes",
+   "label": "Investigation Notes",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "investigation_state",
+   "label": "Investigation State",
+   "fieldtype": "Select",
+   "options": [
+    "Unassigned",
+    "Assigned",
+    "Investigating",
+    "Awaiting Evidence"
+   ]
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Accounting Documents Financial Control Reconciliation User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Accounting Documents Financial Control Reconciliation Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Accounting Documents Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Accounting Documents Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

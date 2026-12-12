@@ -1,0 +1,66 @@
+{
+  "name": "PACU Monitoring",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "recorded_time",
+      "fieldtype": "Datetime",
+      "label": "Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "heart_rate",
+      "fieldtype": "Int",
+      "label": "HR",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "systolic_bp",
+      "fieldtype": "Int",
+      "label": "SBP",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "diastolic_bp",
+      "fieldtype": "Int",
+      "label": "DBP",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "spo2",
+      "fieldtype": "Float",
+      "label": "SpO2 %"
+    },
+    {
+      "fieldname": "respiratory_rate",
+      "fieldtype": "Int",
+      "label": "RR"
+    },
+    {
+      "fieldname": "temperature",
+      "fieldtype": "Float",
+      "label": "Temp \u00b0C"
+    },
+    {
+      "fieldname": "pain_score",
+      "fieldtype": "Int",
+      "label": "Pain (0-10)"
+    },
+    {
+      "fieldname": "consciousness_level",
+      "fieldtype": "Select",
+      "label": "Consciousness",
+      "options": [
+        "Alert",
+        "Drowsy",
+        "Responds to Voice",
+        "Responds to Pain",
+        "Unresponsive"
+      ]
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

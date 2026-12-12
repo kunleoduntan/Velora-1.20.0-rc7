@@ -1,0 +1,1 @@
+{"name":"NexEstate Property Status","module":"NexEstate","type":"summary","ref_doctype":"Property","roles":["System Manager"],"group_by":["status"],"measures":[{"fn":"count","label":"Properties","alias":"property_count"}]}

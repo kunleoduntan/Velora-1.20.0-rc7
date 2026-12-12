@@ -1,0 +1,123 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Visitor",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "visitor_name",
+      "label": "Visitor Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "phone_number",
+      "label": "Phone Number",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "host_property",
+      "label": "Host Property",
+      "fieldtype": "Link",
+      "options": "Property",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "host_tenant",
+      "label": "Host Tenant",
+      "fieldtype": "Link",
+      "options": "Tenant"
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "visit_purpose",
+      "label": "Visit Purpose",
+      "fieldtype": "Select",
+      "options": "Personal\nDelivery\nService\nContractor\nOther",
+      "default": "Personal",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "vehicle",
+      "label": "Vehicle",
+      "fieldtype": "Link",
+      "options": "Vehicle"
+    },
+    {
+      "fieldname": "id_document",
+      "label": "ID Document",
+      "fieldtype": "Attach"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Pre-registered\nChecked In\nChecked Out",
+      "default": "Pre-registered",
+      "in_list_view": 1,
+      "read_only": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Security Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

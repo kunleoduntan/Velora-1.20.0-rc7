@@ -1,0 +1,86 @@
+{
+  "name": "Consultation Vital Signs",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "temperature",
+      "fieldtype": "Float",
+      "label": "Temperature",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "temperature_unit",
+      "fieldtype": "Select",
+      "label": "Unit",
+      "options": [
+        "\u00b0C",
+        "\u00b0F"
+      ]
+    },
+    {
+      "fieldname": "pulse",
+      "fieldtype": "Int",
+      "label": "Pulse (bpm)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "respiratory_rate",
+      "fieldtype": "Int",
+      "label": "Respiratory Rate"
+    },
+    {
+      "fieldname": "bp_systolic",
+      "fieldtype": "Int",
+      "label": "BP Systolic",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "bp_diastolic",
+      "fieldtype": "Int",
+      "label": "BP Diastolic",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "oxygen_saturation",
+      "fieldtype": "Float",
+      "label": "SpO2"
+    },
+    {
+      "fieldname": "weight",
+      "fieldtype": "Float",
+      "label": "Weight (kg)"
+    },
+    {
+      "fieldname": "height",
+      "fieldtype": "Float",
+      "label": "Height (cm)"
+    },
+    {
+      "fieldname": "bmi",
+      "fieldtype": "Float",
+      "label": "BMI",
+      "read_only": true
+    },
+    {
+      "fieldname": "pain_scale",
+      "fieldtype": "Select",
+      "label": "Pain Scale (0-10)",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

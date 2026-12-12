@@ -1,0 +1,155 @@
+{
+  "name": "Owner Statement",
+  "module": "NexEstate",
+  "autoname": "series:NEX-OWNER_STATEMENT.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "OS-.YYYY.-",
+      "default": "OS-.YYYY.-"
+    },
+    {
+      "fieldname": "estate",
+      "fieldtype": "Link",
+      "label": "Estate",
+      "options": "Estate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "label": "From Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "label": "To Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "generated_on",
+      "fieldtype": "Datetime",
+      "label": "Generated On",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_income",
+      "fieldtype": "Section Break",
+      "label": "Income (NGN)"
+    },
+    {
+      "fieldname": "rent_billed",
+      "fieldtype": "Currency",
+      "label": "Rent Billed",
+      "read_only": true
+    },
+    {
+      "fieldname": "rent_collected",
+      "fieldtype": "Currency",
+      "label": "Rent Collected",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "service_charge_billed",
+      "fieldtype": "Currency",
+      "label": "Service Charge Billed",
+      "read_only": true
+    },
+    {
+      "fieldname": "service_charge_collected",
+      "fieldtype": "Currency",
+      "label": "Service Charge Collected",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "sales_installment_billed",
+      "fieldtype": "Currency",
+      "label": "Sales Installment Billed",
+      "read_only": true
+    },
+    {
+      "fieldname": "sales_installment_collected",
+      "fieldtype": "Currency",
+      "label": "Sales Installment Collected",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_expense",
+      "fieldtype": "Section Break",
+      "label": "Expenses (NGN)"
+    },
+    {
+      "fieldname": "total_expenditure",
+      "fieldtype": "Currency",
+      "label": "Total Estate Expenditure",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_totals",
+      "fieldtype": "Section Break",
+      "label": "Totals (NGN)"
+    },
+    {
+      "fieldname": "total_income_collected",
+      "fieldtype": "Currency",
+      "label": "Total Income Collected",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "net_income",
+      "fieldtype": "Currency",
+      "label": "Net Income",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_note",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "collection_note",
+      "fieldtype": "Text",
+      "label": "Note",
+      "read_only": true,
+      "default": "\"Collected\" figures reflect invoices marked Paid, driven by real ERPNext Payment Entry reconciliation (see nexestate_settings/payment_sync.py) for Rent Invoice, Service Charge Invoice, Utility Bill and Installment Schedule -- not a person manually flipping status. Utility income is not yet included in this statement's totals below (only rent, service charge and sales installments are) -- that's a reporting-scope gap, not a reconciliation gap."
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

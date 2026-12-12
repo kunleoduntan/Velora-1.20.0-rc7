@@ -1,0 +1,140 @@
+{
+ "name": "Assignment Submission",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "assignment",
+   "fieldtype": "Link",
+   "options": "Assignment",
+   "label": "Assignment",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "options": "Student",
+   "label": "Student",
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "required": true
+  },
+  {
+   "fieldname": "column_break_submission",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Not Submitted\nSubmitted\nLate\nGraded",
+   "default": "Not Submitted",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "submission_date",
+   "fieldtype": "Datetime",
+   "label": "Submission Date",
+   "read_only": 1,
+   "description": "Set by the controller when the student submits; compared against Assignment.due_date to decide Submitted vs Late."
+  },
+  {
+   "fieldname": "section_break_content",
+   "fieldtype": "Section Break",
+   "label": "Submission"
+  },
+  {
+   "fieldname": "text_submission",
+   "fieldtype": "Text",
+   "label": "Text Submission"
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Data",
+   "label": "Attachment"
+  },
+  {
+   "fieldname": "section_break_grading",
+   "fieldtype": "Section Break",
+   "label": "Grading"
+  },
+  {
+   "fieldname": "score_obtained",
+   "fieldtype": "Float",
+   "label": "Score Obtained",
+   "depends_on": "eval:doc.status=='Graded'"
+  },
+  {
+   "fieldname": "column_break_grading",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "teacher_feedback",
+   "fieldtype": "Text",
+   "label": "Teacher Feedback"
+  },
+  {
+   "fieldname": "enrollment",
+   "fieldtype": "Link",
+   "label": "Enrollment",
+   "required": true,
+   "options": "Student Enrollment"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Digital Learning User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Digital Learning Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-ASSIGNMENT-SUBMISSION.#####"
+}

@@ -1,0 +1,471 @@
+{
+ "name": "Adverse Event",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "event_information_section",
+   "fieldtype": "Tab Break",
+   "label": "Event Information"
+  },
+  {
+   "fieldname": "event_date",
+   "fieldtype": "Date",
+   "label": "Event Date",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "event_time",
+   "fieldtype": "Data",
+   "label": "Event Time"
+  },
+  {
+   "fieldname": "event_category",
+   "fieldtype": "Select",
+   "label": "Event Category",
+   "options": [
+    "Medication Error",
+    "Fall",
+    "Pressure Injury",
+    "Healthcare Associated Infection",
+    "Wrong Patient",
+    "Wrong Site Surgery",
+    "Equipment Malfunction",
+    "Patient Identification Error",
+    "Blood Transfusion Reaction",
+    "Sentinel Event",
+    "Adverse Drug Reaction",
+    "Procedure Complication",
+    "Delay in Treatment",
+    "Documentation Error",
+    "Communication Failure",
+    "Violence/Agression",
+    "Elopement",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "event_subtype",
+   "fieldtype": "Data",
+   "label": "Event Sub-Type"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "event_location",
+   "fieldtype": "Data",
+   "label": "Location"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "description": "Optional ERP reference: Department. Validate in the active backend."
+  },
+  {
+   "fieldname": "event_description",
+   "fieldtype": "Text",
+   "label": "Event Description",
+   "required": true
+  },
+  {
+   "fieldname": "severity_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Severity Assessment"
+  },
+  {
+   "fieldname": "severity_grade",
+   "fieldtype": "Select",
+   "label": "Severity Grade",
+   "options": [
+    "Mild (Grade 1)",
+    "Moderate (Grade 2)",
+    "Severe (Grade 3)",
+    "Life-Threatening (Grade 4)",
+    "Fatal (Grade 5)"
+   ]
+  },
+  {
+   "fieldname": "causality_assessment",
+   "fieldtype": "Select",
+   "label": "Causality Assessment (WHO-UMC)",
+   "options": [
+    "Definite",
+    "Probable",
+    "Possible",
+    "Unlikely",
+    "Unassessable"
+   ]
+  },
+  {
+   "fieldname": "preventability",
+   "fieldtype": "Select",
+   "label": "Preventability",
+   "options": [
+    "Definitely Preventable",
+    "Probably Preventable",
+    "Possibly Preventable",
+    "Not Preventable",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "risk_score",
+   "fieldtype": "Int",
+   "label": "Risk Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "risk_level",
+   "fieldtype": "Select",
+   "label": "Risk Level",
+   "options": [
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "is_preventable",
+   "fieldtype": "Check",
+   "label": "Is Preventable",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "preventability_score",
+   "fieldtype": "Int",
+   "label": "Preventability Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_staff_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient & Staff"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "fetch_from": "patient.patient_name"
+  },
+  {
+   "fieldname": "attending_physician",
+   "fieldtype": "Link",
+   "label": "Attending Physician",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "witnesses",
+   "fieldtype": "Text",
+   "label": "Witnesses"
+  },
+  {
+   "fieldname": "column_break_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reported_by",
+   "fieldtype": "Data",
+   "label": "Reported By",
+   "read_only": true
+  },
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "reporting_delay_days",
+   "fieldtype": "Int",
+   "label": "Reporting Delay (Days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "investigation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigation"
+  },
+  {
+   "fieldname": "investigation_status",
+   "fieldtype": "Select",
+   "label": "Investigation Status",
+   "options": [
+    "Not Started",
+    "In Progress",
+    "Completed",
+    "Closed"
+   ]
+  },
+  {
+   "fieldname": "investigation_lead",
+   "fieldtype": "Data",
+   "label": "Investigation Lead"
+  },
+  {
+   "fieldname": "investigation_method",
+   "fieldtype": "Select",
+   "label": "Investigation Method",
+   "options": [
+    "Root Cause Analysis (RCA)",
+    "5-Why Analysis",
+    "Fishbone Diagram",
+    "Bow-Tie Analysis",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "root_cause_category",
+   "fieldtype": "Select",
+   "label": "Root Cause Category",
+   "options": [
+    "Communication",
+    "Training/Competency",
+    "Policy/Procedure",
+    "Equipment/Supplies",
+    "Staffing",
+    "Environment",
+    "Supervision",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Text",
+   "label": "Root Cause"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Text",
+   "label": "Corrective Action Plan"
+  },
+  {
+   "fieldname": "followup_notes",
+   "fieldtype": "Text",
+   "label": "Follow-up Notes"
+  },
+  {
+   "fieldname": "resolution_section",
+   "fieldtype": "Section Break",
+   "label": "Resolution"
+  },
+  {
+   "fieldname": "resolution_date",
+   "fieldtype": "Date",
+   "label": "Resolution Date"
+  },
+  {
+   "fieldname": "resolution_summary",
+   "fieldtype": "Text",
+   "label": "Resolution Summary"
+  },
+  {
+   "fieldname": "escalation_section",
+   "fieldtype": "Section Break",
+   "label": "Escalation"
+  },
+  {
+   "fieldname": "escalation_required",
+   "fieldtype": "Check",
+   "label": "Escalation Required",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "escalation_to",
+   "fieldtype": "Data",
+   "label": "Escalate To",
+   "read_only": true
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Status"
+  },
+  {
+   "fieldname": "event_status",
+   "fieldtype": "Select",
+   "label": "Event Status",
+   "options": [
+    "Draft",
+    "Submitted",
+    "Under Investigation",
+    "Resolved",
+    "Closed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "default": "Draft"
+  }
+ ],
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "autoname": "series:AE-.#####",
+ "title_field": "patient_name"
+}

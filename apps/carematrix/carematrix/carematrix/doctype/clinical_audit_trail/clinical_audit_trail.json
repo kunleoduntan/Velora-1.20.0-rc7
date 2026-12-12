@@ -1,0 +1,546 @@
+{
+ "name": "Clinical Audit Trail",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "audit_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Audit Details"
+  },
+  {
+   "fieldname": "audit_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Information"
+  },
+  {
+   "fieldname": "audit_date",
+   "fieldtype": "Date",
+   "label": "Audit Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "audit_time",
+   "fieldtype": "Data",
+   "label": "Audit Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "audit_type",
+   "fieldtype": "Select",
+   "label": "Audit Type",
+   "options": [
+    "User Action",
+    "Data Access",
+    "Data Modification",
+    "Data Deletion",
+    "System Access",
+    "Security Event",
+    "Compliance Check"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Data",
+   "label": "User",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "user_role",
+   "fieldtype": "Data",
+   "label": "User Role"
+  },
+  {
+   "fieldname": "ip_address",
+   "fieldtype": "Data",
+   "label": "IP Address"
+  },
+  {
+   "fieldname": "action_tab",
+   "fieldtype": "Tab Break",
+   "label": "Action"
+  },
+  {
+   "fieldname": "action_section",
+   "fieldtype": "Section Break",
+   "label": "Action Details"
+  },
+  {
+   "fieldname": "action_type",
+   "fieldtype": "Select",
+   "label": "Action Type",
+   "options": [
+    "Create",
+    "Read",
+    "Update",
+    "Delete",
+    "Print",
+    "Export",
+    "Email",
+    "Login",
+    "Logout",
+    "Access Denied",
+    "Permission Change"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "action_description",
+   "fieldtype": "Text",
+   "label": "Action Description"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "module",
+   "fieldtype": "Data",
+   "label": "Module"
+  },
+  {
+   "fieldname": "doctype_name",
+   "fieldtype": "Data",
+   "label": "DocType Name"
+  },
+  {
+   "fieldname": "document_name",
+   "fieldtype": "Data",
+   "label": "Document Name"
+  },
+  {
+   "fieldname": "record_tab",
+   "fieldtype": "Tab Break",
+   "label": "Record"
+  },
+  {
+   "fieldname": "record_section",
+   "fieldtype": "Section Break",
+   "label": "Record Information"
+  },
+  {
+   "fieldname": "record_type",
+   "fieldtype": "Select",
+   "label": "Record Type",
+   "options": [
+    "Patient Record",
+    "Clinical Record",
+    "Financial Record",
+    "Administrative Record",
+    "User Record",
+    "System Record"
+   ]
+  },
+  {
+   "fieldname": "record_id",
+   "fieldtype": "Data",
+   "label": "Record ID"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "changes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Changes"
+  },
+  {
+   "fieldname": "changes_section",
+   "fieldtype": "Section Break",
+   "label": "Data Changes"
+  },
+  {
+   "fieldname": "field_changed",
+   "fieldtype": "Data",
+   "label": "Field Changed"
+  },
+  {
+   "fieldname": "old_value",
+   "fieldtype": "Text",
+   "label": "Old Value"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_value",
+   "fieldtype": "Text",
+   "label": "New Value"
+  },
+  {
+   "fieldname": "change_details",
+   "fieldtype": "Text",
+   "label": "Change Details (JSON)"
+  },
+  {
+   "fieldname": "access_tab",
+   "fieldtype": "Tab Break",
+   "label": "Access"
+  },
+  {
+   "fieldname": "access_section",
+   "fieldtype": "Section Break",
+   "label": "Access Information"
+  },
+  {
+   "fieldname": "access_type",
+   "fieldtype": "Select",
+   "label": "Access Type",
+   "options": [
+    "Direct Access",
+    "Role-Based Access",
+    "Emergency Access",
+    "Break Glass Access",
+    "Delegated Access"
+   ]
+  },
+  {
+   "fieldname": "access_level",
+   "fieldtype": "Select",
+   "label": "Access Level",
+   "options": [
+    "Read Only",
+    "Read/Write",
+    "Full Access",
+    "Administrative"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "permission_used",
+   "fieldtype": "Data",
+   "label": "Permission Used"
+  },
+  {
+   "fieldname": "authorization_method",
+   "fieldtype": "Select",
+   "label": "Authorization Method",
+   "options": [
+    "Username/Password",
+    "Two-Factor Authentication",
+    "Biometric",
+    "Single Sign-On",
+    "API Key"
+   ]
+  },
+  {
+   "fieldname": "session_tab",
+   "fieldtype": "Tab Break",
+   "label": "Session"
+  },
+  {
+   "fieldname": "session_section",
+   "fieldtype": "Section Break",
+   "label": "Session Information"
+  },
+  {
+   "fieldname": "session_id",
+   "fieldtype": "Data",
+   "label": "Session ID"
+  },
+  {
+   "fieldname": "session_start",
+   "fieldtype": "Datetime",
+   "label": "Session Start"
+  },
+  {
+   "fieldname": "session_end",
+   "fieldtype": "Datetime",
+   "label": "Session End"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "device_type",
+   "fieldtype": "Select",
+   "label": "Device Type",
+   "options": [
+    "Desktop",
+    "Laptop",
+    "Tablet",
+    "Mobile",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "browser",
+   "fieldtype": "Data",
+   "label": "Browser"
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "label": "Geographic Location"
+  },
+  {
+   "fieldname": "security_tab",
+   "fieldtype": "Tab Break",
+   "label": "Security"
+  },
+  {
+   "fieldname": "security_section",
+   "fieldtype": "Section Break",
+   "label": "Security Events"
+  },
+  {
+   "fieldname": "security_event",
+   "fieldtype": "Select",
+   "label": "Security Event",
+   "options": [
+    "None",
+    "Failed Login",
+    "Unauthorized Access Attempt",
+    "Data Breach Attempt",
+    "Suspicious Activity",
+    "Permission Violation"
+   ]
+  },
+  {
+   "fieldname": "risk_level",
+   "fieldtype": "Select",
+   "label": "Risk Level",
+   "options": [
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+   ]
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "suspicious_activity",
+   "fieldtype": "Check",
+   "label": "Suspicious Activity",
+   "default": 0
+  },
+  {
+   "fieldname": "security_alert_triggered",
+   "fieldtype": "Check",
+   "label": "Security Alert Triggered",
+   "default": 0
+  },
+  {
+   "fieldname": "compliance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Compliance"
+  },
+  {
+   "fieldname": "compliance_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance Information"
+  },
+  {
+   "fieldname": "hipaa_compliant",
+   "fieldtype": "Check",
+   "label": "HIPAA Compliant",
+   "default": 0
+  },
+  {
+   "fieldname": "gdpr_compliant",
+   "fieldtype": "Check",
+   "label": "GDPR Compliant",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "data_access_justification",
+   "fieldtype": "Text",
+   "label": "Data Access Justification"
+  },
+  {
+   "fieldname": "consent_verified",
+   "fieldtype": "Check",
+   "label": "Patient Consent Verified",
+   "default": 0
+  },
+  {
+   "fieldname": "system_tab",
+   "fieldtype": "Tab Break",
+   "label": "System"
+  },
+  {
+   "fieldname": "system_section",
+   "fieldtype": "Section Break",
+   "label": "System Information"
+  },
+  {
+   "fieldname": "application_version",
+   "fieldtype": "Data",
+   "label": "Application Version"
+  },
+  {
+   "fieldname": "server_name",
+   "fieldtype": "Data",
+   "label": "Server Name"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID"
+  },
+  {
+   "fieldname": "request_url",
+   "fieldtype": "Data",
+   "label": "Request URL"
+  },
+  {
+   "fieldname": "response_time",
+   "fieldtype": "Int",
+   "label": "Response Time (ms)"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Notes"
+  },
+  {
+   "fieldname": "audit_notes",
+   "fieldtype": "Text",
+   "label": "Audit Notes"
+  }
+ ],
+ "autoname": "series:AUDIT-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

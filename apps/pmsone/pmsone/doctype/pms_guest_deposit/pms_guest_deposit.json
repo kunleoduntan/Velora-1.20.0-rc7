@@ -1,0 +1,132 @@
+{
+ "name": "PMS Guest Deposit",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "required": true,
+   "options": "Hospitality Property",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reservation",
+   "fieldtype": "Link",
+   "label": "Reservation",
+   "required": true,
+   "options": "Reservation",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "erp_receipt",
+   "fieldtype": "Data",
+   "label": "Erp Receipt",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "evidence",
+   "fieldtype": "Data",
+   "label": "Evidence",
+   "required": true
+  },
+  {
+   "fieldname": "deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Deposit Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "receipt_date",
+   "fieldtype": "Date",
+   "label": "Receipt Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "erp_customer",
+   "fieldtype": "Data",
+   "label": "Erp Customer",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "PMSOne Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true
+  },
+  {
+   "role": "PMSOne Front Desk",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Cash And Correction Controls User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Cash And Correction Controls Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": true,
+ "hide_from_menu": false,
+ "autoname": "series:PMS-DEP-.#####"
+}

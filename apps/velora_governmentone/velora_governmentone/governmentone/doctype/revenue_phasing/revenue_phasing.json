@@ -1,0 +1,174 @@
+{
+ "name": "Revenue Phasing",
+ "module": "GovernmentOne",
+ "autoname": "field:phasing_name",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "phasing_name",
+   "fieldtype": "Data",
+   "label": "Phasing Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "in_list_view": true,
+   "default": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "sb_m",
+   "fieldtype": "Section Break",
+   "label": "Share of the Year's Estimate Earned in Each Fiscal Month"
+  },
+  {
+   "fieldname": "month_1",
+   "fieldtype": "Float",
+   "label": "Month 1 (first month of the fiscal year)",
+   "required": true,
+   "in_list_view": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_2",
+   "fieldtype": "Float",
+   "label": "Month 2",
+   "required": true,
+   "in_list_view": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_3",
+   "fieldtype": "Float",
+   "label": "Month 3",
+   "required": true,
+   "in_list_view": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_4",
+   "fieldtype": "Float",
+   "label": "Month 4",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_5",
+   "fieldtype": "Float",
+   "label": "Month 5",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_6",
+   "fieldtype": "Float",
+   "label": "Month 6",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_7",
+   "fieldtype": "Float",
+   "label": "Month 7",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_8",
+   "fieldtype": "Float",
+   "label": "Month 8",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_9",
+   "fieldtype": "Float",
+   "label": "Month 9",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_10",
+   "fieldtype": "Float",
+   "label": "Month 10",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_11",
+   "fieldtype": "Float",
+   "label": "Month 11",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "month_12",
+   "fieldtype": "Float",
+   "label": "Month 12",
+   "required": true,
+   "default": 0.0
+  },
+  {
+   "fieldname": "sb_t",
+   "fieldtype": "Section Break",
+   "label": "Check"
+  },
+  {
+   "fieldname": "total_percent",
+   "fieldtype": "Float",
+   "label": "Total Percent",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "create": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "GovernmentOne Financial And Procurement Configuration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Financial And Procurement Configuration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Role Workspace Profile",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Role-based workspace and navigation assignment configuration",
+ "fields": [
+  {
+   "fieldname": "profile_code",
+   "label": "Profile Code",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "profile_name",
+   "label": "Profile Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "role_reference",
+   "label": "Role Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "workspace_code",
+   "label": "Workspace Code",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "default_route",
+   "label": "Default Route",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "visibility_rules_json",
+   "label": "Visibility Rules JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "active",
+   "label": "Active",
+   "fieldtype": "Check",
+   "reqd": 1
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

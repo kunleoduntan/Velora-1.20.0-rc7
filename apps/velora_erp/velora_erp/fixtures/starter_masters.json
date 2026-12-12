@@ -1,0 +1,201 @@
+[
+ {
+  "doctype": "Currency",
+  "key": "currency_code",
+  "records": [
+   {
+    "currency_code": "NGN",
+    "currency_name": "Nigerian Naira",
+    "symbol": "₦",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "USD",
+    "currency_name": "US Dollar",
+    "symbol": "$",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "GBP",
+    "currency_name": "Pound Sterling",
+    "symbol": "£",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "EUR",
+    "currency_name": "Euro",
+    "symbol": "€",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "GHS",
+    "currency_name": "Ghanaian Cedi",
+    "symbol": "GH₵",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "KES",
+    "currency_name": "Kenyan Shilling",
+    "symbol": "KSh",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "ZAR",
+    "currency_name": "South African Rand",
+    "symbol": "R",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "XOF",
+    "currency_name": "CFA Franc BCEAO",
+    "symbol": "CFA",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "CAD",
+    "currency_name": "Canadian Dollar",
+    "symbol": "C$",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "AED",
+    "currency_name": "UAE Dirham",
+    "symbol": "AED",
+    "decimal_places": 2
+   },
+   {
+    "currency_code": "CNY",
+    "currency_name": "Chinese Yuan",
+    "symbol": "¥",
+    "decimal_places": 2
+   }
+  ]
+ },
+ {
+  "doctype": "Unit of Measure",
+  "key": "uom_name",
+  "records": [
+   {
+    "uom_name": "Nos",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Unit",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Kg",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Gram",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Tonne",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Litre",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Metre",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Square Metre",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Cubic Metre",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Box",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Carton",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Pack",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Bag",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Dozen",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Pair",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Set",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Roll",
+    "must_be_whole_number": 1
+   },
+   {
+    "uom_name": "Hour",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Day",
+    "must_be_whole_number": 0
+   },
+   {
+    "uom_name": "Month",
+    "must_be_whole_number": 0
+   }
+  ]
+ },
+ {
+  "doctype": "Payment Terms",
+  "key": "terms_code",
+  "records": [
+   {
+    "terms_code": "IMMEDIATE",
+    "terms_name": "Due on receipt",
+    "due_days": 0
+   },
+   {
+    "terms_code": "NET7",
+    "terms_name": "Net 7 days",
+    "due_days": 7
+   },
+   {
+    "terms_code": "NET14",
+    "terms_name": "Net 14 days",
+    "due_days": 14
+   },
+   {
+    "terms_code": "NET30",
+    "terms_name": "Net 30 days",
+    "due_days": 30
+   },
+   {
+    "terms_code": "NET45",
+    "terms_name": "Net 45 days",
+    "due_days": 45
+   },
+   {
+    "terms_code": "NET60",
+    "terms_name": "Net 60 days",
+    "due_days": 60
+   },
+   {
+    "terms_code": "NET90",
+    "terms_name": "Net 90 days",
+    "due_days": 90
+   }
+  ]
+ }
+]

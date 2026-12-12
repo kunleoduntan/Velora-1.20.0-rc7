@@ -1,0 +1,40 @@
+{
+  "name": "Outbreak Affected Facility",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "facility",
+      "fieldtype": "Data",
+      "label": "Facility",
+      "required": true,
+      "in_list_view": true,
+      "description": "Optional ERP reference: Branch. Validate in the active backend."
+    },
+    {
+      "fieldname": "first_case_in_facility",
+      "fieldtype": "Date",
+      "label": "First Case in Facility",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "total_cases_in_facility",
+      "fieldtype": "Int",
+      "label": "Total Cases in Facility",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "facility_status",
+      "fieldtype": "Select",
+      "label": "Facility Status",
+      "options": [
+        "Active",
+        "Contained",
+        "Closed",
+        "Under Investigation"
+      ]
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

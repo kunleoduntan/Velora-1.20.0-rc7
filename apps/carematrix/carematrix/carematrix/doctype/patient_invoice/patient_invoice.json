@@ -1,0 +1,740 @@
+{
+ "name": "Patient Invoice",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "invoice_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Invoice Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_mobile",
+   "fieldtype": "Data",
+   "label": "Mobile Number",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invoice_date",
+   "fieldtype": "Date",
+   "label": "Invoice Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date"
+  },
+  {
+   "fieldname": "invoice_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Submitted",
+    "Partially Paid",
+    "Paid",
+    "Overdue",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "invoice_type",
+   "fieldtype": "Select",
+   "label": "Invoice Type",
+   "options": [
+    "Outpatient",
+    "Inpatient",
+    "Emergency",
+    "Surgery",
+    "Diagnostics"
+   ]
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Reference"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "emergency_visit",
+   "fieldtype": "Link",
+   "label": "Emergency Visit",
+   "options": "Emergency Visit"
+  },
+  {
+   "fieldname": "referring_practitioner",
+   "fieldtype": "Link",
+   "label": "Referring Practitioner",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "services_tab",
+   "fieldtype": "Tab Break",
+   "label": "Services & Items"
+  },
+  {
+   "fieldname": "services_section",
+   "fieldtype": "Section Break",
+   "label": "Invoice Items"
+  },
+  {
+   "fieldname": "invoice_items",
+   "fieldtype": "Table",
+   "label": "Invoice Items",
+   "options": "Patient Invoice Item",
+   "required": true
+  },
+  {
+   "fieldname": "amounts_section",
+   "fieldtype": "Section Break",
+   "label": "Amount Summary"
+  },
+  {
+   "fieldname": "subtotal",
+   "fieldtype": "Currency",
+   "label": "Subtotal",
+   "read_only": true
+  },
+  {
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "label": "Discount Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_amount",
+   "fieldtype": "Currency",
+   "label": "Tax Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "insurance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Insurance"
+  },
+  {
+   "fieldname": "insurance_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance Information"
+  },
+  {
+   "fieldname": "insurance_company",
+   "fieldtype": "Link",
+   "label": "Insurance Company",
+   "options": "Healthcare Insurance Company"
+  },
+  {
+   "fieldname": "insurance_policy",
+   "fieldtype": "Data",
+   "label": "Policy Number",
+   "read_only": true
+  },
+  {
+   "fieldname": "authorization_number",
+   "fieldtype": "Data",
+   "label": "Authorization Number"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "insurance_claim",
+   "fieldtype": "Link",
+   "label": "Insurance Claim",
+   "options": "Insurance Claim",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_coverage",
+   "fieldtype": "Currency",
+   "label": "Insurance Coverage",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_approved_amount",
+   "fieldtype": "Currency",
+   "label": "Insurance Approved Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_responsibility",
+   "fieldtype": "Currency",
+   "label": "Patient Responsibility",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Payment"
+  },
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Information"
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Currency",
+   "label": "Paid Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "outstanding_amount",
+   "fieldtype": "Currency",
+   "label": "Outstanding Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": [
+    "Unpaid",
+    "Partially Paid",
+    "Paid",
+    "Refunded"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Unpaid"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_method",
+   "fieldtype": "Select",
+   "label": "Payment Method",
+   "options": [
+    "Cash",
+    "Credit Card",
+    "Debit Card",
+    "Bank Transfer",
+    "Cheque",
+    "Insurance",
+    "Mobile Payment"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_reference",
+   "fieldtype": "Data",
+   "label": "Payment Reference",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "label": "Payment Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "discount_tab",
+   "fieldtype": "Tab Break",
+   "label": "Discount"
+  },
+  {
+   "fieldname": "discount_section",
+   "fieldtype": "Section Break",
+   "label": "Discount Details"
+  },
+  {
+   "fieldname": "discount_type",
+   "fieldtype": "Select",
+   "label": "Discount Type",
+   "options": [
+    "Percentage",
+    "Fixed Amount"
+   ]
+  },
+  {
+   "fieldname": "discount_percentage",
+   "fieldtype": "Float",
+   "label": "Discount Percentage"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discount_reason",
+   "fieldtype": "Text",
+   "label": "Discount Reason"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By",
+   "description": "Required when the discount is above the limit set in CareMatrix Settings"
+  },
+  {
+   "fieldname": "billing_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Address"
+  },
+  {
+   "fieldname": "billing_address",
+   "fieldtype": "Text",
+   "label": "Billing Address"
+  },
+  {
+   "fieldname": "billing_contact",
+   "fieldtype": "Data",
+   "label": "Billing Contact"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "terms_tab",
+   "fieldtype": "Tab Break",
+   "label": "Terms"
+  },
+  {
+   "fieldname": "terms_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Terms"
+  },
+  {
+   "fieldname": "payment_terms",
+   "fieldtype": "Data",
+   "label": "Payment Terms"
+  },
+  {
+   "fieldname": "terms_and_conditions",
+   "fieldtype": "Text",
+   "label": "Terms and Conditions"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "invoice_notes",
+   "fieldtype": "Text",
+   "label": "Invoice Notes"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text",
+   "label": "Internal Notes"
+  },
+  {
+   "fieldname": "accounting_section",
+   "fieldtype": "Section Break",
+   "label": "Accounting"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "Customer",
+   "read_only": true,
+   "description": "Optional ERP reference: Customer. Validate in the active backend."
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Data",
+   "label": "Patient Sales Invoice",
+   "read_only": true,
+   "description": "Optional ERP reference: Sales Invoice. Validate in the active backend."
+  },
+  {
+   "fieldname": "insurer_sales_invoice",
+   "fieldtype": "Data",
+   "label": "Insurer Sales Invoice",
+   "read_only": true,
+   "description": "Optional ERP reference: Sales Invoice. Validate in the active backend."
+  },
+  {
+   "fieldname": "cancel_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Cancelling"
+  },
+  {
+   "fieldname": "insurance_billing_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance"
+  },
+  {
+   "fieldname": "health_insurance_policy",
+   "fieldtype": "Link",
+   "label": "Policy",
+   "options": "Health Insurance Policy"
+  },
+  {
+   "fieldname": "insurer_outstanding",
+   "fieldtype": "Currency",
+   "label": "Insurer Outstanding",
+   "read_only": true
+  },
+  {
+   "fieldname": "coverage_notes",
+   "fieldtype": "Text",
+   "label": "Why Some Lines Are Not Covered",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Data",
+   "label": "Currency",
+   "read_only": true,
+   "description": "Optional ERP reference: Currency. Validate in the active backend."
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "cover_summary_section",
+   "fieldtype": "Section Break",
+   "label": "Cover Summary"
+  },
+  {
+   "fieldname": "copay_amount",
+   "fieldtype": "Currency",
+   "label": "Co-payment",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_coverage_percentage",
+   "fieldtype": "Float",
+   "label": "Covered %",
+   "read_only": true
+  },
+  {
+   "fieldname": "interim_benefit_section",
+   "fieldtype": "Section Break",
+   "label": "Interim Billing & Benefit Category"
+  },
+  {
+   "fieldname": "is_interim",
+   "fieldtype": "Check",
+   "label": "Interim Bill",
+   "read_only": true
+  },
+  {
+   "fieldname": "period_from",
+   "fieldtype": "Date",
+   "label": "Period From",
+   "read_only": true
+  },
+  {
+   "fieldname": "period_to",
+   "fieldtype": "Date",
+   "label": "Period To",
+   "read_only": true
+  },
+  {
+   "fieldname": "benefit_category",
+   "fieldtype": "Select",
+   "label": "Benefit Category",
+   "options": [
+    "Inpatient",
+    "Outpatient",
+    "Maternity",
+    "Dental",
+    "Optical"
+   ],
+   "description": "Which of the policy's category limits this bill counts against. Left blank it follows the invoice type."
+  },
+  {
+   "fieldname": "advance_applied",
+   "fieldtype": "Currency",
+   "label": "Deposit Applied",
+   "read_only": true
+  },
+  {
+   "fieldname": "hmo_billing_section",
+   "fieldtype": "Section Break",
+   "label": "HMO"
+  },
+  {
+   "fieldname": "hmo_verification",
+   "fieldtype": "Link",
+   "label": "Verification",
+   "options": "HMO Verification",
+   "read_only": true
+  },
+  {
+   "fieldname": "verification_override_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Issuing Without Verification"
+  },
+  {
+   "fieldname": "verification_override_by",
+   "fieldtype": "Data",
+   "label": "Override Approved By"
+  },
+  {
+   "fieldname": "approval_status",
+   "label": "Approval Status",
+   "fieldtype": "Select",
+   "options": [
+    "Draft",
+    "Pending Approval",
+    "Approved",
+    "Rejected"
+   ],
+   "default": "Draft",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:INV-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Accounts User",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Front Desk Pay At The Desk User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Pay At The Desk Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Billing & Revenue Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Billing & Revenue Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Billing & Revenue Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Billing & Revenue Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

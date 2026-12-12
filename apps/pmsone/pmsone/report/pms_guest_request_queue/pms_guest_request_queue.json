@@ -1,0 +1,16 @@
+{
+  "name": "PMS Guest Request Queue",
+  "module": "PMSOne",
+  "type": "summary",
+  "ref_doctype": "PMS Guest Request",
+  "group_by": [
+    "property",
+    "request_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+ "name": "Medication Order",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "order_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Order Details"
+  },
+  {
+   "fieldname": "order_section",
+   "fieldtype": "Section Break",
+   "label": "Order Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "order_date",
+   "fieldtype": "Date",
+   "label": "Order Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "order_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Pending",
+    "Verified",
+    "Dispensed",
+    "Administered",
+    "Completed",
+    "Cancelled",
+    "On Hold"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "order_type",
+   "fieldtype": "Select",
+   "label": "Order Type",
+   "options": [
+    "Inpatient",
+    "Outpatient",
+    "Discharge",
+    "Stat",
+    "PRN",
+    "Continuous"
+   ]
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Routine",
+    "Urgent",
+    "Stat"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "medication_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medication"
+  },
+  {
+   "fieldname": "medication_section",
+   "fieldtype": "Section Break",
+   "label": "Medication Details"
+  },
+  {
+   "fieldname": "medication_name",
+   "fieldtype": "Data",
+   "label": "Medication Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "generic_name",
+   "fieldtype": "Data",
+   "label": "Generic Name"
+  },
+  {
+   "fieldname": "medication_code",
+   "fieldtype": "Data",
+   "label": "Medication Code"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dosage_form",
+   "fieldtype": "Link",
+   "label": "Dosage Form",
+   "options": "Dosage Form"
+  },
+  {
+   "fieldname": "strength",
+   "fieldtype": "Float",
+   "label": "Strength"
+  },
+  {
+   "fieldname": "strength_unit",
+   "fieldtype": "Data",
+   "label": "Strength Unit"
+  },
+  {
+   "fieldname": "dosing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dosing"
+  },
+  {
+   "fieldname": "dosing_section",
+   "fieldtype": "Section Break",
+   "label": "Dosing Instructions"
+  },
+  {
+   "fieldname": "dose",
+   "fieldtype": "Float",
+   "label": "Dose",
+   "required": true
+  },
+  {
+   "fieldname": "dose_unit",
+   "fieldtype": "Select",
+   "label": "Dose Unit",
+   "options": [
+    "mg",
+    "g",
+    "mcg",
+    "ml",
+    "L",
+    "IU",
+    "Units",
+    "Tablet",
+    "Capsule",
+    "Patch",
+    "Drop",
+    "Puff"
+   ]
+  },
+  {
+   "fieldname": "route",
+   "fieldtype": "Link",
+   "label": "Route",
+   "options": "Route of Administration",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Select",
+   "label": "Frequency",
+   "options": [
+    "Once Daily",
+    "Twice Daily",
+    "Three Times Daily",
+    "Four Times Daily",
+    "Every 4 hours",
+    "Every 6 hours",
+    "Every 8 hours",
+    "Every 12 hours",
+    "Bedtime",
+    "Morning",
+    "As Needed (PRN)",
+    "Once",
+    "Weekly",
+    "Bi-Weekly",
+    "Monthly"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "label": "Duration"
+  },
+  {
+   "fieldname": "duration_unit",
+   "fieldtype": "Select",
+   "label": "Duration Unit",
+   "options": [
+    "Days",
+    "Weeks",
+    "Months",
+    "Continuous",
+    "Until Discontinued"
+   ]
+  },
+  {
+   "fieldname": "administration_tab",
+   "fieldtype": "Tab Break",
+   "label": "Administration"
+  },
+  {
+   "fieldname": "administration_section",
+   "fieldtype": "Section Break",
+   "label": "Administration Schedule"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "required": true
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "instructions",
+   "fieldtype": "Text",
+   "label": "Administration Instructions"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "quantity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "quantity_section",
+   "fieldtype": "Section Break",
+   "label": "Quantity Information"
+  },
+  {
+   "fieldname": "quantity_ordered",
+   "fieldtype": "Float",
+   "label": "Quantity Ordered",
+   "required": true
+  },
+  {
+   "fieldname": "quantity_dispensed",
+   "fieldtype": "Float",
+   "label": "Quantity Dispensed"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "refills_authorized",
+   "fieldtype": "Int",
+   "label": "Refills Authorized"
+  },
+  {
+   "fieldname": "refills_remaining",
+   "fieldtype": "Int",
+   "label": "Refills Remaining",
+   "read_only": true
+  },
+  {
+   "fieldname": "prescriber_tab",
+   "fieldtype": "Tab Break",
+   "label": "Prescriber"
+  },
+  {
+   "fieldname": "prescriber_section",
+   "fieldtype": "Section Break",
+   "label": "Prescriber Information"
+  },
+  {
+   "fieldname": "prescriber",
+   "fieldtype": "Link",
+   "label": "Prescriber",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "prescriber_specialty",
+   "fieldtype": "Link",
+   "label": "Prescriber Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "authorization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Authorization"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Prior Authorization"
+  },
+  {
+   "fieldname": "requires_authorization",
+   "fieldtype": "Check",
+   "label": "Requires Prior Authorization",
+   "default": 0
+  },
+  {
+   "fieldname": "authorization_number",
+   "fieldtype": "Data",
+   "label": "Authorization Number"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "authorized_by",
+   "fieldtype": "Data",
+   "label": "Authorized By"
+  },
+  {
+   "fieldname": "authorization_date",
+   "fieldtype": "Date",
+   "label": "Authorization Date"
+  },
+  {
+   "fieldname": "pharmacy_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pharmacy"
+  },
+  {
+   "fieldname": "pharmacy_section",
+   "fieldtype": "Section Break",
+   "label": "Pharmacy Details"
+  },
+  {
+   "fieldname": "pharmacy",
+   "fieldtype": "Data",
+   "label": "Pharmacy"
+  },
+  {
+   "fieldname": "pharmacist",
+   "fieldtype": "Data",
+   "label": "Pharmacist"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dispensed_date",
+   "fieldtype": "Date",
+   "label": "Dispensed Date"
+  },
+  {
+   "fieldname": "dispensed_quantity",
+   "fieldtype": "Float",
+   "label": "Dispensed Quantity"
+  },
+  {
+   "fieldname": "verification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Verification"
+  },
+  {
+   "fieldname": "verification_section",
+   "fieldtype": "Section Break",
+   "label": "Order Verification"
+  },
+  {
+   "fieldname": "verified",
+   "fieldtype": "Check",
+   "label": "Verified",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "verified_by",
+   "fieldtype": "Data",
+   "label": "Verified By",
+   "read_only": true
+  },
+  {
+   "fieldname": "verification_date",
+   "fieldtype": "Datetime",
+   "label": "Verification Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "double_check_required",
+   "fieldtype": "Check",
+   "label": "Double Check Required",
+   "default": 0
+  },
+  {
+   "fieldname": "double_checked_by",
+   "fieldtype": "Data",
+   "label": "Double Checked By"
+  },
+  {
+   "fieldname": "alerts_tab",
+   "fieldtype": "Tab Break",
+   "label": "Alerts"
+  },
+  {
+   "fieldname": "alerts_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Alerts"
+  },
+  {
+   "fieldname": "allergy_alert",
+   "fieldtype": "Text",
+   "label": "Allergy Alert",
+   "read_only": true
+  },
+  {
+   "fieldname": "interaction_alert",
+   "fieldtype": "Text",
+   "label": "Drug Interaction Alert",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "duplicate_therapy_alert",
+   "fieldtype": "Text",
+   "label": "Duplicate Therapy Alert",
+   "read_only": true
+  },
+  {
+   "fieldname": "contraindication_alert",
+   "fieldtype": "Text",
+   "label": "Contraindication Alert",
+   "read_only": true
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "medication_charge",
+   "fieldtype": "Currency",
+   "label": "Medication Charge"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invoiced",
+   "fieldtype": "Check",
+   "label": "Invoiced",
+   "default": 0
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Link",
+   "label": "Invoice",
+   "options": "Patient Invoice"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Order Notes"
+  },
+  {
+   "fieldname": "order_notes",
+   "fieldtype": "Text",
+   "label": "Order Notes"
+  },
+  {
+   "fieldname": "pharmacy_notes",
+   "fieldtype": "Text",
+   "label": "Pharmacy Notes"
+  },
+  {
+   "fieldname": "medication_link_section",
+   "fieldtype": "Section Break",
+   "label": "Medication"
+  },
+  {
+   "fieldname": "medication",
+   "fieldtype": "Link",
+   "label": "Medication",
+   "options": "Healthcare Medication",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "high_alert_medication",
+   "fieldtype": "Check",
+   "label": "High-alert Medication",
+   "read_only": true
+  },
+  {
+   "fieldname": "mar_generated_until",
+   "fieldtype": "Date",
+   "label": "Doses Scheduled Until",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:MO-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "write": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Pharmacy & Medication Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Pharmacy & Medication Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Pharmacy & Medication Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Pharmacy & Medication Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

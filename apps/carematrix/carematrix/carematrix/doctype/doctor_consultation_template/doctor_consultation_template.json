@@ -1,0 +1,333 @@
+{
+ "name": "Doctor Consultation Template",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "template_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Template Details"
+  },
+  {
+   "fieldname": "template_section",
+   "fieldtype": "Section Break",
+   "label": "Template Information"
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "label": "Template Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "template_category",
+   "fieldtype": "Select",
+   "label": "Template Category",
+   "options": [
+    "General",
+    "Follow-up",
+    "Specialty Specific",
+    "Procedure",
+    "Screening"
+   ]
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "label": "Is Default Template",
+   "default": 0
+  },
+  {
+   "fieldname": "subjective_tab",
+   "fieldtype": "Tab Break",
+   "label": "Subjective (S)"
+  },
+  {
+   "fieldname": "subjective_section",
+   "fieldtype": "Section Break",
+   "label": "Subjective Information"
+  },
+  {
+   "fieldname": "chief_complaint_template",
+   "fieldtype": "Text",
+   "label": "Chief Complaint Template"
+  },
+  {
+   "fieldname": "hpi_template",
+   "fieldtype": "Text",
+   "label": "History of Present Illness Template"
+  },
+  {
+   "fieldname": "objective_tab",
+   "fieldtype": "Tab Break",
+   "label": "Objective (O)"
+  },
+  {
+   "fieldname": "objective_section",
+   "fieldtype": "Section Break",
+   "label": "Objective Findings"
+  },
+  {
+   "fieldname": "vital_signs_template",
+   "fieldtype": "Text",
+   "label": "Vital Signs Template"
+  },
+  {
+   "fieldname": "physical_examination_template",
+   "fieldtype": "Text",
+   "label": "Physical Examination Template"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment (A)"
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "diagnosis_template",
+   "fieldtype": "Text",
+   "label": "Diagnosis Template"
+  },
+  {
+   "fieldname": "clinical_impression_template",
+   "fieldtype": "Text",
+   "label": "Clinical Impression Template"
+  },
+  {
+   "fieldname": "plan_tab",
+   "fieldtype": "Tab Break",
+   "label": "Plan (P)"
+  },
+  {
+   "fieldname": "plan_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Plan"
+  },
+  {
+   "fieldname": "treatment_plan_template",
+   "fieldtype": "Text",
+   "label": "Treatment Plan Template"
+  },
+  {
+   "fieldname": "prescription_template",
+   "fieldtype": "Text",
+   "label": "Prescription Template"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "investigation_template",
+   "fieldtype": "Text",
+   "label": "Investigation Template"
+  },
+  {
+   "fieldname": "follow_up_template",
+   "fieldtype": "Text",
+   "label": "Follow-up Template"
+  },
+  {
+   "fieldname": "patient_education_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Education"
+  },
+  {
+   "fieldname": "education_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Education Templates"
+  },
+  {
+   "fieldname": "patient_instructions_template",
+   "fieldtype": "Text",
+   "label": "Patient Instructions Template"
+  },
+  {
+   "fieldname": "lifestyle_advice_template",
+   "fieldtype": "Text",
+   "label": "Lifestyle Advice Template"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Notes Templates"
+  },
+  {
+   "fieldname": "consultation_notes_template",
+   "fieldtype": "Text",
+   "label": "Consultation Notes Template"
+  },
+  {
+   "fieldname": "private_notes_template",
+   "fieldtype": "Text",
+   "label": "Private Notes Template"
+  },
+  {
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "section_count",
+   "fieldtype": "Int",
+   "label": "Sections Filled",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:template_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

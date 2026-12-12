@@ -1,0 +1,116 @@
+{
+  "name": "Fertility Monitoring",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "monitoring_date",
+      "fieldtype": "Date",
+      "label": "Monitoring Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "cycle_day",
+      "fieldtype": "Int",
+      "label": "Cycle Day",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "monitoring_type",
+      "fieldtype": "Select",
+      "label": "Monitoring Type",
+      "options": [
+        "Ultrasound",
+        "Blood Test",
+        "Ultrasound + Blood Test"
+      ]
+    },
+    {
+      "fieldname": "performed_by",
+      "fieldtype": "Link",
+      "label": "Performed By",
+      "options": "Healthcare Practitioner"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "follicle_count_right",
+      "fieldtype": "Int",
+      "label": "Follicle Count (Right Ovary)"
+    },
+    {
+      "fieldname": "follicle_count_left",
+      "fieldtype": "Int",
+      "label": "Follicle Count (Left Ovary)"
+    },
+    {
+      "fieldname": "largest_follicle_size",
+      "fieldtype": "Float",
+      "label": "Largest Follicle Size (mm)"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "endometrial_thickness",
+      "fieldtype": "Float",
+      "label": "Endometrial Thickness (mm)"
+    },
+    {
+      "fieldname": "estradiol_level",
+      "fieldtype": "Float",
+      "label": "Estradiol (pg/mL)"
+    },
+    {
+      "fieldname": "lh_level",
+      "fieldtype": "Float",
+      "label": "LH (mIU/mL)"
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "findings",
+      "fieldtype": "Text",
+      "label": "Findings"
+    },
+    {
+      "fieldname": "next_visit_date",
+      "fieldtype": "Date",
+      "label": "Next Visit Date"
+    },
+    {
+      "fieldname": "column_break_5",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "action_taken",
+      "fieldtype": "Select",
+      "label": "Action Taken",
+      "options": [
+        "Continue Monitoring",
+        "Trigger Shot Given",
+        "Ready for IUI",
+        "Ready for Egg Retrieval",
+        "Cycle Cancelled",
+        "Other"
+      ]
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

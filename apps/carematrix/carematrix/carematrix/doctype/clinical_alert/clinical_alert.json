@@ -1,0 +1,512 @@
+{
+ "name": "Clinical Alert",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "alert_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Alert Details"
+  },
+  {
+   "fieldname": "alert_section",
+   "fieldtype": "Section Break",
+   "label": "Alert Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "alert_date",
+   "fieldtype": "Date",
+   "label": "Alert Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alert_time",
+   "fieldtype": "Data",
+   "label": "Alert Time",
+   "required": true
+  },
+  {
+   "fieldname": "alert_type",
+   "fieldtype": "Select",
+   "label": "Alert Type",
+   "options": [
+    "Critical Lab Result",
+    "Abnormal Vital Signs",
+    "Medication Interaction",
+    "Allergy Alert",
+    "Fall Risk",
+    "Pressure Ulcer Risk",
+    "Sepsis Alert",
+    "Deterioration Alert",
+    "Code Blue",
+    "Rapid Response",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "alert_priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "alert_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Acknowledged",
+    "In Progress",
+    "Resolved",
+    "Cancelled"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "alert_title",
+   "fieldtype": "Data",
+   "label": "Alert Title",
+   "required": true
+  },
+  {
+   "fieldname": "alert_description",
+   "fieldtype": "Text",
+   "label": "Alert Description",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "triggered_by",
+   "fieldtype": "Data",
+   "label": "Triggered By Parameter"
+  },
+  {
+   "fieldname": "trigger_value",
+   "fieldtype": "Data",
+   "label": "Trigger Value"
+  },
+  {
+   "fieldname": "normal_range",
+   "fieldtype": "Data",
+   "label": "Normal Range"
+  },
+  {
+   "fieldname": "source_tab",
+   "fieldtype": "Tab Break",
+   "label": "Source"
+  },
+  {
+   "fieldname": "source_section",
+   "fieldtype": "Section Break",
+   "label": "Alert Source"
+  },
+  {
+   "fieldname": "alert_source",
+   "fieldtype": "Select",
+   "label": "Alert Source",
+   "options": [
+    "Lab Result",
+    "Vital Signs",
+    "Medication Order",
+    "Clinical Assessment",
+    "Monitoring Device",
+    "Manual Entry",
+    "System Generated"
+   ]
+  },
+  {
+   "fieldname": "source_reference",
+   "fieldtype": "Data",
+   "label": "Source Reference"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "related_lab_test",
+   "fieldtype": "Link",
+   "label": "Related Lab Test",
+   "options": "Lab Test Result"
+  },
+  {
+   "fieldname": "related_vital_signs",
+   "fieldtype": "Link",
+   "label": "Related Vital Signs",
+   "options": "Patient Vital Signs Log"
+  },
+  {
+   "fieldname": "related_medication",
+   "fieldtype": "Link",
+   "label": "Related Medication",
+   "options": "Medication Order"
+  },
+  {
+   "fieldname": "notification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notification"
+  },
+  {
+   "fieldname": "notification_section",
+   "fieldtype": "Section Break",
+   "label": "Notification Details"
+  },
+  {
+   "fieldname": "notify_physician",
+   "fieldtype": "Check",
+   "label": "Notify Physician",
+   "default": 0
+  },
+  {
+   "fieldname": "notified_physician",
+   "fieldtype": "Link",
+   "label": "Notified Physician",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "notification_sent",
+   "fieldtype": "Check",
+   "label": "Notification Sent",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "notification_date",
+   "fieldtype": "Datetime",
+   "label": "Notification Date"
+  },
+  {
+   "fieldname": "notification_method",
+   "fieldtype": "Select",
+   "label": "Notification Method",
+   "options": [
+    "Email",
+    "SMS",
+    "Push Notification",
+    "Phone Call",
+    "Pager"
+   ]
+  },
+  {
+   "fieldname": "acknowledgment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Acknowledgment"
+  },
+  {
+   "fieldname": "acknowledgment_section",
+   "fieldtype": "Section Break",
+   "label": "Acknowledgment Details"
+  },
+  {
+   "fieldname": "acknowledged",
+   "fieldtype": "Check",
+   "label": "Acknowledged",
+   "default": 0
+  },
+  {
+   "fieldname": "acknowledged_by",
+   "fieldtype": "Data",
+   "label": "Acknowledged By"
+  },
+  {
+   "fieldname": "acknowledgment_date",
+   "fieldtype": "Datetime",
+   "label": "Acknowledgment Date"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "acknowledgment_notes",
+   "fieldtype": "Text",
+   "label": "Acknowledgment Notes"
+  },
+  {
+   "fieldname": "action_tab",
+   "fieldtype": "Tab Break",
+   "label": "Action"
+  },
+  {
+   "fieldname": "action_section",
+   "fieldtype": "Section Break",
+   "label": "Action Taken"
+  },
+  {
+   "fieldname": "action_required",
+   "fieldtype": "Check",
+   "label": "Action Required",
+   "default": 0
+  },
+  {
+   "fieldname": "action_taken",
+   "fieldtype": "Text",
+   "label": "Action Taken"
+  },
+  {
+   "fieldname": "action_date",
+   "fieldtype": "Datetime",
+   "label": "Action Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_by",
+   "fieldtype": "Data",
+   "label": "Action By"
+  },
+  {
+   "fieldname": "action_notes",
+   "fieldtype": "Text",
+   "label": "Action Notes"
+  },
+  {
+   "fieldname": "resolution_tab",
+   "fieldtype": "Tab Break",
+   "label": "Resolution"
+  },
+  {
+   "fieldname": "resolution_section",
+   "fieldtype": "Section Break",
+   "label": "Alert Resolution"
+  },
+  {
+   "fieldname": "alert_resolved",
+   "fieldtype": "Check",
+   "label": "Alert Resolved",
+   "default": 0
+  },
+  {
+   "fieldname": "resolution_date",
+   "fieldtype": "Datetime",
+   "label": "Resolution Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "resolved_by",
+   "fieldtype": "Data",
+   "label": "Resolved By"
+  },
+  {
+   "fieldname": "resolution_notes",
+   "fieldtype": "Text",
+   "label": "Resolution Notes"
+  },
+  {
+   "fieldname": "escalation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Escalation"
+  },
+  {
+   "fieldname": "escalation_section",
+   "fieldtype": "Section Break",
+   "label": "Escalation Details"
+  },
+  {
+   "fieldname": "escalation_required",
+   "fieldtype": "Check",
+   "label": "Escalation Required",
+   "default": 0
+  },
+  {
+   "fieldname": "escalated",
+   "fieldtype": "Check",
+   "label": "Escalated",
+   "default": 0
+  },
+  {
+   "fieldname": "escalation_date",
+   "fieldtype": "Datetime",
+   "label": "Escalation Date"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "escalated_to",
+   "fieldtype": "Data",
+   "label": "Escalated To"
+  },
+  {
+   "fieldname": "escalation_reason",
+   "fieldtype": "Text",
+   "label": "Escalation Reason"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Alert Notes"
+  },
+  {
+   "fieldname": "alert_notes",
+   "fieldtype": "Text",
+   "label": "Alert Notes"
+  }
+ ],
+ "autoname": "series:ALERT-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

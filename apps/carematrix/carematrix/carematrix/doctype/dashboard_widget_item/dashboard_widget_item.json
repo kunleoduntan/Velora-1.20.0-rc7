@@ -1,0 +1,68 @@
+{
+  "name": "Dashboard Widget Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "widget_name",
+      "fieldtype": "Data",
+      "label": "Widget Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "widget_type",
+      "fieldtype": "Select",
+      "label": "Widget Type",
+      "options": [
+        "Chart",
+        "Table",
+        "KPI Card",
+        "List",
+        "Gauge",
+        "Heatmap",
+        "Custom"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "data_source",
+      "fieldtype": "Data",
+      "label": "Data Source",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "position",
+      "fieldtype": "Int",
+      "label": "Position",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "size",
+      "fieldtype": "Select",
+      "label": "Size",
+      "options": [
+        "Small",
+        "Medium",
+        "Large",
+        "Full Width"
+      ]
+    },
+    {
+      "fieldname": "refresh_frequency",
+      "fieldtype": "Select",
+      "label": "Refresh Frequency",
+      "options": [
+        "Real-time",
+        "1 Minute",
+        "5 Minutes",
+        "15 Minutes",
+        "30 Minutes",
+        "Manual"
+      ]
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

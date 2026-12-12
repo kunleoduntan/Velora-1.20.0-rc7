@@ -1,0 +1,439 @@
+{
+ "id": "nexestate",
+ "title": "NexEstate - Estate and Property Management",
+ "description": "Rent, service-charge, utility, deposit and property-sale accounts for estate managers, landlords' agents and developers.",
+ "accounts": [
+  {
+   "code": "71101",
+   "name": "Rental income",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71102",
+   "name": "Residential rent",
+   "parent": "71101",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71103",
+   "name": "Commercial rent",
+   "parent": "71101",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71104",
+   "name": "Short-let income",
+   "parent": "71101",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71105",
+   "name": "Late payment fees",
+   "parent": "71101",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71106",
+   "name": "Rent escalation income",
+   "parent": "71101",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71107",
+   "name": "Service charge income",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71108",
+   "name": "Service charge - security",
+   "parent": "71107",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71109",
+   "name": "Service charge - cleaning",
+   "parent": "71107",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71110",
+   "name": "Service charge - power and generator",
+   "parent": "71107",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71111",
+   "name": "Service charge - water",
+   "parent": "71107",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71112",
+   "name": "Service charge - general",
+   "parent": "71107",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71113",
+   "name": "Utility recharge income",
+   "parent": "71107",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71114",
+   "name": "Agency and management fees",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71115",
+   "name": "Property management fees",
+   "parent": "71114",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71116",
+   "name": "Letting and agency commission",
+   "parent": "71114",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71117",
+   "name": "Legal and documentation fees",
+   "parent": "71114",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71118",
+   "name": "Sales commission income",
+   "parent": "71114",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71119",
+   "name": "Property sales",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71120",
+   "name": "Property sales - completed",
+   "parent": "71119",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71121",
+   "name": "Land sales",
+   "parent": "71119",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71122",
+   "name": "Instalment finance income",
+   "parent": "71119",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "21101",
+   "name": "Estate receivables",
+   "parent": "2200",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 1
+  },
+  {
+   "code": "21102",
+   "name": "Tenant rent receivable",
+   "parent": "21101",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21103",
+   "name": "Service charge receivable",
+   "parent": "21101",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21104",
+   "name": "Instalment sales receivable",
+   "parent": "21101",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21105",
+   "name": "Utility bills receivable",
+   "parent": "21101",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21106",
+   "name": "Estate cash and clients' funds",
+   "parent": "2600",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 1
+  },
+  {
+   "code": "21107",
+   "name": "Service charge collection account",
+   "parent": "21106",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 0
+  },
+  {
+   "code": "21108",
+   "name": "Landlord collection account",
+   "parent": "21106",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 0
+  },
+  {
+   "code": "21109",
+   "name": "Security deposit account",
+   "parent": "21106",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 0
+  },
+  {
+   "code": "21110",
+   "name": "Sinking fund account",
+   "parent": "21106",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 0
+  },
+  {
+   "code": "41101",
+   "name": "Landlord and deposit liabilities",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 1
+  },
+  {
+   "code": "41102",
+   "name": "Landlord rent payable",
+   "parent": "41101",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41103",
+   "name": "Security deposits held",
+   "parent": "41101",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41104",
+   "name": "Tenant advance rent",
+   "parent": "41101",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41105",
+   "name": "Service charge in advance",
+   "parent": "41101",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41106",
+   "name": "Sinking fund reserve",
+   "parent": "41101",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41107",
+   "name": "Buyer deposits and instalments received",
+   "parent": "41101",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41108",
+   "name": "Commission payable",
+   "parent": "41101",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "81101",
+   "name": "Estate operating costs",
+   "parent": "8000",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 1
+  },
+  {
+   "code": "81102",
+   "name": "Estate security costs",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81103",
+   "name": "Estate cleaning and waste",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81104",
+   "name": "Generator fuel and servicing",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81105",
+   "name": "Common area electricity",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81106",
+   "name": "Water supply costs",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81107",
+   "name": "Landscaping",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81108",
+   "name": "Lift maintenance",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81109",
+   "name": "Repairs to common areas",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81110",
+   "name": "Bad debts - rent",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81111",
+   "name": "Rent waivers and concessions",
+   "parent": "81101",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81112",
+   "name": "Cost of property sold",
+   "parent": "7500",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 1
+  },
+  {
+   "code": "81113",
+   "name": "Land and development costs",
+   "parent": "81112",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81114",
+   "name": "Construction cost of units sold",
+   "parent": "81112",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  }
+ ]
+}

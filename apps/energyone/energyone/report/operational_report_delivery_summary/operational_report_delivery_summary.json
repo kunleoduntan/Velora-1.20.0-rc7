@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Report Delivery Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Report Delivery",
+  "description": "Batch 38 delivery summary",
+  "type": "summary",
+  "group_by": [
+    "delivery_method",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

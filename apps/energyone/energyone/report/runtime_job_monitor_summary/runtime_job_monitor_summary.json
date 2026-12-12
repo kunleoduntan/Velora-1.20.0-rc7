@@ -1,0 +1,17 @@
+{
+  "name": "Runtime Job Monitor Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Runtime Job Monitor",
+  "description": "Batch 45\u201347 operational summary for Runtime Job Monitor.",
+  "group_by": [
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "field": "status",
+      "label": "Record Count"
+    }
+  ]
+}

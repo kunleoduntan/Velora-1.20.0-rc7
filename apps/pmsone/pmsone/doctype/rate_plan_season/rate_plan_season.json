@@ -1,0 +1,31 @@
+{
+  "name": "Rate Plan Season",
+  "module": "PMSOne",
+  "track_changes": false,
+  "fields": [
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "label": "From Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "label": "To Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rate",
+      "fieldtype": "Currency",
+      "label": "Rate",
+      "required": true
+    }
+  ],
+  "permissions": [],
+  "istable": true,
+  "is_submittable": false,
+  "hide_from_menu": false
+}

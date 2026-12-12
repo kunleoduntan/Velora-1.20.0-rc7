@@ -1,0 +1,20 @@
+{
+  "name": "Policy Reconciliation Review Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Policy Balance Reconciliation",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "currency",
+    "reconciliation_result"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records",
+      "alias": "record_count"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+ "name": "Student Attendance",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "options": "Student",
+   "label": "Student",
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "required": true
+  },
+  {
+   "fieldname": "attendance_date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "column_break_attendance",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "options": "Class",
+   "label": "Class",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "section",
+   "fieldtype": "Link",
+   "options": "Class Section",
+   "label": "Section",
+   "read_only": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "section_break_status",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Present\nAbsent\nLate\nExcused\nHalf Day",
+   "default": "Present",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "period",
+   "fieldtype": "Data",
+   "label": "Period",
+   "description": "Used only when School Settings.attendance_type is Period-wise; leave blank for daily attendance."
+  },
+  {
+   "fieldname": "column_break_status",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "marked_by",
+   "fieldtype": "Data",
+   "label": "Marked By"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "label": "Academic Term",
+   "required": true,
+   "options": "Academic Term"
+  },
+  {
+   "fieldname": "enrollment",
+   "fieldtype": "Link",
+   "label": "Enrollment",
+   "required": true,
+   "options": "Student Enrollment"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Academic Planning User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Academic Planning Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-STUDENT-ATTENDANCE.#####"
+}

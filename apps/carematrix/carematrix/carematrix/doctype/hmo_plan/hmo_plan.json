@@ -1,0 +1,282 @@
+{
+ "name": "HMO Plan",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "hmo",
+   "fieldtype": "Link",
+   "label": "HMO",
+   "options": "Healthcare Insurance Company",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "plan_name",
+   "fieldtype": "Data",
+   "label": "Plan Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "plan_code",
+   "fieldtype": "Data",
+   "label": "Plan Code",
+   "required": true
+  },
+  {
+   "fieldname": "benefit_class",
+   "fieldtype": "Select",
+   "label": "Benefit Class",
+   "options": [
+    "Basic",
+    "Silver",
+    "Gold",
+    "Platinum",
+    "Custom"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "in_list_view": true,
+   "default": 1
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "coverage_percentage",
+   "fieldtype": "Float",
+   "label": "Coverage %",
+   "default": 100.0
+  },
+  {
+   "fieldname": "copay_percentage",
+   "fieldtype": "Float",
+   "label": "Patient Co-pay %",
+   "description": "The patient's co-payment on the covered part"
+  },
+  {
+   "fieldname": "general_waiting_days",
+   "fieldtype": "Int",
+   "label": "Waiting Period (days)"
+  },
+  {
+   "fieldname": "preauthorization_required",
+   "fieldtype": "Check",
+   "label": "Everything Needs Authorization"
+  },
+  {
+   "fieldname": "requires_referral",
+   "fieldtype": "Check",
+   "label": "Needs a Referral from the Primary Care Provider"
+  },
+  {
+   "fieldname": "limits_sec",
+   "fieldtype": "Section Break",
+   "label": "Benefit Limits (per policy year)"
+  },
+  {
+   "fieldname": "annual_benefit_limit",
+   "fieldtype": "Currency",
+   "label": "Annual Limit"
+  },
+  {
+   "fieldname": "inpatient_limit",
+   "fieldtype": "Currency",
+   "label": "Inpatient"
+  },
+  {
+   "fieldname": "outpatient_limit",
+   "fieldtype": "Currency",
+   "label": "Outpatient"
+  },
+  {
+   "fieldname": "maternity_limit",
+   "fieldtype": "Currency",
+   "label": "Maternity"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dental_limit",
+   "fieldtype": "Currency",
+   "label": "Dental"
+  },
+  {
+   "fieldname": "optical_limit",
+   "fieldtype": "Currency",
+   "label": "Optical"
+  },
+  {
+   "fieldname": "pharmacy_limit",
+   "fieldtype": "Currency",
+   "label": "Pharmacy"
+  },
+  {
+   "fieldname": "rules_sec",
+   "fieldtype": "Section Break",
+   "label": "Service Rules"
+  },
+  {
+   "fieldname": "rules",
+   "fieldtype": "Table",
+   "label": "Rules",
+   "options": "HMO Plan Rule"
+  },
+  {
+   "fieldname": "formulary_sec",
+   "fieldtype": "Section Break",
+   "label": "Drug Formulary"
+  },
+  {
+   "fieldname": "formulary",
+   "fieldtype": "Table",
+   "label": "Formulary",
+   "options": "HMO Formulary Item"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "track_changes": true,
+ "title_field": "plan_name",
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Insurance & HMO Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Insurance & HMO Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Insurance & HMO Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Insurance & HMO Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "series:DOC-.######"
+}

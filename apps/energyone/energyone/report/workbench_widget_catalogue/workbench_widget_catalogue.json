@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Workbench Widget Catalogue",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Workbench Widget",
+  "description": "Workbench widget catalogue",
+  "type": "summary",
+  "group_by": [
+    "widget_type",
+    "enabled"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

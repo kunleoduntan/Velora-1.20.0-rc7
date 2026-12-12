@@ -1,0 +1,127 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Administrative Setting",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Typed, non-secret platform administration settings",
+ "fields": [
+  {
+   "fieldname": "setting_key",
+   "label": "Setting Key",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "setting_label",
+   "label": "Setting Label",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "setting_type",
+   "label": "Setting Type",
+   "fieldtype": "Select",
+   "options": "Text\nInteger\nDecimal\nBoolean\nJSON\nReference",
+   "reqd": 1
+  },
+  {
+   "fieldname": "setting_value",
+   "label": "Setting Value",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "setting_scope",
+   "label": "Setting Scope",
+   "fieldtype": "Select",
+   "options": "Global\nModule\nFacility\nRole",
+   "reqd": 1
+  },
+  {
+   "fieldname": "scope_reference",
+   "label": "Scope Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "sensitive_value",
+   "label": "Sensitive Value",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "secret_reference",
+   "label": "Secret Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "active",
+   "label": "Active",
+   "fieldtype": "Check",
+   "reqd": 1
+  },
+  {
+   "fieldname": "validation_rules_json",
+   "label": "Validation Rules JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

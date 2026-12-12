@@ -1,0 +1,37 @@
+{
+  "name": "Tank Operational Capacity by Facility",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Tank",
+  "description": "Operational tank capacity by canonical facility and tank operational type. Not an ERP inventory or valuation report.",
+  "group_by": [
+    "operational_facility",
+    "fuel_grade"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Tank Count"
+    },
+    {
+      "fn": "sum",
+      "field": "capacity",
+      "label": "Nominal Capacity"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "tank_status",
+      "label": "Tank Status",
+      "fieldtype": "Select",
+      "options": [
+        "Active",
+        "Standby",
+        "Under Inspection",
+        "Under Maintenance",
+        "Out of Service",
+        "Decommissioned"
+      ]
+    }
+  ]
+}

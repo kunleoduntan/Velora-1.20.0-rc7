@@ -1,0 +1,64 @@
+{
+  "name": "Remote Monitoring Device Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "device_type",
+      "fieldtype": "Select",
+      "label": "Device Type",
+      "options": [
+        "Blood Pressure Monitor",
+        "Glucometer",
+        "Pulse Oximeter",
+        "Weight Scale",
+        "Thermometer",
+        "ECG Monitor",
+        "Continuous Glucose Monitor",
+        "Wearable Fitness Tracker",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "device_name",
+      "fieldtype": "Data",
+      "label": "Device Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "device_id",
+      "fieldtype": "Data",
+      "label": "Device ID/Serial Number",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "issued_date",
+      "fieldtype": "Date",
+      "label": "Issued Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "return_date",
+      "fieldtype": "Date",
+      "label": "Return Date"
+    },
+    {
+      "fieldname": "device_status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Issued",
+        "Active",
+        "Returned",
+        "Malfunction",
+        "Replaced"
+      ],
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

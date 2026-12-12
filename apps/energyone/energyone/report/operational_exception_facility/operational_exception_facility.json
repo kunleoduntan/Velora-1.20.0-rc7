@@ -1,0 +1,17 @@
+{
+  "name": "Operational Exceptions by Facility",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Exception Record",
+  "description": "Operational Exceptions by Facility cross-domain summary.",
+  "group_by": [
+    "operational_facility",
+    "exception_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Exceptions"
+    }
+  ]
+}

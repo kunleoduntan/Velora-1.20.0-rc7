@@ -1,0 +1,132 @@
+[
+ {
+  "doctype": "Appointment Type",
+  "key": "appointment_type_name",
+  "records": [
+   {
+    "appointment_type_name": "General Consultation",
+    "default_duration": 20,
+    "is_active": 1
+   },
+   {
+    "appointment_type_name": "Specialist Consultation",
+    "default_duration": 30,
+    "is_active": 1
+   },
+   {
+    "appointment_type_name": "Follow-up",
+    "default_duration": 15,
+    "is_active": 1
+   },
+   {
+    "appointment_type_name": "Antenatal Visit",
+    "default_duration": 30,
+    "is_active": 1
+   },
+   {
+    "appointment_type_name": "Immunisation",
+    "default_duration": 15,
+    "is_active": 1
+   },
+   {
+    "appointment_type_name": "Dental Check",
+    "default_duration": 30,
+    "is_active": 1
+   },
+   {
+    "appointment_type_name": "Eye Test",
+    "default_duration": 30,
+    "is_active": 1
+   },
+   {
+    "appointment_type_name": "Telemedicine",
+    "default_duration": 20,
+    "is_active": 1
+   }
+  ]
+ },
+ {
+  "doctype": "Lab Department",
+  "key": "department_name",
+  "records": [
+   {
+    "department_name": "Chemistry",
+    "department_code": "CHEM",
+    "is_active": 1
+   },
+   {
+    "department_name": "Haematology",
+    "department_code": "HAEM",
+    "is_active": 1
+   },
+   {
+    "department_name": "Microbiology",
+    "department_code": "MICRO",
+    "is_active": 1
+   },
+   {
+    "department_name": "Immunology",
+    "department_code": "IMMUNO",
+    "is_active": 1
+   },
+   {
+    "department_name": "Histopathology",
+    "department_code": "HISTO",
+    "is_active": 1
+   },
+   {
+    "department_name": "Blood Bank",
+    "department_code": "BB",
+    "is_active": 1
+   }
+  ]
+ },
+ {
+  "doctype": "Lab Test Category",
+  "key": "category_name",
+  "records": [
+   {
+    "category_name": "Full Blood Count",
+    "category_code": "FBC",
+    "department": "Hematology",
+    "is_active": 1
+   },
+   {
+    "category_name": "Liver Function",
+    "category_code": "LFT",
+    "department": "Chemistry",
+    "is_active": 1
+   },
+   {
+    "category_name": "Kidney Function",
+    "category_code": "RFT",
+    "department": "Chemistry",
+    "is_active": 1
+   },
+   {
+    "category_name": "Lipid Profile",
+    "category_code": "LIP",
+    "department": "Chemistry",
+    "is_active": 1
+   },
+   {
+    "category_name": "Urinalysis",
+    "category_code": "URI",
+    "department": "Chemistry",
+    "is_active": 1
+   },
+   {
+    "category_name": "Culture and Sensitivity",
+    "category_code": "CNS",
+    "department": "Microbiology",
+    "is_active": 1
+   },
+   {
+    "category_name": "Hormone Assays",
+    "category_code": "HOR",
+    "department": "Immunology",
+    "is_active": 1
+   }
+  ]
+ }
+]

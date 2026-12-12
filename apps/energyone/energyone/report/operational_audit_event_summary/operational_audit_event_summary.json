@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Audit Event Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Operational Audit Event",
+  "description": "Operational audit events by action and source.",
+  "type": "summary",
+  "group_by": [
+    "action_type",
+    "source_module"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

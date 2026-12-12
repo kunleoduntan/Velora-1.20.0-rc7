@@ -1,0 +1,142 @@
+{
+ "name": "IFRS 17 Initial Measurement",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-IME-.#####",
+ "fields": [
+  {
+   "fieldname": "measurement_group",
+   "label": "Measurement Group",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "IFRS 17 Contract Group"
+  },
+  {
+   "fieldname": "discount_curve",
+   "label": "Discount Curve",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Actuarial Discount Curve"
+  },
+  {
+   "fieldname": "valuation_date",
+   "label": "Valuation Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "cashflows",
+   "label": "Cashflows",
+   "fieldtype": "Table",
+   "required": true,
+   "options": "IFRS 17 Measurement Cashflow"
+  },
+  {
+   "fieldname": "documented_risk_adjustment",
+   "label": "Documented Risk Adjustment",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "pv_inflows",
+   "label": "Pv Inflows",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "pv_outflows",
+   "label": "Pv Outflows",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "net_fulfilment_cashflows",
+   "label": "Net Fulfilment Cashflows",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "estimated_csm",
+   "label": "Estimated Csm",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "estimated_initial_loss",
+   "label": "Estimated Initial Loss",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Actuarial And Measurement Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Actuarial And Measurement Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

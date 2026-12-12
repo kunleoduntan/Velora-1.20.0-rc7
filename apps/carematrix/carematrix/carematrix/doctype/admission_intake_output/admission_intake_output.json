@@ -1,0 +1,64 @@
+{
+  "name": "Admission Intake Output",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "date_time",
+      "fieldtype": "Datetime",
+      "label": "Date & Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "intake_type",
+      "fieldtype": "Select",
+      "label": "Intake Type",
+      "options": [
+        "Oral",
+        "IV Fluids",
+        "NG Tube",
+        "TPN",
+        "Blood Products"
+      ]
+    },
+    {
+      "fieldname": "intake_volume",
+      "fieldtype": "Float",
+      "label": "Intake (ml)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "output_type",
+      "fieldtype": "Select",
+      "label": "Output Type",
+      "options": [
+        "Urine",
+        "Stool",
+        "Vomit",
+        "Drain",
+        "NG Aspirate"
+      ]
+    },
+    {
+      "fieldname": "output_volume",
+      "fieldtype": "Float",
+      "label": "Output (ml)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "balance",
+      "fieldtype": "Float",
+      "label": "Balance (ml)",
+      "read_only": true
+    },
+    {
+      "fieldname": "recorded_by",
+      "fieldtype": "Link",
+      "label": "Recorded By",
+      "options": "Healthcare Practitioner"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

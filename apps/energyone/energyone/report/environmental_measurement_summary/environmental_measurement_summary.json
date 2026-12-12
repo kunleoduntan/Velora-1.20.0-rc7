@@ -1,0 +1,17 @@
+{
+  "name": "Environmental Measurement Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Environmental Measurement Record",
+  "description": "Environmental Measurement Summary summary report.",
+  "group_by": [
+    "environmental_domain",
+    "quality_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Measurements"
+    }
+  ]
+}

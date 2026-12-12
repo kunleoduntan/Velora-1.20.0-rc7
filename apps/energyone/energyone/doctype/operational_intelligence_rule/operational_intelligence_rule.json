@@ -1,0 +1,127 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Intelligence Rule",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 32 Enterprise Operational Automation & Intelligence",
+ "fields": [
+  {
+   "fieldname": "rule_code",
+   "label": "Rule Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "rule_name",
+   "label": "Rule Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "domain",
+   "label": "Domain",
+   "fieldtype": "Select",
+   "options": "Production\nSafety\nMaintenance\nIntegrity\nEnvironmental\nTelemetry\nCompliance\nField Operations\nKPI"
+  },
+  {
+   "fieldname": "trigger_type",
+   "label": "Trigger Type",
+   "fieldtype": "Select",
+   "options": "Document Event\nKPI Threshold\nAnomaly Event\nSchedule\nOperational Exception"
+  },
+  {
+   "fieldname": "trigger_doctype",
+   "label": "Trigger Doctype",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "conditions_json",
+   "label": "Conditions JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "actions_json",
+   "label": "Actions JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "priority",
+   "label": "Priority",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "cooldown_minutes",
+   "label": "Cooldown Minutes",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "max_attempts",
+   "label": "Max Attempts",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "framework_workflow",
+   "label": "Framework Workflow",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

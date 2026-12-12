@@ -1,0 +1,706 @@
+{
+ "name": "Lab Test Result",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "result_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Result Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "result_date",
+   "fieldtype": "Date",
+   "label": "Result Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "result_time",
+   "fieldtype": "Data",
+   "label": "Result Time",
+   "required": true
+  },
+  {
+   "fieldname": "result_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Pending",
+    "In Progress",
+    "Completed",
+    "Verified",
+    "Approved",
+    "Amended",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Pending"
+  },
+  {
+   "fieldname": "request_section",
+   "fieldtype": "Section Break",
+   "label": "Test Information"
+  },
+  {
+   "fieldname": "lab_request",
+   "fieldtype": "Link",
+   "label": "Lab Request",
+   "options": "Lab Test Request",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "sample_collection",
+   "fieldtype": "Link",
+   "label": "Sample Collection",
+   "options": "Lab Sample Collection"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "test_master",
+   "fieldtype": "Link",
+   "label": "Test",
+   "options": "Lab Test Master",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_name",
+   "fieldtype": "Data",
+   "label": "Test Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "test_category",
+   "fieldtype": "Data",
+   "label": "Test Category",
+   "read_only": true
+  },
+  {
+   "fieldname": "results_tab",
+   "fieldtype": "Tab Break",
+   "label": "Test Results"
+  },
+  {
+   "fieldname": "results_section",
+   "fieldtype": "Section Break",
+   "label": "Test Parameters & Results"
+  },
+  {
+   "fieldname": "test_results",
+   "fieldtype": "Table",
+   "label": "Test Results",
+   "options": "Lab Test Parameter"
+  },
+  {
+   "fieldname": "interpretation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interpretation"
+  },
+  {
+   "fieldname": "interpretation_section",
+   "fieldtype": "Section Break",
+   "label": "Result Interpretation"
+  },
+  {
+   "fieldname": "overall_result",
+   "fieldtype": "Select",
+   "label": "Overall Result",
+   "options": [
+    "Normal",
+    "Abnormal",
+    "Critical",
+    "Inconclusive"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "clinical_interpretation",
+   "fieldtype": "Text",
+   "label": "Clinical Interpretation"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "abnormal_flag",
+   "fieldtype": "Check",
+   "label": "Abnormal Flag",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "critical_value",
+   "fieldtype": "Check",
+   "label": "Critical Value",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "quality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality Control"
+  },
+  {
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Control"
+  },
+  {
+   "fieldname": "quality_control_passed",
+   "fieldtype": "Check",
+   "label": "Quality Control Passed",
+   "read_only": true,
+   "default": 0,
+   "description": "Set by the system from the laboratory's QC runs; it cannot be ticked by hand"
+  },
+  {
+   "fieldname": "calibration_verified",
+   "fieldtype": "Check",
+   "label": "Calibration Verified",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "equipment_used",
+   "fieldtype": "Link",
+   "label": "Equipment Used",
+   "options": "Lab Equipment"
+  },
+  {
+   "fieldname": "reagent_lot_number",
+   "fieldtype": "Data",
+   "label": "Reagent Lot Number"
+  },
+  {
+   "fieldname": "technician_tab",
+   "fieldtype": "Tab Break",
+   "label": "Technician Details"
+  },
+  {
+   "fieldname": "technician_section",
+   "fieldtype": "Section Break",
+   "label": "Performed By"
+  },
+  {
+   "fieldname": "performed_by",
+   "fieldtype": "Link",
+   "label": "Performed By",
+   "options": "Healthcare Practitioner",
+   "description": "For a partner result: the member of staff who recorded it",
+   "mandatory_depends_on": "eval:doc.result_source!=\"Partner Laboratory\""
+  },
+  {
+   "fieldname": "performed_date",
+   "fieldtype": "Datetime",
+   "label": "Performed Date",
+   "mandatory_depends_on": "eval:doc.result_source!=\"Partner Laboratory\""
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "verified_by",
+   "fieldtype": "Link",
+   "label": "Verified By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "verified_date",
+   "fieldtype": "Datetime",
+   "label": "Verified Date"
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Result Approval"
+  },
+  {
+   "fieldname": "result_approved",
+   "fieldtype": "Check",
+   "label": "Result Approved",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Datetime",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pathologist",
+   "fieldtype": "Link",
+   "label": "Pathologist",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "pathologist_remarks",
+   "fieldtype": "Text",
+   "label": "Pathologist Remarks"
+  },
+  {
+   "fieldname": "reporting_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reporting"
+  },
+  {
+   "fieldname": "reporting_section",
+   "fieldtype": "Section Break",
+   "label": "Report Delivery"
+  },
+  {
+   "fieldname": "report_generated",
+   "fieldtype": "Check",
+   "label": "Report Generated",
+   "default": 0
+  },
+  {
+   "fieldname": "report_sent_date",
+   "fieldtype": "Datetime",
+   "label": "Report Sent Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "report_sent_to",
+   "fieldtype": "Link",
+   "label": "Report Sent To",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "report_delivery_method",
+   "fieldtype": "Select",
+   "label": "Report Delivery Method",
+   "options": [
+    "EMR",
+    "Email",
+    "Print",
+    "SMS",
+    "Patient Portal"
+   ]
+  },
+  {
+   "fieldname": "comments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Comments"
+  },
+  {
+   "fieldname": "comments_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Comments"
+  },
+  {
+   "fieldname": "lab_comments",
+   "fieldtype": "Text",
+   "label": "Lab Comments"
+  },
+  {
+   "fieldname": "technical_notes",
+   "fieldtype": "Text",
+   "label": "Technical Notes"
+  },
+  {
+   "fieldname": "addendum_tab",
+   "fieldtype": "Tab Break",
+   "label": "Addendum"
+  },
+  {
+   "fieldname": "addendum_section",
+   "fieldtype": "Section Break",
+   "label": "Result Addendum"
+  },
+  {
+   "fieldname": "addendum_required",
+   "fieldtype": "Check",
+   "label": "Addendum Required",
+   "default": 0
+  },
+  {
+   "fieldname": "addendum_text",
+   "fieldtype": "Text",
+   "label": "Addendum Text"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "addendum_date",
+   "fieldtype": "Datetime",
+   "label": "Addendum Date"
+  },
+  {
+   "fieldname": "addendum_by",
+   "fieldtype": "Data",
+   "label": "Addendum By"
+  },
+  {
+   "fieldname": "ai_tab",
+   "fieldtype": "Tab Break",
+   "label": "🤖 AI Analysis"
+  },
+  {
+   "fieldname": "ai_analysis_section",
+   "fieldtype": "Section Break",
+   "label": "AI-Powered Clinical Analysis"
+  },
+  {
+   "fieldname": "ai_analysis_json",
+   "fieldtype": "Text",
+   "label": "AI Analysis Data (JSON)",
+   "read_only": true,
+   "hidden": true,
+   "description": "Cached AI analysis result as JSON. Do not edit manually."
+  },
+  {
+   "fieldname": "request_details_section",
+   "fieldtype": "Section Break",
+   "label": "Request Details"
+  },
+  {
+   "fieldname": "requesting_practitioner",
+   "fieldtype": "Link",
+   "label": "Requested By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Requester Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Data",
+   "label": "Priority",
+   "read_only": true
+  },
+  {
+   "fieldname": "request_datetime",
+   "fieldtype": "Datetime",
+   "label": "Requested At",
+   "read_only": true
+  },
+  {
+   "fieldname": "clinical_indication",
+   "fieldtype": "Text",
+   "label": "Clinical Indication",
+   "read_only": true
+  },
+  {
+   "fieldname": "actual_turnaround_minutes",
+   "fieldtype": "Float",
+   "label": "Actual Turnaround (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_ack_section",
+   "fieldtype": "Section Break",
+   "label": "Critical Result Acknowledgement"
+  },
+  {
+   "fieldname": "critical_notified_to",
+   "fieldtype": "Link",
+   "label": "Notified To",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_notified_on",
+   "fieldtype": "Datetime",
+   "label": "Notified On",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_acknowledged",
+   "fieldtype": "Check",
+   "label": "Acknowledged by Clinician",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_acknowledged_by",
+   "fieldtype": "Data",
+   "label": "Acknowledged By",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_acknowledged_on",
+   "fieldtype": "Datetime",
+   "label": "Acknowledged On",
+   "read_only": true
+  },
+  {
+   "fieldname": "ai_audit_section",
+   "fieldtype": "Section Break",
+   "label": "AI Assistance (draft, needs clinician review)"
+  },
+  {
+   "fieldname": "ai_generated_by",
+   "fieldtype": "Data",
+   "label": "Generated By",
+   "read_only": true
+  },
+  {
+   "fieldname": "ai_generated_on",
+   "fieldtype": "Datetime",
+   "label": "Generated On",
+   "read_only": true
+  },
+  {
+   "fieldname": "ai_model",
+   "fieldtype": "Data",
+   "label": "Model",
+   "read_only": true
+  },
+  {
+   "fieldname": "ai_reviewed",
+   "fieldtype": "Check",
+   "label": "Reviewed by Clinician",
+   "read_only": true
+  },
+  {
+   "fieldname": "ai_reviewed_by",
+   "fieldtype": "Data",
+   "label": "Reviewed By",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "result_source_section",
+   "fieldtype": "Section Break",
+   "label": "Source of Result"
+  },
+  {
+   "fieldname": "result_source",
+   "fieldtype": "Select",
+   "label": "Result From",
+   "options": [
+    "In-house",
+    "Partner Laboratory"
+   ],
+   "read_only": true,
+   "in_standard_filter": true,
+   "default": "In-house"
+  },
+  {
+   "fieldname": "partner_facility",
+   "fieldtype": "Link",
+   "label": "Partner Laboratory",
+   "options": "Partner Facility",
+   "read_only": true
+  },
+  {
+   "fieldname": "partner_accession_no",
+   "fieldtype": "Data",
+   "label": "Partner's Accession / Report No.",
+   "depends_on": "eval:doc.result_source==\"Partner Laboratory\""
+  },
+  {
+   "fieldname": "partner_report",
+   "fieldtype": "Data",
+   "label": "Partner's Report (PDF / scan)",
+   "depends_on": "eval:doc.result_source==\"Partner Laboratory\"",
+   "mandatory_depends_on": "eval:doc.result_source==\"Partner Laboratory\" && doc.docstatus==0 && doc.result_approved"
+  },
+  {
+   "fieldname": "partner_report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "depends_on": "eval:doc.result_source==\"Partner Laboratory\""
+  },
+  {
+   "fieldname": "partner_reported_critical",
+   "fieldtype": "Check",
+   "label": "Partner Reported a Critical Value",
+   "description": "Tick if the partner telephoned or flagged a critical value; this starts the critical-result workflow",
+   "depends_on": "eval:doc.result_source==\"Partner Laboratory\""
+  }
+ ],
+ "autoname": "series:LRES-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

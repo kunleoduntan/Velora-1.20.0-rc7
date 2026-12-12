@@ -1,0 +1,1049 @@
+{
+ "name": "Healthcare Medication",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "medication_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medication Details"
+  },
+  {
+   "fieldname": "medication_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "medication_code",
+   "fieldtype": "Data",
+   "label": "Medication Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "medication_name",
+   "fieldtype": "Data",
+   "label": "Medication Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "generic_name",
+   "fieldtype": "Data",
+   "label": "Generic Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "brand_names",
+   "fieldtype": "Text",
+   "label": "Brand Names"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "medication_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Antibiotic",
+    "Analgesic",
+    "Antihypertensive",
+    "Antidiabetic",
+    "Anticoagulant",
+    "Antidepressant",
+    "Antipsychotic",
+    "Anticonvulsant",
+    "Bronchodilator",
+    "Corticosteroid",
+    "Vaccine",
+    "Vitamin/Supplement",
+    "Other"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "therapeutic_class",
+   "fieldtype": "Data",
+   "label": "Therapeutic Class"
+  },
+  {
+   "fieldname": "pharmacological_class",
+   "fieldtype": "Data",
+   "label": "Pharmacological Class"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 1
+  },
+  {
+   "fieldname": "composition_tab",
+   "fieldtype": "Tab Break",
+   "label": "Composition & Form"
+  },
+  {
+   "fieldname": "composition_section",
+   "fieldtype": "Section Break",
+   "label": "Composition"
+  },
+  {
+   "fieldname": "active_ingredients",
+   "fieldtype": "Text",
+   "label": "Active Ingredients"
+  },
+  {
+   "fieldname": "strength",
+   "fieldtype": "Data",
+   "label": "Strength",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "dosage_form",
+   "fieldtype": "Link",
+   "label": "Dosage Form",
+   "options": "Dosage Form",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "route_of_administration",
+   "fieldtype": "Link",
+   "label": "Route of Administration",
+   "options": "Route of Administration"
+  },
+  {
+   "fieldname": "available_strengths",
+   "fieldtype": "Text",
+   "label": "Available Strengths"
+  },
+  {
+   "fieldname": "formulation_type",
+   "fieldtype": "Select",
+   "label": "Formulation Type",
+   "options": [
+    "Immediate Release",
+    "Extended Release",
+    "Delayed Release",
+    "Sustained Release"
+   ]
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "indications",
+   "fieldtype": "Text",
+   "label": "Indications"
+  },
+  {
+   "fieldname": "mechanism_of_action",
+   "fieldtype": "Text",
+   "label": "Mechanism of Action"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contraindications",
+   "fieldtype": "Text",
+   "label": "Contraindications"
+  },
+  {
+   "fieldname": "warnings_precautions",
+   "fieldtype": "Text",
+   "label": "Warnings & Precautions"
+  },
+  {
+   "fieldname": "dosing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dosing"
+  },
+  {
+   "fieldname": "dosing_section",
+   "fieldtype": "Section Break",
+   "label": "Dosing Information"
+  },
+  {
+   "fieldname": "adult_dosing",
+   "fieldtype": "Text",
+   "label": "Adult Dosing"
+  },
+  {
+   "fieldname": "pediatric_dosing",
+   "fieldtype": "Text",
+   "label": "Pediatric Dosing"
+  },
+  {
+   "fieldname": "geriatric_dosing",
+   "fieldtype": "Text",
+   "label": "Geriatric Dosing"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "renal_dosing_adjustment",
+   "fieldtype": "Text",
+   "label": "Renal Dosing Adjustment"
+  },
+  {
+   "fieldname": "hepatic_dosing_adjustment",
+   "fieldtype": "Text",
+   "label": "Hepatic Dosing Adjustment"
+  },
+  {
+   "fieldname": "maximum_daily_dose",
+   "fieldtype": "Data",
+   "label": "Maximum Daily Dose"
+  },
+  {
+   "fieldname": "adverse_effects_tab",
+   "fieldtype": "Tab Break",
+   "label": "Adverse Effects"
+  },
+  {
+   "fieldname": "adverse_section",
+   "fieldtype": "Section Break",
+   "label": "Adverse Effects"
+  },
+  {
+   "fieldname": "common_side_effects",
+   "fieldtype": "Table",
+   "label": "Common Side Effects",
+   "options": "Medication Side Effect"
+  },
+  {
+   "fieldname": "serious_side_effects",
+   "fieldtype": "Text",
+   "label": "Serious Side Effects"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "adverse_reaction_frequency",
+   "fieldtype": "Text",
+   "label": "Adverse Reaction Frequency"
+  },
+  {
+   "fieldname": "black_box_warnings",
+   "fieldtype": "Text",
+   "label": "Black Box Warnings"
+  },
+  {
+   "fieldname": "interactions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interactions"
+  },
+  {
+   "fieldname": "interactions_section",
+   "fieldtype": "Section Break",
+   "label": "Drug Interactions"
+  },
+  {
+   "fieldname": "drug_drug_interactions",
+   "fieldtype": "Table",
+   "label": "Drug-Drug Interactions",
+   "options": "Medication Interaction"
+  },
+  {
+   "fieldname": "drug_food_interactions",
+   "fieldtype": "Text",
+   "label": "Drug-Food Interactions"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "drug_disease_interactions",
+   "fieldtype": "Text",
+   "label": "Drug-Disease Interactions"
+  },
+  {
+   "fieldname": "pregnancy_lactation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pregnancy & Lactation"
+  },
+  {
+   "fieldname": "pregnancy_section",
+   "fieldtype": "Section Break",
+   "label": "Pregnancy"
+  },
+  {
+   "fieldname": "pregnancy_category",
+   "fieldtype": "Select",
+   "label": "Pregnancy Category",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "X",
+    "Not Classified"
+   ]
+  },
+  {
+   "fieldname": "pregnancy_risk",
+   "fieldtype": "Text",
+   "label": "Pregnancy Risk Information"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lactation_category",
+   "fieldtype": "Select",
+   "label": "Lactation Category",
+   "options": [
+    "Compatible",
+    "Use with Caution",
+    "Contraindicated",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "lactation_risk",
+   "fieldtype": "Text",
+   "label": "Lactation Risk Information"
+  },
+  {
+   "fieldname": "monitoring_tab",
+   "fieldtype": "Tab Break",
+   "label": "Monitoring"
+  },
+  {
+   "fieldname": "monitoring_section",
+   "fieldtype": "Section Break",
+   "label": "Monitoring Requirements"
+  },
+  {
+   "fieldname": "monitoring_parameters",
+   "fieldtype": "Text",
+   "label": "Monitoring Parameters"
+  },
+  {
+   "fieldname": "lab_monitoring_required",
+   "fieldtype": "Check",
+   "label": "Lab Monitoring Required",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "monitoring_frequency",
+   "fieldtype": "Data",
+   "label": "Monitoring Frequency"
+  },
+  {
+   "fieldname": "therapeutic_drug_monitoring",
+   "fieldtype": "Check",
+   "label": "Therapeutic Drug Monitoring Required",
+   "default": 0
+  },
+  {
+   "fieldname": "storage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Storage"
+  },
+  {
+   "fieldname": "storage_section",
+   "fieldtype": "Section Break",
+   "label": "Storage Information"
+  },
+  {
+   "fieldname": "storage_conditions",
+   "fieldtype": "Text",
+   "label": "Storage Conditions"
+  },
+  {
+   "fieldname": "shelf_life",
+   "fieldtype": "Data",
+   "label": "Shelf Life"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "special_storage_requirements",
+   "fieldtype": "Text",
+   "label": "Special Storage Requirements"
+  },
+  {
+   "fieldname": "stability_information",
+   "fieldtype": "Text",
+   "label": "Stability Information"
+  },
+  {
+   "fieldname": "regulatory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Regulatory"
+  },
+  {
+   "fieldname": "regulatory_section",
+   "fieldtype": "Section Break",
+   "label": "Regulatory Information"
+  },
+  {
+   "fieldname": "controlled_substance",
+   "fieldtype": "Check",
+   "label": "Controlled Substance",
+   "default": 0
+  },
+  {
+   "fieldname": "dea_schedule",
+   "fieldtype": "Select",
+   "label": "DEA Schedule",
+   "options": [
+    "Schedule I",
+    "Schedule II",
+    "Schedule III",
+    "Schedule IV",
+    "Schedule V"
+   ]
+  },
+  {
+   "fieldname": "prescription_required",
+   "fieldtype": "Check",
+   "label": "Prescription Required",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "formulary_status",
+   "fieldtype": "Select",
+   "label": "Formulary Status",
+   "options": [
+    "Preferred",
+    "Non-Preferred",
+    "Not on Formulary"
+   ]
+  },
+  {
+   "fieldname": "restricted_use",
+   "fieldtype": "Check",
+   "label": "Restricted Use",
+   "default": 0
+  },
+  {
+   "fieldname": "prior_authorization_required",
+   "fieldtype": "Check",
+   "label": "Prior Authorization Required",
+   "default": 0
+  },
+  {
+   "fieldname": "inventory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Inventory"
+  },
+  {
+   "fieldname": "inventory_section",
+   "fieldtype": "Section Break",
+   "label": "Inventory Details"
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Data",
+   "label": "Item Code",
+   "description": "Optional ERP reference: Inventory Item. Validate in the active backend."
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Data",
+   "label": "Manufacturer"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Data",
+   "label": "Supplier",
+   "description": "Optional ERP reference: Supplier. Validate in the active backend."
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "unit_of_measure",
+   "fieldtype": "Data",
+   "label": "Unit of Measure",
+   "description": "Optional ERP reference: Unit of Measure. Validate in the active backend."
+  },
+  {
+   "fieldname": "reorder_level",
+   "fieldtype": "Int",
+   "label": "Reorder Level"
+  },
+  {
+   "fieldname": "standard_cost",
+   "fieldtype": "Currency",
+   "label": "Standard Cost"
+  },
+  {
+   "fieldname": "selling_price",
+   "fieldtype": "Currency",
+   "label": "Selling Price"
+  },
+  {
+   "fieldname": "pricing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pricing"
+  },
+  {
+   "fieldname": "pricing_section",
+   "fieldtype": "Section Break",
+   "label": "Pricing Information"
+  },
+  {
+   "fieldname": "mrp",
+   "fieldtype": "Currency",
+   "label": "MRP"
+  },
+  {
+   "fieldname": "discount_allowed",
+   "fieldtype": "Check",
+   "label": "Discount Allowed",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "insurance_reimbursable",
+   "fieldtype": "Check",
+   "label": "Insurance Reimbursable",
+   "default": 0
+  },
+  {
+   "fieldname": "insurance_code",
+   "fieldtype": "Data",
+   "label": "Insurance Code"
+  },
+  {
+   "fieldname": "packaging_tab",
+   "fieldtype": "Tab Break",
+   "label": "Packaging"
+  },
+  {
+   "fieldname": "packaging_section",
+   "fieldtype": "Section Break",
+   "label": "Packaging Information"
+  },
+  {
+   "fieldname": "pack_size",
+   "fieldtype": "Data",
+   "label": "Pack Size"
+  },
+  {
+   "fieldname": "packaging_type",
+   "fieldtype": "Select",
+   "label": "Packaging Type",
+   "options": [
+    "Blister Pack",
+    "Bottle",
+    "Vial",
+    "Ampoule",
+    "Syringe",
+    "Inhaler",
+    "Tube",
+    "Sachet"
+   ]
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ndc_code",
+   "fieldtype": "Data",
+   "label": "NDC Code"
+  },
+  {
+   "fieldname": "barcode",
+   "fieldtype": "Data",
+   "label": "Barcode"
+  },
+  {
+   "fieldname": "additional_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "additional_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient_counseling_information",
+   "fieldtype": "Text",
+   "label": "Patient Counseling Information"
+  },
+  {
+   "fieldname": "administration_instructions",
+   "fieldtype": "Text",
+   "label": "Administration Instructions"
+  },
+  {
+   "fieldname": "extended_pharmacology_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pharmacology, Vaccines & Supply"
+  },
+  {
+   "fieldname": "medication_classification",
+   "fieldtype": "Select",
+   "label": "Medication Classification",
+   "options": [
+    "Prescription",
+    "Over-the-Counter (OTC)",
+    "Controlled Substance",
+    "Vaccine",
+    "Biological",
+    "Herbal/Supplement",
+    "Diagnostic Agent",
+    "Radiopharmaceutical",
+    "Investigational Drug",
+    "Veterinary",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "strength_unit",
+   "fieldtype": "Select",
+   "label": "Strength Unit",
+   "options": [
+    "mg",
+    "g",
+    "mcg",
+    "ml",
+    "l",
+    "IU",
+    "mEq",
+    "%",
+    "mg/ml",
+    "mg/g",
+    "mcg/ml",
+    "mcg/g",
+    "Unit",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "max_single_dose",
+   "fieldtype": "Float",
+   "label": "Maximum Single Dose"
+  },
+  {
+   "fieldname": "dose_units",
+   "fieldtype": "Data",
+   "label": "Dose Units"
+  },
+  {
+   "fieldname": "minimum_age",
+   "fieldtype": "Int",
+   "label": "Minimum Age (months)"
+  },
+  {
+   "fieldname": "minimum_weight",
+   "fieldtype": "Float",
+   "label": "Minimum Weight (kg)"
+  },
+  {
+   "fieldname": "pharmacokinetics",
+   "fieldtype": "Text",
+   "label": "Pharmacokinetics"
+  },
+  {
+   "fieldname": "half_life",
+   "fieldtype": "Data",
+   "label": "Half-Life"
+  },
+  {
+   "fieldname": "onset_of_action",
+   "fieldtype": "Data",
+   "label": "Onset of Action"
+  },
+  {
+   "fieldname": "duration_of_action",
+   "fieldtype": "Data",
+   "label": "Duration of Action"
+  },
+  {
+   "fieldname": "bioavailability",
+   "fieldtype": "Data",
+   "label": "Bioavailability"
+  },
+  {
+   "fieldname": "protein_binding",
+   "fieldtype": "Data",
+   "label": "Protein Binding"
+  },
+  {
+   "fieldname": "metabolism",
+   "fieldtype": "Data",
+   "label": "Metabolism"
+  },
+  {
+   "fieldname": "excretion",
+   "fieldtype": "Data",
+   "label": "Excretion"
+  },
+  {
+   "fieldname": "atc_code",
+   "fieldtype": "Data",
+   "label": "ATC Code (Anatomical Therapeutic Chemical)"
+  },
+  {
+   "fieldname": "umap_code",
+   "fieldtype": "Data",
+   "label": "UMAP Code"
+  },
+  {
+   "fieldname": "regulatory_status",
+   "fieldtype": "Select",
+   "label": "Regulatory Status",
+   "options": [
+    "Approved",
+    "Pending Approval",
+    "Investigational",
+    "Discontinued",
+    "Withdrawn",
+    "Not Approved",
+    "Restricted"
+   ]
+  },
+  {
+   "fieldname": "manufacturer_code",
+   "fieldtype": "Data",
+   "label": "Manufacturer Code"
+  },
+  {
+   "fieldname": "country_of_origin",
+   "fieldtype": "Data",
+   "label": "Country of Origin"
+  },
+  {
+   "fieldname": "default_shelf_life_days",
+   "fieldtype": "Int",
+   "label": "Default Shelf Life (Days)"
+  },
+  {
+   "fieldname": "storage_temperature_min",
+   "fieldtype": "Int",
+   "label": "Min Storage Temperature (°C)"
+  },
+  {
+   "fieldname": "storage_temperature_max",
+   "fieldtype": "Int",
+   "label": "Max Storage Temperature (°C)"
+  },
+  {
+   "fieldname": "special_handling_requirements",
+   "fieldtype": "Text",
+   "label": "Special Handling Requirements"
+  },
+  {
+   "fieldname": "inactive_ingredients",
+   "fieldtype": "Table",
+   "label": "Inactive Ingredients / Excipients",
+   "options": "Medication Ingredient"
+  },
+  {
+   "fieldname": "is_vaccine",
+   "fieldtype": "Check",
+   "label": "Is Vaccine",
+   "default": 0
+  },
+  {
+   "fieldname": "vaccine_type",
+   "fieldtype": "Select",
+   "label": "Vaccine Type",
+   "options": [
+    "Live Attenuated",
+    "Inactivated/Killed",
+    "Subunit",
+    "Toxoid",
+    "Conjugate",
+    "mRNA",
+    "Viral Vector",
+    "Recombinant",
+    "Combination",
+    "Other"
+   ],
+   "depends_on": "eval:doc.is_vaccine"
+  },
+  {
+   "fieldname": "vaccine_series",
+   "fieldtype": "Data",
+   "label": "Vaccine Series",
+   "depends_on": "eval:doc.is_vaccine"
+  },
+  {
+   "fieldname": "immunization_schedule",
+   "fieldtype": "Text",
+   "label": "Immunization Schedule",
+   "depends_on": "eval:doc.is_vaccine"
+  },
+  {
+   "fieldname": "booster_required",
+   "fieldtype": "Check",
+   "label": "Booster Required",
+   "default": 0,
+   "depends_on": "eval:doc.is_vaccine"
+  },
+  {
+   "fieldname": "booster_interval_days",
+   "fieldtype": "Int",
+   "label": "Booster Interval (Days)",
+   "depends_on": "eval:doc.booster_required"
+  },
+  {
+   "fieldname": "vaccine_storage_requirements",
+   "fieldtype": "Select",
+   "label": "Vaccine Storage Requirements",
+   "options": [
+    "Refrigerated (2-8°C)",
+    "Frozen (-20°C)",
+    "Ultra-Cold (-70°C)",
+    "Room Temperature",
+    "Other"
+   ],
+   "depends_on": "eval:doc.is_vaccine"
+  },
+  {
+   "fieldname": "minimum_order_qty",
+   "fieldtype": "Float",
+   "label": "Minimum Order Quantity"
+  },
+  {
+   "fieldname": "lead_time_days",
+   "fieldtype": "Int",
+   "label": "Lead Time (Days)"
+  },
+  {
+   "fieldname": "is_purchased",
+   "fieldtype": "Check",
+   "label": "Is Purchased",
+   "default": 1
+  },
+  {
+   "fieldname": "is_sold",
+   "fieldtype": "Check",
+   "label": "Is Sold",
+   "default": 1
+  },
+  {
+   "fieldname": "is_stock_item",
+   "fieldtype": "Check",
+   "label": "Is Stock Item",
+   "default": 1
+  },
+  {
+   "fieldname": "safety_data_sheet",
+   "fieldtype": "Data",
+   "label": "Safety Data Sheet (SDS)"
+  },
+  {
+   "fieldname": "product_image",
+   "fieldtype": "Data",
+   "label": "Product Image"
+  },
+  {
+   "fieldname": "reference_documents",
+   "fieldtype": "Table",
+   "label": "Reference Documents",
+   "options": "Evidence Attachments"
+  },
+  {
+   "fieldname": "pricing_dispensing_section",
+   "fieldtype": "Section Break",
+   "label": "Pricing & Dispensing"
+  },
+  {
+   "fieldname": "unit_cost",
+   "fieldtype": "Currency",
+   "label": "Unit Cost"
+  },
+  {
+   "fieldname": "markup_percent",
+   "fieldtype": "Float",
+   "label": "Markup %",
+   "description": "If cost and markup are set, the selling price is calculated"
+  },
+  {
+   "fieldname": "units_per_pack",
+   "fieldtype": "Int",
+   "label": "Units per Pack",
+   "default": 1
+  },
+  {
+   "fieldname": "dispensing_price",
+   "fieldtype": "Currency",
+   "label": "Pack Price",
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_prescription",
+   "fieldtype": "Check",
+   "label": "Prescription Only",
+   "default": 1
+  },
+  {
+   "fieldname": "in_formulary",
+   "fieldtype": "Check",
+   "label": "On Formulary",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:medication_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Storekeeper",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Pharmacy & Medication Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Pharmacy & Medication Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Pharmacy & Medication Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Pharmacy & Medication Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "medication_name"
+}

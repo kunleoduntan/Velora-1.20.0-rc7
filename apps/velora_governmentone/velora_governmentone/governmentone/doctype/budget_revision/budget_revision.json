@@ -1,0 +1,137 @@
+{
+ "name": "Budget Revision",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "label": "General",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "options": "Financial Year",
+   "required": true
+  },
+  {
+   "fieldname": "posting_date",
+   "label": "Posting Date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "cb_r1",
+   "label": " ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "revision_type",
+   "label": "Revision Type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "options": [
+    "Virement",
+    "Reallocation",
+    "Increase",
+    "Reduction",
+    "Correction"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "approval_reference",
+   "label": "Approval Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "sb_l",
+   "label": "Lines",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "lines",
+   "label": "Lines",
+   "fieldtype": "Table",
+   "options": "Budget Revision Line",
+   "required": true
+  },
+  {
+   "fieldname": "sb_t",
+   "label": "Totals",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_change",
+   "label": "Total Change",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "sb_w",
+   "label": "Reason",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Text",
+   "required": true
+  }
+ ],
+ "autoname": "series:GOV-BR-.########",
+ "track_changes": true,
+ "is_submittable": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

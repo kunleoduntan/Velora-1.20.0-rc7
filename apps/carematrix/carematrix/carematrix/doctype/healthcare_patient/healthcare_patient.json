@@ -1,0 +1,662 @@
+{
+ "name": "Healthcare Patient",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "basic_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "basic_info_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": [
+    "HP-"
+   ]
+  },
+  {
+   "fieldname": "create_customer_account",
+   "fieldtype": "Check",
+   "label": "Create Billing Customer",
+   "default": 1
+  },
+  {
+   "fieldname": "patient_id",
+   "fieldtype": "Data",
+   "label": "Patient ID",
+   "unique": true,
+   "read_only": true,
+   "in_list_view": true,
+   "description": "Hospital number, generated on registration"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "in_list_view": true,
+   "mandatory_depends_on": "eval:!doc.is_unidentified"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": [
+    "Male",
+    "Female",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_hawv2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "blood_group",
+   "fieldtype": "Select",
+   "label": "Blood Group",
+   "options": [
+    "A+",
+    "A-",
+    "B+",
+    "B-",
+    "AB+",
+    "AB-",
+    "O+",
+    "O-"
+   ]
+  },
+  {
+   "fieldname": "marital_status",
+   "fieldtype": "Select",
+   "label": "Marital Status",
+   "options": [
+    "Single",
+    "Married",
+    "Divorced",
+    "Widowed"
+   ]
+  },
+  {
+   "fieldname": "occupation",
+   "fieldtype": "Data",
+   "label": "Occupation"
+  },
+  {
+   "fieldname": "contact_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Information"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "Mobile",
+   "in_standard_filter": true,
+   "mandatory_depends_on": "eval:!doc.is_unidentified"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "id_number",
+   "fieldtype": "Data",
+   "label": "ID Number",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address_line1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "address_line2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Data",
+   "label": "Country"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "registration_section",
+   "fieldtype": "Section Break",
+   "label": "Registration Details"
+  },
+  {
+   "fieldname": "registration_date",
+   "fieldtype": "Date",
+   "label": "Registration Date",
+   "required": true,
+   "default": "Today"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight"
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height (cm)"
+  },
+  {
+   "fieldname": "registered_by",
+   "fieldtype": "Data",
+   "label": "Registered By"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_status",
+   "fieldtype": "Select",
+   "label": "Patient Status",
+   "options": [
+    "Active",
+    "Inactive",
+    "Deceased"
+   ]
+  },
+  {
+   "fieldname": "vip_patient",
+   "fieldtype": "Check",
+   "label": "VIP Patient",
+   "default": 0
+  },
+  {
+   "fieldname": "deceased",
+   "fieldtype": "Check",
+   "label": "Deceased",
+   "default": 0
+  },
+  {
+   "fieldname": "date_of_death",
+   "fieldtype": "Date",
+   "label": "Date of Death"
+  },
+  {
+   "fieldname": "medical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medical Information"
+  },
+  {
+   "fieldname": "allergies_section",
+   "fieldtype": "Section Break",
+   "label": "Allergies"
+  },
+  {
+   "fieldname": "allergies",
+   "fieldtype": "Table",
+   "label": "Allergies",
+   "options": "Patient Allergy Item"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Current Medications"
+  },
+  {
+   "fieldname": "current_medications",
+   "fieldtype": "Table",
+   "label": "Current Medications",
+   "options": "Patient Medication Item"
+  },
+  {
+   "fieldname": "family_history_section",
+   "fieldtype": "Section Break",
+   "label": "Family History"
+  },
+  {
+   "fieldname": "family_history",
+   "fieldtype": "Table",
+   "label": "Family History",
+   "options": "Patient Family History Item"
+  },
+  {
+   "fieldname": "immunization_section",
+   "fieldtype": "Section Break",
+   "label": "Immunization History"
+  },
+  {
+   "fieldname": "immunizations",
+   "fieldtype": "Table",
+   "label": "Immunizations",
+   "options": "Patient Immunization Item"
+  },
+  {
+   "fieldname": "emergency_contacts_tab",
+   "fieldtype": "Tab Break",
+   "label": "Emergency Contacts"
+  },
+  {
+   "fieldname": "emergency_contacts_section",
+   "fieldtype": "Section Break",
+   "label": "Emergency Contact Persons"
+  },
+  {
+   "fieldname": "emergency_contacts",
+   "fieldtype": "Table",
+   "label": "Emergency Contacts",
+   "options": "Patient Emergency Contact"
+  },
+  {
+   "fieldname": "insurance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Insurance"
+  },
+  {
+   "fieldname": "insurance_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance Information"
+  },
+  {
+   "fieldname": "has_insurance",
+   "fieldtype": "Check",
+   "label": "Has Insurance",
+   "default": 0
+  },
+  {
+   "fieldname": "insurance_details",
+   "fieldtype": "Table",
+   "label": "Insurance Details",
+   "options": "Patient Insurance Detail"
+  },
+  {
+   "fieldname": "medical_records_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medical Records"
+  },
+  {
+   "fieldname": "medical_history_section",
+   "fieldtype": "Section Break",
+   "label": "Medical History Summary"
+  },
+  {
+   "fieldname": "medical_history",
+   "fieldtype": "Text",
+   "label": "Medical History"
+  },
+  {
+   "fieldname": "vital_signs_section",
+   "fieldtype": "Section Break",
+   "label": "Vital Signs History"
+  },
+  {
+   "fieldname": "vital_signs_log",
+   "fieldtype": "Table",
+   "label": "Vital Signs Log",
+   "options": "Patient Vital Sign"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments & Documents"
+  },
+  {
+   "fieldname": "attachments",
+   "fieldtype": "Table",
+   "label": "Attachments",
+   "options": "Patient Attachment"
+  },
+  {
+   "fieldname": "latest_vitals_section",
+   "fieldtype": "Section Break",
+   "label": "Latest Vitals"
+  },
+  {
+   "fieldname": "last_vital_date",
+   "fieldtype": "Date",
+   "label": "Last Vitals Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_bp",
+   "fieldtype": "Data",
+   "label": "Last BP",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_weight",
+   "fieldtype": "Float",
+   "label": "Last Weight (kg)",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_visit_section",
+   "fieldtype": "Section Break",
+   "label": "Last Visit"
+  },
+  {
+   "fieldname": "last_visit_date",
+   "fieldtype": "Date",
+   "label": "Last Visit",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_visit_practitioner",
+   "fieldtype": "Link",
+   "label": "Last Seen By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "chronic_conditions",
+   "fieldtype": "Text",
+   "label": "Chronic Conditions",
+   "read_only": true
+  },
+  {
+   "fieldname": "identification_section",
+   "fieldtype": "Section Break",
+   "label": "Identification"
+  },
+  {
+   "fieldname": "id_type",
+   "fieldtype": "Select",
+   "label": "ID Type",
+   "options": [
+    "National ID (NIN)",
+    "Voter's Card",
+    "International Passport",
+    "Driver's Licence",
+    "NHIS / Insurance ID",
+    "Other"
+   ],
+   "depends_on": "id_number"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "Billing Customer",
+   "read_only": true,
+   "description": "Optional ERP reference: Customer. Validate in the active backend."
+  },
+  {
+   "fieldname": "possible_duplicate_of",
+   "fieldtype": "Data",
+   "label": "Possible Duplicate Of",
+   "read_only": true
+  },
+  {
+   "fieldname": "derived_section",
+   "fieldtype": "Section Break",
+   "label": "Derived"
+  },
+  {
+   "fieldname": "age_string",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "age_group",
+   "fieldtype": "Select",
+   "label": "Age Group",
+   "options": [
+    "Neonate",
+    "Infant",
+    "Child",
+    "Adolescent",
+    "Adult",
+    "Elderly"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "bmi",
+   "fieldtype": "Float",
+   "label": "BMI",
+   "read_only": true
+  },
+  {
+   "fieldname": "bmi_category",
+   "fieldtype": "Data",
+   "label": "BMI Category",
+   "read_only": true
+  },
+  {
+   "fieldname": "pregnancy_section",
+   "fieldtype": "Section Break",
+   "label": "Pregnancy"
+  },
+  {
+   "fieldname": "is_pregnant",
+   "fieldtype": "Check",
+   "label": "Currently Pregnant",
+   "description": "Used to prompt safety checks (imaging, prescribing)",
+   "depends_on": "eval:doc.gender==\"Female\""
+  },
+  {
+   "fieldname": "lmp_date",
+   "fieldtype": "Date",
+   "label": "Last Menstrual Period",
+   "depends_on": "is_pregnant",
+   "mandatory_depends_on": "is_pregnant"
+  },
+  {
+   "fieldname": "expected_delivery_date",
+   "fieldtype": "Date",
+   "label": "Expected Delivery",
+   "read_only": true,
+   "depends_on": "is_pregnant"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "unidentified_section",
+   "fieldtype": "Section Break",
+   "label": "Unidentified Patient"
+  },
+  {
+   "fieldname": "is_unidentified",
+   "fieldtype": "Check",
+   "label": "Unidentified Patient",
+   "description": "Emergency registration of someone who cannot yet be identified. Update the record when they are."
+  },
+  {
+   "fieldname": "dob_estimated",
+   "fieldtype": "Check",
+   "label": "Date of Birth Is an Estimate"
+  },
+  {
+   "fieldname": "immunizations_count",
+   "fieldtype": "Int",
+   "label": "Vaccines Recorded",
+   "read_only": true
+  },
+  {
+   "fieldname": "completed_immunizations",
+   "fieldtype": "Text",
+   "label": "Completed Vaccine Series",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_growth_measurement_date",
+   "fieldtype": "Date",
+   "label": "Last Growth Measurement",
+   "read_only": true
+  }
+ ],
+ "autoname": "field:patient_id",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Front Desk Register Book User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Register Book Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

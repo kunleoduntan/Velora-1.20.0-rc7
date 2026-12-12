@@ -1,0 +1,152 @@
+{
+ "name": "Policy Premium Refund",
+ "module": "NexSure",
+ "is_submittable": true,
+ "track_changes": true,
+ "autoname": "series:NS-PRF-.#####",
+ "fields": [
+  {
+   "fieldname": "policy_contract",
+   "label": "Policy Contract",
+   "fieldtype": "Link",
+   "options": "Policy Contract",
+   "required": true
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "accounting_evidence",
+   "label": "Accounting Evidence",
+   "fieldtype": "Text",
+   "required": true,
+   "description": "Approved evidence that the full premium remains an unapplied, unearned advance; no prior accounting recognition."
+  },
+  {
+   "fieldname": "bank_account",
+   "label": "Bank Account",
+   "fieldtype": "Data",
+   "description": "Select an authorised active settlement bank before saving; default is optional. Approved source remains locked."
+  },
+  {
+   "fieldname": "liability_account",
+   "label": "Liability Account",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "original_receipt",
+   "label": "Original Receipt",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "refund_amount",
+   "label": "Refund Amount",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "beneficiary",
+   "label": "Beneficiary",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_reference",
+   "label": "Payment Reference",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "transaction_date",
+   "label": "Transaction Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "workflow_state",
+   "label": "Workflow State",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "erp_payment",
+   "label": "ERP Payment",
+   "fieldtype": "Data",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "payment_status",
+   "label": "Payment Status",
+   "fieldtype": "Data",
+   "read_only": true,
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Premium Schedules And Advances User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Premium Schedules And Advances Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

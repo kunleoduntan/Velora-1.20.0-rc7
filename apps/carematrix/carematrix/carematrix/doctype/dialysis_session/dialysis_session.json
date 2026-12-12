@@ -1,0 +1,571 @@
+{
+ "name": "Dialysis Session",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "session_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Session Details"
+  },
+  {
+   "fieldname": "session_section",
+   "fieldtype": "Section Break",
+   "label": "Session Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "session_date",
+   "fieldtype": "Date",
+   "label": "Session Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "session_start_time",
+   "fieldtype": "Data",
+   "label": "Start Time",
+   "required": true
+  },
+  {
+   "fieldname": "session_end_time",
+   "fieldtype": "Data",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "session_duration",
+   "fieldtype": "Int",
+   "label": "Session Duration (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "session_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Cancelled"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "dialysis_type_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dialysis Type"
+  },
+  {
+   "fieldname": "type_section",
+   "fieldtype": "Section Break",
+   "label": "Dialysis Details"
+  },
+  {
+   "fieldname": "dialysis_type",
+   "fieldtype": "Select",
+   "label": "Dialysis Type",
+   "options": [
+    "Hemodialysis",
+    "Peritoneal Dialysis",
+    "Hemodiafiltration"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "dialysis_modality",
+   "fieldtype": "Select",
+   "label": "Dialysis Modality",
+   "options": [
+    "Conventional HD",
+    "High-Flux HD",
+    "Hemofiltration",
+    "Hemodiafiltration"
+   ]
+  },
+  {
+   "fieldname": "access_type",
+   "fieldtype": "Select",
+   "label": "Access Type",
+   "options": [
+    "AV Fistula",
+    "AV Graft",
+    "Central Venous Catheter",
+    "Peritoneal Catheter"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dialyzer_type",
+   "fieldtype": "Data",
+   "label": "Dialyzer Type"
+  },
+  {
+   "fieldname": "dialyzer_reuse_number",
+   "fieldtype": "Int",
+   "label": "Dialyzer Reuse Number"
+  },
+  {
+   "fieldname": "machine_number",
+   "fieldtype": "Data",
+   "label": "Machine Number"
+  },
+  {
+   "fieldname": "pre_dialysis_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pre-Dialysis"
+  },
+  {
+   "fieldname": "pre_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Dialysis Assessment"
+  },
+  {
+   "fieldname": "pre_weight",
+   "fieldtype": "Float",
+   "label": "Pre-Dialysis Weight (kg)",
+   "required": true
+  },
+  {
+   "fieldname": "pre_bp",
+   "fieldtype": "Data",
+   "label": "Pre-Dialysis BP (mmHg)"
+  },
+  {
+   "fieldname": "pre_pulse",
+   "fieldtype": "Int",
+   "label": "Pre-Dialysis Pulse (bpm)"
+  },
+  {
+   "fieldname": "pre_temperature",
+   "fieldtype": "Float",
+   "label": "Pre-Dialysis Temperature (°C)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dry_weight",
+   "fieldtype": "Float",
+   "label": "Dry Weight (kg)"
+  },
+  {
+   "fieldname": "target_weight",
+   "fieldtype": "Float",
+   "label": "Target Post-Dialysis Weight (kg)"
+  },
+  {
+   "fieldname": "fluid_removal_target",
+   "fieldtype": "Float",
+   "label": "Fluid Removal Target (L)"
+  },
+  {
+   "fieldname": "pre_assessment",
+   "fieldtype": "Text",
+   "label": "Pre-Dialysis Assessment"
+  },
+  {
+   "fieldname": "session_parameters_tab",
+   "fieldtype": "Tab Break",
+   "label": "Session Parameters"
+  },
+  {
+   "fieldname": "parameters_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Parameters"
+  },
+  {
+   "fieldname": "blood_flow_rate",
+   "fieldtype": "Int",
+   "label": "Blood Flow Rate (ml/min)"
+  },
+  {
+   "fieldname": "dialysate_flow_rate",
+   "fieldtype": "Int",
+   "label": "Dialysate Flow Rate (ml/min)"
+  },
+  {
+   "fieldname": "dialysate_temperature",
+   "fieldtype": "Float",
+   "label": "Dialysate Temperature (°C)"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "heparin_dose",
+   "fieldtype": "Data",
+   "label": "Heparin Dose"
+  },
+  {
+   "fieldname": "ultrafiltration_rate",
+   "fieldtype": "Float",
+   "label": "Ultrafiltration Rate (ml/hr)"
+  },
+  {
+   "fieldname": "treatment_time",
+   "fieldtype": "Int",
+   "label": "Prescribed Treatment Time (minutes)"
+  },
+  {
+   "fieldname": "intradialytic_tab",
+   "fieldtype": "Tab Break",
+   "label": "Intradialytic"
+  },
+  {
+   "fieldname": "intradialytic_section",
+   "fieldtype": "Section Break",
+   "label": "Intradialytic Events"
+  },
+  {
+   "fieldname": "intradialytic_complications",
+   "fieldtype": "Check",
+   "label": "Complications Occurred",
+   "default": 0
+  },
+  {
+   "fieldname": "hypotension_episodes",
+   "fieldtype": "Int",
+   "label": "Hypotension Episodes"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cramping",
+   "fieldtype": "Check",
+   "label": "Cramping",
+   "default": 0
+  },
+  {
+   "fieldname": "nausea_vomiting",
+   "fieldtype": "Check",
+   "label": "Nausea/Vomiting",
+   "default": 0
+  },
+  {
+   "fieldname": "interventions_performed",
+   "fieldtype": "Text",
+   "label": "Interventions Performed"
+  },
+  {
+   "fieldname": "post_dialysis_tab",
+   "fieldtype": "Tab Break",
+   "label": "Post-Dialysis"
+  },
+  {
+   "fieldname": "post_section",
+   "fieldtype": "Section Break",
+   "label": "Post-Dialysis Assessment"
+  },
+  {
+   "fieldname": "post_weight",
+   "fieldtype": "Float",
+   "label": "Post-Dialysis Weight (kg)",
+   "required": true
+  },
+  {
+   "fieldname": "post_bp",
+   "fieldtype": "Data",
+   "label": "Post-Dialysis BP (mmHg)"
+  },
+  {
+   "fieldname": "post_pulse",
+   "fieldtype": "Int",
+   "label": "Post-Dialysis Pulse (bpm)"
+  },
+  {
+   "fieldname": "post_temperature",
+   "fieldtype": "Float",
+   "label": "Post-Dialysis Temperature (°C)"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_fluid_removed",
+   "fieldtype": "Float",
+   "label": "Actual Fluid Removed (L)",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_uf_volume",
+   "fieldtype": "Float",
+   "label": "Total UF Volume (L)"
+  },
+  {
+   "fieldname": "post_assessment",
+   "fieldtype": "Text",
+   "label": "Post-Dialysis Assessment"
+  },
+  {
+   "fieldname": "vascular_access_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vascular Access"
+  },
+  {
+   "fieldname": "access_section",
+   "fieldtype": "Section Break",
+   "label": "Access Assessment"
+  },
+  {
+   "fieldname": "access_site",
+   "fieldtype": "Select",
+   "label": "Access Site",
+   "options": [
+    "Left Arm",
+    "Right Arm",
+    "Left Leg",
+    "Right Leg",
+    "Chest"
+   ]
+  },
+  {
+   "fieldname": "access_condition",
+   "fieldtype": "Select",
+   "label": "Access Condition",
+   "options": [
+    "Good",
+    "Adequate",
+    "Poor",
+    "Infected",
+    "Clotted"
+   ]
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bleeding_time",
+   "fieldtype": "Int",
+   "label": "Bleeding Time (minutes)"
+  },
+  {
+   "fieldname": "access_complications",
+   "fieldtype": "Text",
+   "label": "Access Complications"
+  },
+  {
+   "fieldname": "laboratory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Laboratory"
+  },
+  {
+   "fieldname": "laboratory_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Results"
+  },
+  {
+   "fieldname": "pre_dialysis_labs",
+   "fieldtype": "Text",
+   "label": "Pre-Dialysis Labs"
+  },
+  {
+   "fieldname": "post_dialysis_labs",
+   "fieldtype": "Text",
+   "label": "Post-Dialysis Labs"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "kt_v",
+   "fieldtype": "Float",
+   "label": "Kt/V"
+  },
+  {
+   "fieldname": "urr",
+   "fieldtype": "Float",
+   "label": "URR (%)"
+  },
+  {
+   "fieldname": "medications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medications"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Medications Administered"
+  },
+  {
+   "fieldname": "medications_administered",
+   "fieldtype": "Text",
+   "label": "Medications Administered"
+  },
+  {
+   "fieldname": "staff_tab",
+   "fieldtype": "Tab Break",
+   "label": "Staff"
+  },
+  {
+   "fieldname": "staff_section",
+   "fieldtype": "Section Break",
+   "label": "Staff Information"
+  },
+  {
+   "fieldname": "dialysis_nurse",
+   "fieldtype": "Link",
+   "label": "Dialysis Nurse",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "supervising_physician",
+   "fieldtype": "Link",
+   "label": "Supervising Physician",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Session Notes"
+  },
+  {
+   "fieldname": "session_notes",
+   "fieldtype": "Text",
+   "label": "Session Notes"
+  },
+  {
+   "fieldname": "next_session_date",
+   "fieldtype": "Date",
+   "label": "Next Scheduled Session"
+  }
+ ],
+ "autoname": "series:DIAL-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

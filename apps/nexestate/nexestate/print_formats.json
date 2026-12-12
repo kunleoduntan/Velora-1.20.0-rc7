@@ -1,0 +1,56 @@
+[
+ {
+  "name": "Rent Invoice - Branded",
+  "doctype": "Rent Invoice",
+  "file": "print_formats/rent_invoice.html",
+  "default": true
+ },
+ {
+  "name": "Lease Agreement - Branded",
+  "doctype": "Lease Agreement",
+  "file": "print_formats/lease_agreement.html",
+  "default": true
+ },
+ {
+  "name": "Landlord Settlement - Branded",
+  "doctype": "Landlord Settlement",
+  "file": "print_formats/landlord_settlement.html",
+  "default": true
+ },
+ {
+  "name": "Security Deposit - Branded",
+  "doctype": "Security Deposit",
+  "file": "print_formats/security_deposit.html",
+  "default": true
+ },
+ {
+  "name": "Service Charge Invoice - Branded",
+  "doctype": "Service Charge Invoice",
+  "file": "print_formats/service_charge_invoice.html",
+  "default": true
+ },
+ {
+  "name": "Sales Agreement - Branded",
+  "doctype": "Sales Agreement",
+  "file": "print_formats/sales_agreement.html",
+  "default": true
+ },
+ {
+  "name": "Property Allocation - Branded",
+  "doctype": "Property Allocation",
+  "file": "print_formats/property_allocation.html",
+  "default": true
+ },
+ {
+  "name": "Utility Bill - Branded",
+  "doctype": "Utility Bill",
+  "file": "print_formats/utility_bill.html",
+  "default": true
+ },
+ {
+  "name": "Lease Renewal - Branded",
+  "doctype": "Lease Renewal",
+  "file": "print_formats/lease_renewal.html",
+  "default": true
+ }
+]

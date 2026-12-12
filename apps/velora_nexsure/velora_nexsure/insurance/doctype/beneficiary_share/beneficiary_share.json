@@ -1,0 +1,29 @@
+{
+  "name": "Beneficiary Share",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "beneficiary_reference",
+      "label": "Beneficiary Reference",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "relationship",
+      "label": "Relationship",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "share_percent",
+      "label": "Share Percent",
+      "fieldtype": "Float",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

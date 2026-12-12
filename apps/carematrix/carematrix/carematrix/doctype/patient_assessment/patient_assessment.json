@@ -1,0 +1,853 @@
+{
+ "name": "Patient Assessment",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assessment_date",
+   "fieldtype": "Date",
+   "label": "Assessment Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "assessment_time",
+   "fieldtype": "Data",
+   "label": "Assessment Time",
+   "required": true
+  },
+  {
+   "fieldname": "assessed_by",
+   "fieldtype": "Link",
+   "label": "Assessed By",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "assessment_type",
+   "fieldtype": "Select",
+   "label": "Assessment Type",
+   "options": [
+    "Initial Assessment",
+    "Ongoing Assessment",
+    "Focused Assessment",
+    "Emergency Assessment"
+   ]
+  },
+  {
+   "fieldname": "vital_signs_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "vital_signs_section",
+   "fieldtype": "Section Break",
+   "label": "Vital Signs Measurements"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature (°C)"
+  },
+  {
+   "fieldname": "pulse",
+   "fieldtype": "Int",
+   "label": "Pulse (bpm)"
+  },
+  {
+   "fieldname": "respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Respiratory Rate"
+  },
+  {
+   "fieldname": "bp_systolic",
+   "fieldtype": "Int",
+   "label": "BP Systolic (mmHg)"
+  },
+  {
+   "fieldname": "bp_diastolic",
+   "fieldtype": "Int",
+   "label": "BP Diastolic (mmHg)"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "oxygen_saturation",
+   "fieldtype": "Float",
+   "label": "SpO2 (%)"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)"
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height (cm)"
+  },
+  {
+   "fieldname": "bmi",
+   "fieldtype": "Float",
+   "label": "BMI",
+   "read_only": true
+  },
+  {
+   "fieldname": "pain_scale",
+   "fieldtype": "Select",
+   "label": "Pain Scale (0-10)",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "fieldname": "physical_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Physical Assessment"
+  },
+  {
+   "fieldname": "general_section",
+   "fieldtype": "Section Break",
+   "label": "General Physical Assessment"
+  },
+  {
+   "fieldname": "general_appearance",
+   "fieldtype": "Select",
+   "label": "General Appearance",
+   "options": [
+    "Well-appearing",
+    "Ill-appearing",
+    "Distressed",
+    "Lethargic"
+   ]
+  },
+  {
+   "fieldname": "level_of_consciousness",
+   "fieldtype": "Select",
+   "label": "Level of Consciousness",
+   "options": [
+    "Alert & Oriented",
+    "Confused",
+    "Drowsy",
+    "Unresponsive"
+   ]
+  },
+  {
+   "fieldname": "mobility",
+   "fieldtype": "Select",
+   "label": "Mobility",
+   "options": [
+    "Independent",
+    "Assisted",
+    "Bedbound",
+    "Wheelchair"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "skin_condition",
+   "fieldtype": "Select",
+   "label": "Skin Condition",
+   "options": [
+    "Normal",
+    "Pale",
+    "Jaundiced",
+    "Cyanotic",
+    "Rash",
+    "Bruising"
+   ]
+  },
+  {
+   "fieldname": "respiratory_assessment",
+   "fieldtype": "Text",
+   "label": "Respiratory Assessment"
+  },
+  {
+   "fieldname": "cardiovascular_assessment",
+   "fieldtype": "Text",
+   "label": "Cardiovascular Assessment"
+  },
+  {
+   "fieldname": "neurological_tab",
+   "fieldtype": "Tab Break",
+   "label": "Neurological"
+  },
+  {
+   "fieldname": "neurological_section",
+   "fieldtype": "Section Break",
+   "label": "Neurological Assessment"
+  },
+  {
+   "fieldname": "neurological_status",
+   "fieldtype": "Select",
+   "label": "Neurological Status",
+   "options": [
+    "Normal",
+    "Abnormal",
+    "Not Assessed"
+   ]
+  },
+  {
+   "fieldname": "pupil_response",
+   "fieldtype": "Select",
+   "label": "Pupil Response",
+   "options": [
+    "PERRLA",
+    "Sluggish",
+    "Fixed",
+    "Unequal"
+   ]
+  },
+  {
+   "fieldname": "glasgow_coma_scale",
+   "fieldtype": "Int",
+   "label": "Glasgow Coma Scale (total)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "motor_function",
+   "fieldtype": "Select",
+   "label": "Motor Function",
+   "options": [
+    "Normal",
+    "Weakness",
+    "Paralysis",
+    "Not Assessed"
+   ]
+  },
+  {
+   "fieldname": "sensory_function",
+   "fieldtype": "Select",
+   "label": "Sensory Function",
+   "options": [
+    "Normal",
+    "Decreased",
+    "Absent",
+    "Not Assessed"
+   ]
+  },
+  {
+   "fieldname": "pain_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pain Assessment"
+  },
+  {
+   "fieldname": "pain_section",
+   "fieldtype": "Section Break",
+   "label": "Detailed Pain Assessment"
+  },
+  {
+   "fieldname": "pain_location",
+   "fieldtype": "Data",
+   "label": "Pain Location"
+  },
+  {
+   "fieldname": "pain_character",
+   "fieldtype": "Select",
+   "label": "Pain Character",
+   "options": [
+    "Sharp",
+    "Dull",
+    "Aching",
+    "Burning",
+    "Throbbing",
+    "Cramping"
+   ]
+  },
+  {
+   "fieldname": "pain_severity",
+   "fieldtype": "Select",
+   "label": "Pain Severity",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe"
+   ]
+  },
+  {
+   "fieldname": "pain_duration",
+   "fieldtype": "Data",
+   "label": "Pain Duration"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "aggravating_factors",
+   "fieldtype": "Text",
+   "label": "Aggravating Factors"
+  },
+  {
+   "fieldname": "relieving_factors",
+   "fieldtype": "Text",
+   "label": "Relieving Factors"
+  },
+  {
+   "fieldname": "fall_risk_tab",
+   "fieldtype": "Tab Break",
+   "label": "Fall Risk"
+  },
+  {
+   "fieldname": "fall_risk_section",
+   "fieldtype": "Section Break",
+   "label": "Fall Risk Assessment"
+  },
+  {
+   "fieldname": "fall_risk_score",
+   "fieldtype": "Int",
+   "label": "Fall Risk Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "fall_risk_category",
+   "fieldtype": "Select",
+   "label": "Fall Risk Category",
+   "options": [
+    "Low Risk",
+    "Moderate Risk",
+    "High Risk"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "fall_prevention_measures",
+   "fieldtype": "Text",
+   "label": "Fall Prevention Measures"
+  },
+  {
+   "fieldname": "nutrition_tab",
+   "fieldtype": "Tab Break",
+   "label": "Nutrition & Hydration"
+  },
+  {
+   "fieldname": "nutrition_section",
+   "fieldtype": "Section Break",
+   "label": "Nutritional Assessment"
+  },
+  {
+   "fieldname": "dietary_intake",
+   "fieldtype": "Select",
+   "label": "Dietary Intake",
+   "options": [
+    "Good",
+    "Fair",
+    "Poor",
+    "NPO"
+   ]
+  },
+  {
+   "fieldname": "fluid_intake",
+   "fieldtype": "Select",
+   "label": "Fluid Intake",
+   "options": [
+    "Adequate",
+    "Limited",
+    "Inadequate"
+   ]
+  },
+  {
+   "fieldname": "swallowing_ability",
+   "fieldtype": "Select",
+   "label": "Swallowing Ability",
+   "options": [
+    "Normal",
+    "Difficulty",
+    "Dysphagia"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nutritional_status",
+   "fieldtype": "Select",
+   "label": "Nutritional Status",
+   "options": [
+    "Well-nourished",
+    "At Risk",
+    "Malnourished"
+   ]
+  },
+  {
+   "fieldname": "weight_change",
+   "fieldtype": "Select",
+   "label": "Recent Weight Change",
+   "options": [
+    "None",
+    "Weight Loss",
+    "Weight Gain"
+   ]
+  },
+  {
+   "fieldname": "psychosocial_tab",
+   "fieldtype": "Tab Break",
+   "label": "Psychosocial"
+  },
+  {
+   "fieldname": "psychosocial_section",
+   "fieldtype": "Section Break",
+   "label": "Psychosocial Assessment"
+  },
+  {
+   "fieldname": "mood_affect",
+   "fieldtype": "Select",
+   "label": "Mood & Affect",
+   "options": [
+    "Appropriate",
+    "Anxious",
+    "Depressed",
+    "Agitated",
+    "Withdrawn"
+   ]
+  },
+  {
+   "fieldname": "anxiety_level",
+   "fieldtype": "Select",
+   "label": "Anxiety Level",
+   "options": [
+    "None",
+    "Mild",
+    "Moderate",
+    "Severe"
+   ]
+  },
+  {
+   "fieldname": "support_system",
+   "fieldtype": "Select",
+   "label": "Support System",
+   "options": [
+    "Strong",
+    "Adequate",
+    "Limited",
+    "Absent"
+   ]
+  },
+  {
+   "fieldname": "functional_status_tab",
+   "fieldtype": "Tab Break",
+   "label": "Functional Status"
+  },
+  {
+   "fieldname": "functional_section",
+   "fieldtype": "Section Break",
+   "label": "Functional Assessment"
+  },
+  {
+   "fieldname": "adl_status",
+   "fieldtype": "Select",
+   "label": "ADL Status",
+   "options": [
+    "Independent",
+    "Partially Dependent",
+    "Totally Dependent"
+   ]
+  },
+  {
+   "fieldname": "iadl_status",
+   "fieldtype": "Select",
+   "label": "IADL Status",
+   "options": [
+    "Independent",
+    "Partially Dependent",
+    "Totally Dependent"
+   ]
+  },
+  {
+   "fieldname": "mobility_aids",
+   "fieldtype": "Text",
+   "label": "Mobility Aids Used"
+  },
+  {
+   "fieldname": "assessment_summary_tab",
+   "fieldtype": "Tab Break",
+   "label": "Summary & Plan"
+  },
+  {
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Assessment Summary"
+  },
+  {
+   "fieldname": "nursing_diagnosis",
+   "fieldtype": "Text",
+   "label": "Nursing Diagnosis"
+  },
+  {
+   "fieldname": "care_plan_recommendations",
+   "fieldtype": "Text",
+   "label": "Care Plan Recommendations"
+  },
+  {
+   "fieldname": "immediate_concerns",
+   "fieldtype": "Text",
+   "label": "Immediate Concerns"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "early_warning_section",
+   "fieldtype": "Section Break",
+   "label": "Early Warning"
+  },
+  {
+   "fieldname": "avpu_response",
+   "fieldtype": "Select",
+   "label": "Consciousness (AVPU)",
+   "options": [
+    "Alert",
+    "Voice",
+    "Pain",
+    "Unresponsive"
+   ],
+   "default": "Alert"
+  },
+  {
+   "fieldname": "mews_score",
+   "fieldtype": "Int",
+   "label": "MEWS",
+   "read_only": true
+  },
+  {
+   "fieldname": "mews_level",
+   "fieldtype": "Data",
+   "label": "MEWS Level",
+   "read_only": true
+  },
+  {
+   "fieldname": "assessment_flags",
+   "fieldtype": "Text",
+   "label": "Flags",
+   "read_only": true
+  },
+  {
+   "fieldname": "gcs_eye",
+   "fieldtype": "Int",
+   "label": "GCS Eye (1-4)"
+  },
+  {
+   "fieldname": "gcs_verbal",
+   "fieldtype": "Int",
+   "label": "GCS Verbal (1-5)"
+  },
+  {
+   "fieldname": "gcs_motor",
+   "fieldtype": "Int",
+   "label": "GCS Motor (1-6)"
+  },
+  {
+   "fieldname": "gcs_severity",
+   "fieldtype": "Data",
+   "label": "GCS Severity",
+   "read_only": true
+  },
+  {
+   "fieldname": "assessment_datetime",
+   "fieldtype": "Datetime",
+   "label": "Assessed",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "pain_level",
+   "fieldtype": "Data",
+   "label": "Pain Level",
+   "read_only": true
+  },
+  {
+   "fieldname": "morse_section",
+   "fieldtype": "Section Break",
+   "label": "Falls (Morse scale)"
+  },
+  {
+   "fieldname": "history_of_falling",
+   "fieldtype": "Check",
+   "label": "Fell in the Last 3 Months"
+  },
+  {
+   "fieldname": "secondary_diagnosis",
+   "fieldtype": "Check",
+   "label": "More than One Diagnosis"
+  },
+  {
+   "fieldname": "ambulatory_aid",
+   "fieldtype": "Select",
+   "label": "Walking Aid",
+   "options": [
+    "None",
+    "Bed rest / nurse assist",
+    "Crutches / cane / walker",
+    "Furniture"
+   ]
+  },
+  {
+   "fieldname": "iv_therapy",
+   "fieldtype": "Check",
+   "label": "IV Therapy or Heparin Lock"
+  },
+  {
+   "fieldname": "gait",
+   "fieldtype": "Select",
+   "label": "Gait",
+   "options": [
+    "Normal / bed rest / wheelchair",
+    "Weak",
+    "Impaired"
+   ]
+  },
+  {
+   "fieldname": "mental_status",
+   "fieldtype": "Select",
+   "label": "Mental Status",
+   "options": [
+    "Oriented to own ability",
+    "Forgets limitations"
+   ]
+  },
+  {
+   "fieldname": "braden_section",
+   "fieldtype": "Section Break",
+   "label": "Pressure Ulcer Risk (Braden)"
+  },
+  {
+   "fieldname": "braden_sensory",
+   "fieldtype": "Int",
+   "label": "Sensory Perception (1-4)"
+  },
+  {
+   "fieldname": "braden_moisture",
+   "fieldtype": "Int",
+   "label": "Moisture (1-4)"
+  },
+  {
+   "fieldname": "braden_activity",
+   "fieldtype": "Int",
+   "label": "Activity (1-4)"
+  },
+  {
+   "fieldname": "braden_mobility",
+   "fieldtype": "Int",
+   "label": "Mobility (1-4)"
+  },
+  {
+   "fieldname": "braden_nutrition",
+   "fieldtype": "Int",
+   "label": "Nutrition (1-4)"
+  },
+  {
+   "fieldname": "braden_friction",
+   "fieldtype": "Int",
+   "label": "Friction and Shear (1-3)"
+  },
+  {
+   "fieldname": "braden_total_score",
+   "fieldtype": "Int",
+   "label": "Braden Total",
+   "read_only": true
+  },
+  {
+   "fieldname": "pressure_ulcer_risk",
+   "fieldtype": "Data",
+   "label": "Pressure Ulcer Risk",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:ASS-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Emergency & Trauma Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Emergency & Trauma Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Emergency & Trauma Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Emergency & Trauma Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

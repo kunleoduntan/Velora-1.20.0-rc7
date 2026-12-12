@@ -1,0 +1,46 @@
+{
+  "name": "Policy Coverage",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "coverage_name",
+      "label": "Coverage Name",
+      "fieldtype": "Data",
+      "required": false,
+      "read_only": true
+    },
+    {
+      "fieldname": "sum_insured",
+      "label": "Sum Insured",
+      "fieldtype": "Currency",
+      "required": false,
+      "read_only": true
+    },
+    {
+      "fieldname": "deductible",
+      "label": "Deductible",
+      "fieldtype": "Currency",
+      "required": false,
+      "read_only": true
+    },
+    {
+      "fieldname": "exclusions",
+      "label": "Exclusions",
+      "fieldtype": "Text",
+      "required": false,
+      "read_only": true
+    },
+    {
+      "fieldname": "base_premium",
+      "label": "Base Premium",
+      "fieldtype": "Currency",
+      "required": false,
+      "read_only": true
+    }
+  ],
+  "permissions": []
+}

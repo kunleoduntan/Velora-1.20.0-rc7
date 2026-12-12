@@ -1,0 +1,17 @@
+{
+  "name": "LNG Quality Exceptions",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "LNG Quality Measurement",
+  "description": "LNG Quality Exceptions operational report.",
+  "group_by": [
+    "result",
+    "lng_process_train"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Measurement Count"
+    }
+  ]
+}

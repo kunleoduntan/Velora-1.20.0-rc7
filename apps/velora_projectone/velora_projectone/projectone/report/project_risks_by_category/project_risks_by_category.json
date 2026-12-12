@@ -1,0 +1,27 @@
+{
+ "name": "Project Risks by Category",
+ "module": "Governance",
+ "type": "summary",
+ "ref_doctype": "Project Risk",
+ "roles": [
+  "System Manager",
+  "ProjectOne Viewer",
+  "ProjectOne Administrator"
+ ],
+ "description": "Risk register by category.",
+ "group_by": [
+  "category",
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "avg",
+   "field": "risk_score",
+   "label": "Avg score"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

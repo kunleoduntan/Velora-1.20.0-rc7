@@ -1,0 +1,25 @@
+{
+  "name": "School Fee Concession Register",
+  "module": "SchoolOne",
+  "type": "script",
+  "ref_doctype": "School Fee Bill",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "description": "Submitted bills with concession snapshots and current concession validity; not revenue or receivables.",
+  "filters": [
+    {
+      "fieldname": "school",
+      "label": "School",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "academic_term",
+      "label": "Academic Term",
+      "fieldtype": "Link",
+      "options": "Academic Term"
+    }
+  ]
+}

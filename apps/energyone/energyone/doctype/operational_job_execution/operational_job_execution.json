@@ -1,0 +1,127 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Job Execution",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Auditable scheduled or manually invoked operational job run",
+ "fields": [
+  {
+   "fieldname": "schedule",
+   "label": "Schedule",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "job_type",
+   "label": "Job Type",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "trigger_type",
+   "label": "Trigger Type",
+   "fieldtype": "Select",
+   "options": "Scheduled\nManual\nEvent"
+  },
+  {
+   "fieldname": "trigger_key",
+   "label": "Trigger Key",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "started_at",
+   "label": "Started At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "completed_at",
+   "label": "Completed At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Queued\nRunning\nSucceeded\nPartial\nFailed\nCancelled"
+  },
+  {
+   "fieldname": "attempt",
+   "label": "Attempt",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "result_summary_json",
+   "label": "Result Summary JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "error_summary",
+   "label": "Error Summary",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "next_retry_at",
+   "label": "Next Retry At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "idempotency_key",
+   "label": "Idempotency Key",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Automation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Automation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

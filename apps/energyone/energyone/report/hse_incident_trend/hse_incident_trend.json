@@ -1,0 +1,17 @@
+{
+  "name": "HSE Incident Trend",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "HSE Incident",
+  "description": "HSE incident trend by category and status.",
+  "group_by": [
+    "incident_type",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Incidents"
+    }
+  ]
+}

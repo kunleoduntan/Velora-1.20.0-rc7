@@ -1,0 +1,17 @@
+{
+  "name": "Emergency Drill Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Emergency Response Drill",
+  "description": "Emergency Drill Summary summary report.",
+  "group_by": [
+    "drill_type",
+    "drill_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Drills"
+    }
+  ]
+}

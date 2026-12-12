@@ -1,0 +1,17 @@
+{
+  "name": "Compliance Obligation Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Compliance Obligation",
+  "description": "Compliance Obligation operational summary.",
+  "group_by": [
+    "compliance_status",
+    "regulatory_body"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Obligations"
+    }
+  ]
+}

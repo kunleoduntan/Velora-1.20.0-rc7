@@ -1,0 +1,94 @@
+{
+ "name": "Underwriting Case",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-UW-.#####",
+ "fields": [
+  {
+   "fieldname": "quotation",
+   "label": "Quotation",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Quotation"
+  },
+  {
+   "fieldname": "risk_assessment",
+   "label": "Risk Assessment",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Risk Assessment"
+  },
+  {
+   "fieldname": "authority",
+   "label": "Authority",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Authority"
+  },
+  {
+   "fieldname": "referral_reason",
+   "label": "Referral Reason",
+   "fieldtype": "Text",
+   "required": false
+  },
+  {
+   "fieldname": "authority_exceeded",
+   "label": "Authority Exceeded",
+   "fieldtype": "Check",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "review_notes",
+   "label": "Review Notes",
+   "fieldtype": "Text",
+   "required": false
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Underwriting Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Underwriting Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Question Option",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "option_text",
+      "fieldtype": "Data",
+      "label": "Option Text",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "is_correct",
+      "fieldtype": "Check",
+      "label": "Correct",
+      "default": 0,
+      "in_list_view": 1
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

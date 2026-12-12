@@ -1,0 +1,17 @@
+{
+  "name": "Environmental Incident Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Environmental Incident Record",
+  "description": "Environmental Incident Summary summary report.",
+  "group_by": [
+    "incident_type",
+    "incident_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Incidents"
+    }
+  ]
+}

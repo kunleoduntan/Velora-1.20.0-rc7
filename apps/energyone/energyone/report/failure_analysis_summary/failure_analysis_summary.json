@@ -1,0 +1,17 @@
+{
+  "name": "Failure Analysis Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Integrity Failure Analysis",
+  "description": "Failure analysis summary by cause and impact.",
+  "group_by": [
+    "root_cause",
+    "operational_impact"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

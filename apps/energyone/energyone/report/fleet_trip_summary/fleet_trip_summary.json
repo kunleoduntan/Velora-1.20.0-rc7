@@ -1,0 +1,22 @@
+{
+  "name": "Fleet Trip Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Fleet Trip Operation",
+  "description": "Fleet Trip Operation operational summary.",
+  "group_by": [
+    "trip_status",
+    "vehicle"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Trips"
+    },
+    {
+      "fn": "sum",
+      "field": "distance",
+      "label": "Distance"
+    }
+  ]
+}

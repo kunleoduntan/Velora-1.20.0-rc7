@@ -1,0 +1,80 @@
+{
+  "name": "Property Offer Letter",
+  "module": "NexEstate",
+  "autoname": "series:NEX-PROPERTY_OFFER_LET.#####",
+  "istable": false,
+  "is_submittable": true,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "OFR-.YYYY.-",
+      "default": "OFR-.YYYY.-"
+    },
+    {
+      "fieldname": "quotation",
+      "fieldtype": "Link",
+      "label": "Quotation",
+      "options": "Property Quotation"
+    },
+    {
+      "fieldname": "buyer",
+      "fieldtype": "Link",
+      "label": "Buyer",
+      "options": "Property Buyer",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "offer_date",
+      "fieldtype": "Date",
+      "label": "Offer Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "offer_price",
+      "fieldtype": "Currency",
+      "label": "Offer Price (NGN)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "validity_date",
+      "fieldtype": "Date",
+      "label": "Validity Date"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Draft\nIssued\nAccepted\nDeclined\nExpired",
+      "read_only": true,
+      "in_list_view": true,
+      "default": "Draft"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

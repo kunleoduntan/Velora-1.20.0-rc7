@@ -1,0 +1,53 @@
+{%- set hospital = frappe.db.get_value("CareMatrix Settings", "CareMatrix Settings", "hospital_name") or "" -%}
+{%- set partner = {"facility_name": frappe.db.get_value("Partner Facility", doc.partner_facility, "facility_name"), "address": frappe.db.get_value("Partner Facility", doc.partner_facility, "address"), "phone": frappe.db.get_value("Partner Facility", doc.partner_facility, "phone"), "mobile": frappe.db.get_value("Partner Facility", doc.partner_facility, "mobile"), "opening_hours": frappe.db.get_value("Partner Facility", doc.partner_facility, "opening_hours"), "location_notes": frappe.db.get_value("Partner Facility", doc.partner_facility, "location_notes")} if doc.partner_facility else None -%}
+<div style="font-family: Arial, sans-serif; font-size: 13px; color: #111;">
+  <div style="border-bottom: 3px solid #4f46e5; padding-bottom: 8px; margin-bottom: 14px;">
+    <div style="font-size: 20px; font-weight: 700; color: #4f46e5;">{{ hospital }}</div>
+    <div style="font-size: 15px; letter-spacing: .08em; margin-top: 2px;">IMAGING REFERRAL</div>
+  </div>
+  <table style="width: 100%; margin-bottom: 14px;"><tr>
+    <td style="vertical-align: top; width: 55%;">
+      <b>Patient:</b> {{ doc.patient_name }}<br>
+      <b>Age / Sex:</b> {{ doc.patient_age or "" }} / {{ doc.patient_gender or "" }}<br>
+      <b>Referred by:</b> {{ doc.practitioner_name or doc.requesting_practitioner }}<br>
+      <b>Date:</b> {{ formatdate(doc.request_date) }}
+    </td>
+    <td style="vertical-align: top;">
+      <b>Referral no.:</b> {{ doc.name }}<br>
+      <b>Priority:</b> {{ doc.priority }}<br>
+      {% if doc.partner_reference %}<b>Centre's reference:</b> {{ doc.partner_reference }}<br>{% endif %}
+    </td>
+  </tr></table>
+  {% if partner %}
+  <div style="border: 1px solid #4f46e5; border-radius: 6px; padding: 10px 12px; margin-bottom: 14px;">
+    <div style="font-weight: 700; margin-bottom: 4px;">Please take this referral to:</div>
+    <div style="font-size: 15px; font-weight: 700;">{{ partner.facility_name }}</div>
+    {% if partner.address %}<div>{{ partner.address }}</div>{% endif %}
+    {% if partner.location_notes %}<div style="color:#444;">{{ partner.location_notes }}</div>{% endif %}
+    <div>{% if partner.phone or partner.mobile %}Tel: {{ partner.phone or partner.mobile }}{% endif %}{% if partner.opening_hours %} &nbsp;|&nbsp; Open: {{ partner.opening_hours }}{% endif %}</div>
+  </div>
+  {% endif %}
+  <table style="width: 100%; border-collapse: collapse; margin-bottom: 12px;">
+    <thead><tr style="background: #4f46e5; color: #fff;">
+      <th style="padding: 6px; text-align: left;">#</th><th style="padding: 6px; text-align: left;">Examination</th>
+      <th style="padding: 6px; text-align: left;">Modality</th><th style="padding: 6px; text-align: left;">Body part</th><th style="padding: 6px; text-align: left;">Preparation</th>
+    </tr></thead>
+    <tbody>{% for r in doc.requested_examinations %}
+      <tr style="border-bottom: 1px solid #ddd;">
+        <td style="padding: 6px;">{{ loop.index }}</td><td style="padding: 6px;">{{ r.exam_name }}</td><td style="padding: 6px;">{{ r.modality or "" }}</td><td style="padding: 6px;">{{ r.body_part or "" }}</td>
+        <td style="padding: 6px;">{% if r.fasting_required %}Fasting. {% endif %}{% if r.contrast_required %}Contrast. {% endif %}</td>
+      </tr>{% endfor %}
+    </tbody>
+  </table>
+  <p><b>Clinical information:</b> {{ ((doc.clinical_indication) or "")|striptags }}</p>
+  {% if doc.pregnancy_status and doc.pregnancy_status != "Not Pregnant" and doc.patient_gender == "Female" %}<p style="background:#fdf2f8; padding:8px; border-left:4px solid #9d174d;"><b>Pregnancy status:</b> {{ doc.pregnancy_status }}. Please tell the radiographer before the examination.</p>{% endif %}
+  {% if doc.contrast_allergies %}<p style="background:#fef2f2; padding:8px; border-left:4px solid #991b1b;"><b>Contrast allergy recorded.</b> Please tell the radiographer.</p>{% endif %}
+  {% if doc.has_contrast %}<p><b>Contrast:</b> a contrast agent will be used. Bring your latest kidney function result if you have one.</p>{% endif %}
+  {% if doc.implant_screening_done %}<p>Implant / device screening was done at referral. Bring your implant card if you have one.</p>{% endif %}
+  <p>Please go to the centre with this slip. Ask them to send the report to {{ hospital }}, or bring the report and images to your next appointment.
+    {% if doc.payment_arrangement == "Patient pays the partner directly" %}<br>Payment for the examination is made directly to the centre.{% endif %}</p>
+  <div style="margin-top: 28px; display: flex; justify-content: space-between;">
+    <div style="border-top: 1px solid #333; width: 220px; padding-top: 4px;">{{ doc.practitioner_name or "Referring clinician" }}</div>
+    <div style="border-top: 1px solid #333; width: 160px; padding-top: 4px;">Date received (centre)</div>
+  </div>
+</div>

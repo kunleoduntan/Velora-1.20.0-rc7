@@ -1,0 +1,20 @@
+{
+  "name": "Policy Contract Preparation Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Policy Contract",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "currency",
+    "coverage_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Contract records",
+      "alias": "proposal_count"
+    }
+  ]
+}

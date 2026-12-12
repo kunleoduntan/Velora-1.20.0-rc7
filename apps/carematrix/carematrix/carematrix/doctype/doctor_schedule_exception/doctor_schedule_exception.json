@@ -1,0 +1,53 @@
+{
+  "name": "Doctor Schedule Exception",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "label": "From Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "label": "To Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "from_time",
+      "fieldtype": "Data",
+      "label": "From Time"
+    },
+    {
+      "fieldname": "to_time",
+      "fieldtype": "Data",
+      "label": "To Time"
+    },
+    {
+      "fieldname": "reason",
+      "fieldtype": "Select",
+      "label": "Reason",
+      "options": [
+        "Leave",
+        "Conference",
+        "Emergency",
+        "Personal",
+        "Public Holiday",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "is_recurring",
+      "fieldtype": "Check",
+      "label": "Is Recurring",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

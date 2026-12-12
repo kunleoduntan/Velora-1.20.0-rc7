@@ -1,0 +1,271 @@
+{
+ "id": "energyone",
+ "title": "EnergyOne - Oil, Gas and Energy",
+ "description": "Fuel, gas and terminal revenue, product inventory, regulatory levies and operating accounts.",
+ "accounts": [
+  {
+   "code": "71601",
+   "name": "Energy revenue",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71602",
+   "name": "Petrol (PMS) sales",
+   "parent": "71601",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71603",
+   "name": "Diesel (AGO) sales",
+   "parent": "71601",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71604",
+   "name": "Kerosene (DPK) sales",
+   "parent": "71601",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71605",
+   "name": "LPG sales",
+   "parent": "71601",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71606",
+   "name": "Lubricants sales",
+   "parent": "71601",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71607",
+   "name": "Terminal throughput fees",
+   "parent": "71601",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71608",
+   "name": "Haulage and logistics income",
+   "parent": "71601",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "21601",
+   "name": "Product inventory",
+   "parent": "2100",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 1
+  },
+  {
+   "code": "21602",
+   "name": "Petrol stock",
+   "parent": "21601",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "21603",
+   "name": "Diesel stock",
+   "parent": "21601",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "21604",
+   "name": "Kerosene stock",
+   "parent": "21601",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "21605",
+   "name": "LPG stock",
+   "parent": "21601",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "21606",
+   "name": "Lubricants stock",
+   "parent": "21601",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "21607",
+   "name": "Stock in transit",
+   "parent": "21601",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "41601",
+   "name": "Energy liabilities",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 1
+  },
+  {
+   "code": "41602",
+   "name": "Product suppliers payable",
+   "parent": "41601",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41603",
+   "name": "Customer deposits - bulk",
+   "parent": "41601",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41604",
+   "name": "Regulatory levies payable",
+   "parent": "41601",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41605",
+   "name": "Dealers and marketers payable",
+   "parent": "41601",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "81601",
+   "name": "Cost of products",
+   "parent": "7500",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 1
+  },
+  {
+   "code": "81602",
+   "name": "Cost of petrol sold",
+   "parent": "81601",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81603",
+   "name": "Cost of diesel sold",
+   "parent": "81601",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81604",
+   "name": "Cost of kerosene sold",
+   "parent": "81601",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81605",
+   "name": "Cost of LPG sold",
+   "parent": "81601",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81606",
+   "name": "Cost of lubricants sold",
+   "parent": "81601",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81607",
+   "name": "Stock losses and evaporation",
+   "parent": "81601",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81608",
+   "name": "Operating costs",
+   "parent": "8000",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 1
+  },
+  {
+   "code": "81609",
+   "name": "Pump and equipment maintenance",
+   "parent": "81608",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81610",
+   "name": "Regulatory fees and permits",
+   "parent": "81608",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81611",
+   "name": "HSE and safety costs",
+   "parent": "81608",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81612",
+   "name": "Fleet fuel and maintenance",
+   "parent": "81608",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81613",
+   "name": "Pipeline and terminal costs",
+   "parent": "81608",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  }
+ ]
+}

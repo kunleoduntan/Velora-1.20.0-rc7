@@ -1,0 +1,117 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Data Exchange Error",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Individual exchange validation and processing error",
+ "fields": [
+  {
+   "fieldname": "exchange_run",
+   "label": "Exchange Run",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "record_key",
+   "label": "Record Key",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "error_code",
+   "label": "Error Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "error_type",
+   "label": "Error Type",
+   "fieldtype": "Select",
+   "options": "Schema\nMapping\nAuthentication\nTransport\nDuplicate\nBusiness Validation\nProcessing"
+  },
+  {
+   "fieldname": "error_message",
+   "label": "Error Message",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "payload_reference",
+   "label": "Payload Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "resolution_status",
+   "label": "Resolution Status",
+   "fieldtype": "Select",
+   "options": "Open\nInvestigating\nResolved\nIgnored"
+  },
+  {
+   "fieldname": "resolution_notes",
+   "label": "Resolution Notes",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "resolved_by_reference",
+   "label": "Resolved By Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "resolved_at",
+   "label": "Resolved At",
+   "fieldtype": "Datetime"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Data Exchange User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Data Exchange Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

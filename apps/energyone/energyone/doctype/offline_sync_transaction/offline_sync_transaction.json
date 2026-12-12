@@ -1,0 +1,123 @@
+{
+ "doctype": "DocType",
+ "name": "Offline Sync Transaction",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Idempotent per-record offline sync transactions.",
+ "fields": [
+  {
+   "fieldname": "sync_key",
+   "label": "Sync Key",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "package_reference",
+   "label": "Package Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "device_reference",
+   "label": "Device Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "local_record_id",
+   "label": "Local Record ID",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "payload_checksum",
+   "label": "Payload Checksum",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "base_revision",
+   "label": "Base Revision",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "server_revision",
+   "label": "Server Revision",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "sync_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Pending\nValidated\nAccepted\nRejected\nConflict\nDuplicate"
+  },
+  {
+   "fieldname": "accepted_at",
+   "label": "Accepted At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "rejection_reason",
+   "label": "Rejection Reason",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

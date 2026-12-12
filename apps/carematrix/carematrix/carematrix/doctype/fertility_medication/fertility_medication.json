@@ -1,0 +1,94 @@
+{
+  "name": "Fertility Medication",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication_name",
+      "fieldtype": "Data",
+      "label": "Medication Name",
+      "required": true,
+      "in_list_view": true,
+      "description": "Optional ERP reference: Inventory Item. Validate in the active backend."
+    },
+    {
+      "fieldname": "dosage",
+      "fieldtype": "Data",
+      "label": "Dosage",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Select",
+      "label": "Frequency",
+      "options": [
+        "Once Daily",
+        "Twice Daily",
+        "Three Times Daily",
+        "Every Other Day",
+        "Weekly",
+        "As Needed",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Select",
+      "label": "Route",
+      "options": [
+        "Oral",
+        "Subcutaneous Injection",
+        "Intramuscular Injection",
+        "Vaginal",
+        "Transdermal",
+        "Nasal",
+        "Other"
+      ]
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "start_date",
+      "fieldtype": "Date",
+      "label": "Start Date"
+    },
+    {
+      "fieldname": "end_date",
+      "fieldtype": "Date",
+      "label": "End Date"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "duration_days",
+      "fieldtype": "Int",
+      "label": "Duration (Days)"
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "instructions",
+      "fieldtype": "Text",
+      "label": "Instructions"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,114 @@
+{
+ "name": "Production Allocation Record",
+ "module": "EnergyOne",
+ "description": "Operational allocated quantities by source and stream.",
+ "track_changes": true,
+ "autoname": "series:PAR-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "allocation_title",
+   "label": "Allocation Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "allocation_period",
+   "label": "Allocation Period",
+   "fieldtype": "Link",
+   "options": "Production Allocation Period",
+   "required": true
+  },
+  {
+   "fieldname": "source_type",
+   "label": "Source Type",
+   "fieldtype": "Select",
+   "options": "Well\nFacility\nMeasurement Point\nProduction Stream",
+   "required": true
+  },
+  {
+   "fieldname": "source_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "stream",
+   "label": "Stream",
+   "fieldtype": "Select",
+   "options": "Oil\nGas\nWater\nCondensate\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "measured_quantity",
+   "label": "Measured Quantity",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "allocation_factor",
+   "label": "Allocation Factor (%)",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "allocated_quantity",
+   "label": "Allocated Quantity",
+   "fieldtype": "Float",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "allocation_basis",
+   "label": "Allocation Basis",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "measurement_reference",
+   "label": "Measurement Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "correction_reference",
+   "label": "Correction Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Production Allocation User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Production Allocation Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

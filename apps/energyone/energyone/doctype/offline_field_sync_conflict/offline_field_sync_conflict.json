@@ -1,0 +1,124 @@
+{
+ "doctype": "DocType",
+ "name": "Offline Field Sync Conflict",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 30 Digital Field Operations & Offline Capture",
+ "fields": [
+  {
+   "fieldname": "conflict_id",
+   "label": "Conflict ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "session",
+   "label": "Session",
+   "fieldtype": "Link",
+   "options": "Digital Field Operation Session"
+  },
+  {
+   "fieldname": "sync_batch",
+   "label": "Sync Batch",
+   "fieldtype": "Link",
+   "options": "Mobile Field Sync Batch"
+  },
+  {
+   "fieldname": "record_key",
+   "label": "Record Key",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "conflict_type",
+   "label": "Conflict Type",
+   "fieldtype": "Select",
+   "options": "Duplicate\nVersion Mismatch\nConcurrent Edit\nValidation Error\nMissing Reference"
+  },
+  {
+   "fieldname": "local_payload",
+   "label": "Local Payload",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "server_payload",
+   "label": "Server Payload",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "resolution",
+   "label": "Resolution",
+   "fieldtype": "Select",
+   "options": "Pending\nAccept Local\nAccept Server\nMerge\nReject"
+  },
+  {
+   "fieldname": "resolved_by",
+   "label": "Resolved By",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "resolved_at",
+   "label": "Resolved At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "resolution_notes",
+   "label": "Resolution Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

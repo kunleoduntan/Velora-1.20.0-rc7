@@ -1,0 +1,60 @@
+{
+  "name": "Employee Directory",
+  "module": "HR",
+  "type": "script",
+  "ref_doctype": "Employee",
+  "roles": [
+    "System Manager",
+    "HR Manager",
+    "HR User",
+    "Auditor"
+  ],
+  "description": "Searchable staff list with department, designation, branch, grade, contact and tenure.",
+  "filters": [
+    {
+      "fieldname": "department",
+      "label": "Department",
+      "fieldtype": "Link",
+      "options": "Department",
+      "multiple": true
+    },
+    {
+      "fieldname": "branch",
+      "label": "Branch",
+      "fieldtype": "Link",
+      "options": "Branch",
+      "multiple": true
+    },
+    {
+      "fieldname": "employee",
+      "label": "Employee",
+      "fieldtype": "Link",
+      "options": "Employee",
+      "multiple": true
+    },
+    {
+      "fieldname": "designation",
+      "label": "Designation",
+      "fieldtype": "Link",
+      "options": "Designation",
+      "multiple": true
+    },
+    {
+      "fieldname": "employee_type",
+      "label": "Employee Type",
+      "fieldtype": "Select",
+      "options": [
+        "Permanent",
+        "Contract",
+        "Temporary",
+        "Director",
+        "Other"
+      ]
+    },
+    {
+      "fieldname": "include_disabled",
+      "label": "Include Disabled",
+      "fieldtype": "Check"
+    }
+  ]
+}

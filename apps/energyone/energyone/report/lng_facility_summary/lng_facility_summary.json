@@ -1,0 +1,23 @@
+{
+  "name": "LNG Facility Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "LNG Facility Profile",
+  "description": "LNG Facility Summary operational report.",
+  "group_by": [
+    "facility_type",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "nominal_capacity",
+      "label": "Nominal Capacity"
+    },
+    {
+      "fn": "sum",
+      "field": "storage_capacity",
+      "label": "Storage Capacity"
+    }
+  ]
+}

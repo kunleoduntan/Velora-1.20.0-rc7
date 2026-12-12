@@ -1,0 +1,32 @@
+// CareMatrix hub for frontend/src/hubs.ts: paste CARE_SECTIONS next to FAREPOINT_SECTIONS and the object into the HUBS array (after Farepoint).
+// Every one of the 171 CareMatrix parent DocTypes is named in exactly one section, so frontend/src/tests/HubCoverage.test.ts passes once the fixture lists them.
+
+const CARE_SECTIONS: HubSection[] = [
+  { name: "Front Desk & Patients", test: /^(Healthcare Patient|Patient Appointment|Patient Referral|Patient Consent|Patient Consent Form|Patient Communication|Practitioner Schedule|Practitioner Availability|Practitioner Specialization|Appointment Type)$/ },
+  { name: "Clinical & Outpatient", test: /^(Patient Encounter|Medical Consultation|Clinical Order|Telemedicine Consultation|Clinical Diagnosis|Clinical Observation|Patient Problem List|Allergy Intolerance|Patient Medical History|Medical Certificate|Clinical Alert|Treatment Protocol|Clinical Pathway|Care Plan Template|Care Team|Clinical Documentation|Clinical Documentation Template|Clinical Examination Template|Chief Complaint Template|Doctor Consultation Template|Clinical Symptom|Clinical Score|Clinical Score Type|Clinical Result|Diagnosis|Diagnosis Category|Body Part|Patient Education|Patient Growth Chart|Patient Immunization Record|Follow\-up Task Tracker|Procedure Category)$/ },
+  { name: "Emergency & Trauma", test: /^(Emergency Visit|Triage Assessment|Code Blue Event|Ambulance Service|Resuscitation Record|Trauma Registry|Patient Assessment)$/ },
+  { name: "Inpatient, Wards & Nursing", test: /^(Patient Admission|Bed|Bed Management|Ward|Patient Discharge|Medication Administration Record|Patient Vital Signs Log|ICU Admission|Nursing Care Plan|Care Plan|Patient Health Event|Folio Access|Growth Reference|Critical Care Record|Inpatient Record|Nursing Station|Healthcare Service Unit|Healthcare Service Unit Type)$/ },
+  { name: "Theatre & Surgery", test: /^(Surgery Booking|Surgery|OT Booking|Pre Operative Assessment|Anesthesia Record|Post Operative Note|Surgical Team|Implant Registry|Operation Theatre|Surgical Table|Surgery Type)$/ },
+  { name: "Laboratory", test: /^(Lab Test Request|Lab Sample Collection|Lab Test Result|Lab Quality Control|Lab Equipment|Lab Test Master|Lab Test Category|Lab Test Group|Lab Reference Range|Sample Type|Partner Facility|Lab Department)$/ },
+  { name: "Radiology & Imaging", test: /^(Radiology Request|Radiology Study|Radiology Report|PACS Integration Log|Radiology Examination)$/ },
+  { name: "Pharmacy & Medication", test: /^(Prescription|Pharmacy Dispensing|Medication Order|Prescription Refill Request|Healthcare Medication|Drug Formulary|Dosage Form|Route of Administration)$/ },
+  { name: "Billing & Revenue", test: /^(Patient Invoice|Patient Payment|Billing Statement|Healthcare Service|Medical Procedure|Healthcare Service Type|Healthcare Price List|Fee Schedule|Healthcare Package)$/ },
+  { name: "Insurance & HMO", test: /^(HMO Verification|HMO Authorization|HMO Claim Batch|HMO Remittance|HMO Capitation Run|Insurance Claim|Health Insurance Policy|Healthcare Insurance Company|Insurance Coverage Type|HMO Plan|HMO Denial Reason)$/ },
+  { name: "Equipment, Stores & Facilities", test: /^(Medical Equipment|Supply Consumption|Instrument Set|Housekeeping Service|Laundry Service|Dietary Service)$/ },
+  { name: "Quality, Safety & Compliance", test: /^(Incident Report|Adverse Event|Adverse Drug Reaction|Medical Error Report|Mortality Review|Infection Control Record|Infection Outbreak|Clinical Audit|Quality Audit|Quality Indicator|Compliance Check|Accreditation|Patient Satisfaction Survey|Clinical Audit Trail|Infection Control Log|Patient Survey)$/ },
+  { name: "Staff & Rosters", test: /^(Staff Roster|Healthcare Shift Schedule|Healthcare Practitioner|Staff Communication)$/ },
+  { name: "Analytics & Administration", test: /^(Clinical Dashboard|Healthcare Analytics|Performance Report|Healthcare Regulation|Company Policy Document|Notification Template|Message Queue|CareMatrix Settings|Medical Department|Medical Specialty)$/ },
+  { name: "Specialty & Remote Care", test: /^(Physical Therapy Session|Occupational Therapy Session|Speech Therapy Session|Cardiac Rehabilitation Session|Dialysis Session|Chemotherapy Session|Fertility Clinic|Embryology Lab Record|Virtual Visit|Remote Patient Monitoring|Remote Patient Monitoring Record|Remote Monitoring Alert)$/ },
+];
+
+  { id: "carematrix", title: "CareMatrix", blurb: "Hospital management: patients, clinical care, wards, theatre, laboratory, radiology, pharmacy, billing and HMO claims.", icon: "activity", color: "#2563eb",
+    guide: "/guide/carematrix", guideTitle: "CareMatrix guide", intro: "From registration to discharge and the claim that follows: one patient record, orders that reach the right department, and bills that settle themselves with the HMO.",
+    owns: t => t.app === "carematrix",
+    reports: (r, mine) => /carematrix/i.test(r.module || "") || /^HMO /.test(r.name) || mine.some(t => t.name === r.ref_doctype),
+    sections: CARE_SECTIONS,
+    centres: [
+      { label: "CareMatrix Hub", href: "#/app/carematrix", words: "hospital overview counters attention" },
+      { label: "HMO Receivables Ageing", href: "#/report/HMO%20Receivables%20Ageing", words: "hmo insurer owed ageing claims", needs: "Insurance Claim" },
+      { label: "HMO Denial Analysis", href: "#/report/HMO%20Denial%20Analysis", words: "denied claims reasons hmo", needs: "Insurance Claim" },
+      { label: "HMO Authorization Turnaround", href: "#/report/HMO%20Authorization%20Turnaround", words: "authorisation approval speed hmo sla", needs: "HMO Authorization" },
+    ] },

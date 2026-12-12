@@ -1,0 +1,128 @@
+{
+ "name": "Rate Restriction",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "rate_plan",
+   "fieldtype": "Link",
+   "label": "Rate Plan",
+   "required": true,
+   "in_list_view": true,
+   "options": "Rate Plan"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "min_stay",
+   "fieldtype": "Int",
+   "label": "Min Stay"
+  },
+  {
+   "fieldname": "max_stay",
+   "fieldtype": "Int",
+   "label": "Max Stay"
+  },
+  {
+   "fieldname": "closed_to_arrival",
+   "fieldtype": "Check",
+   "label": "Closed To Arrival"
+  },
+  {
+   "fieldname": "closed_to_departure",
+   "fieldtype": "Check",
+   "label": "Closed To Departure"
+  },
+  {
+   "fieldname": "stop_sell",
+   "fieldtype": "Check",
+   "label": "Stop Sell"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "PMSOne Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "PMSOne Front Desk",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Configuration And Availability User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Configuration And Availability Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": false,
+ "hide_from_menu": false,
+ "autoname": "series:PMS-RR-.#####"
+}

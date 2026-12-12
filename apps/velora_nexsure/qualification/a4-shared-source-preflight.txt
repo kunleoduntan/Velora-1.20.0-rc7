@@ -1,0 +1,10 @@
+[PASS] FRAMEWORK_VERSION: 1.20.0rc7
+[PASS] ERP_VERSION: module=2.106.33; package=2.106.33
+[PASS] FRAMEWORK_DEPENDENCY: ['velora>=1.19.41,<=1.20.0rc7', 'velora-projectone>=2.25.2']
+[PASS] ERP_TEST_IMPORT_PATH: pytest pythonpath includes apps/velora_erp
+[PASS] DOCTYPE_JSON_PARSE: 440 JSON files scanned; 0 invalid
+[PASS] DOCTYPE_DIRECTORY_NAME: 0 DocType name/path mismatches
+[PASS] LEGACY_APPS_RETIRED: Legacy apps must not be in the deployable apps directory.
+[PASS] ACTIVE_APP_LEGACY_REFERENCES: No legacy package references in active app source.
+[PASS] FRONTEND_LOCKFILE: package-lock.json
+Summary: 0 error(s), 0 warning(s)

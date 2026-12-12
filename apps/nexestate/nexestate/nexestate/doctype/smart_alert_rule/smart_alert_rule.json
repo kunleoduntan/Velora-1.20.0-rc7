@@ -1,0 +1,94 @@
+{
+  "name": "Smart Alert Rule",
+  "module": "NexEstate",
+  "autoname": "field:rule_name",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "rule_name",
+      "fieldtype": "Data",
+      "label": "Rule Name",
+      "required": true,
+      "unique": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rule_type",
+      "fieldtype": "Select",
+      "label": "Rule Type",
+      "options": "Device Offline\nSensor Threshold\nWater Leak\nPower Outage\nGenerator Fault\nUnauthorized Entry",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "device_type",
+      "fieldtype": "Select",
+      "label": "Applies to Device Type",
+      "options": "\nSmart Meter\nCCTV\nSmart Lock\nSmart Gate\nWater Sensor\nFlood Sensor\nMotion Sensor\nGenerator Sensor\nOther"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Active\nInactive",
+      "in_list_view": true,
+      "default": "Active"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Condition"
+    },
+    {
+      "fieldname": "offline_minutes_threshold",
+      "fieldtype": "Int",
+      "label": "Offline After (minutes)",
+      "default": 60
+    },
+    {
+      "fieldname": "comparison",
+      "fieldtype": "Select",
+      "label": "Comparison",
+      "options": "Greater Than\nLess Than"
+    },
+    {
+      "fieldname": "threshold_value",
+      "fieldtype": "Float",
+      "label": "Threshold Value"
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": "Low\nMedium\nHigh\nCritical",
+      "in_list_view": true,
+      "default": "Medium"
+    },
+    {
+      "fieldname": "notify_role",
+      "fieldtype": "Data",
+      "label": "Notify Role"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

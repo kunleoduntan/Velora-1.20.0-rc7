@@ -1,0 +1,79 @@
+{
+ "name": "Underwriting Authority",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-AUTH-.#####",
+ "fields": [
+  {
+   "fieldname": "authority_name",
+   "label": "Authority Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "insurance_class",
+   "label": "Class of Business",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Class of Business"
+  },
+  {
+   "fieldname": "maximum_sum_insured",
+   "label": "Maximum Sum Insured",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Underwriting Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Underwriting Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

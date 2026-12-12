@@ -1,0 +1,156 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Estate",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "estate_name",
+      "label": "Estate Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "estate_type",
+      "label": "Estate Type",
+      "fieldtype": "Select",
+      "options": "Residential\nCommercial\nMixed Use\nGated Community\nShopping Complex\nServiced Apartment"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Planning\nActive\nUnder Development\nInactive",
+      "default": "Active",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "Location",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "address_line",
+      "label": "Address",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "city",
+      "label": "City",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "country",
+      "label": "Country",
+      "fieldtype": "Link",
+      "options": "Country"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "latitude",
+      "label": "Latitude",
+      "fieldtype": "Float",
+      "precision": "6"
+    },
+    {
+      "fieldname": "longitude",
+      "label": "Longitude",
+      "fieldtype": "Float",
+      "precision": "6"
+    },
+    {
+      "fieldname": "section_break_2",
+      "label": "Structure",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "phases",
+      "label": "Phases",
+      "fieldtype": "Table",
+      "options": "Estate Phase Link"
+    },
+    {
+      "fieldname": "total_units",
+      "label": "Total Units (auto)",
+      "fieldtype": "Int",
+      "read_only": 1
+    },
+    {
+      "fieldname": "occupied_units",
+      "label": "Occupied Units (auto)",
+      "fieldtype": "Int",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_3",
+      "label": "Management",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "estate_manager",
+      "label": "Estate Manager",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "holding_company",
+      "label": "Holding Company (for multi-estate groups)",
+      "fieldtype": "Link",
+      "options": "Company"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

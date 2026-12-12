@@ -1,0 +1,150 @@
+{
+ "name": "Fleet Vehicle Operational Profile",
+ "module": "EnergyOne",
+ "description": "Operational vehicle profile, service status, capability and opaque ERP asset reference.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "vehicle_reference",
+   "fieldtype": "Data",
+   "label": "Vehicle Reference",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Home Facility",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "vehicle_type",
+   "fieldtype": "Select",
+   "label": "Vehicle Type",
+   "options": "Truck\nTank Truck\nPickup\nVan\nBus\nHeavy Equipment\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Float",
+   "label": "Operational Capacity"
+  },
+  {
+   "fieldname": "capacity_unit",
+   "fieldtype": "Data",
+   "label": "Capacity Unit"
+  },
+  {
+   "fieldname": "operational_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Available\nAssigned\nMaintenance\nOut of Service\nRetired",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "registration_reference",
+   "fieldtype": "Data",
+   "label": "Registration Reference"
+  },
+  {
+   "fieldname": "erp_asset_reference",
+   "fieldtype": "Data",
+   "label": "ERP Asset Reference"
+  },
+  {
+   "fieldname": "odometer",
+   "fieldtype": "Float",
+   "label": "Current Odometer"
+  },
+  {
+   "fieldname": "odometer_unit",
+   "fieldtype": "Data",
+   "label": "Odometer Unit"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Supply & Distribution Fleet Trips User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Supply & Distribution Fleet Trips Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Supply & Distribution Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Supply & Distribution Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:VEH-.YYYY.-.#####"
+}

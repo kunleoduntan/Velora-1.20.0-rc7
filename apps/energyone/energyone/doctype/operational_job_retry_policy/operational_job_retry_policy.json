@@ -1,0 +1,106 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Job Retry Policy",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Configurable retry/backoff policy for job orchestration",
+ "fields": [
+  {
+   "fieldname": "policy_code",
+   "label": "Policy Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "policy_name",
+   "label": "Policy Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "max_attempts",
+   "label": "Max Attempts",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "backoff_strategy",
+   "label": "Backoff Strategy",
+   "fieldtype": "Select",
+   "options": "Fixed\nLinear\nExponential"
+  },
+  {
+   "fieldname": "initial_delay_seconds",
+   "label": "Initial Delay Seconds",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "max_delay_seconds",
+   "label": "Maximum Delay Seconds",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "retryable_errors_json",
+   "label": "Retryable Errors JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Automation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Automation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

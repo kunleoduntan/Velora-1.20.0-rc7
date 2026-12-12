@@ -1,0 +1,113 @@
+{
+ "name": "Assessment Plan",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "subject",
+   "fieldtype": "Link",
+   "options": "Subject",
+   "label": "Subject",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "class",
+   "fieldtype": "Link",
+   "options": "Class",
+   "label": "Class",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "options": "Academic Term",
+   "label": "Academic Term",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "options": "School",
+   "label": "School",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_components",
+   "fieldtype": "Section Break",
+   "label": "Components"
+  },
+  {
+   "fieldname": "components",
+   "fieldtype": "Table",
+   "options": "Assessment Plan Component",
+   "label": "Components",
+   "required": true
+  },
+  {
+   "fieldname": "total_weight",
+   "fieldtype": "Float",
+   "label": "Total Weight",
+   "read_only": 1,
+   "description": "Sum of component weights; should equal 100%, checked in the controller."
+  },
+  {
+   "fieldname": "grading_scale",
+   "fieldtype": "Link",
+   "label": "Grading Scale",
+   "required": true,
+   "options": "Grading Scale"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Assessment User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Assessment Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-ASSESSMENT-PLAN.#####"
+}

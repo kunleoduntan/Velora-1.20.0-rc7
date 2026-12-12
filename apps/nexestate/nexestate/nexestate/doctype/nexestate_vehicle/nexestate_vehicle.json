@@ -1,0 +1,79 @@
+{
+  "name": "NexEstate Vehicle",
+  "module": "NexEstate",
+  "autoname": "field:plate_number",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "plate_number",
+      "fieldtype": "Data",
+      "label": "Plate Number",
+      "required": true,
+      "unique": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "owner_type",
+      "fieldtype": "Select",
+      "label": "Owner Type",
+      "options": "Tenant\nLandlord\nEmployee\nVisitor",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "vehicle_owner",
+      "fieldtype": "Data",
+      "label": "Owner",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "vehicle_type",
+      "fieldtype": "Select",
+      "label": "Vehicle Type",
+      "options": "Car\nSUV\nMotorcycle\nTruck\nOther",
+      "default": "Car"
+    },
+    {
+      "fieldname": "color",
+      "fieldtype": "Data",
+      "label": "Color"
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Associated Property",
+      "options": "Property"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "is_blacklisted",
+      "fieldtype": "Check",
+      "label": "Blacklisted"
+    },
+    {
+      "fieldname": "blacklist_reason",
+      "fieldtype": "Text",
+      "label": "Blacklist Reason"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+/* Velora rc7 primary-action contrast hotfix. Source-equivalent CSS; not a new Vite build. */
+.rbtn.primary {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: var(--on-brand);
+  font-weight: 650;
+  box-shadow: 0 2px 5px color-mix(in srgb, var(--brand) 22%, transparent);
+}
+.rbtn.primary:hover:not(:disabled) {
+  border-color: var(--brand-hover);
+  background: var(--brand-hover);
+  box-shadow: 0 4px 10px color-mix(in srgb, var(--brand) 24%, transparent);
+}
+.form-view > .ribbon .rbtn.primary { background:var(--brand); color:var(--on-brand); border-color:var(--brand); }
+.form-view > .ribbon .rbtn.primary:hover:not(:disabled) { background:var(--brand-hover); border-color:var(--brand-hover); filter:none; }
+html:root[data-palette="azure"]{--brand:#0f6cbd;--brand-soft:#e6f0fa;--brand-text:#0a4f8f;--on-brand:#ffffff;--brand-hover:#0e61aa}
+html:root[data-palette="azure"][data-theme="dark"]{--brand:#60a5e8;--brand-soft:#12304d;--brand-text:#9ccbf5;--on-brand:#111418;--brand-hover:#70aeea}
+@media (prefers-color-scheme:dark){html:root[data-palette="azure"][data-theme="system"]{--brand:#60a5e8;--brand-soft:#12304d;--brand-text:#9ccbf5;--on-brand:#111418;--brand-hover:#70aeea}}
+html:root[data-palette="teal"]{--brand:#0f766e;--brand-soft:#e0f2f0;--brand-text:#0b5a54;--on-brand:#ffffff;--brand-hover:#0e6a63}
+html:root[data-palette="teal"][data-theme="dark"]{--brand:#4fd1c5;--brand-soft:#0f3532;--brand-text:#99e6dd;--on-brand:#111418;--brand-hover:#61d6cb}
+@media (prefers-color-scheme:dark){html:root[data-palette="teal"][data-theme="system"]{--brand:#4fd1c5;--brand-soft:#0f3532;--brand-text:#99e6dd;--on-brand:#111418;--brand-hover:#61d6cb}}
+html:root[data-palette="emerald"]{--brand:#15803d;--brand-soft:#e3f4e8;--brand-text:#0f5f2d;--on-brand:#ffffff;--brand-hover:#137337}
+html:root[data-palette="emerald"][data-theme="dark"]{--brand:#5fd48a;--brand-soft:#12361f;--brand-text:#a3ebbf;--on-brand:#111418;--brand-hover:#6fd896}
+@media (prefers-color-scheme:dark){html:root[data-palette="emerald"][data-theme="system"]{--brand:#5fd48a;--brand-soft:#12361f;--brand-text:#a3ebbf;--on-brand:#111418;--brand-hover:#6fd896}}
+html:root[data-palette="indigo"]{--brand:#4f46e5;--brand-soft:#ecebfc;--brand-text:#3b34b3;--on-brand:#ffffff;--brand-hover:#473fce}
+html:root[data-palette="indigo"][data-theme="dark"]{--brand:#a5a1fa;--brand-soft:#25225a;--brand-text:#c9c6fc;--on-brand:#111418;--brand-hover:#aeaafa}
+@media (prefers-color-scheme:dark){html:root[data-palette="indigo"][data-theme="system"]{--brand:#a5a1fa;--brand-soft:#25225a;--brand-text:#c9c6fc;--on-brand:#111418;--brand-hover:#aeaafa}}
+html:root[data-palette="crimson"]{--brand:#be123c;--brand-soft:#fbe7ed;--brand-text:#8f0e2e;--on-brand:#ffffff;--brand-hover:#ab1036}
+html:root[data-palette="crimson"][data-theme="dark"]{--brand:#f4758f;--brand-soft:#4a1220;--brand-text:#f9b4c4;--on-brand:#111418;--brand-hover:#f5839a}
+@media (prefers-color-scheme:dark){html:root[data-palette="crimson"][data-theme="system"]{--brand:#f4758f;--brand-soft:#4a1220;--brand-text:#f9b4c4;--on-brand:#111418;--brand-hover:#f5839a}}
+html:root[data-palette="amber"]{--brand:#b45309;--brand-soft:#fbeedc;--brand-text:#86400a;--on-brand:#ffffff;--brand-hover:#a24b08}
+html:root[data-palette="amber"][data-theme="dark"]{--brand:#f0a548;--brand-soft:#47290a;--brand-text:#f7cf92;--on-brand:#111418;--brand-hover:#f2ae5a}
+@media (prefers-color-scheme:dark){html:root[data-palette="amber"][data-theme="system"]{--brand:#f0a548;--brand-soft:#47290a;--brand-text:#f7cf92;--on-brand:#111418;--brand-hover:#f2ae5a}}
+html:root[data-palette="slate"]{--brand:#334155;--brand-soft:#e8ecf1;--brand-text:#243040;--on-brand:#ffffff;--brand-hover:#2e3a4c}
+html:root[data-palette="slate"][data-theme="dark"]{--brand:#94a3b8;--brand-soft:#232b36;--brand-text:#cbd5e1;--on-brand:#111418;--brand-hover:#9facbf}
+@media (prefers-color-scheme:dark){html:root[data-palette="slate"][data-theme="system"]{--brand:#94a3b8;--brand-soft:#232b36;--brand-text:#cbd5e1;--on-brand:#111418;--brand-hover:#9facbf}}
+.rbtn.primary { border-color:var(--brand); background:var(--brand); color:var(--on-brand); box-shadow:0 2px 6px color-mix(in srgb, var(--brand) 30%, transparent); }
+.rbtn.primary:hover:not(:disabled) { background:var(--brand-hover, var(--brand)); border-color:var(--brand-hover, var(--brand)); box-shadow:0 5px 14px color-mix(in srgb, var(--brand) 34%, transparent); }
+/* Preserve the solid primary action in compact list ribbons; generic toolbar rules must not erase it. */
+.list-page .ribbon .rbtn.primary:not(:disabled) { background:var(--brand); border-color:var(--brand); color:var(--on-brand); font-weight:650; }
+.list-page .ribbon .rbtn.primary:hover:not(:disabled) { background:var(--brand-hover); border-color:var(--brand-hover); color:var(--on-brand); transform:none; box-shadow:none; }
+.list-page .ribbon .rbtn.primary:focus-visible { outline:2px solid var(--ring, var(--brand)); outline-offset:2px; }

@@ -1,0 +1,14 @@
+{
+  "name": "PMS Billing Reconciliation",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Billing Request",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

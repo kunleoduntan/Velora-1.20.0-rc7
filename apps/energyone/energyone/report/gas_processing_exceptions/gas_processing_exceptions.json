@@ -1,0 +1,17 @@
+{
+  "name": "Gas Processing Exceptions",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Gas Processing Daily Report",
+  "description": "Gas Processing Exceptions midstream operational report.",
+  "group_by": [
+    "gas_processing_train",
+    "operating_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Reports"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Gas Refill Log",
+  "module": "NexEstate",
+  "autoname": "series:NEX-GAS_REFILL_LOG.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "gas_tank",
+      "fieldtype": "Link",
+      "label": "Gas Tank",
+      "options": "Gas Tank",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "refill_date",
+      "fieldtype": "Date",
+      "label": "Refill Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "quantity_kg",
+      "fieldtype": "Float",
+      "label": "Quantity Refilled (kg)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "cost",
+      "fieldtype": "Currency",
+      "label": "Cost (NGN)"
+    },
+    {
+      "fieldname": "supplier",
+      "fieldtype": "Data",
+      "label": "Supplier"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

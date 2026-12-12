@@ -1,0 +1,83 @@
+{
+  "name": "Tenant Guarantor",
+  "module": "NexEstate",
+  "autoname": "series:NEX-TENANT_GUARANTOR.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "tenant_application",
+      "fieldtype": "Link",
+      "label": "Tenant Application",
+      "options": "Tenant Application",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "guarantor_name",
+      "fieldtype": "Data",
+      "label": "Guarantor Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "relationship",
+      "fieldtype": "Data",
+      "label": "Relationship to Applicant"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "phone",
+      "fieldtype": "Data",
+      "label": "Phone"
+    },
+    {
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "label": "Email"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Employment & ID"
+    },
+    {
+      "fieldname": "employer",
+      "fieldtype": "Data",
+      "label": "Employer"
+    },
+    {
+      "fieldname": "monthly_income",
+      "fieldtype": "Currency",
+      "label": "Monthly Income (NGN)"
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "address",
+      "fieldtype": "Text",
+      "label": "Address"
+    },
+    {
+      "fieldname": "id_document",
+      "fieldtype": "Text",
+      "label": "ID Document"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

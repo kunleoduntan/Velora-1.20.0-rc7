@@ -1,0 +1,99 @@
+{
+  "name": "CareMatrix Financial Event",
+  "module": "CareMatrix",
+  "autoname": "series:CM-.########",
+  "is_submittable": true,
+  "fields": [
+    {
+      "fieldname": "event_type",
+      "label": "Event Type",
+      "fieldtype": "Select",
+      "options": [
+        "Invoice",
+        "Receipt",
+        "Deposit",
+        "Refund",
+        "Allocation"
+      ],
+      "required": true
+    },
+    {
+      "fieldname": "party",
+      "label": "Party",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "currency",
+      "label": "Currency",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "posting_date",
+      "label": "Posting Date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency",
+      "required": true
+    },
+    {
+      "fieldname": "cash_amount",
+      "label": "Cash Amount",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "tax_amount",
+      "label": "Tax Amount",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "invoice_reference",
+      "label": "Invoice Reference",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "source_doctype",
+      "label": "Source Doctype",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "source_document",
+      "label": "Source Document",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "external_reference",
+      "label": "External Reference",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "method",
+      "label": "Method",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "details",
+      "label": "Details",
+      "fieldtype": "Text"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    },
+    {
+      "role": "Billing Officer",
+      "read": 1
+    },
+    {
+      "role": "Cashier",
+      "read": 1
+    }
+  ]
+}

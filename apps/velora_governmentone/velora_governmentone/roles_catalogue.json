@@ -1,0 +1,58 @@
+[
+ {
+  "name": "GovernmentOne Institutional Setup User",
+  "description": "Can work with institutional setup in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Institutional Setup Manager",
+  "description": "Can manage and approve institutional setup in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Financial And Procurement Configuration User",
+  "description": "Can work with financial and procurement configuration in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Financial And Procurement Configuration Manager",
+  "description": "Can manage and approve financial and procurement configuration in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Budget Preparation User",
+  "description": "Can work with budget preparation in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Budget Preparation Manager",
+  "description": "Can manage and approve budget preparation in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Budget Authority And Controls User",
+  "description": "Can work with budget authority and controls in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Budget Authority And Controls Manager",
+  "description": "Can manage and approve budget authority and controls in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Revenue Planning User",
+  "description": "Can work with revenue planning in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Revenue Planning Manager",
+  "description": "Can manage and approve revenue planning in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Revenue And Treasury User",
+  "description": "Can work with revenue and treasury in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Revenue And Treasury Manager",
+  "description": "Can manage and approve revenue and treasury in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Viewer",
+  "description": "Read-only access to everything in GovernmentOne"
+ },
+ {
+  "name": "GovernmentOne Administrator",
+  "description": "Full access to everything in GovernmentOne"
+ }
+]

@@ -1,0 +1,44 @@
+{
+ "name": "Government Revenue by Month",
+ "module": "GovernmentOne",
+ "type": "summary",
+ "ref_doctype": "Revenue Receipt",
+ "roles": [
+  "System Manager",
+  "GovernmentOne Viewer",
+  "GovernmentOne Administrator"
+ ],
+ "description": "Monthly revenue trend.",
+ "group_by": [
+  "posting_date"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "net_amount",
+   "label": "Net revenue"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "posting_date",
+ "date_bucket": "month",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "posting_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "posting_date",
+   "op": "<="
+  }
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "name": "Tank Operational Measurement",
+ "module": "EnergyOne",
+ "description": "Operational tank operational measurement record. Does not create inventory or accounting transactions.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "tank",
+   "fieldtype": "Link",
+   "label": "Tank",
+   "options": "Tank",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measurement_date",
+   "fieldtype": "Date",
+   "label": "Measurement Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measurement_time",
+   "fieldtype": "Data",
+   "label": "Measurement Time"
+  },
+  {
+   "fieldname": "measurement_method",
+   "fieldtype": "Select",
+   "label": "Measurement Method",
+   "required": true,
+   "options": "Manual Dip\nAutomatic Tank Gauge\nUltrasonic\nRadar\nOther"
+  },
+  {
+   "fieldname": "measurement_reference",
+   "fieldtype": "Data",
+   "label": "Measurement Reference"
+  },
+  {
+   "fieldname": "dip_height",
+   "fieldtype": "Float",
+   "label": "Liquid Level / Dip Height",
+   "precision": 3
+  },
+  {
+   "fieldname": "water_level",
+   "fieldtype": "Float",
+   "label": "Water Bottom Level",
+   "precision": 3,
+   "default": 0
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Observed Temperature",
+   "precision": 2
+  },
+  {
+   "fieldname": "density",
+   "fieldtype": "Float",
+   "label": "Observed Density",
+   "precision": 4
+  },
+  {
+   "fieldname": "observed_volume",
+   "fieldtype": "Float",
+   "label": "Observed Volume",
+   "precision": 3,
+   "required": true
+  },
+  {
+   "fieldname": "corrected_volume",
+   "fieldtype": "Float",
+   "label": "Corrected Volume",
+   "precision": 3
+  },
+  {
+   "fieldname": "correction_method",
+   "fieldtype": "Data",
+   "label": "Correction Method"
+  },
+  {
+   "fieldname": "correction_reference",
+   "fieldtype": "Data",
+   "label": "Correction Table / Standard Reference"
+  },
+  {
+   "fieldname": "usable_volume",
+   "fieldtype": "Float",
+   "label": "Usable Volume",
+   "precision": 3
+  },
+  {
+   "fieldname": "measurement_status",
+   "fieldtype": "Select",
+   "label": "Measurement Status",
+   "options": "Normal\nEstimated\nVerified\nException",
+   "default": "Normal",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "exception_reason",
+   "fieldtype": "Text",
+   "label": "Exception Reason"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Station Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Terminal & Depot Tank Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Terminal & Depot Tank Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Terminal & Depot Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Terminal & Depot Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:TA-.YYYY.-.#####"
+}

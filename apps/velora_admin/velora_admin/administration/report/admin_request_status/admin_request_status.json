@@ -1,0 +1,16 @@
+{
+  "name": "Admin Request Status",
+  "module": "Administration",
+  "type": "summary",
+  "ref_doctype": "Request",
+  "description": "Current authorised Request records grouped by status. Counts include draft records where applicable; cancelled submittable records excluded.",
+  "group_by": [
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

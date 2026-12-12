@@ -1,0 +1,23 @@
+{
+  "name": "Premium Instalment",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "due_date",
+      "label": "Due Date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "instalment_amount",
+      "label": "Instalment Amount",
+      "fieldtype": "Currency",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

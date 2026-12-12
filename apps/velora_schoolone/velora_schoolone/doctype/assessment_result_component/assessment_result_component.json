@@ -1,0 +1,50 @@
+{
+  "name": "Assessment Result Component",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "assessment_type",
+      "fieldtype": "Link",
+      "options": "Assessment Type",
+      "label": "Assessment Type",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "max_score",
+      "fieldtype": "Float",
+      "label": "Max Score",
+      "read_only": 1,
+      "in_list_view": 1,
+      "description": "Fetched from the matching Assessment Plan Component when the row is added."
+    },
+    {
+      "fieldname": "score_obtained",
+      "fieldtype": "Float",
+      "label": "Score Obtained",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "weight_percentage",
+      "fieldtype": "Float",
+      "label": "Weight %",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "weighted_score",
+      "fieldtype": "Float",
+      "label": "Weighted Score",
+      "read_only": 1,
+      "in_list_view": 1,
+      "description": "(score_obtained / max_score) * weight_percentage, computed in the controller."
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

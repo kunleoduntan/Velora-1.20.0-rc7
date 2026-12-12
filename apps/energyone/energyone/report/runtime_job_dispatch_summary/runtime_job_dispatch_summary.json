@@ -1,0 +1,17 @@
+{
+  "name": "Runtime Job Dispatch Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Runtime Job Dispatch",
+  "description": "Batch 45\u201347 operational summary for Runtime Job Dispatch.",
+  "group_by": [
+    "dispatch_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "field": "dispatch_status",
+      "label": "Record Count"
+    }
+  ]
+}

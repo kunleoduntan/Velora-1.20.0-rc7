@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing ./apps/nexestate
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: nexestate
+  Building wheel for nexestate (pyproject.toml): started
+  Building wheel for nexestate (pyproject.toml): finished with status 'done'
+  Created wheel for nexestate: filename=nexestate-0.1.0a7-py3-none-any.whl size=175283 sha256=52001fa402e6479edfabfee247a357a1901575f22d4e678340fd2fb885ec6eca
+  Stored in directory: /tmp/pip-ephem-wheel-cache-5c4tp3b_/wheels/4f/23/b6/9e0842dae73de4fff454517fcf839b38ecc40658c2a248775d
+Successfully built nexestate

@@ -1,0 +1,80 @@
+{
+  "name": "NexEstate Settings",
+  "module": "NexEstate",
+  "autoname": "series:NEX-NEXESTATE_SETTINGS.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "default_currency",
+      "fieldtype": "Data",
+      "label": "Default Currency",
+      "default": "NGN"
+    },
+    {
+      "fieldname": "default_country",
+      "fieldtype": "Data",
+      "label": "Default Country"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "fiscal_year_start_month",
+      "fieldtype": "Select",
+      "label": "Fiscal Year Start Month",
+      "options": "January\nFebruary\nMarch\nApril\nMay\nJune\nJuly\nAugust\nSeptember\nOctober\nNovember\nDecember",
+      "default": "January"
+    },
+    {
+      "fieldname": "section_break_features",
+      "fieldtype": "Section Break",
+      "label": "Feature Toggles"
+    },
+    {
+      "fieldname": "enable_ai_features",
+      "fieldtype": "Check",
+      "label": "Enable AI Intelligence Features",
+      "default": 1
+    },
+    {
+      "fieldname": "enable_iot_features",
+      "fieldtype": "Check",
+      "label": "Enable IoT And Smart Estate Features",
+      "default": 1
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "restrict_records_by_estate",
+      "fieldtype": "Check",
+      "label": "Restrict Records by Assigned Estate",
+      "default": 0
+    },
+    {
+      "fieldname": "section_break_notify",
+      "fieldtype": "Section Break",
+      "label": "Notifications"
+    },
+    {
+      "fieldname": "notification_from_email",
+      "fieldtype": "Data",
+      "label": "Notification From Email"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Fleet Trip Events",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Fleet Trip Event",
+  "description": "Fleet Trip Event operational summary.",
+  "group_by": [
+    "event_type",
+    "event_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Events"
+    }
+  ]
+}

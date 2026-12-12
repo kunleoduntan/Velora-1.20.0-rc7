@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Workbench Widget Assignment Status",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Workbench Widget Assignment",
+  "description": "Configured workbench widgets by profile and type.",
+  "type": "summary",
+  "group_by": [
+    "profile_reference",
+    "widget_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

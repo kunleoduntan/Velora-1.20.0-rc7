@@ -1,0 +1,162 @@
+{
+ "name": "Commitment",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "label": "General",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "commitment_date",
+   "label": "Commitment Date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "options": "Financial Year",
+   "required": true
+  },
+  {
+   "fieldname": "cb_k1",
+   "label": " ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mda",
+   "label": "MDA",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "options": "MDA",
+   "required": true
+  },
+  {
+   "fieldname": "fund",
+   "label": "Fund",
+   "fieldtype": "Link",
+   "options": "Fund"
+  },
+  {
+   "fieldname": "programme",
+   "label": "Programme",
+   "fieldtype": "Link",
+   "options": "Programme"
+  },
+  {
+   "fieldname": "account",
+   "label": "Account",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "options": "Account",
+   "required": true
+  },
+  {
+   "fieldname": "funding_source",
+   "label": "Funding Source",
+   "fieldtype": "Link",
+   "options": "Funding Source"
+  },
+  {
+   "fieldname": "sb_amt",
+   "label": "Amount",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amount",
+   "label": "Amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "cb_k2",
+   "label": " ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sb_d",
+   "label": "Details",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "supplier",
+   "label": "Supplier",
+   "fieldtype": "Link",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "cb_k3",
+   "label": " ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "purchase_order_reference",
+   "label": "Draft Purchase Order Reference",
+   "fieldtype": "Data",
+   "description": "Optional: enter the exact native draft Purchase Order name before submitting this commitment. Linked procurement is controlled through the native ERP hooks."
+  }
+ ],
+ "autoname": "series:GOV-C-.########",
+ "track_changes": true,
+ "is_submittable": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

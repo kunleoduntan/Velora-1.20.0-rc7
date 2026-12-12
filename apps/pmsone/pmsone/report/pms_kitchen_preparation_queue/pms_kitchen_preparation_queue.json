@@ -1,0 +1,19 @@
+{
+  "name": "PMS Kitchen Preparation Queue",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Restaurant Order",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    },
+    {
+      "fieldname": "business_date",
+      "fieldtype": "Date",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "baseline_sha256": "1ab88c84ce4eec99409f3538159b152c451709974cef72c2f6837450681eee41",
+  "prior_nexsure_sha256": "880f553de64c05fd7aa0c953c5b99f5109b8cff8c25fd507a50231ee69760116",
+  "added": [
+    "V1-TRANSACTION-CLOSURE-RELEASE.md",
+    "velora_nexsure/insurance/doctype/claim_admission/__init__.py",
+    "velora_nexsure/insurance/doctype/claim_admission/claim_admission.json",
+    "velora_nexsure/insurance/doctype/claim_admission/claim_admission.py",
+    "velora_nexsure/insurance/doctype/claim_disbursement/__init__.py",
+    "velora_nexsure/insurance/doctype/claim_disbursement/claim_disbursement.json",
+    "velora_nexsure/insurance/doctype/claim_disbursement/claim_disbursement.py",
+    "velora_nexsure/insurance/doctype/policy_premium_refund/__init__.py",
+    "velora_nexsure/insurance/doctype/policy_premium_refund/policy_premium_refund.json",
+    "velora_nexsure/insurance/doctype/policy_premium_refund/policy_premium_refund.py",
+    "velora_nexsure/transaction_closure.py"
+  ],
+  "modified": [
+    "NAME-CHECK-RESULTS.txt",
+    "README.md",
+    "TEST-RESULTS.txt",
+    "pyproject.toml",
+    "tests/test_foundation.py",
+    "velora_nexsure/hooks.py",
+    "velora_nexsure/insurance/doctype/policy_contract/policy_contract.json",
+    "velora_nexsure/insurance/doctype/policy_contract/policy_contract.py",
+    "velora_nexsure/policy.py",
+    "velora_nexsure/premium_collection.py"
+  ],
+  "removed": [],
+  "shared_framework_erp_changes": false
+}

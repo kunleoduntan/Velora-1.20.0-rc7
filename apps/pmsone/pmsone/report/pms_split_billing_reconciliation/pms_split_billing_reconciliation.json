@@ -1,0 +1,14 @@
+{
+  "name": "PMS Split Billing Reconciliation",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Split Billing",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

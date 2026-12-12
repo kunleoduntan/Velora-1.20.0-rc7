@@ -1,0 +1,17 @@
+{
+  "name": "Safety Observation Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Safety Observation",
+  "description": "Safety Observation Summary operational report.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Observations"
+    }
+  ]
+}

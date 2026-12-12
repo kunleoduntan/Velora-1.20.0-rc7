@@ -1,0 +1,70 @@
+{
+  "name": "Nursing Intervention",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "intervention_name",
+      "fieldtype": "Data",
+      "label": "Intervention",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "intervention_type",
+      "fieldtype": "Select",
+      "label": "Type",
+      "options": [
+        "Assessment",
+        "Medication",
+        "Hygiene",
+        "Mobility",
+        "Monitoring",
+        "Wound Care",
+        "Nutrition",
+        "Education",
+        "Psychosocial",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "due_datetime",
+      "fieldtype": "Datetime",
+      "label": "Due",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Pending",
+        "In Progress",
+        "Completed",
+        "Cancelled"
+      ],
+      "in_list_view": true,
+      "default": "Pending"
+    },
+    {
+      "fieldname": "completed_datetime",
+      "fieldtype": "Datetime",
+      "label": "Completed At",
+      "read_only": true
+    },
+    {
+      "fieldname": "completed_by",
+      "fieldtype": "Data",
+      "label": "Completed By",
+      "read_only": true
+    },
+    {
+      "fieldname": "completion_notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

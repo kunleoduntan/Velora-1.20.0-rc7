@@ -1,0 +1,41 @@
+{
+  "name": "Product Coverage",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "coverage_name",
+      "label": "Coverage Name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "is_mandatory",
+      "label": "Is Mandatory",
+      "fieldtype": "Check",
+      "in_list_view": 1,
+      "required": false
+    },
+    {
+      "fieldname": "sum_insured_basis",
+      "label": "Sum Insured Basis",
+      "fieldtype": "Select",
+      "options": "Fixed\nDeclared Value\nAgreed Value",
+      "default": "Declared Value",
+      "in_list_view": 1,
+      "required": false
+    },
+    {
+      "fieldname": "base_premium_rate",
+      "label": "Base Premium Rate %",
+      "fieldtype": "Currency",
+      "in_list_view": 1,
+      "required": false
+    }
+  ],
+  "permissions": []
+}

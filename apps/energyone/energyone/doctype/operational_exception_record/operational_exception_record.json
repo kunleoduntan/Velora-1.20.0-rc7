@@ -1,0 +1,187 @@
+{
+ "name": "Operational Exception Record",
+ "module": "EnergyOne",
+ "description": "Cross-domain operational exception and response lifecycle register.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "exception_title",
+   "fieldtype": "Data",
+   "label": "Exception Title",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "exception_domain",
+   "fieldtype": "Select",
+   "label": "Domain",
+   "options": "Upstream\nDrilling\nPipeline\nGas Processing\nRefinery\nLNG\nMarine\nTerminal\nLPG\nFleet\nHSE\nMaintenance\nCompliance\nTelemetry\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "source_doctype",
+   "fieldtype": "Data",
+   "label": "Source DocType",
+   "required": true
+  },
+  {
+   "fieldname": "source_reference",
+   "fieldtype": "Data",
+   "label": "Source Reference",
+   "required": true
+  },
+  {
+   "fieldname": "exception_type",
+   "fieldtype": "Data",
+   "label": "Exception Type",
+   "required": true
+  },
+  {
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "label": "Severity",
+   "options": "Low\nMedium\nHigh\nCritical",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "exception_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nAcknowledged\nIn Progress\nResolved\nClosed\nSuppressed",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "detected_at",
+   "fieldtype": "Datetime",
+   "label": "Detected At",
+   "required": true
+  },
+  {
+   "fieldname": "owner_reference",
+   "fieldtype": "Data",
+   "label": "Owner Reference"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date"
+  },
+  {
+   "fieldname": "acknowledged_by_reference",
+   "fieldtype": "Data",
+   "label": "Acknowledged By"
+  },
+  {
+   "fieldname": "acknowledged_at",
+   "fieldtype": "Datetime",
+   "label": "Acknowledged At"
+  },
+  {
+   "fieldname": "resolution_at",
+   "fieldtype": "Datetime",
+   "label": "Resolution At"
+  },
+  {
+   "fieldname": "resolution_summary",
+   "fieldtype": "Text",
+   "label": "Resolution Summary"
+  },
+  {
+   "fieldname": "escalation_reference",
+   "fieldtype": "Data",
+   "label": "Escalation Configuration Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Executive Command Centre Command Control User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Executive Command Centre Command Control Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Executive Command Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:OEX-.YYYY.-.#####"
+}

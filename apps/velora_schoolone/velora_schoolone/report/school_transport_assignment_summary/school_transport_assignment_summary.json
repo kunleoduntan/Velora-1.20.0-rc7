@@ -1,0 +1,27 @@
+{
+  "name": "School Transport Assignment Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Student Transport Assignment",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "group_by": [
+    "transport_route"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    }
+  ],
+  "description": "Assignment records, not real-time passenger occupancy."
+}

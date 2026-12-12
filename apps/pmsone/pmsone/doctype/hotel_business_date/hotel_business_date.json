@@ -1,0 +1,92 @@
+{
+ "name": "Hotel Business Date",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "required": true,
+   "options": "Hospitality Property",
+   "in_list_view": true,
+   "unique": true
+  },
+  {
+   "fieldname": "business_date",
+   "fieldtype": "Date",
+   "label": "Business Date",
+   "required": true,
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "PMSOne Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "PMSOne Front Desk",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Financial Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Financial Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": false,
+ "hide_from_menu": false,
+ "autoname": "series:PMS-BD-.#####"
+}

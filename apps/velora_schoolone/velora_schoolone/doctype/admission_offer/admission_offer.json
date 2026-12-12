@@ -1,0 +1,215 @@
+{
+ "name": "Admission Offer",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": true,
+ "fields": [
+  {
+   "fieldname": "admission_application",
+   "fieldtype": "Link",
+   "options": "Admission Application",
+   "label": "Admission Application",
+   "unique": 1,
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "applicant",
+   "fieldtype": "Link",
+   "options": "Applicant",
+   "label": "Applicant",
+   "read_only": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "options": "School",
+   "label": "School",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_offer",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "academic_session",
+   "fieldtype": "Link",
+   "options": "Academic Session",
+   "label": "Academic Session",
+   "read_only": 1
+  },
+  {
+   "fieldname": "offered_grade",
+   "fieldtype": "Link",
+   "options": "School Grade",
+   "label": "Offered Grade",
+   "required": true
+  },
+  {
+   "fieldname": "offered_campus",
+   "fieldtype": "Link",
+   "options": "Campus",
+   "label": "Offered Campus"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nAccepted\nCancelled",
+   "default": "Draft",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_dates",
+   "fieldtype": "Section Break",
+   "label": "Dates"
+  },
+  {
+   "fieldname": "offer_date",
+   "fieldtype": "Date",
+   "label": "Offer Date",
+   "required": true
+  },
+  {
+   "fieldname": "offer_expiry_date",
+   "fieldtype": "Date",
+   "label": "Offer Expiry Date"
+  },
+  {
+   "fieldname": "column_break_dates",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "acceptance_date",
+   "fieldtype": "Date",
+   "label": "Acceptance Date"
+  },
+  {
+   "fieldname": "decline_reason",
+   "fieldtype": "Text",
+   "label": "Decline Reason",
+   "depends_on": "eval:doc.status=='Declined'"
+  },
+  {
+   "fieldname": "section_break_scholarship",
+   "fieldtype": "Section Break",
+   "label": "Scholarship",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "scholarship_offered",
+   "fieldtype": "Check",
+   "label": "Scholarship Offered",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_scholarship",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "scholarship_percentage",
+   "fieldtype": "Float",
+   "label": "Scholarship Percentage",
+   "depends_on": "eval:doc.scholarship_offered"
+  },
+  {
+   "fieldname": "section_break_fees",
+   "fieldtype": "Section Break",
+   "label": "Fees",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "fee_structure_note",
+   "fieldtype": "Text",
+   "label": "Fee Structure Note",
+   "description": "Placeholder until Phase 3 introduces Fee Structure / Student Fee Structure as a formal Link."
+  },
+  {
+   "fieldname": "approval_state",
+   "fieldtype": "Data",
+   "label": "Approval State",
+   "read_only": true
+  },
+  {
+   "fieldname": "offered_class",
+   "fieldtype": "Link",
+   "label": "Offered Class",
+   "options": "Class"
+  },
+  {
+   "fieldname": "offered_section",
+   "fieldtype": "Link",
+   "label": "Offered Section",
+   "options": "Class Section"
+  },
+  {
+   "fieldname": "admission_number",
+   "fieldtype": "Data",
+   "label": "Student Admission Number"
+  },
+  {
+   "fieldname": "enrollment_start_date",
+   "fieldtype": "Date",
+   "label": "Enrollment Start Date"
+  },
+  {
+   "fieldname": "acceptance_evidence",
+   "fieldtype": "Text",
+   "label": "Guardian Acceptance Evidence"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "SchoolOne Admissions User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Admissions Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-ADMISSION-OFFER.#####"
+}

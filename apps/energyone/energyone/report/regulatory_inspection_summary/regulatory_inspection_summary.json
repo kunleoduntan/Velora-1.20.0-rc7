@@ -1,0 +1,17 @@
+{
+  "name": "Regulatory Inspection Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Regulatory Inspection",
+  "description": "Regulatory Inspection operational summary.",
+  "group_by": [
+    "inspection_status",
+    "result"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Inspections"
+    }
+  ]
+}

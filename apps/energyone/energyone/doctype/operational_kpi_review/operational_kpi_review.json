@@ -1,0 +1,107 @@
+{
+ "doctype": "DocType",
+ "name": "Operational KPI Review",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 31 Operational Performance & KPI Engine",
+ "fields": [
+  {
+   "fieldname": "review_period_start",
+   "label": "Review Period Start",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "review_period_end",
+   "label": "Review Period End",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "facility",
+   "label": "Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "review_status",
+   "label": "Review Status",
+   "fieldtype": "Select",
+   "options": "Draft\nIn Review\nApproved\nClosed"
+  },
+  {
+   "fieldname": "review_summary",
+   "label": "Review Summary",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "actions_json",
+   "label": "Actions JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "label": "Reviewed By",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "reviewed_at",
+   "label": "Reviewed At",
+   "fieldtype": "Datetime"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

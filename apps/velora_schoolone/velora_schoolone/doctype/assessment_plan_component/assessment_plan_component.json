@@ -1,0 +1,43 @@
+{
+  "name": "Assessment Plan Component",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "assessment_type",
+      "fieldtype": "Link",
+      "options": "Assessment Type",
+      "label": "Assessment Type",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "sequence",
+      "fieldtype": "Int",
+      "label": "Sequence",
+      "in_list_view": 1,
+      "description": "Ordering, e.g. CA1 before CA2."
+    },
+    {
+      "fieldname": "max_score",
+      "fieldtype": "Float",
+      "label": "Max Score",
+      "default": 100.0,
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "weight_percentage",
+      "fieldtype": "Float",
+      "label": "Weight %",
+      "in_list_view": 1,
+      "description": "All components on one Assessment Plan should sum to 100%; validated in the controller.",
+      "required": true
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

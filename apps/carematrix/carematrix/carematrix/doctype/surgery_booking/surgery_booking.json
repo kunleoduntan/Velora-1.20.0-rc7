@@ -1,0 +1,1095 @@
+{
+ "name": "Surgery Booking",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "booking_status",
+   "fieldtype": "Select",
+   "label": "Booking Status",
+   "options": [
+    "Scheduled",
+    "Confirmed",
+    "In Progress",
+    "Completed",
+    "Cancelled",
+    "Postponed",
+    "Rescheduled"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "surgery_priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Elective",
+    "Urgent",
+    "Emergency",
+    "Scheduled Emergency"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "booking_date",
+   "fieldtype": "Date",
+   "label": "Booking Date",
+   "required": true,
+   "default": "Today"
+  },
+  {
+   "fieldname": "booking_time",
+   "fieldtype": "Data",
+   "label": "Booking Time",
+   "required": true,
+   "default": "Now"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "patient_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true,
+   "fetch_from": "patient.patient_name"
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Int",
+   "label": "Age",
+   "read_only": true,
+   "fetch_from": "patient.age"
+  },
+  {
+   "fieldname": "patient_sex",
+   "fieldtype": "Select",
+   "label": "Sex",
+   "options": [
+    "Male",
+    "Female",
+    "Other",
+    "Unknown"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_mobile",
+   "fieldtype": "Data",
+   "label": "Mobile",
+   "read_only": true,
+   "fetch_from": "patient.mobile"
+  },
+  {
+   "fieldname": "blood_group",
+   "fieldtype": "Select",
+   "label": "Blood Group",
+   "options": [
+    "A+",
+    "A-",
+    "B+",
+    "B-",
+    "AB+",
+    "AB-",
+    "O+",
+    "O-"
+   ],
+   "read_only": true,
+   "fetch_from": "patient.blood_group"
+  },
+  {
+   "fieldname": "inpatient_record",
+   "fieldtype": "Link",
+   "label": "Inpatient Record",
+   "options": "Inpatient Record"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Patient Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "surgery_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Surgery Details"
+  },
+  {
+   "fieldname": "surgery_information_section",
+   "fieldtype": "Section Break",
+   "label": "Surgery Information"
+  },
+  {
+   "fieldname": "surgery_type",
+   "fieldtype": "Link",
+   "label": "Surgery Type",
+   "options": "Surgery Type"
+  },
+  {
+   "fieldname": "surgery_name",
+   "fieldtype": "Data",
+   "label": "Surgery Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "surgery_code",
+   "fieldtype": "Data",
+   "label": "Surgery Code"
+  },
+  {
+   "fieldname": "surgery_category",
+   "fieldtype": "Select",
+   "label": "Surgery Category",
+   "options": [
+    "General Surgery",
+    "Orthopedic",
+    "Cardiothoracic",
+    "Neurosurgery",
+    "Plastic Surgery",
+    "ENT",
+    "Ophthalmology",
+    "Gynecology",
+    "Urology",
+    "Vascular",
+    "Pediatric Surgery",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "procedure_classification",
+   "fieldtype": "Select",
+   "label": "Procedure Classification",
+   "options": [
+    "Minor",
+    "Intermediate",
+    "Major",
+    "Complex Major"
+   ]
+  },
+  {
+   "fieldname": "anesthesia_type",
+   "fieldtype": "Select",
+   "label": "Anesthesia Type",
+   "options": [
+    "General Anesthesia",
+    "Regional Anesthesia",
+    "Spinal Anesthesia",
+    "Epidural Anesthesia",
+    "Local Anesthesia",
+    "Conscious Sedation",
+    "MAC (Monitored Anesthesia Care)"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "estimated_duration",
+   "fieldtype": "Int",
+   "label": "Estimated Duration (minutes)"
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "diagnosis_section",
+   "fieldtype": "Section Break",
+   "label": "Diagnosis & Indication"
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Text",
+   "label": "Primary Diagnosis",
+   "required": true
+  },
+  {
+   "fieldname": "primary_icd_code",
+   "fieldtype": "Link",
+   "label": "Primary ICD Code",
+   "options": "Diagnosis"
+  },
+  {
+   "fieldname": "secondary_diagnosis",
+   "fieldtype": "Text",
+   "label": "Secondary Diagnosis"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clinical_indication",
+   "fieldtype": "Text",
+   "label": "Clinical Indication"
+  },
+  {
+   "fieldname": "surgical_approach",
+   "fieldtype": "Select",
+   "label": "Surgical Approach",
+   "options": [
+    "Open",
+    "Laparoscopic",
+    "Robotic",
+    "Endoscopic",
+    "Minimally Invasive",
+    "Percutaneous"
+   ]
+  },
+  {
+   "fieldname": "section_break_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "scheduling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scheduling"
+  },
+  {
+   "fieldname": "schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Surgery Schedule"
+  },
+  {
+   "fieldname": "scheduled_date",
+   "fieldtype": "Date",
+   "label": "Scheduled Date",
+   "required": true
+  },
+  {
+   "fieldname": "scheduled_time",
+   "fieldtype": "Data",
+   "label": "Scheduled Start Time",
+   "required": true
+  },
+  {
+   "fieldname": "estimated_end_time",
+   "fieldtype": "Data",
+   "label": "Estimated End Time",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "operation_theatre",
+   "fieldtype": "Link",
+   "label": "Operation Theatre",
+   "options": "Operation Theatre",
+   "required": true
+  },
+  {
+   "fieldname": "ot_table",
+   "fieldtype": "Link",
+   "label": "Surgical Table",
+   "options": "Surgical Table"
+  },
+  {
+   "fieldname": "duration_hours",
+   "fieldtype": "Float",
+   "label": "Duration (Hours)"
+  },
+  {
+   "fieldname": "section_break_10",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "surgical_team_tab",
+   "fieldtype": "Tab Break",
+   "label": "Surgical Team"
+  },
+  {
+   "fieldname": "surgeon_section",
+   "fieldtype": "Section Break",
+   "label": "Surgeon"
+  },
+  {
+   "fieldname": "primary_surgeon",
+   "fieldtype": "Link",
+   "label": "Primary Surgeon",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "surgeon_name",
+   "fieldtype": "Data",
+   "label": "Surgeon Name",
+   "read_only": true,
+   "fetch_from": "primary_surgeon.practitioner_name"
+  },
+  {
+   "fieldname": "surgeon_department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department",
+   "read_only": true,
+   "fetch_from": "primary_surgeon.department"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assistant_surgeon_1",
+   "fieldtype": "Link",
+   "label": "Assistant Surgeon 1",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "assistant_surgeon_2",
+   "fieldtype": "Link",
+   "label": "Assistant Surgeon 2",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "anesthesia_team_section",
+   "fieldtype": "Section Break",
+   "label": "Anesthesia Team"
+  },
+  {
+   "fieldname": "anesthesiologist",
+   "fieldtype": "Link",
+   "label": "Anesthesiologist",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "anesthesiologist_name",
+   "fieldtype": "Data",
+   "label": "Anesthesiologist Name",
+   "read_only": true,
+   "fetch_from": "anesthesiologist.practitioner_name"
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "anesthesia_assistant",
+   "fieldtype": "Link",
+   "label": "Anesthesia Assistant",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "anesthesia_technician",
+   "fieldtype": "Data",
+   "label": "Anesthesia Technician"
+  },
+  {
+   "fieldname": "section_break_14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "nursing_team_section",
+   "fieldtype": "Section Break",
+   "label": "Nursing Team"
+  },
+  {
+   "fieldname": "scrub_nurse",
+   "fieldtype": "Link",
+   "label": "Scrub Nurse",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "circulating_nurse",
+   "fieldtype": "Link",
+   "label": "Circulating Nurse",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nursing_assistant",
+   "fieldtype": "Link",
+   "label": "Nursing Assistant",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "ot_coordinator",
+   "fieldtype": "Data",
+   "label": "OT Coordinator"
+  },
+  {
+   "fieldname": "section_break_15a",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "additional_team_section",
+   "fieldtype": "Section Break",
+   "label": "Complete Surgical Team"
+  },
+  {
+   "fieldname": "surgery_team_members",
+   "fieldtype": "Table",
+   "label": "Surgery Team Members",
+   "options": "Surgery Team Member"
+  },
+  {
+   "fieldname": "section_break_16",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pre_operative_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pre-Operative"
+  },
+  {
+   "fieldname": "preop_assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Operative Assessment"
+  },
+  {
+   "fieldname": "preop_assessment_done",
+   "fieldtype": "Check",
+   "label": "Pre-op Assessment Done",
+   "default": 0
+  },
+  {
+   "fieldname": "preop_assessment_date",
+   "fieldtype": "Date",
+   "label": "Assessment Date"
+  },
+  {
+   "fieldname": "assessed_by",
+   "fieldtype": "Link",
+   "label": "Assessed By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "column_break_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "asa_classification",
+   "fieldtype": "Select",
+   "label": "ASA Classification",
+   "options": [
+    "ASA I - Normal healthy patient",
+    "ASA II - Mild systemic disease",
+    "ASA III - Severe systemic disease",
+    "ASA IV - Severe disease, constant threat to life",
+    "ASA V - Moribund, not expected to survive",
+    "ASA VI - Brain dead, organ donor"
+   ]
+  },
+  {
+   "fieldname": "fitness_for_surgery",
+   "fieldtype": "Select",
+   "label": "Fitness for Surgery",
+   "options": [
+    "Fit",
+    "Fit with Precautions",
+    "Not Fit",
+    "Needs Optimization"
+   ]
+  },
+  {
+   "fieldname": "section_break_18",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "preop_checklist_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Operative Checklist"
+  },
+  {
+   "fieldname": "consent_obtained",
+   "fieldtype": "Check",
+   "label": "Surgical Consent Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_date",
+   "fieldtype": "Date",
+   "label": "Consent Date"
+  },
+  {
+   "fieldname": "consent_witness",
+   "fieldtype": "Data",
+   "label": "Consent Witness"
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "npo_status",
+   "fieldtype": "Check",
+   "label": "NPO Status Confirmed",
+   "default": 0
+  },
+  {
+   "fieldname": "npo_hours",
+   "fieldtype": "Int",
+   "label": "NPO Hours"
+  },
+  {
+   "fieldname": "last_oral_intake",
+   "fieldtype": "Datetime",
+   "label": "Last Oral Intake"
+  },
+  {
+   "fieldname": "section_break_20",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "preop_investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Operative Investigations"
+  },
+  {
+   "fieldname": "blood_tests_done",
+   "fieldtype": "Check",
+   "label": "Blood Tests Done",
+   "default": 0
+  },
+  {
+   "fieldname": "imaging_done",
+   "fieldtype": "Check",
+   "label": "Imaging Done",
+   "default": 0
+  },
+  {
+   "fieldname": "ecg_done",
+   "fieldtype": "Check",
+   "label": "ECG Done",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "chest_xray_done",
+   "fieldtype": "Check",
+   "label": "Chest X-Ray Done",
+   "default": 0
+  },
+  {
+   "fieldname": "other_investigations",
+   "fieldtype": "Text",
+   "label": "Other Investigations"
+  },
+  {
+   "fieldname": "section_break_22",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "preop_preparation_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Operative Preparation"
+  },
+  {
+   "fieldname": "bowel_preparation",
+   "fieldtype": "Check",
+   "label": "Bowel Preparation Done",
+   "default": 0
+  },
+  {
+   "fieldname": "skin_preparation",
+   "fieldtype": "Check",
+   "label": "Skin Preparation Done",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "antibiotic_prophylaxis",
+   "fieldtype": "Check",
+   "label": "Antibiotic Prophylaxis Required",
+   "default": 0
+  },
+  {
+   "fieldname": "prophylaxis_time",
+   "fieldtype": "Data",
+   "label": "Prophylaxis Timing"
+  },
+  {
+   "fieldname": "section_break_24",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "blood_products_tab",
+   "fieldtype": "Tab Break",
+   "label": "Blood Products"
+  },
+  {
+   "fieldname": "blood_requirement_section",
+   "fieldtype": "Section Break",
+   "label": "Blood Requirements"
+  },
+  {
+   "fieldname": "blood_required",
+   "fieldtype": "Check",
+   "label": "Blood Transfusion Required",
+   "default": 0
+  },
+  {
+   "fieldname": "blood_units_required",
+   "fieldtype": "Int",
+   "label": "Units Required",
+   "depends_on": "eval:doc.blood_required==1"
+  },
+  {
+   "fieldname": "blood_type_required",
+   "fieldtype": "Select",
+   "label": "Blood Type Required",
+   "options": [
+    "Whole Blood",
+    "Packed RBCs",
+    "Fresh Frozen Plasma",
+    "Platelets",
+    "Cryoprecipitate"
+   ],
+   "depends_on": "eval:doc.blood_required==1"
+  },
+  {
+   "fieldname": "column_break_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "blood_crossmatch_done",
+   "fieldtype": "Check",
+   "label": "Crossmatch Done",
+   "default": 0,
+   "depends_on": "eval:doc.blood_required==1"
+  },
+  {
+   "fieldname": "blood_reserved",
+   "fieldtype": "Check",
+   "label": "Blood Reserved",
+   "default": 0,
+   "depends_on": "eval:doc.blood_required==1"
+  },
+  {
+   "fieldname": "blood_reservation_number",
+   "fieldtype": "Data",
+   "label": "Reservation Number",
+   "depends_on": "eval:doc.blood_required==1"
+  },
+  {
+   "fieldname": "section_break_26",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "equipment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Equipment & Instruments"
+  },
+  {
+   "fieldname": "equipment_section",
+   "fieldtype": "Section Break",
+   "label": "Special Equipment"
+  },
+  {
+   "fieldname": "special_equipment_required",
+   "fieldtype": "Check",
+   "label": "Special Equipment Required",
+   "default": 0
+  },
+  {
+   "fieldname": "equipment_details",
+   "fieldtype": "Text",
+   "label": "Equipment Details",
+   "depends_on": "eval:doc.special_equipment_required==1"
+  },
+  {
+   "fieldname": "column_break_27",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "implants_required",
+   "fieldtype": "Check",
+   "label": "Implants Required",
+   "default": 0
+  },
+  {
+   "fieldname": "implant_details",
+   "fieldtype": "Text",
+   "label": "Implant Details",
+   "depends_on": "eval:doc.implants_required==1"
+  },
+  {
+   "fieldname": "section_break_28",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "instruments_section",
+   "fieldtype": "Section Break",
+   "label": "Surgical Instruments"
+  },
+  {
+   "fieldname": "instrument_set",
+   "fieldtype": "Link",
+   "label": "Standard Instrument Set",
+   "options": "Instrument Set"
+  },
+  {
+   "fieldname": "additional_instruments",
+   "fieldtype": "Text",
+   "label": "Additional Instruments"
+  },
+  {
+   "fieldname": "section_break_29",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "authorization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Authorization & Billing"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Authorization"
+  },
+  {
+   "fieldname": "requires_authorization",
+   "fieldtype": "Check",
+   "label": "Requires Insurance Authorization",
+   "default": 0
+  },
+  {
+   "fieldname": "authorization_status",
+   "fieldtype": "Select",
+   "label": "Authorization Status",
+   "options": [
+    "Pending",
+    "Approved",
+    "Denied",
+    "Partially Approved"
+   ],
+   "depends_on": "eval:doc.requires_authorization==1"
+  },
+  {
+   "fieldname": "column_break_30",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "authorization_number",
+   "fieldtype": "Data",
+   "label": "Authorization Number",
+   "depends_on": "eval:doc.requires_authorization==1"
+  },
+  {
+   "fieldname": "authorization_date",
+   "fieldtype": "Date",
+   "label": "Authorization Date",
+   "depends_on": "eval:doc.requires_authorization==1"
+  },
+  {
+   "fieldname": "authorized_by",
+   "fieldtype": "Data",
+   "label": "Authorized By",
+   "depends_on": "eval:doc.requires_authorization==1"
+  },
+  {
+   "fieldname": "section_break_31",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "insurance_section",
+   "fieldtype": "Section Break",
+   "label": "Billing & Insurance"
+  },
+  {
+   "fieldname": "insurance_company",
+   "fieldtype": "Link",
+   "label": "Insurance Company",
+   "options": "Healthcare Insurance Company"
+  },
+  {
+   "fieldname": "insurance_policy_number",
+   "fieldtype": "Data",
+   "label": "Policy Number"
+  },
+  {
+   "fieldname": "column_break_32",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "estimated_cost",
+   "fieldtype": "Currency",
+   "label": "Estimated Total Cost"
+  },
+  {
+   "fieldname": "insurance_coverage_amount",
+   "fieldtype": "Currency",
+   "label": "Insurance Coverage Amount"
+  },
+  {
+   "fieldname": "patient_payable_amount",
+   "fieldtype": "Currency",
+   "label": "Patient Payable Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_33",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Special Instructions & Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "surgeon_notes",
+   "fieldtype": "Text",
+   "label": "Surgeon Notes"
+  },
+  {
+   "fieldname": "column_break_34",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "anesthesia_notes",
+   "fieldtype": "Text",
+   "label": "Anesthesia Notes"
+  },
+  {
+   "fieldname": "nursing_notes",
+   "fieldtype": "Text",
+   "label": "Nursing Notes"
+  },
+  {
+   "fieldname": "section_break_35",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cancellation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Cancellation"
+  },
+  {
+   "fieldname": "cancellation_section",
+   "fieldtype": "Section Break",
+   "label": "Cancellation Details"
+  },
+  {
+   "fieldname": "is_cancelled",
+   "fieldtype": "Check",
+   "label": "Is Cancelled",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "cancellation_date",
+   "fieldtype": "Datetime",
+   "label": "Cancellation Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "cancelled_by",
+   "fieldtype": "Data",
+   "label": "Cancelled By",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_36",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cancellation_reason",
+   "fieldtype": "Text",
+   "label": "Cancellation Reason"
+  },
+  {
+   "fieldname": "rescheduled",
+   "fieldtype": "Check",
+   "label": "Rescheduled",
+   "default": 0
+  },
+  {
+   "fieldname": "rescheduled_to",
+   "fieldtype": "Link",
+   "label": "Rescheduled To",
+   "options": "Surgery Booking",
+   "depends_on": "eval:doc.rescheduled==1"
+  },
+  {
+   "fieldname": "section_break_37",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "series:SUR-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Theatre & Surgery Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre & Surgery Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Theatre & Surgery Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Theatre & Surgery Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

@@ -1,0 +1,50 @@
+F
+=================================== FAILURES ===================================
+__________________ test_operational_issuance_and_advance[erp] __________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f9ec8c1b820>
+
+    def test_operational_issuance_and_advance(monkeypatch):
+        from datetime import date, timedelta
+        from velora import workflows, get_list
+        from velora.meta.registry import registry
+        today=date.today(); start=today-timedelta(days=1); expiry=today+timedelta(days=30)
+        def setup_wf(dt, label):
+            workflows.save_definition(dict(name=label,doctype=dt,state_field='workflow_state',initial_state='Pending',states=[dict(name='Pending'),dict(name='Approved',is_final=True,locks_content=True,allows_submit=True)],transitions=[dict(action='Approve',from_state='Pending',to_state='Approved',roles=['System Manager'])]))
+        def approve(d):
+            wf=workflows.document_workflow(d.doctype,d.name);workflows.act(wf['instance_id'],'Approve');return d.reload()
+        p=product('OP-ISSUE',class_of_business='Operational')
+        c=new_doc('Class of Business',class_name='Operational motor',class_code='Operational',business_type='General Insurance').insert()
+>       profile=get_doc('Insurer Profile','QA Profile')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/velora_nexsure/tests/test_foundation.py:281: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+doctype = 'Insurer Profile', name = 'QA Profile', ignore_permissions = False
+
+    def get_doc(doctype, name=None, ignore_permissions: bool = False) -> Document:
+        """get_doc("Customer", "CUST-0001") loads; get_doc({"doctype": ..., ...}) builds a new unsaved doc."""
+        if isinstance(doctype, dict):
+            values = dict(doctype)
+            return new_doc(values.pop("doctype"), **values)
+        meta = registry.get(doctype)
+        if not ignore_permissions and not has_permission(meta, "read") and not has_document_permission(meta, "read", name):
+            # Do not reveal whether an unshared record exists to a user without DocType read access.
+            from ..exceptions import PermissionDenied
+            raise PermissionDenied(f"You do not have read permission on {doctype} {name}")
+        with db.transaction() as conn:
+            t = get_table(doctype)
+            stmt = select(t).where(t.c.name == name)
+            row_scope = row_policy_sql(doctype, "read", t) if not ignore_permissions else None
+            if row_scope is not None: stmt = stmt.where(row_scope)
+            row = conn.execute(stmt).mappings().first()
+            if row is None:
+>               raise DoesNotExistError(f"{doctype} {name} does not exist")
+E               velora.exceptions.DoesNotExistError: Insurer Profile QA Profile does not exist
+
+velora/document/document.py:685: DoesNotExistError
+=========================== short test summary info ============================
+FAILED apps/velora_nexsure/tests/test_foundation.py::test_operational_issuance_and_advance[erp] - velora.exceptions.DoesNotExistError: Insurer Profile QA Profile does not exist
+!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!
+1 failed, 61 deselected in 2.18s

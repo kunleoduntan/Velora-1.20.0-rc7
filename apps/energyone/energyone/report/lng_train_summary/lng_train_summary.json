@@ -1,0 +1,18 @@
+{
+  "name": "LNG Process Train Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "LNG Process Train",
+  "description": "LNG Process Train Summary operational report.",
+  "group_by": [
+    "lng_facility_profile",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "capacity",
+      "label": "Capacity"
+    }
+  ]
+}

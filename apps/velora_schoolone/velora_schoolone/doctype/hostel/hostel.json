@@ -1,0 +1,80 @@
+{
+ "name": "Hostel",
+ "module": "SchoolOne",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "hostel_name",
+   "fieldtype": "Data",
+   "label": "Hostel Name",
+   "required": true
+  },
+  {
+   "fieldname": "campus",
+   "fieldtype": "Link",
+   "label": "Campus",
+   "required": true,
+   "options": "Campus"
+  },
+  {
+   "fieldname": "gender_type",
+   "fieldtype": "Select",
+   "label": "Gender Type",
+   "required": true,
+   "options": "Mixed\nBoys\nGirls",
+   "default": "Mixed"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Student Services User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Student Services Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "autoname": "series:SCH-HOSTEL.#####"
+}

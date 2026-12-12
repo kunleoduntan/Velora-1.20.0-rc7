@@ -1,0 +1,134 @@
+{
+ "name": "Folio Access",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Data",
+   "label": "User",
+   "required": true,
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "scope",
+   "fieldtype": "Select",
+   "label": "Scope",
+   "options": [
+    "Folio",
+    "Sensitive"
+   ],
+   "required": true,
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "basis",
+   "fieldtype": "Select",
+   "label": "Basis",
+   "options": [
+    "Treating Relationship",
+    "Custodian Role",
+    "Reason Given"
+   ],
+   "required": true,
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "accessed_at",
+   "fieldtype": "Datetime",
+   "label": "Accessed At",
+   "required": true,
+   "read_only": true
+  },
+  {
+   "fieldname": "expires_at",
+   "fieldtype": "Datetime",
+   "label": "Valid Until",
+   "read_only": true
+  },
+  {
+   "fieldname": "reason",
+   "fieldtype": "Text",
+   "label": "Reason",
+   "read_only": true
+  }
+ ],
+ "autoname": "hash",
+ "track_changes": true,
+ "sort_field": "accessed_at",
+ "description": "Who opened which patient's health folio, when, and why. Written by the system and never changed: it is the audit trail for patient privacy.",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "Medical Director",
+   "read": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

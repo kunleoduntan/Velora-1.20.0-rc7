@@ -1,0 +1,181 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Lease Agreement",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Naming Series",
+      "fieldtype": "Select",
+      "options": "LEASE-.YYYY.-",
+      "default": "LEASE-.YYYY.-"
+    },
+    {
+      "fieldname": "tenant",
+      "label": "Tenant",
+      "fieldtype": "Link",
+      "options": "Tenant",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "property",
+      "label": "Property",
+      "fieldtype": "Link",
+      "options": "Property",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "landlord",
+      "label": "Landlord",
+      "fieldtype": "Link",
+      "options": "Landlord"
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\nActive\nExpired\nTerminated\nRenewed",
+      "default": "Draft",
+      "in_list_view": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "lease_start_date",
+      "label": "Lease Start Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "lease_end_date",
+      "label": "Lease End Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "section_break_terms",
+      "label": "Rent Terms",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "rent_amount",
+      "label": "Rent Amount (per cycle, NGN)",
+      "fieldtype": "Currency",
+      "reqd": 1
+    },
+    {
+      "fieldname": "billing_cycle",
+      "label": "Billing Cycle",
+      "fieldtype": "Select",
+      "options": "Monthly\nQuarterly\nBiannual\nAnnual\nCustom",
+      "default": "Annual",
+      "reqd": 1
+    },
+    {
+      "fieldname": "custom_cycle_months",
+      "label": "Custom Cycle (months)",
+      "fieldtype": "Int",
+      "depends_on": "eval:doc.billing_cycle=='Custom'"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "escalation_rule",
+      "label": "Escalation Rule",
+      "fieldtype": "Link",
+      "options": "Rent Escalation Rule"
+    },
+    {
+      "fieldname": "security_deposit_amount",
+      "label": "Security Deposit (NGN)",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "auto_generate_invoices",
+      "label": "Auto-generate Rent Invoices",
+      "fieldtype": "Check",
+      "default": 1
+    },
+    {
+      "fieldname": "section_break_tracking",
+      "label": "Billing Tracking",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "next_invoice_date",
+      "label": "Next Invoice Date",
+      "fieldtype": "Date",
+      "read_only": 1
+    },
+    {
+      "fieldname": "total_billed",
+      "label": "Total Billed To Date (NGN)",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "total_collected",
+      "label": "Total Collected To Date (NGN)",
+      "fieldtype": "Currency",
+      "read_only": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 1,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Estate Accountant",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Underwriting Quotation Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Underwriting Quotation",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "currency"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Preliminary quotations",
+      "alias": "quotation_count"
+    }
+  ]
+}

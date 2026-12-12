@@ -1,0 +1,17 @@
+{
+  "doctype": "Report",
+  "name": "Integration Retry Queue Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "Integration Retry Queue",
+  "description": "Retry queue and dead-letter status",
+  "type": "summary",
+  "group_by": [
+    "retry_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

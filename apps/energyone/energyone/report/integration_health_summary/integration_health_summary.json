@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Integration Health Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "Integration Health Monitor",
+  "description": "Integration health by domain and status",
+  "type": "summary",
+  "group_by": [
+    "integration_domain",
+    "health_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

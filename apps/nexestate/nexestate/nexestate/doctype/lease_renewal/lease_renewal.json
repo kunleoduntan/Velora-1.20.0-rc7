@@ -1,0 +1,134 @@
+{
+ "name": "Lease Renewal",
+ "module": "NexEstate",
+ "autoname": "series:NEX-LEASE_RENEWAL.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "lease",
+   "fieldtype": "Link",
+   "label": "Lease Agreement",
+   "options": "Lease Agreement",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "renewal_date",
+   "fieldtype": "Date",
+   "label": "Renewal Date",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nConfirmed",
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "section_break_terms",
+   "fieldtype": "Section Break",
+   "label": "New Terms"
+  },
+  {
+   "fieldname": "previous_end_date",
+   "fieldtype": "Date",
+   "label": "Previous End Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "new_end_date",
+   "fieldtype": "Date",
+   "label": "New End Date",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "previous_rent_amount",
+   "fieldtype": "Currency",
+   "label": "Previous Rent Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "new_rent_amount",
+   "fieldtype": "Currency",
+   "label": "New Rent Amount",
+   "required": true
+  },
+  {
+   "fieldname": "escalation_applied_percent",
+   "fieldtype": "Float",
+   "label": "Escalation Applied (%)",
+   "read_only": true
+  },
+  {
+   "fieldname": "new_lease",
+   "fieldtype": "Link",
+   "label": "New Lease (draft)",
+   "options": "Lease Agreement",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Escalation Instalments And Handover User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Escalation Instalments And Handover Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

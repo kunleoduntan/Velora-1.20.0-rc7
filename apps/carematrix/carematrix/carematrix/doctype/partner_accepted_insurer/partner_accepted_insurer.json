@@ -1,0 +1,22 @@
+{
+  "name": "Partner Accepted Insurer",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "insurer",
+      "fieldtype": "Link",
+      "label": "Insurer / HMO",
+      "options": "Healthcare Insurance Company",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

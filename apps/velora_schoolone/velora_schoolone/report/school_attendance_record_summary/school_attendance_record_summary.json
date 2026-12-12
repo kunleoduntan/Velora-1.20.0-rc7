@@ -1,0 +1,53 @@
+{
+  "name": "School Attendance Record Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Student Attendance",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "group_by": [
+    "status",
+    "class"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "academic_term",
+      "fieldtype": "Link",
+      "options": "Academic Term",
+      "required": false
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "field": "attendance_date",
+      "op": ">="
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "field": "attendance_date",
+      "op": "<="
+    },
+    {
+      "fieldname": "school_class",
+      "fieldtype": "Link",
+      "options": "Class",
+      "required": false,
+      "field": "class"
+    }
+  ],
+  "description": "Recorded attendance events, not unique pupil days or an official attendance percentage."
+}

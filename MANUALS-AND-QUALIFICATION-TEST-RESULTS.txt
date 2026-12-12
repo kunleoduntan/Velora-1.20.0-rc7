@@ -1,0 +1,43 @@
+Initial targeted guide suite:
+....................                                                     [100%]
+20 passed, 53 deselected in 3.40s
+
+Final focused regression invocation:
+........................................................................ [ 88%]
+.........                                                                [100%]
+81 passed, 53 deselected in 8.14s
+
+Wheel packaging:
+Successfully built velora velora_erp velora_projectone velora_admin velora_governance carematrix energyone pmsone
+8 wheels verified: 119 local JavaScript files and 1176 DocType JSON files and 317 report definitions and 3 PMSOne UI/hub assets and 8 current manuals match byte-for-byte.
+
+Static preflight:
+[PASS] FRAMEWORK_VERSION: 1.20.0rc7
+[PASS] ERP_VERSION: module=2.106.33; package=2.106.33
+[PASS] FRAMEWORK_DEPENDENCY: ['velora>=1.19.41,<=1.20.0rc7', 'velora-projectone>=2.25.2']
+[PASS] ERP_TEST_IMPORT_PATH: pytest pythonpath includes apps/velora_erp
+[PASS] DOCTYPE_JSON_PARSE: 440 JSON files scanned; 0 invalid
+[PASS] DOCTYPE_DIRECTORY_NAME: 0 DocType name/path mismatches
+[PASS] LEGACY_APPS_RETIRED: Legacy apps must not be in the deployable apps directory.
+[PASS] ACTIVE_APP_LEGACY_REFERENCES: No legacy package references in active app source.
+[PASS] FRONTEND_LOCKFILE: package-lock.json
+Summary: 0 error(s), 0 warning(s)
+
+Static manual browser checks (HTML set_content; not React Desk qualification):
+PASS velora Velora Tutorial and Manual for Administrators and Developers - Powered by Velora BiZ Solutions
+PASS carematrix CareMatrix — Current manual
+PASS energyone EnergyOne — Current manual
+PASS pmsone PMSOne — Current manual
+PASS velora_admin Velora Admin — Current manual
+PASS velora_erp VeloraERP — Current manual
+PASS velora_governance Velora Governance — Current manual
+PASS velora_projectone ProjectOne — Current manual
+
+Full release gate attempt:
+== prerequisite checks (non-destructive)
+[BLOCKED] Python dependency missing: psycopg
+[BLOCKED] npm registry ping failed; verify DNS/network or use a complete offline cache.
+[BLOCKED] Set VELORA_ERP_TEST_PG_URL and VELORA_ALLOW_DISPOSABLE_DB_TESTS=YES for a dedicated disposable QA database.
+
+FAILED: prerequisites (exit 1)
+

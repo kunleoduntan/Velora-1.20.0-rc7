@@ -1,0 +1,774 @@
+{
+ "name": "Radiology Report",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "report_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Report Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "report_time",
+   "fieldtype": "Data",
+   "label": "Report Time"
+  },
+  {
+   "fieldname": "report_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Preliminary",
+    "Final",
+    "Amended",
+    "Corrected"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "study_section",
+   "fieldtype": "Section Break",
+   "label": "Study Information"
+  },
+  {
+   "fieldname": "radiology_study",
+   "fieldtype": "Link",
+   "label": "Radiology Study",
+   "options": "Radiology Study",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "examination",
+   "fieldtype": "Link",
+   "label": "Examination",
+   "options": "Radiology Examination",
+   "read_only": true
+  },
+  {
+   "fieldname": "modality",
+   "fieldtype": "Data",
+   "label": "Modality",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "study_date",
+   "fieldtype": "Date",
+   "label": "Study Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "accession_number",
+   "fieldtype": "Data",
+   "label": "Accession Number",
+   "read_only": true
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "clinical_indication",
+   "fieldtype": "Text",
+   "label": "Clinical Indication"
+  },
+  {
+   "fieldname": "relevant_history",
+   "fieldtype": "Text",
+   "label": "Relevant History"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "comparison_studies",
+   "fieldtype": "Text",
+   "label": "Comparison Studies"
+  },
+  {
+   "fieldname": "technique_tab",
+   "fieldtype": "Tab Break",
+   "label": "Technique"
+  },
+  {
+   "fieldname": "technique_section",
+   "fieldtype": "Section Break",
+   "label": "Examination Technique"
+  },
+  {
+   "fieldname": "technique",
+   "fieldtype": "Text",
+   "label": "Technique",
+   "mandatory_depends_on": "eval:doc.docstatus==1 && doc.result_source!=\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "contrast_details",
+   "fieldtype": "Text",
+   "label": "Contrast Details"
+  },
+  {
+   "fieldname": "findings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Findings"
+  },
+  {
+   "fieldname": "findings_section",
+   "fieldtype": "Section Break",
+   "label": "Radiological Findings"
+  },
+  {
+   "fieldname": "findings",
+   "fieldtype": "Text",
+   "label": "Findings",
+   "mandatory_depends_on": "eval:doc.docstatus==1 && doc.result_source!=\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "impression_tab",
+   "fieldtype": "Tab Break",
+   "label": "Impression"
+  },
+  {
+   "fieldname": "impression_section",
+   "fieldtype": "Section Break",
+   "label": "Impression & Recommendations"
+  },
+  {
+   "fieldname": "impression",
+   "fieldtype": "Text",
+   "label": "Impression",
+   "mandatory_depends_on": "eval:doc.docstatus==1 && doc.result_source!=\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "recommendations",
+   "fieldtype": "Text",
+   "label": "Recommendations"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_instructions",
+   "fieldtype": "Text",
+   "label": "Follow-up Instructions"
+  },
+  {
+   "fieldname": "critical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Critical Findings"
+  },
+  {
+   "fieldname": "critical_section",
+   "fieldtype": "Section Break",
+   "label": "Critical Findings"
+  },
+  {
+   "fieldname": "critical_findings",
+   "fieldtype": "Check",
+   "label": "Critical Findings Present",
+   "default": 0
+  },
+  {
+   "fieldname": "critical_finding_details",
+   "fieldtype": "Text",
+   "label": "Critical Finding Details"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "communicated_to",
+   "fieldtype": "Link",
+   "label": "Communicated To",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "communication_date",
+   "fieldtype": "Datetime",
+   "label": "Communication Date"
+  },
+  {
+   "fieldname": "communication_method",
+   "fieldtype": "Select",
+   "label": "Communication Method",
+   "options": [
+    "Phone",
+    "Email",
+    "In Person",
+    "EMR Message"
+   ]
+  },
+  {
+   "fieldname": "radiologist_tab",
+   "fieldtype": "Tab Break",
+   "label": "Radiologist"
+  },
+  {
+   "fieldname": "radiologist_section",
+   "fieldtype": "Section Break",
+   "label": "Reporting Radiologist"
+  },
+  {
+   "fieldname": "reporting_radiologist",
+   "fieldtype": "Link",
+   "label": "Reporting Radiologist",
+   "options": "Healthcare Practitioner",
+   "mandatory_depends_on": "eval:doc.docstatus==1 && doc.result_source!=\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "radiologist_name",
+   "fieldtype": "Data",
+   "label": "Radiologist Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "report_dictated_date",
+   "fieldtype": "Datetime",
+   "label": "Report Dictated Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "report_transcribed_date",
+   "fieldtype": "Datetime",
+   "label": "Report Transcribed Date"
+  },
+  {
+   "fieldname": "verified_by",
+   "fieldtype": "Link",
+   "label": "Verified By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "verification_date",
+   "fieldtype": "Datetime",
+   "label": "Verification Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Report Approval"
+  },
+  {
+   "fieldname": "report_approved",
+   "fieldtype": "Check",
+   "label": "Report Approved",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Datetime",
+   "label": "Approval Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Data",
+   "label": "Digital Signature"
+  },
+  {
+   "fieldname": "peer_reviewed",
+   "fieldtype": "Check",
+   "label": "Peer Reviewed",
+   "default": 0
+  },
+  {
+   "fieldname": "peer_reviewer",
+   "fieldtype": "Link",
+   "label": "Peer Reviewer",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "delivery_tab",
+   "fieldtype": "Tab Break",
+   "label": "Delivery"
+  },
+  {
+   "fieldname": "delivery_section",
+   "fieldtype": "Section Break",
+   "label": "Report Delivery"
+  },
+  {
+   "fieldname": "report_finalized",
+   "fieldtype": "Check",
+   "label": "Report Finalized",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "report_sent_date",
+   "fieldtype": "Datetime",
+   "label": "Report Sent Date"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "report_sent_to",
+   "fieldtype": "Link",
+   "label": "Report Sent To",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "delivery_method",
+   "fieldtype": "Select",
+   "label": "Delivery Method",
+   "options": [
+    "EMR",
+    "Email",
+    "Print",
+    "Fax",
+    "Patient Portal"
+   ]
+  },
+  {
+   "fieldname": "addendum_tab",
+   "fieldtype": "Tab Break",
+   "label": "Addendum"
+  },
+  {
+   "fieldname": "addendum_section",
+   "fieldtype": "Section Break",
+   "label": "Report Addendum"
+  },
+  {
+   "fieldname": "addendum_required",
+   "fieldtype": "Check",
+   "label": "Addendum Required",
+   "default": 0
+  },
+  {
+   "fieldname": "addendum_text",
+   "fieldtype": "Text",
+   "label": "Addendum Text"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "addendum_date",
+   "fieldtype": "Datetime",
+   "label": "Addendum Date"
+  },
+  {
+   "fieldname": "addendum_by",
+   "fieldtype": "Data",
+   "label": "Addendum By"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "additional_notes",
+   "fieldtype": "Text",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "request_timing_section",
+   "fieldtype": "Section Break",
+   "label": "Request & Timing"
+  },
+  {
+   "fieldname": "radiology_request",
+   "fieldtype": "Link",
+   "label": "Radiology Request",
+   "options": "Radiology Request",
+   "read_only": true
+  },
+  {
+   "fieldname": "requesting_practitioner",
+   "fieldtype": "Link",
+   "label": "Requested By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "requesting_practitioner_name",
+   "fieldtype": "Data",
+   "label": "Requester",
+   "read_only": true
+  },
+  {
+   "fieldname": "body_part",
+   "fieldtype": "Data",
+   "label": "Body Part",
+   "read_only": true
+  },
+  {
+   "fieldname": "reporting_tat_minutes",
+   "fieldtype": "Int",
+   "label": "Study to Report (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "reporting_tat_display",
+   "fieldtype": "Data",
+   "label": "Study to Report",
+   "read_only": true
+  },
+  {
+   "fieldname": "tat_exceeded",
+   "fieldtype": "Check",
+   "label": "Over Target",
+   "read_only": true
+  },
+  {
+   "fieldname": "suggested_critical_terms",
+   "fieldtype": "Text",
+   "label": "Terms to Check (suggestion only)",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_ack_section",
+   "fieldtype": "Section Break",
+   "label": "Critical Finding Acknowledgement"
+  },
+  {
+   "fieldname": "critical_acknowledged",
+   "fieldtype": "Check",
+   "label": "Acknowledged by Clinician",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_acknowledged_by",
+   "fieldtype": "Data",
+   "label": "Acknowledged By",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_acknowledged_on",
+   "fieldtype": "Datetime",
+   "label": "Acknowledged On",
+   "read_only": true
+  },
+  {
+   "fieldname": "source_section",
+   "fieldtype": "Section Break",
+   "label": "Source of Report"
+  },
+  {
+   "fieldname": "result_source",
+   "fieldtype": "Select",
+   "label": "Report From",
+   "options": [
+    "In-house",
+    "Partner Imaging Centre"
+   ],
+   "read_only": true,
+   "in_standard_filter": true,
+   "default": "In-house"
+  },
+  {
+   "fieldname": "partner_facility",
+   "fieldtype": "Link",
+   "label": "Partner Imaging Centre",
+   "options": "Partner Facility",
+   "read_only": true
+  },
+  {
+   "fieldname": "partner_accession_no",
+   "fieldtype": "Data",
+   "label": "Partner's Accession / Report No.",
+   "depends_on": "eval:doc.result_source==\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "partner_report",
+   "fieldtype": "Data",
+   "label": "Partner's Report (PDF)",
+   "depends_on": "eval:doc.result_source==\"Partner Imaging Centre\"",
+   "mandatory_depends_on": "eval:doc.result_source==\"Partner Imaging Centre\" && doc.docstatus==1"
+  },
+  {
+   "fieldname": "partner_report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "depends_on": "eval:doc.result_source==\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "cb_pr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "partner_reported_critical",
+   "fieldtype": "Check",
+   "label": "Partner Reported a Critical Finding",
+   "description": "Tick if the centre telephoned or flagged an urgent finding; this starts the critical-finding workflow",
+   "depends_on": "eval:doc.result_source==\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "examination_name",
+   "fieldtype": "Data",
+   "label": "Examination",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_images",
+   "fieldtype": "Int",
+   "label": "Images",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_series",
+   "fieldtype": "Int",
+   "label": "Series",
+   "read_only": true
+  },
+  {
+   "fieldname": "request_datetime",
+   "fieldtype": "Datetime",
+   "label": "Requested At",
+   "read_only": true
+  },
+  {
+   "fieldname": "draft_datetime",
+   "fieldtype": "Datetime",
+   "label": "First Drafted",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "report_time_section",
+   "fieldtype": "Section Break",
+   "label": "Report Time"
+  },
+  {
+   "fieldname": "report_datetime",
+   "fieldtype": "Datetime",
+   "label": "Report Date & Time",
+   "description": "Filled in when the report is finalised"
+  },
+  {
+   "fieldname": "study_datetime",
+   "fieldtype": "Datetime",
+   "label": "Study Time",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:RREP-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiology & Imaging Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Radiology & Imaging Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Radiology & Imaging Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Radiology & Imaging Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

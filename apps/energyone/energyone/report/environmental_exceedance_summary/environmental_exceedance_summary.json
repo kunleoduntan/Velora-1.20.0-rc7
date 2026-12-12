@@ -1,0 +1,17 @@
+{
+  "name": "Environmental Exceedance Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Environmental Measurement Record",
+  "description": "Environmental Exceedance Summary summary report.",
+  "group_by": [
+    "environmental_domain",
+    "exceedance"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Exceedances"
+    }
+  ]
+}

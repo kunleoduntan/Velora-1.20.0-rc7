@@ -1,0 +1,85 @@
+{
+ "name": "Underwriting Risk Assessment",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-RISK-.#####",
+ "fields": [
+  {
+   "fieldname": "quotation",
+   "label": "Quotation",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Quotation"
+  },
+  {
+   "fieldname": "assessment_date",
+   "label": "Assessment Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "risk_factors",
+   "label": "Risk Factors",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "risk_score",
+   "label": "Risk Score",
+   "fieldtype": "Int",
+   "required": true
+  },
+  {
+   "fieldname": "recommendation",
+   "label": "Recommendation",
+   "fieldtype": "Text",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Underwriting Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Underwriting Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

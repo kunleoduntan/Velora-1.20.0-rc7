@@ -1,0 +1,27 @@
+{
+  "name": "Estate Phase Link",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "phase",
+      "fieldtype": "Link",
+      "label": "Phase",
+      "options": "Estate Phase",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Planned\nUnder Construction\nCompleted",
+      "in_list_view": true
+    }
+  ],
+  "permissions": []
+}

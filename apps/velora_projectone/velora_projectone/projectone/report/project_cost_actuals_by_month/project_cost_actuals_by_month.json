@@ -1,0 +1,44 @@
+{
+ "name": "Project Cost Actuals by Month",
+ "module": "Finance",
+ "type": "summary",
+ "ref_doctype": "Project Cost Actual",
+ "roles": [
+  "System Manager",
+  "ProjectOne Viewer",
+  "ProjectOne Administrator"
+ ],
+ "description": "Monthly project spend.",
+ "group_by": [
+  "posting_date"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "amount",
+   "label": "Cost"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "posting_date",
+ "date_bucket": "month",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "posting_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "posting_date",
+   "op": "<="
+  }
+ ]
+}

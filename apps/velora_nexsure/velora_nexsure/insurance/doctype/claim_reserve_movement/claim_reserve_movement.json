@@ -1,0 +1,143 @@
+{
+ "name": "Claim Reserve Movement",
+ "module": "NexSure",
+ "is_submittable": true,
+ "track_changes": true,
+ "autoname": "series:NS-RM-.#####",
+ "fields": [
+  {
+   "fieldname": "claim_admission",
+   "label": "Claim Admission",
+   "fieldtype": "Link",
+   "options": "Claim Admission",
+   "required": true
+  },
+  {
+   "fieldname": "revised_assessment",
+   "label": "Revised Assessment",
+   "fieldtype": "Link",
+   "options": "Claim Assessment",
+   "required": true
+  },
+  {
+   "fieldname": "transaction_date",
+   "label": "Transaction Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "accounting_evidence",
+   "label": "Accounting Evidence",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "previous_reserve",
+   "label": "Previous Reserve",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "revised_reserve",
+   "label": "Revised Reserve",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "movement_amount",
+   "label": "Movement Amount",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "expense_account",
+   "label": "Expense Account",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "liability_account",
+   "label": "Liability Account",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "posting_batch",
+   "label": "Posting Batch",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "workflow_state",
+   "label": "Workflow State",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Claim Reserves User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Claim Reserves Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

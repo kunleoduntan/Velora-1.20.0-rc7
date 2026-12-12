@@ -1,0 +1,17 @@
+{
+  "name": "Runtime Worker Heartbeat Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Runtime Job Heartbeat",
+  "description": "Batch 45\u201347 operational summary for Runtime Job Heartbeat.",
+  "group_by": [
+    "worker_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "field": "worker_status",
+      "label": "Record Count"
+    }
+  ]
+}

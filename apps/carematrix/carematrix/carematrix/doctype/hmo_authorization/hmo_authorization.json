@@ -1,0 +1,485 @@
+{
+ "name": "HMO Authorization",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "health_insurance_policy",
+   "fieldtype": "Link",
+   "label": "Policy",
+   "options": "Health Insurance Policy",
+   "required": true
+  },
+  {
+   "fieldname": "hmo",
+   "fieldtype": "Link",
+   "label": "HMO",
+   "options": "Healthcare Insurance Company",
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "enrollee_id",
+   "fieldtype": "Data",
+   "label": "Enrollee ID",
+   "read_only": true
+  },
+  {
+   "fieldname": "hmo_plan",
+   "fieldtype": "Link",
+   "label": "Plan",
+   "options": "HMO Plan",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "request_type",
+   "fieldtype": "Select",
+   "label": "Request For",
+   "options": [
+    "Outpatient Service",
+    "Investigation",
+    "Medication",
+    "Procedure or Surgery",
+    "Admission",
+    "Emergency Notification",
+    "Extension",
+    "Referral"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Requested",
+    "Approved",
+    "Partially Approved",
+    "Denied",
+    "Expired",
+    "Cancelled",
+    "Closed"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "urgency",
+   "fieldtype": "Select",
+   "label": "Urgency",
+   "options": [
+    "Routine",
+    "Urgent",
+    "Emergency"
+   ],
+   "default": "Routine"
+  },
+  {
+   "fieldname": "extension_of",
+   "fieldtype": "Link",
+   "label": "Extension Of",
+   "options": "HMO Authorization",
+   "depends_on": "eval:doc.request_type==\"Extension\"",
+   "mandatory_depends_on": "eval:doc.request_type==\"Extension\""
+  },
+  {
+   "fieldname": "ctx_sec",
+   "fieldtype": "Section Break",
+   "label": "Where it Applies"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Visit",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "emergency_visit",
+   "fieldtype": "Link",
+   "label": "Emergency Visit",
+   "options": "Emergency Visit"
+  },
+  {
+   "fieldname": "request_sec",
+   "fieldtype": "Section Break",
+   "label": "Request"
+  },
+  {
+   "fieldname": "requested_by",
+   "fieldtype": "Data",
+   "label": "Requested By",
+   "read_only": true
+  },
+  {
+   "fieldname": "requested_on",
+   "fieldtype": "Datetime",
+   "label": "Requested On",
+   "read_only": true
+  },
+  {
+   "fieldname": "request_channel",
+   "fieldtype": "Select",
+   "label": "Sent Through",
+   "options": [
+    "Portal",
+    "Phone",
+    "Email",
+    "Fax",
+    "In Person"
+   ]
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "diagnosis_code",
+   "fieldtype": "Data",
+   "label": "ICD-10 Code"
+  },
+  {
+   "fieldname": "clinical_justification",
+   "fieldtype": "Text",
+   "label": "Clinical Justification"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Services Asked For",
+   "options": "HMO Authorization Item"
+  },
+  {
+   "fieldname": "estimated_total",
+   "fieldtype": "Currency",
+   "label": "Estimated Total",
+   "read_only": true
+  },
+  {
+   "fieldname": "response_sec",
+   "fieldtype": "Section Break",
+   "label": "HMO Response"
+  },
+  {
+   "fieldname": "responded_on",
+   "fieldtype": "Datetime",
+   "label": "Responded On",
+   "read_only": true
+  },
+  {
+   "fieldname": "hmo_contact",
+   "fieldtype": "Data",
+   "label": "Person at the HMO",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_code",
+   "fieldtype": "Data",
+   "label": "Approval Code",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Date",
+   "label": "Valid From",
+   "read_only": true
+  },
+  {
+   "fieldname": "valid_to",
+   "fieldtype": "Date",
+   "label": "Valid To",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_total",
+   "fieldtype": "Currency",
+   "label": "Total Approved",
+   "read_only": true
+  },
+  {
+   "fieldname": "approved_days",
+   "fieldtype": "Int",
+   "label": "Days Approved",
+   "read_only": true
+  },
+  {
+   "fieldname": "days_used",
+   "fieldtype": "Int",
+   "label": "Days Used",
+   "read_only": true
+  },
+  {
+   "fieldname": "used_amount",
+   "fieldtype": "Currency",
+   "label": "Used So Far",
+   "read_only": true
+  },
+  {
+   "fieldname": "remaining_amount",
+   "fieldtype": "Currency",
+   "label": "Remaining",
+   "read_only": true
+  },
+  {
+   "fieldname": "conditions",
+   "fieldtype": "Text",
+   "label": "Conditions",
+   "read_only": true
+  },
+  {
+   "fieldname": "denial_reason_code",
+   "fieldtype": "Link",
+   "label": "Denial Reason",
+   "options": "HMO Denial Reason",
+   "read_only": true
+  },
+  {
+   "fieldname": "denial_reason",
+   "fieldtype": "Text",
+   "label": "Denial Details",
+   "read_only": true
+  },
+  {
+   "fieldname": "timing_sec",
+   "fieldtype": "Section Break",
+   "label": "Timing"
+  },
+  {
+   "fieldname": "turnaround_hours",
+   "fieldtype": "Float",
+   "label": "Hours to Respond",
+   "read_only": true
+  },
+  {
+   "fieldname": "sla_breached",
+   "fieldtype": "Check",
+   "label": "Slower Than Target",
+   "read_only": true
+  },
+  {
+   "fieldname": "notification_due_by",
+   "fieldtype": "Datetime",
+   "label": "Emergency Notification Due By",
+   "read_only": true
+  },
+  {
+   "fieldname": "notified_on",
+   "fieldtype": "Datetime",
+   "label": "HMO Notified On",
+   "read_only": true
+  },
+  {
+   "fieldname": "notification_overdue",
+   "fieldtype": "Check",
+   "label": "Notification Overdue",
+   "read_only": true
+  },
+  {
+   "fieldname": "ov_sec",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:AUTH-.#####",
+ "track_changes": true,
+ "title_field": "patient_name",
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Front Desk Insurance Authorisation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Insurance Authorisation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Insurance & HMO Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Insurance & HMO Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

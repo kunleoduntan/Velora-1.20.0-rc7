@@ -1,0 +1,31 @@
+{
+  "name": "Medical Department Service",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "service_name",
+      "fieldtype": "Data",
+      "label": "Service Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_code",
+      "fieldtype": "Data",
+      "label": "Service Code"
+    },
+    {
+      "fieldname": "default_price",
+      "fieldtype": "Currency",
+      "label": "Default Price"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

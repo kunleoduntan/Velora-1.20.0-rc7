@@ -1,0 +1,110 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Release Evidence",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Evidence index for release verification and sign-off.",
+ "fields": [
+  {
+   "fieldname": "release_verification",
+   "label": "Release Verification",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "EnergyOne Release Verification"
+  },
+  {
+   "fieldname": "evidence_type",
+   "label": "Evidence Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Test Result\nValidation Report\nSource Checksum\nDeployment Log\nReview Sign-off"
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "evidence_description",
+   "label": "Evidence Description",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "evidence_checksum",
+   "label": "Evidence Checksum",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "evidence_date",
+   "label": "Evidence Date",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "verified",
+   "label": "Verified",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "verified_by",
+   "label": "Verified By",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Mortality Rate",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "age",
+      "label": "Age",
+      "fieldtype": "Int",
+      "required": true
+    },
+    {
+      "fieldname": "annual_probability_percent",
+      "label": "Annual Probability Percent",
+      "fieldtype": "Float",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

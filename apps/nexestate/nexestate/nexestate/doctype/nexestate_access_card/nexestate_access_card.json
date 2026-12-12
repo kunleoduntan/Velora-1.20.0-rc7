@@ -1,0 +1,87 @@
+{
+  "name": "NexEstate Access Card",
+  "module": "NexEstate",
+  "autoname": "field:card_number",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "card_number",
+      "fieldtype": "Data",
+      "label": "Card Number",
+      "required": true,
+      "unique": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "card_type",
+      "fieldtype": "Select",
+      "label": "Card Type",
+      "options": "RFID\nBiometric\nMobile\nQR Code",
+      "default": "RFID"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "holder_type",
+      "fieldtype": "Select",
+      "label": "Holder Type",
+      "options": "Tenant\nLandlord\nEmployee",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "holder",
+      "fieldtype": "Data",
+      "label": "Holder",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Validity"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Active\nSuspended\nCancelled",
+      "in_list_view": true,
+      "default": "Active"
+    },
+    {
+      "fieldname": "issued_date",
+      "fieldtype": "Date",
+      "label": "Issued Date"
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

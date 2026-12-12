@@ -1,0 +1,81 @@
+{
+  "name": "Tenant Reference Check",
+  "module": "NexEstate",
+  "autoname": "series:NEX-TENANT_REFERENCE_C.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "tenant_application",
+      "fieldtype": "Link",
+      "label": "Tenant Application",
+      "options": "Tenant Application",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reference_name",
+      "fieldtype": "Data",
+      "label": "Reference Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reference_type",
+      "fieldtype": "Select",
+      "label": "Reference Type",
+      "options": "Employer\nPrevious Landlord\nPersonal",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "contact_info",
+      "fieldtype": "Data",
+      "label": "Contact Info"
+    },
+    {
+      "fieldname": "verification_status",
+      "fieldtype": "Select",
+      "label": "Verification Status",
+      "options": "Pending\nVerified\nFailed",
+      "in_list_view": true,
+      "default": "Pending"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Text",
+      "label": "Remarks"
+    },
+    {
+      "fieldname": "verified_by",
+      "fieldtype": "Data",
+      "label": "Verified By",
+      "read_only": true
+    },
+    {
+      "fieldname": "verified_on",
+      "fieldtype": "Date",
+      "label": "Verified On",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

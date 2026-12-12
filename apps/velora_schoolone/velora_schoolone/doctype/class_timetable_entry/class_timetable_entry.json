@@ -1,0 +1,113 @@
+{
+ "name": "Class Timetable Entry",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "class_timetable",
+   "fieldtype": "Link",
+   "options": "Class Timetable",
+   "label": "Class Timetable",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "day_of_week",
+   "fieldtype": "Select",
+   "label": "Day of Week",
+   "options": "Monday\nTuesday\nWednesday\nThursday\nFriday\nSaturday\nSunday",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "timetable_period",
+   "fieldtype": "Link",
+   "options": "Timetable Period",
+   "label": "Period",
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "column_break_entry",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "subject",
+   "fieldtype": "Link",
+   "options": "Subject",
+   "label": "Subject",
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "teacher",
+   "fieldtype": "Link",
+   "options": "Teacher",
+   "label": "Teacher",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Indexed and filterable directly — this is what makes 'my timetable' a single query for a teacher instead of a scan across every class's entries.",
+   "required": true
+  },
+  {
+   "fieldname": "room",
+   "fieldtype": "Data",
+   "label": "Room"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Academic Planning User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Academic Planning Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-CLASS-TIMETABLE-ENTRY.#####"
+}

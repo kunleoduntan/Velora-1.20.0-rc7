@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Field Checklist Catalogue",
+  "module": "EnergyOne",
+  "ref_doctype": "Field Experience Checklist",
+  "description": "Batch 36 checklist catalogue",
+  "type": "summary",
+  "group_by": [
+    "domain",
+    "active"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

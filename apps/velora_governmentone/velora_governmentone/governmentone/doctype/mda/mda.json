@@ -1,0 +1,227 @@
+{
+ "name": "MDA",
+ "module": "GovernmentOne",
+ "autoname": "field:mda_code",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "mda_name",
+   "fieldtype": "Data",
+   "label": "Mda Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "mda_code",
+   "fieldtype": "Data",
+   "label": "Mda Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "mda_type",
+   "fieldtype": "Link",
+   "label": "Mda Type",
+   "options": "MDA Type",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "government",
+   "fieldtype": "Link",
+   "label": "Government",
+   "options": "Government",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "cb_m1",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "parent_mda",
+   "fieldtype": "Link",
+   "label": "Parent MDA",
+   "options": "MDA"
+  },
+  {
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group"
+  },
+  {
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "in_list_view": true,
+   "default": 1
+  },
+  {
+   "fieldname": "sb_acct",
+   "fieldtype": "Section Break",
+   "label": "Accounting Links"
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Centre",
+   "read_only": false
+  },
+  {
+   "fieldname": "cb_m2",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Department"
+  },
+  {
+   "fieldname": "default_currency",
+   "fieldtype": "Link",
+   "label": "Default Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "sb_lead",
+   "fieldtype": "Section Break",
+   "label": "Leadership"
+  },
+  {
+   "fieldname": "head_of_mda",
+   "fieldtype": "Link",
+   "label": "Head of MDA",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "head_designation",
+   "fieldtype": "Data",
+   "label": "Head Designation"
+  },
+  {
+   "fieldname": "cb_m3",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "accounting_officer",
+   "fieldtype": "Link",
+   "label": "Accounting Officer",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "finance_officer",
+   "fieldtype": "Link",
+   "label": "Finance Officer",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "sb_class",
+   "fieldtype": "Section Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "sector",
+   "fieldtype": "Data",
+   "label": "Sector"
+  },
+  {
+   "fieldname": "administrative_classification",
+   "fieldtype": "Link",
+   "label": "Administrative Classification",
+   "options": "Classification"
+  },
+  {
+   "fieldname": "cb_m4",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "functional_classification",
+   "fieldtype": "Link",
+   "label": "Functional Classification",
+   "options": "Classification"
+  },
+  {
+   "fieldname": "sb_contact",
+   "fieldtype": "Section Break",
+   "label": "Contact"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Text",
+   "label": "Address"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "cb_m5",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "create": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "GovernmentOne Institutional Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Institutional Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

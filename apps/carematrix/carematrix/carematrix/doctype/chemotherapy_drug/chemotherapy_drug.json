@@ -1,0 +1,75 @@
+{
+  "name": "Chemotherapy Drug",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "drug_name",
+      "fieldtype": "Data",
+      "label": "Drug Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dosage",
+      "fieldtype": "Float",
+      "label": "Dosage",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dosage_unit",
+      "fieldtype": "Select",
+      "label": "Dosage Unit",
+      "options": [
+        "mg",
+        "g",
+        "mg/m2",
+        "g/m2",
+        "mg/kg",
+        "IU",
+        "Units"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_v0rr0",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Select",
+      "label": "Route",
+      "options": [
+        "Intravenous",
+        "Oral",
+        "Intramuscular",
+        "Subcutaneous",
+        "Intrathecal",
+        "Intraperitoneal"
+      ]
+    },
+    {
+      "fieldname": "rate",
+      "fieldtype": "Data",
+      "label": "Infusion Rate"
+    },
+    {
+      "fieldname": "column_break_or0bw",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "duration",
+      "fieldtype": "Int",
+      "label": "Duration (minutes)"
+    },
+    {
+      "fieldname": "sequence",
+      "fieldtype": "Int",
+      "label": "Sequence",
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

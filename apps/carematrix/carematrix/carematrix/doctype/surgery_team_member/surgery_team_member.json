@@ -1,0 +1,153 @@
+{
+  "name": "Surgery Team Member",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "team_member",
+      "fieldtype": "Link",
+      "label": "Team Member",
+      "options": "Healthcare Practitioner",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "team_member_name",
+      "fieldtype": "Data",
+      "label": "Team Member Name",
+      "read_only": true,
+      "in_list_view": true,
+      "fetch_from": "team_member.practitioner_name"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Select",
+      "label": "Role",
+      "options": [
+        "Primary Surgeon",
+        "Assistant Surgeon",
+        "Anesthesiologist",
+        "Anesthesia Assistant",
+        "Scrub Nurse",
+        "Circulating Nurse",
+        "Surgical Technologist",
+        "First Assistant",
+        "Resident",
+        "Fellow",
+        "Medical Student",
+        "Perfusionist",
+        "Radiology Technician",
+        "Nurse Anesthetist",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "specialty",
+      "fieldtype": "Link",
+      "label": "Specialty",
+      "options": "Medical Department",
+      "read_only": true,
+      "fetch_from": "team_member.department"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "is_primary",
+      "fieldtype": "Check",
+      "label": "Is Primary",
+      "default": 0
+    },
+    {
+      "fieldname": "is_required",
+      "fieldtype": "Check",
+      "label": "Is Required",
+      "default": 1
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Scheduled",
+        "Confirmed",
+        "In Progress",
+        "Completed",
+        "Cancelled",
+        "Replaced",
+        "No Show"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "confirmed",
+      "fieldtype": "Check",
+      "label": "Confirmed",
+      "default": 0
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "start_time",
+      "fieldtype": "Datetime",
+      "label": "Start Time"
+    },
+    {
+      "fieldname": "end_time",
+      "fieldtype": "Datetime",
+      "label": "End Time"
+    },
+    {
+      "fieldname": "column_break_5",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "duration_hours",
+      "fieldtype": "Float",
+      "label": "Duration (Hours)",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_6",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "contact_number",
+      "fieldtype": "Data",
+      "label": "Contact Number",
+      "read_only": true,
+      "fetch_from": "team_member.mobile"
+    },
+    {
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "label": "Email",
+      "read_only": true,
+      "fetch_from": "team_member.email"
+    },
+    {
+      "fieldname": "section_break_7",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

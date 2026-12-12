@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "EnergyOne Deployment Profile Status",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Deployment Profile",
+  "description": "Batch 35 deployment profile status",
+  "type": "summary",
+  "group_by": [
+    "environment",
+    "active"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

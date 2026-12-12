@@ -1,0 +1,36 @@
+{
+  "name": "Product Version Factor",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "factor_name",
+      "label": "Factor Name",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "factor_value",
+      "label": "Factor Value",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "rate_adjustment_type",
+      "label": "Rate Adjustment Type",
+      "fieldtype": "Select",
+      "required": true,
+      "options": "Loading\nDiscount"
+    },
+    {
+      "fieldname": "rate_adjustment_percent",
+      "label": "Rate Adjustment Percent",
+      "fieldtype": "Currency",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

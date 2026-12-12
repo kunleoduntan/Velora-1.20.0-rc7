@@ -1,0 +1,205 @@
+{
+ "name": "Environmental Measurement Record",
+ "module": "EnergyOne",
+ "description": "Environmental monitoring measurement, limits and exception record.",
+ "track_changes": true,
+ "autoname": "series:EMR-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "measurement_title",
+   "label": "Measurement Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "environmental_domain",
+   "label": "Domain",
+   "fieldtype": "Select",
+   "options": "Air Emissions\nEffluent\nAmbient Air\nNoise\nWater\nSoil\nWaste\nOther",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measurement_point",
+   "label": "Measurement Point",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "measurement_date",
+   "label": "Measurement Date",
+   "fieldtype": "Datetime",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "parameter",
+   "label": "Parameter",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measured_value",
+   "label": "Measured Value",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "unit",
+   "label": "Unit",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "limit_value",
+   "label": "Applicable Limit",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "limit_operator",
+   "label": "Limit Operator",
+   "fieldtype": "Select",
+   "options": "Maximum\nMinimum\nRange"
+  },
+  {
+   "fieldname": "lower_limit",
+   "label": "Lower Limit",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "upper_limit",
+   "label": "Upper Limit",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "exceedance",
+   "label": "Exceedance",
+   "fieldtype": "Check",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "quality_status",
+   "label": "Quality Status",
+   "fieldtype": "Select",
+   "options": "Valid\nEstimated\nInvalid\nPending Review",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "sampling_method",
+   "label": "Sampling Method",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "laboratory_reference",
+   "label": "Laboratory Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "sample_reference",
+   "label": "Sample Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "reviewer_reference",
+   "label": "Reviewer Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "reviewed_at",
+   "label": "Reviewed At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "exceedance_explanation",
+   "label": "Exceedance Explanation",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "remarks",
+   "label": "Remarks",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "write": false,
+   "create": false,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Environment User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Health, Safety & Environment Environment Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Health, Safety & Environment Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

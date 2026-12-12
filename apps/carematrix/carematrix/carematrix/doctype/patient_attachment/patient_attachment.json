@@ -1,0 +1,54 @@
+{
+  "name": "Patient Attachment",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "document_type",
+      "fieldtype": "Select",
+      "label": "Document Type",
+      "options": [
+        "Lab Report",
+        "Radiology Image",
+        "Discharge Summary",
+        "Consent Form",
+        "Insurance Card",
+        "ID Document",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "document_name",
+      "fieldtype": "Data",
+      "label": "Document Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "file_url",
+      "fieldtype": "Data",
+      "label": "File",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "upload_date",
+      "fieldtype": "Date",
+      "label": "Upload Date"
+    },
+    {
+      "fieldname": "uploaded_by",
+      "fieldtype": "Data",
+      "label": "Uploaded By"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

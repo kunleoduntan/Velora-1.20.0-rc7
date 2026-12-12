@@ -1,0 +1,85 @@
+{
+ "name": "Underwriting Distribution Partner",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-DP-.#####",
+ "fields": [
+  {
+   "fieldname": "partner_name",
+   "label": "Partner Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "partner_type",
+   "label": "Partner Type",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Broker\nAgent\nBancassurance\nDirect"
+  },
+  {
+   "fieldname": "appointment_reference",
+   "label": "Appointment Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "effective_from",
+   "label": "Effective From",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "effective_to",
+   "label": "Effective To",
+   "fieldtype": "Date",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Distribution And Operational Monitoring User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Distribution And Operational Monitoring Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

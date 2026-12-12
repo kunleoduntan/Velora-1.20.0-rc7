@@ -1,0 +1,39 @@
+{
+  "name": "NexEstate Insurance Claim",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "claim_date",
+      "fieldtype": "Date",
+      "label": "Claim Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Data",
+      "label": "Description",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "claim_amount",
+      "fieldtype": "Currency",
+      "label": "Claim Amount (NGN)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Filed\nApproved\nRejected\nSettled",
+      "in_list_view": true,
+      "default": "Filed"
+    }
+  ],
+  "permissions": []
+}

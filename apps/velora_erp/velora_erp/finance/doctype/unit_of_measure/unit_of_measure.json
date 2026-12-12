@@ -1,0 +1,117 @@
+{
+ "name": "Unit of Measure",
+ "module": "Finance",
+ "autoname": "field:uom_name",
+ "description": "Units used to stock, buy and sell items.",
+ "fields": [
+  {
+   "fieldname": "uom_name",
+   "fieldtype": "Data",
+   "label": "Uom Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "must_be_whole_number",
+   "fieldtype": "Check",
+   "label": "Must Be Whole Number",
+   "description": "Quantities in this unit cannot have decimals (for example Nos)."
+  },
+  {
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "report": true,
+   "email": true,
+   "share": true,
+   "import": true
+  },
+  {
+   "role": "Inventory Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "report": true,
+   "email": true
+  },
+  {
+   "role": "Finance Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "export": 1,
+   "print": 1,
+   "report": true,
+   "email": true
+  },
+  {
+   "role": "Storekeeper",
+   "read": 1,
+   "export": 1,
+   "print": 1,
+   "report": true,
+   "email": true
+  },
+  {
+   "role": "Accountant",
+   "read": 1,
+   "export": 1,
+   "print": 1,
+   "report": true,
+   "email": true
+  },
+  {
+   "role": "Auditor",
+   "read": 1,
+   "export": 1,
+   "print": 1,
+   "report": true,
+   "email": true
+  },
+  {
+   "role": "Stores Management Inventory Masters User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Stores Management Inventory Masters Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Stores Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Stores Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

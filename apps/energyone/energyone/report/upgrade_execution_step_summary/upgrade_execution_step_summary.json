@@ -1,0 +1,17 @@
+{
+  "name": "Upgrade Execution Step Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Upgrade Execution Step",
+  "description": "Batch 45\u201347 operational summary for Upgrade Execution Step.",
+  "group_by": [
+    "step_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "field": "step_status",
+      "label": "Record Count"
+    }
+  ]
+}

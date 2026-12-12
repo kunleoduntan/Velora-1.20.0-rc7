@@ -1,0 +1,52 @@
+{
+  "name": "Surgical Instrument Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "instrument_name",
+      "fieldtype": "Data",
+      "label": "Instrument Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "instrument_code",
+      "fieldtype": "Data",
+      "label": "Instrument Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity_required",
+      "fieldtype": "Int",
+      "label": "Quantity Required",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity_available",
+      "fieldtype": "Int",
+      "label": "Quantity Available",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "sterilization_status",
+      "fieldtype": "Select",
+      "label": "Sterilization Status",
+      "options": [
+        "Sterile",
+        "Non-Sterile",
+        "In Sterilization",
+        "Expired"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

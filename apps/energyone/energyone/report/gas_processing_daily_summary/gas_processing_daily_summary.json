@@ -1,0 +1,28 @@
+{
+  "name": "Gas Processing Daily Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Gas Processing Daily Report",
+  "description": "Gas Processing Daily Summary midstream operational report.",
+  "group_by": [
+    "gas_processing_train",
+    "operating_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "gas_inlet_volume",
+      "label": "Gas Inlet"
+    },
+    {
+      "fn": "sum",
+      "field": "gas_processed_volume",
+      "label": "Gas Processed"
+    },
+    {
+      "fn": "sum",
+      "field": "gas_flared_volume",
+      "label": "Gas Flared"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /tmp/ns/velora_nexsure
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: velora_nexsure
+  Building wheel for velora_nexsure (pyproject.toml): started
+  Building wheel for velora_nexsure (pyproject.toml): finished with status 'done'
+  Created wheel for velora_nexsure: filename=velora_nexsure-1.0.0a4-py3-none-any.whl size=143237 sha256=3bb35cc7262e827e069f90f599597914a1f66d5d59889630107279cde116dc3e
+  Stored in directory: /tmp/pip-ephem-wheel-cache-d9wl6z78/wheels/f4/2d/89/b01a4268e9732d67833e6960fba6a23e2e2141ee1761bcb9d1
+Successfully built velora_nexsure

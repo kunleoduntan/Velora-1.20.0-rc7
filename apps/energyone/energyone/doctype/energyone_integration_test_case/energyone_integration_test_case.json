@@ -1,0 +1,123 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Integration Test Case",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Release integration test catalogue and results.",
+ "fields": [
+  {
+   "fieldname": "test_code",
+   "label": "Test Code",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "test_name",
+   "label": "Test Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "test_domain",
+   "label": "Test Domain",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "test_type",
+   "label": "Test Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Unit\nMetadata\nIntegration\nEnd to End\nUpgrade"
+  },
+  {
+   "fieldname": "expected_result",
+   "label": "Expected Result",
+   "fieldtype": "Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "test_status",
+   "label": "Test Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Not Run\nPassed\nFailed\nBlocked"
+  },
+  {
+   "fieldname": "last_run_date",
+   "label": "Last Run Date",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "actual_result",
+   "label": "Actual Result",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "failure_reference",
+   "label": "Failure Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "mandatory_for_release",
+   "label": "Mandatory for Release",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

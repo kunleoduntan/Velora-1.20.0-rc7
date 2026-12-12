@@ -1,0 +1,19 @@
+{
+  "name": "Government Treasury Transfer Reconciliation",
+  "module": "GovernmentOne",
+  "type": "script",
+  "ref_doctype": "Treasury Transfer",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Native source-backed GovernmentOne reconciliation; Administrator only during alpha.",
+  "filters": [
+    {
+      "fieldname": "fiscal_year",
+      "label": "Financial Year",
+      "fieldtype": "Link",
+      "options": "Financial Year",
+      "required": true
+    }
+  ]
+}

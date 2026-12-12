@@ -1,0 +1,33 @@
+{
+  "name": "HMO Denial Analysis",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "Insurance Claim",
+  "roles": [
+    "System Manager",
+    "Hospital Administrator",
+    "HMO Officer",
+    "Billing Officer",
+    "Internal Auditor",
+    "Medical Director"
+  ],
+  "description": "Why HMOs refuse claims: by HMO and denial category, the amount refused and its share of everything billed to that HMO.",
+  "filters": [
+    {
+      "fieldname": "hmo",
+      "label": "HMO",
+      "fieldtype": "Link",
+      "options": "Healthcare Insurance Company"
+    },
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+ {
+  "name": "SchoolOne Institution User",
+  "description": "Can work with institution in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Institution Manager",
+  "description": "Can manage and approve institution in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Student And Staff User",
+  "description": "Can work with student and staff in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Student And Staff Manager",
+  "description": "Can manage and approve student and staff in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Admissions User",
+  "description": "Can work with admissions in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Admissions Manager",
+  "description": "Can manage and approve admissions in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Academic Planning User",
+  "description": "Can work with academic planning in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Academic Planning Manager",
+  "description": "Can manage and approve academic planning in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Assessment User",
+  "description": "Can work with assessment in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Assessment Manager",
+  "description": "Can manage and approve assessment in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Digital Learning User",
+  "description": "Can work with digital learning in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Digital Learning Manager",
+  "description": "Can manage and approve digital learning in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Enrollment Nursery User",
+  "description": "Can work with enrollment & nursery in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Enrollment Nursery Manager",
+  "description": "Can manage and approve enrollment & nursery in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Fees And Billing User",
+  "description": "Can work with fees and billing in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Fees And Billing Manager",
+  "description": "Can manage and approve fees and billing in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Student Services User",
+  "description": "Can work with student services in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Student Services Manager",
+  "description": "Can manage and approve student services in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Self Service Access User",
+  "description": "Can work with self-service access in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Self Service Access Manager",
+  "description": "Can manage and approve self-service access in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Viewer",
+  "description": "Read-only access to everything in SchoolOne"
+ },
+ {
+  "name": "SchoolOne Administrator",
+  "description": "Role used by velora_schoolone permissions"
+ }
+]

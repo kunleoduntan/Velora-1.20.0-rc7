@@ -1,0 +1,4 @@
+# Wave 07 — Batches 31–35
+Added investment/rules.py and test_investment.py: valuation aggregation, NOI/yield/ROI, conventional annual IRR, legal case and notice validation, insurance policy dates and aggregate claim limits, debtor ageing and restructuring.
+All 72 cumulative unittest tests passed; see wave07_tests.txt.
+These are pure domain functions, not native Velora controllers. Evidence, authorisation, historical receipt cutoffs, policy terms, currency and transaction scope must be verified by native adapters. Insurance claim_date is assumed to be the covered event date; actual loss/reporting dates and policy terms require separate treatment. No automatic legal enforcement or ledger postings. No new npm dependencies. Native integration, metadata mapping and production qualification remain outstanding.

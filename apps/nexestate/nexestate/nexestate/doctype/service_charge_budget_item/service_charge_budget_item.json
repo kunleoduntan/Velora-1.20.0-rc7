@@ -1,0 +1,27 @@
+{
+  "name": "Service Charge Budget Item",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "category",
+      "fieldtype": "Link",
+      "label": "Category",
+      "options": "Service Charge Category",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "budgeted_amount",
+      "fieldtype": "Currency",
+      "label": "Budgeted Amount (NGN)",
+      "required": true,
+      "in_list_view": true
+    }
+  ],
+  "permissions": []
+}

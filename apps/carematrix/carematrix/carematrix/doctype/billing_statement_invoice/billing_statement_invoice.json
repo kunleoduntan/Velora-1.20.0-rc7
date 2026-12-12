@@ -1,0 +1,58 @@
+{
+  "name": "Billing Statement Invoice",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "invoice",
+      "fieldtype": "Link",
+      "label": "Invoice",
+      "options": "Patient Invoice",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "invoice_date",
+      "fieldtype": "Date",
+      "label": "Invoice Date",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "invoice_amount",
+      "fieldtype": "Currency",
+      "label": "Invoice Amount",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount_paid",
+      "fieldtype": "Currency",
+      "label": "Amount Paid",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "balance",
+      "fieldtype": "Currency",
+      "label": "Balance",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "payment_status",
+      "fieldtype": "Select",
+      "label": "Payment Status",
+      "options": [
+        "Unpaid",
+        "Partially Paid",
+        "Paid",
+        "Overdue"
+      ],
+      "read_only": true,
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

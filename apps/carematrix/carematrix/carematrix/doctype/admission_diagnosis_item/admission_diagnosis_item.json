@@ -1,0 +1,51 @@
+{
+  "name": "Admission Diagnosis Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "diagnosis",
+      "fieldtype": "Link",
+      "label": "Diagnosis",
+      "options": "Clinical Diagnosis",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "diagnosis_type",
+      "fieldtype": "Select",
+      "label": "Diagnosis Type",
+      "options": [
+        "Primary",
+        "Secondary",
+        "Comorbidity",
+        "Complication"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "icd_code",
+      "fieldtype": "Data",
+      "label": "ICD Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": [
+        "Mild",
+        "Moderate",
+        "Severe",
+        "Critical"
+      ]
+    },
+    {
+      "fieldname": "diagnosed_date",
+      "fieldtype": "Date",
+      "label": "Diagnosed Date"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

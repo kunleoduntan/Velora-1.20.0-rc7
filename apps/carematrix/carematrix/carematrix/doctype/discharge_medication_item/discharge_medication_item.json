@@ -1,0 +1,55 @@
+{
+  "name": "Discharge Medication Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication_name",
+      "fieldtype": "Data",
+      "label": "Medication Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dosage",
+      "fieldtype": "Data",
+      "label": "Dosage",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Data",
+      "label": "Frequency",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "duration",
+      "fieldtype": "Data",
+      "label": "Duration"
+    },
+    {
+      "fieldname": "quantity_dispensed",
+      "fieldtype": "Int",
+      "label": "Quantity Dispensed"
+    },
+    {
+      "fieldname": "refills",
+      "fieldtype": "Int",
+      "label": "Refills"
+    },
+    {
+      "fieldname": "instructions",
+      "fieldtype": "Text",
+      "label": "Patient Instructions"
+    },
+    {
+      "fieldname": "is_new_medication",
+      "fieldtype": "Check",
+      "label": "New Medication",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

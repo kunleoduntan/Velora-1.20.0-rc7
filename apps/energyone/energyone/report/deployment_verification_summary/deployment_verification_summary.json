@@ -1,0 +1,17 @@
+{
+  "name": "Deployment Verification Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Deployment Environment Verification",
+  "description": "Batch 45\u201347 operational summary for Deployment Environment Verification.",
+  "group_by": [
+    "verification_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "field": "verification_status",
+      "label": "Record Count"
+    }
+  ]
+}

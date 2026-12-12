@@ -1,0 +1,8 @@
+# Velora 1.19.35 — corrective source candidate
+Baseline 1.19.34 / ERP 2.106.25. Existing accounting code and application versions unchanged.
+
+Navigation: default menu now groups existing authorized sections into collapsible Framework, Finance, HR & Payroll, Tax, Treasury & Investments and other module areas. Module report links share the area mapping. Custom branding navigation remains separate. Existing company switcher and administration changes retained. No new authorization rules. Native details and existing search/collapse handlers adapted. Browser behavior and full typecheck not verified.
+
+Validation: four focused period-close and statutory remittance tests passed. Static preflight and legacy UI scan passed. App.tsx transpilation syntax check passed (not full typecheck). Additional accounting suite timed out; no result claimed. Release gate failed at prerequisites: psycopg missing, incomplete offline npm cache, no dedicated PostgreSQL QA target, Chromium unavailable. Inherited Desk assets are stale. No qualified installation bundle.
+
+Remaining: financial instrument modification, investment impairment, historical ECL, cross-currency unapplied settlements/interbank FX, full statutory reconciliation, delegated financial control permissions and exception ownership, controlled reopening. These are not implemented by this update. Preserve restrictions and existing controls; no unsupported GL postings. Full regression, fresh build, browser, PostgreSQL, migration and staging recovery remain mandatory. Follow v1.19.33 staging instructions and scripts/release_gate.sh; do not deploy to production based on this candidate.

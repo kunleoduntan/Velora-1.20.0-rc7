@@ -1,0 +1,528 @@
+{
+ "name": "Patient Satisfaction Survey",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "survey_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Survey Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "fetch_from": "patient.patient_name"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age",
+   "fetch_from": "patient.age"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": [
+    "Male",
+    "Female",
+    "Other",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "in_standard_filter": true,
+   "description": "Optional ERP reference: Department. Validate in the active backend."
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "survey_date",
+   "fieldtype": "Date",
+   "label": "Survey Date",
+   "required": true,
+   "in_standard_filter": true,
+   "default": "Today"
+  },
+  {
+   "fieldname": "survey_method",
+   "fieldtype": "Select",
+   "label": "Survey Method",
+   "options": [
+    "In-Person Interview",
+    "Telephone",
+    "Email",
+    "SMS",
+    "Mobile App",
+    "Paper Form",
+    "Online Portal",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "surveyor",
+   "fieldtype": "Data",
+   "label": "Surveyor"
+  },
+  {
+   "fieldname": "discharge_date",
+   "fieldtype": "Date",
+   "label": "Discharge Date"
+  },
+  {
+   "fieldname": "survey_status",
+   "fieldtype": "Select",
+   "label": "Survey Status",
+   "options": [
+    "Draft",
+    "Submitted",
+    "Completed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "visit_details_section",
+   "fieldtype": "Section Break",
+   "label": "Visit Details"
+  },
+  {
+   "fieldname": "admission_date",
+   "fieldtype": "Date",
+   "label": "Admission Date"
+  },
+  {
+   "fieldname": "admission_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Admission"
+  },
+  {
+   "fieldname": "visit_type",
+   "fieldtype": "Select",
+   "label": "Visit Type",
+   "options": [
+    "Inpatient",
+    "Outpatient",
+    "Emergency",
+    "Day Surgery",
+    "Maternity",
+    "ICU",
+    "Rehabilitation",
+    "Psychiatric",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "length_of_stay",
+   "fieldtype": "Int",
+   "label": "Length of Stay (Days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Text",
+   "label": "Primary Diagnosis"
+  },
+  {
+   "fieldname": "attending_physician",
+   "fieldtype": "Data",
+   "label": "Attending Physician"
+  },
+  {
+   "fieldname": "nurse_assigned",
+   "fieldtype": "Data",
+   "label": "Nurse Assigned"
+  },
+  {
+   "fieldname": "room_number",
+   "fieldtype": "Data",
+   "label": "Room / Bed Number"
+  },
+  {
+   "fieldname": "scores_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scores"
+  },
+  {
+   "fieldname": "nursing_care_score",
+   "fieldtype": "Int",
+   "label": "👩‍⚕️ Nursing Care Score",
+   "description": "Rate from 0 (worst) to 10 (best)"
+  },
+  {
+   "fieldname": "physician_care_score",
+   "fieldtype": "Int",
+   "label": "👨‍⚕️ Physician Care Score",
+   "description": "Rate from 0 (worst) to 10 (best)"
+  },
+  {
+   "fieldname": "facility_cleanliness_score",
+   "fieldtype": "Int",
+   "label": "🏥 Facility Cleanliness Score",
+   "description": "Rate from 0 (worst) to 10 (best)"
+  },
+  {
+   "fieldname": "food_quality_score",
+   "fieldtype": "Int",
+   "label": "🍽️ Food Quality Score",
+   "description": "Rate from 0 (worst) to 10 (best)"
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "waiting_time_score",
+   "fieldtype": "Int",
+   "label": "⏱️ Waiting Time Score",
+   "description": "Rate from 0 (worst) to 10 (best)"
+  },
+  {
+   "fieldname": "communication_score",
+   "fieldtype": "Int",
+   "label": "💬 Communication Score",
+   "description": "Rate from 0 (worst) to 10 (best)"
+  },
+  {
+   "fieldname": "discharge_process_score",
+   "fieldtype": "Int",
+   "label": "📋 Discharge Process Score",
+   "description": "Rate from 0 (worst) to 10 (best)"
+  },
+  {
+   "fieldname": "overall_experience_score",
+   "fieldtype": "Int",
+   "label": "⭐ Overall Experience Score",
+   "description": "Rate from 0 (worst) to 10 (best)"
+  },
+  {
+   "fieldname": "nps_section",
+   "fieldtype": "Section Break",
+   "label": "Net Promoter Score (NPS)"
+  },
+  {
+   "fieldname": "likelihood_to_recommend",
+   "fieldtype": "Int",
+   "label": "How likely to recommend to friends/family? (0-10)"
+  },
+  {
+   "fieldname": "nps_category",
+   "fieldtype": "Select",
+   "label": "NPS Category",
+   "options": [
+    "Promoter",
+    "Passive",
+    "Detractor",
+    "Not Scored"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "nps_value",
+   "fieldtype": "Int",
+   "label": "NPS Value",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "would_return",
+   "fieldtype": "Check",
+   "label": "Would Return to Facility",
+   "default": 0
+  },
+  {
+   "fieldname": "would_recommend_to_family",
+   "fieldtype": "Check",
+   "label": "Would Recommend to Family",
+   "default": 0
+  },
+  {
+   "fieldname": "domain_scores_section",
+   "fieldtype": "Section Break",
+   "label": "Domain Scores"
+  },
+  {
+   "fieldname": "clinical_domain_score",
+   "fieldtype": "Float",
+   "label": "Clinical Domain Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "environment_domain_score",
+   "fieldtype": "Float",
+   "label": "Environment Domain Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "process_domain_score",
+   "fieldtype": "Float",
+   "label": "Process Domain Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "communication_domain_score",
+   "fieldtype": "Float",
+   "label": "Communication Domain Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "composite_score",
+   "fieldtype": "Float",
+   "label": "Composite Score (out of 10)",
+   "read_only": true
+  },
+  {
+   "fieldname": "composite_score_pct",
+   "fieldtype": "Float",
+   "label": "Composite Score %",
+   "read_only": true
+  },
+  {
+   "fieldname": "top_box_count",
+   "fieldtype": "Int",
+   "label": "Top Box Count (9-10 scores)",
+   "read_only": true
+  },
+  {
+   "fieldname": "top_box_percentage",
+   "fieldtype": "Float",
+   "label": "Top Box %",
+   "read_only": true
+  },
+  {
+   "fieldname": "satisfaction_level",
+   "fieldtype": "Select",
+   "label": "Satisfaction Level",
+   "options": [
+    "Excellent",
+    "Very Good",
+    "Good",
+    "Fair",
+    "Poor"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_follow_up",
+   "fieldtype": "Check",
+   "label": "Requires Follow-up",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "comments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Comments & Feedback"
+  },
+  {
+   "fieldname": "positive_comments",
+   "fieldtype": "Text",
+   "label": "Positive Comments / Compliments"
+  },
+  {
+   "fieldname": "negative_comments",
+   "fieldtype": "Text",
+   "label": "Negative Comments / Complaints"
+  },
+  {
+   "fieldname": "improvement_suggestions",
+   "fieldtype": "Text",
+   "label": "Suggestions for Improvement"
+  },
+  {
+   "fieldname": "column_break_27",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "comments",
+   "fieldtype": "Text",
+   "label": "General Comments"
+  },
+  {
+   "fieldname": "staff_mentioned",
+   "fieldtype": "JSON",
+   "label": "Staff Mentioned"
+  },
+  {
+   "fieldname": "follow_up_notes",
+   "fieldtype": "Text",
+   "label": "Follow-up Notes"
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "follow_up_by",
+   "fieldtype": "Data",
+   "label": "Follow-up By"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "evidence_attachments",
+   "fieldtype": "Table",
+   "label": "Evidence Attachments",
+   "options": "Evidence Attachments"
+  },
+  {
+   "fieldname": "dashboard_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard"
+  }
+ ],
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "autoname": "series:PSS-.#####",
+ "title_field": "patient_name"
+}

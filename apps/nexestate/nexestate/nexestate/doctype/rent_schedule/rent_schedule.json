@@ -1,0 +1,81 @@
+{
+  "name": "Rent Schedule",
+  "module": "NexEstate",
+  "autoname": "series:NEX-RENT_SCHEDULE.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "lease",
+      "fieldtype": "Link",
+      "label": "Lease Agreement",
+      "options": "Lease Agreement",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "tenant",
+      "fieldtype": "Link",
+      "label": "Tenant",
+      "options": "Tenant",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "due_date",
+      "fieldtype": "Date",
+      "label": "Due Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount (NGN)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Pending\nInvoiced\nPaid\nOverdue\nWaived",
+      "in_list_view": true,
+      "default": "Pending"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "rent_invoice",
+      "fieldtype": "Link",
+      "label": "Rent Invoice",
+      "options": "Rent Invoice",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

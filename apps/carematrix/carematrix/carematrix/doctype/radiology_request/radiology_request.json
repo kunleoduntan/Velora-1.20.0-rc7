@@ -1,0 +1,738 @@
+{
+ "name": "Radiology Request",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "request_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Request Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "request_date",
+   "fieldtype": "Date",
+   "label": "Request Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "request_time",
+   "fieldtype": "Data",
+   "label": "Request Time",
+   "required": true
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Routine",
+    "Urgent",
+    "STAT",
+    "Emergency"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "request_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Requested",
+    "Referred",
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "clinical_info_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "requesting_practitioner",
+   "fieldtype": "Link",
+   "label": "Requesting Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "clinical_indication",
+   "fieldtype": "Text",
+   "label": "Clinical Indication",
+   "required": true,
+   "description": "Why the examination is needed. For ionising radiation this is the justification."
+  },
+  {
+   "fieldname": "examinations_tab",
+   "fieldtype": "Tab Break",
+   "label": "Examinations"
+  },
+  {
+   "fieldname": "examinations_section",
+   "fieldtype": "Section Break",
+   "label": "Requested Examinations"
+  },
+  {
+   "fieldname": "requested_examinations",
+   "fieldtype": "Table",
+   "label": "Requested Examinations",
+   "options": "Consultation Radiology Item",
+   "required": true
+  },
+  {
+   "fieldname": "clinical_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "provisional_diagnosis",
+   "fieldtype": "Link",
+   "label": "Provisional Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "relevant_history",
+   "fieldtype": "Text",
+   "label": "Relevant Clinical History"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_imaging",
+   "fieldtype": "Text",
+   "label": "Previous Imaging"
+  },
+  {
+   "fieldname": "specific_clinical_question",
+   "fieldtype": "Text",
+   "label": "Specific Clinical Question"
+  },
+  {
+   "fieldname": "patient_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Safety"
+  },
+  {
+   "fieldname": "patient_info_section",
+   "fieldtype": "Section Break",
+   "label": "Safety Information"
+  },
+  {
+   "fieldname": "pregnancy_status",
+   "fieldtype": "Select",
+   "label": "Pregnancy Status",
+   "options": [
+    "Unknown",
+    "Not Pregnant",
+    "Possibly Pregnant",
+    "Pregnant"
+   ]
+  },
+  {
+   "fieldname": "lmp_date",
+   "fieldtype": "Date",
+   "label": "LMP Date"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allergies",
+   "fieldtype": "Text",
+   "label": "Allergies"
+  },
+  {
+   "fieldname": "renal_function",
+   "fieldtype": "Data",
+   "label": "Renal Function (eGFR)"
+  },
+  {
+   "fieldname": "contrast_allergies",
+   "fieldtype": "Check",
+   "label": "Contrast Allergies",
+   "default": 0
+  },
+  {
+   "fieldname": "preparation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Preparation"
+  },
+  {
+   "fieldname": "preparation_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Preparation"
+  },
+  {
+   "fieldname": "patient_prepared",
+   "fieldtype": "Check",
+   "label": "Patient Prepared",
+   "default": 0
+  },
+  {
+   "fieldname": "fasting_status",
+   "fieldtype": "Select",
+   "label": "Fasting Status",
+   "options": [
+    "Not Required",
+    "Fasting",
+    "Non-Fasting"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consent_obtained",
+   "fieldtype": "Check",
+   "label": "Consent Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "contrast_consent",
+   "fieldtype": "Check",
+   "label": "Contrast Consent Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "scheduling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scheduling"
+  },
+  {
+   "fieldname": "scheduling_section",
+   "fieldtype": "Section Break",
+   "label": "Schedule Details"
+  },
+  {
+   "fieldname": "scheduled_date",
+   "fieldtype": "Date",
+   "label": "Scheduled Date"
+  },
+  {
+   "fieldname": "scheduled_time",
+   "fieldtype": "Data",
+   "label": "Scheduled Time"
+  },
+  {
+   "fieldname": "appointment_slot",
+   "fieldtype": "Data",
+   "label": "Appointment Slot"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "examination_location",
+   "fieldtype": "Data",
+   "label": "Examination Location"
+  },
+  {
+   "fieldname": "portable_required",
+   "fieldtype": "Check",
+   "label": "Portable Required",
+   "default": 0
+  },
+  {
+   "fieldname": "authorization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Authorization"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance Authorization"
+  },
+  {
+   "fieldname": "insurance_company",
+   "fieldtype": "Link",
+   "label": "Insurance Company",
+   "options": "Healthcare Insurance Company"
+  },
+  {
+   "fieldname": "insurance_policy",
+   "fieldtype": "Data",
+   "label": "Insurance Policy"
+  },
+  {
+   "fieldname": "authorization_number",
+   "fieldtype": "Data",
+   "label": "Authorization Number"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "authorization_required",
+   "fieldtype": "Check",
+   "label": "Authorization Required",
+   "default": 0
+  },
+  {
+   "fieldname": "authorization_obtained",
+   "fieldtype": "Check",
+   "label": "Authorization Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_coverage",
+   "fieldtype": "Currency",
+   "label": "Insurance Coverage"
+  },
+  {
+   "fieldname": "patient_amount",
+   "fieldtype": "Currency",
+   "label": "Patient Amount"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": [
+    "Unpaid",
+    "Partially Paid",
+    "Paid"
+   ]
+  },
+  {
+   "fieldname": "invoice_reference",
+   "fieldtype": "Data",
+   "label": "Invoice Reference",
+   "description": "Optional ERP reference: Sales Invoice. Validate in the active backend."
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "clinical_notes",
+   "fieldtype": "Text",
+   "label": "Clinical Notes"
+  },
+  {
+   "fieldname": "special_requirements",
+   "fieldtype": "Text",
+   "label": "Special Requirements"
+  },
+  {
+   "fieldname": "safety_section",
+   "fieldtype": "Section Break",
+   "label": "Safety & Justification"
+  },
+  {
+   "fieldname": "stat_reason",
+   "fieldtype": "Text",
+   "label": "Reason for STAT",
+   "depends_on": "eval:doc.priority==\"STAT\"",
+   "mandatory_depends_on": "eval:doc.priority==\"STAT\""
+  },
+  {
+   "fieldname": "radiation_justification",
+   "fieldtype": "Text",
+   "label": "Justification for Radiation in Pregnancy",
+   "depends_on": "eval:[\"Pregnant\",\"Possibly Pregnant\"].includes(doc.pregnancy_status)",
+   "mandatory_depends_on": "eval:doc.has_radiation && [\"Pregnant\",\"Possibly Pregnant\"].includes(doc.pregnancy_status)"
+  },
+  {
+   "fieldname": "implant_screening_done",
+   "fieldtype": "Check",
+   "label": "Implant / Device Screening Done (MRI)"
+  },
+  {
+   "fieldname": "has_radiation",
+   "fieldtype": "Check",
+   "label": "Includes Ionising Radiation",
+   "read_only": true
+  },
+  {
+   "fieldname": "has_contrast",
+   "fieldtype": "Check",
+   "label": "Includes Contrast",
+   "read_only": true
+  },
+  {
+   "fieldname": "exam_count",
+   "fieldtype": "Int",
+   "label": "Examinations",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_duration_minutes",
+   "fieldtype": "Int",
+   "label": "Total Duration (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "expected_completion",
+   "fieldtype": "Datetime",
+   "label": "Expected By",
+   "read_only": true
+  },
+  {
+   "fieldname": "charges_section",
+   "fieldtype": "Section Break",
+   "label": "Charges"
+  },
+  {
+   "fieldname": "subtotal_amount",
+   "fieldtype": "Currency",
+   "label": "Subtotal",
+   "read_only": true
+  },
+  {
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "label": "Discount"
+  },
+  {
+   "fieldname": "tax_rate",
+   "fieldtype": "Float",
+   "label": "Tax %"
+  },
+  {
+   "fieldname": "tax_amount",
+   "fieldtype": "Currency",
+   "label": "Tax",
+   "read_only": true
+  },
+  {
+   "fieldname": "partner_section",
+   "fieldtype": "Section Break",
+   "label": "Where the Examinations Are Done"
+  },
+  {
+   "fieldname": "fulfilment",
+   "fieldtype": "Select",
+   "label": "Examinations Done",
+   "options": [
+    "In-house",
+    "Partner Imaging Centre"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "In-house"
+  },
+  {
+   "fieldname": "partner_facility",
+   "fieldtype": "Link",
+   "label": "Partner Imaging Centre",
+   "options": "Partner Facility",
+   "in_standard_filter": true,
+   "depends_on": "eval:doc.fulfilment==\"Partner Imaging Centre\"",
+   "mandatory_depends_on": "eval:doc.fulfilment==\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "payment_arrangement",
+   "fieldtype": "Select",
+   "label": "Payment",
+   "options": [
+    "Patient pays the partner directly",
+    "Hospital bills the patient"
+   ],
+   "default": "Patient pays the partner directly",
+   "depends_on": "eval:doc.fulfilment==\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "cb_pi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_chose_partner",
+   "fieldtype": "Check",
+   "label": "Patient Was Offered the Options and Agreed",
+   "depends_on": "eval:doc.fulfilment==\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "partner_reference",
+   "fieldtype": "Data",
+   "label": "Partner's Reference / Accession No.",
+   "depends_on": "eval:doc.fulfilment==\"Partner Imaging Centre\""
+  },
+  {
+   "fieldname": "referral_issued_on",
+   "fieldtype": "Datetime",
+   "label": "Referral Issued",
+   "read_only": true
+  },
+  {
+   "fieldname": "handling_fee",
+   "fieldtype": "Currency",
+   "label": "Hospital Handling Fee",
+   "read_only": true
+  },
+  {
+   "fieldname": "partner_cost_total",
+   "fieldtype": "Currency",
+   "label": "Partner Price (total)",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:RREQ-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "write": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiology & Imaging Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Radiology & Imaging Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Radiology & Imaging Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Radiology & Imaging Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

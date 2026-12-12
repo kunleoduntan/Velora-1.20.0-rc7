@@ -1,0 +1,472 @@
+{
+ "name": "Patient Communication",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "communication_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Communication Details"
+  },
+  {
+   "fieldname": "communication_section",
+   "fieldtype": "Section Break",
+   "label": "Communication Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "communication_date",
+   "fieldtype": "Date",
+   "label": "Communication Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "communication_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": [
+    "Appointment Reminder",
+    "Test Results",
+    "Billing Statement",
+    "Discharge Instructions",
+    "Medication Reminder",
+    "Follow-up Reminder",
+    "Health Education",
+    "General Information",
+    "Emergency Alert"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "communication_method",
+   "fieldtype": "Select",
+   "label": "Method",
+   "options": [
+    "Email",
+    "SMS",
+    "Phone Call",
+    "Mail",
+    "Patient Portal",
+    "In-Person"
+   ]
+  },
+  {
+   "fieldname": "communication_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Scheduled",
+    "Sent",
+    "Delivered",
+    "Failed",
+    "Cancelled"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "subject_tab",
+   "fieldtype": "Tab Break",
+   "label": "Subject"
+  },
+  {
+   "fieldname": "subject_section",
+   "fieldtype": "Section Break",
+   "label": "Communication Subject"
+  },
+  {
+   "fieldname": "subject",
+   "fieldtype": "Data",
+   "label": "Subject",
+   "required": true
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Appointment",
+    "Clinical",
+    "Administrative",
+    "Billing",
+    "Educational",
+    "Emergency"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Low",
+    "Medium",
+    "High",
+    "Urgent"
+   ]
+  },
+  {
+   "fieldname": "related_to",
+   "fieldtype": "Select",
+   "label": "Related To",
+   "options": [
+    "Appointment",
+    "Encounter",
+    "Admission",
+    "Lab Result",
+    "Invoice",
+    "Prescription"
+   ]
+  },
+  {
+   "fieldname": "content_tab",
+   "fieldtype": "Tab Break",
+   "label": "Content"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "Message Content"
+  },
+  {
+   "fieldname": "message_content",
+   "fieldtype": "Text",
+   "label": "Message Content",
+   "required": true
+  },
+  {
+   "fieldname": "attachments",
+   "fieldtype": "Text",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "recipient_tab",
+   "fieldtype": "Tab Break",
+   "label": "Recipient"
+  },
+  {
+   "fieldname": "recipient_section",
+   "fieldtype": "Section Break",
+   "label": "Recipient Information"
+  },
+  {
+   "fieldname": "primary_recipient",
+   "fieldtype": "Data",
+   "label": "Primary Recipient",
+   "required": true
+  },
+  {
+   "fieldname": "recipient_phone",
+   "fieldtype": "Data",
+   "label": "Recipient Phone"
+  },
+  {
+   "fieldname": "recipient_email",
+   "fieldtype": "Data",
+   "label": "Recipient Email"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cc_recipients",
+   "fieldtype": "Text",
+   "label": "CC Recipients"
+  },
+  {
+   "fieldname": "additional_contacts",
+   "fieldtype": "Text",
+   "label": "Additional Contacts"
+  },
+  {
+   "fieldname": "sender_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sender"
+  },
+  {
+   "fieldname": "sender_section",
+   "fieldtype": "Section Break",
+   "label": "Sender Information"
+  },
+  {
+   "fieldname": "sent_by",
+   "fieldtype": "Data",
+   "label": "Sent By",
+   "required": true
+  },
+  {
+   "fieldname": "sender_department",
+   "fieldtype": "Link",
+   "label": "Sender Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sent_date",
+   "fieldtype": "Date",
+   "label": "Sent Date"
+  },
+  {
+   "fieldname": "sent_time",
+   "fieldtype": "Data",
+   "label": "Sent Time"
+  },
+  {
+   "fieldname": "delivery_tab",
+   "fieldtype": "Tab Break",
+   "label": "Delivery"
+  },
+  {
+   "fieldname": "delivery_section",
+   "fieldtype": "Section Break",
+   "label": "Delivery Status"
+  },
+  {
+   "fieldname": "delivery_status",
+   "fieldtype": "Select",
+   "label": "Delivery Status",
+   "options": [
+    "Pending",
+    "Delivered",
+    "Failed",
+    "Bounced"
+   ]
+  },
+  {
+   "fieldname": "delivery_date",
+   "fieldtype": "Datetime",
+   "label": "Delivery Date"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "read_status",
+   "fieldtype": "Check",
+   "label": "Read Status",
+   "default": 0
+  },
+  {
+   "fieldname": "read_date",
+   "fieldtype": "Datetime",
+   "label": "Read Date"
+  },
+  {
+   "fieldname": "response_tab",
+   "fieldtype": "Tab Break",
+   "label": "Response"
+  },
+  {
+   "fieldname": "response_section",
+   "fieldtype": "Section Break",
+   "label": "Response Details"
+  },
+  {
+   "fieldname": "response_required",
+   "fieldtype": "Check",
+   "label": "Response Required",
+   "default": 0
+  },
+  {
+   "fieldname": "response_received",
+   "fieldtype": "Check",
+   "label": "Response Received",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "response_date",
+   "fieldtype": "Datetime",
+   "label": "Response Date"
+  },
+  {
+   "fieldname": "response_content",
+   "fieldtype": "Text",
+   "label": "Response Content"
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Information"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "follow_up_completed",
+   "fieldtype": "Check",
+   "label": "Follow-up Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_notes",
+   "fieldtype": "Text",
+   "label": "Follow-up Notes"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Communication Notes"
+  },
+  {
+   "fieldname": "communication_notes",
+   "fieldtype": "Text",
+   "label": "Communication Notes"
+  }
+ ],
+ "autoname": "series:PCOM-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Front Desk Consent Communication User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Consent Communication Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

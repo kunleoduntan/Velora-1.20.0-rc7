@@ -1,0 +1,87 @@
+{
+ "name": "Loss Claim",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-CLM-.#####",
+ "fields": [
+  {
+   "fieldname": "loss_notification",
+   "label": "Loss Notification",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Loss Notification"
+  },
+  {
+   "fieldname": "claimant_name",
+   "label": "Claimant Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "claimed_amount",
+   "label": "Claimed Amount",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "claim_status",
+   "label": "Claim Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Notification And Assessment User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Notification And Assessment Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

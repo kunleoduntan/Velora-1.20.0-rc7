@@ -1,0 +1,132 @@
+{
+ "doctype": "DocType",
+ "name": "Integration Health Monitor",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Configured integration endpoint health and heartbeat monitoring",
+ "fields": [
+  {
+   "fieldname": "monitor_code",
+   "label": "Monitor Code",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "monitor_name",
+   "label": "Monitor Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "integration_domain",
+   "label": "Integration Domain",
+   "fieldtype": "Select",
+   "options": "ERP Adapter\nTelemetry\nData Exchange\nMobile Sync\nExternal API",
+   "reqd": 1
+  },
+  {
+   "fieldname": "endpoint_reference",
+   "label": "Endpoint Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "health_status",
+   "label": "Health Status",
+   "fieldtype": "Select",
+   "options": "Unknown\nHealthy\nDegraded\nUnavailable\nDisabled",
+   "reqd": 1
+  },
+  {
+   "fieldname": "last_check_at",
+   "label": "Last Check At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "last_success_at",
+   "label": "Last Success At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "latency_ms",
+   "label": "Latency (ms)",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "failure_count",
+   "label": "Failure Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "check_interval_seconds",
+   "label": "Check Interval Seconds",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "reqd": 1
+  },
+  {
+   "fieldname": "last_error",
+   "label": "Last Error",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Integration Monitoring User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Integration Monitoring Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

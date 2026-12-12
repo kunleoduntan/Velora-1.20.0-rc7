@@ -1,0 +1,6 @@
+
+// Draft preview only; server validation and posting remain authoritative.
+(function(){const c=velora.calc;function preview(frm){if(!c.draft(frm,"Landed Cost Voucher")||frm.doc.approval_status==="Approved"||frm.doc.posting_batch)return;const rs=c.rows(frm,"charges");c.set(frm,{total_charges:rs.every(r=>c.numeric(r.amount)&&c.n(r.amount)>0)?c.round(c.sum(rs,"amount")):null,allocated_total:null,allocation_status:"Not Calculated"});}velora.ui.form.on("Landed Cost Voucher",{charges:preview,table_updated:preview});})();
+
+// Read-only server calculation. No automatic save, approval or posting.
+(function(){const c=velora.calc;velora.ui.form.on("Landed Cost Voucher",{refresh(frm){c.serverPreviewButton(frm,"Landed Cost Voucher","Preview Cost Allocation",doc=>velora.api('POST','/api/erp/calculation-preview/landed-cost',Object.fromEntries(["purchase_receipt", "charges", "allocations", "allocation_method"].map(k=>[k,doc[k]]))),result=>{frm.set_value('allocations',c.rows(frm,'allocations').map((row,i)=>({...row,...result.rows[i]})));c.set(frm,{total_charges:result.total_charges,allocated_total:result.allocated_total,allocation_status:'Balanced'});velora.msgprint('Draft allocation arithmetic only. Save validates receipt, charge accounts and capitalization rules.','info');},message=>velora.msgprint(message,'red'));}});})();

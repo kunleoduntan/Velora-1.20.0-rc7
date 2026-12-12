@@ -1,0 +1,209 @@
+{
+ "name": "Lease Agreement",
+ "module": "NexEstate",
+ "autoname": "series:NEX-LEASE_AGREEMENT.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "LEASE-.YYYY.-",
+   "default": "LEASE-.YYYY.-"
+  },
+  {
+   "fieldname": "tenant",
+   "fieldtype": "Link",
+   "label": "Tenant",
+   "options": "Tenant",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "landlord",
+   "fieldtype": "Link",
+   "label": "Landlord",
+   "options": "Landlord"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nActive\nExpired\nTerminated\nRenewed\nCancelled",
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "lease_start_date",
+   "fieldtype": "Date",
+   "label": "Lease Start Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "lease_end_date",
+   "fieldtype": "Date",
+   "label": "Lease End Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "section_break_terms",
+   "fieldtype": "Section Break",
+   "label": "Rent Terms"
+  },
+  {
+   "fieldname": "rent_amount",
+   "fieldtype": "Currency",
+   "label": "Rent Amount (per cycle, NGN)",
+   "required": true
+  },
+  {
+   "fieldname": "billing_cycle",
+   "fieldtype": "Select",
+   "label": "Billing Cycle",
+   "options": "Monthly\nQuarterly\nBiannual\nAnnual\nCustom",
+   "required": true,
+   "default": "Annual"
+  },
+  {
+   "fieldname": "custom_cycle_months",
+   "fieldtype": "Int",
+   "label": "Custom Cycle (months)"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "escalation_rule",
+   "fieldtype": "Link",
+   "label": "Escalation Rule",
+   "options": "Rent Escalation Rule"
+  },
+  {
+   "fieldname": "security_deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Security Deposit (NGN)"
+  },
+  {
+   "fieldname": "auto_generate_invoices",
+   "fieldtype": "Check",
+   "label": "Auto-generate Rent Invoices",
+   "default": 0,
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_tracking",
+   "fieldtype": "Section Break",
+   "label": "Billing Tracking"
+  },
+  {
+   "fieldname": "next_invoice_date",
+   "fieldtype": "Date",
+   "label": "Next Invoice Date",
+   "read_only": true,
+   "hidden": true
+  },
+  {
+   "fieldname": "total_billed",
+   "fieldtype": "Currency",
+   "label": "Total Billed To Date (NGN)",
+   "read_only": true,
+   "hidden": true
+  },
+  {
+   "fieldname": "total_collected",
+   "fieldtype": "Currency",
+   "label": "Total Collected To Date (NGN)",
+   "read_only": true,
+   "hidden": true
+  },
+  {
+   "fieldname": "erp_customer",
+   "label": "ERP Customer ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "erp_revenue_account",
+   "label": "ERP Revenue Account ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "ownership_evidence",
+   "label": "Company-owned property evidence reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "tax_review_reason",
+   "label": "Reviewed no-tax reason",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Contracts And Billing Authorisations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Contracts And Billing Authorisations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

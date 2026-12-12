@@ -1,0 +1,17 @@
+{
+  "name": "Telemetry Alert Event Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Telemetry Alert Event",
+  "description": "Telemetry Alert Event operational summary.",
+  "group_by": [
+    "event_status",
+    "severity"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Alert Events"
+    }
+  ]
+}

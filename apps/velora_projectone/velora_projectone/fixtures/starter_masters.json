@@ -1,0 +1,98 @@
+[
+ {
+  "doctype": "Project Type",
+  "key": "type_name",
+  "records": [
+   {
+    "type_name": "Construction",
+    "default_methodology": "Waterfall",
+    "active": 1
+   },
+   {
+    "type_name": "Software Development",
+    "default_methodology": "Agile",
+    "active": 1
+   },
+   {
+    "type_name": "Consulting Engagement",
+    "default_methodology": "Hybrid",
+    "active": 1
+   },
+   {
+    "type_name": "Infrastructure",
+    "default_methodology": "Waterfall",
+    "active": 1
+   },
+   {
+    "type_name": "Marketing Campaign",
+    "default_methodology": "Kanban",
+    "active": 1
+   },
+   {
+    "type_name": "Research",
+    "default_methodology": "Hybrid",
+    "active": 1
+   },
+   {
+    "type_name": "Internal Improvement",
+    "default_methodology": "Kanban",
+    "active": 1
+   }
+  ]
+ },
+ {
+  "doctype": "Project Cost Category",
+  "key": "category_name",
+  "records": [
+   {
+    "category_name": "Labour",
+    "category_type": "Labour",
+    "direct_cost": 1,
+    "billable_default": 1,
+    "active": 1
+   },
+   {
+    "category_name": "Materials",
+    "category_type": "Materials",
+    "direct_cost": 1,
+    "billable_default": 1,
+    "active": 1
+   },
+   {
+    "category_name": "Equipment Hire",
+    "category_type": "Equipment",
+    "direct_cost": 1,
+    "billable_default": 1,
+    "active": 1
+   },
+   {
+    "category_name": "Subcontractors",
+    "category_type": "Subcontract",
+    "direct_cost": 1,
+    "billable_default": 1,
+    "active": 1
+   },
+   {
+    "category_name": "Travel",
+    "category_type": "Travel",
+    "direct_cost": 1,
+    "billable_default": 1,
+    "active": 1
+   },
+   {
+    "category_name": "Site Overheads",
+    "category_type": "Overhead",
+    "direct_cost": 0,
+    "billable_default": 0,
+    "active": 1
+   },
+   {
+    "category_name": "Other Direct Costs",
+    "category_type": "Other",
+    "direct_cost": 1,
+    "billable_default": 0,
+    "active": 1
+   }
+  ]
+ }
+]

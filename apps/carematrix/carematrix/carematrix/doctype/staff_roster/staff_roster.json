@@ -1,0 +1,471 @@
+{
+ "name": "Staff Roster",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "roster_name",
+   "fieldtype": "Data",
+   "label": "Roster Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pattern_type",
+   "fieldtype": "Select",
+   "label": "Pattern Type",
+   "options": [
+    "Weekly",
+    "Bi-Weekly",
+    "Monthly",
+    "Custom"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "rotation_days",
+   "fieldtype": "Int",
+   "label": "Rotation Period (Days)"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "validity_section",
+   "fieldtype": "Section Break",
+   "label": "Validity Period"
+  },
+  {
+   "fieldname": "effective_from",
+   "fieldtype": "Date",
+   "label": "Effective From",
+   "required": true
+  },
+  {
+   "fieldname": "effective_to",
+   "fieldtype": "Date",
+   "label": "Effective To"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 1
+  },
+  {
+   "fieldname": "auto_generate_assignments",
+   "fieldtype": "Check",
+   "label": "Auto Generate Shift Assignments",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "generation_tracking_section",
+   "fieldtype": "Section Break",
+   "label": "Generation Tracking"
+  },
+  {
+   "fieldname": "generated_until",
+   "fieldtype": "Date",
+   "label": "Generated Until",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_generated_date",
+   "fieldtype": "Date",
+   "label": "Last Generated Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_generation_date",
+   "fieldtype": "Date",
+   "label": "Next Generation Date"
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pattern_tab",
+   "fieldtype": "Tab Break",
+   "label": "Roster Pattern"
+  },
+  {
+   "fieldname": "roster_pattern_section",
+   "fieldtype": "Section Break",
+   "label": "Rotation Pattern"
+  },
+  {
+   "fieldname": "roster_pattern",
+   "fieldtype": "Table",
+   "label": "Roster Pattern",
+   "options": "Roster Pattern Day"
+  },
+  {
+   "fieldname": "section_break_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "coverage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Coverage Requirements"
+  },
+  {
+   "fieldname": "coverage_requirements_section",
+   "fieldtype": "Section Break",
+   "label": "Minimum Staff Requirements"
+  },
+  {
+   "fieldname": "total_staff_required",
+   "fieldtype": "Int",
+   "label": "Total Staff Required"
+  },
+  {
+   "fieldname": "min_doctors",
+   "fieldtype": "Int",
+   "label": "Minimum Doctors"
+  },
+  {
+   "fieldname": "min_nurses",
+   "fieldtype": "Int",
+   "label": "Minimum Nurses"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "min_technicians",
+   "fieldtype": "Int",
+   "label": "Minimum Technicians"
+  },
+  {
+   "fieldname": "min_support_staff",
+   "fieldtype": "Int",
+   "label": "Minimum Support Staff"
+  },
+  {
+   "fieldname": "section_break_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "shift_types_section",
+   "fieldtype": "Section Break",
+   "label": "Shift Types Used"
+  },
+  {
+   "fieldname": "shift_types_used",
+   "fieldtype": "Text",
+   "label": "Shift Types Used in This Roster"
+  },
+  {
+   "fieldname": "section_break_10",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "daily_patterns_tab",
+   "fieldtype": "Tab Break",
+   "label": "Daily Patterns"
+  },
+  {
+   "fieldname": "weekday_patterns_section",
+   "fieldtype": "Section Break",
+   "label": "Weekday Patterns"
+  },
+  {
+   "fieldname": "monday_pattern",
+   "fieldtype": "Text",
+   "label": "Monday Pattern"
+  },
+  {
+   "fieldname": "tuesday_pattern",
+   "fieldtype": "Text",
+   "label": "Tuesday Pattern"
+  },
+  {
+   "fieldname": "wednesday_pattern",
+   "fieldtype": "Text",
+   "label": "Wednesday Pattern"
+  },
+  {
+   "fieldname": "thursday_pattern",
+   "fieldtype": "Text",
+   "label": "Thursday Pattern"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "friday_pattern",
+   "fieldtype": "Text",
+   "label": "Friday Pattern"
+  },
+  {
+   "fieldname": "saturday_pattern",
+   "fieldtype": "Text",
+   "label": "Saturday Pattern"
+  },
+  {
+   "fieldname": "sunday_pattern",
+   "fieldtype": "Text",
+   "label": "Sunday Pattern"
+  },
+  {
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "special_coverage_section",
+   "fieldtype": "Section Break",
+   "label": "Special Coverage"
+  },
+  {
+   "fieldname": "weekend_coverage",
+   "fieldtype": "Text",
+   "label": "Weekend Coverage Rules"
+  },
+  {
+   "fieldname": "holiday_coverage",
+   "fieldtype": "Text",
+   "label": "Holiday Coverage Rules"
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "on_call_coverage",
+   "fieldtype": "Text",
+   "label": "On-Call Coverage Rules"
+  },
+  {
+   "fieldname": "rotation_sequence",
+   "fieldtype": "Text",
+   "label": "Staff Rotation Sequence"
+  },
+  {
+   "fieldname": "section_break_14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval & Status"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Approval Details"
+  },
+  {
+   "fieldname": "created_by",
+   "fieldtype": "Data",
+   "label": "Created By",
+   "read_only": true
+  },
+  {
+   "fieldname": "creation_date",
+   "fieldtype": "Date",
+   "label": "Creation Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "section_break_16",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Status"
+  },
+  {
+   "fieldname": "roster_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Active",
+    "Inactive",
+    "Archived"
+   ],
+   "in_list_view": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "column_break_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "coverage_notes",
+   "fieldtype": "Text",
+   "label": "Coverage Notes"
+  },
+  {
+   "fieldname": "section_break_18",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "section_break_19",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "series:RST-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "HR Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Staff & Rosters Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Staff & Rosters Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Staff & Rosters Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Staff & Rosters Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "name": "Property Allocation",
+ "module": "NexEstate",
+ "autoname": "series:NEX-PROPERTY_ALLOCATIO.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "ALLOC-.YYYY.-",
+   "default": "ALLOC-.YYYY.-"
+  },
+  {
+   "fieldname": "sales_agreement",
+   "fieldtype": "Link",
+   "label": "Sales Agreement",
+   "options": "Sales Agreement",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "buyer",
+   "fieldtype": "Link",
+   "label": "Buyer",
+   "options": "Property Buyer",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "allocation_date",
+   "fieldtype": "Date",
+   "label": "Allocation Date",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Allocated\nUpgraded\nDowngraded\nRevoked",
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Allocated"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": ""
+  },
+  {
+   "fieldname": "allocation_certificate",
+   "fieldtype": "Text",
+   "label": "Allocation Certificate"
+  },
+  {
+   "fieldname": "previous_property",
+   "fieldtype": "Link",
+   "label": "Previous Property (if Upgrade/Downgrade)",
+   "options": "Property"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "delete": false,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Escalation Instalments And Handover User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Escalation Instalments And Handover Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

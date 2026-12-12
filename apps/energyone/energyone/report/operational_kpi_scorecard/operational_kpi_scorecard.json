@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational KPI Scorecard",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational KPI Result",
+  "description": "Batch 31 KPI report",
+  "type": "summary",
+  "group_by": [
+    "kpi_definition",
+    "period_start"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

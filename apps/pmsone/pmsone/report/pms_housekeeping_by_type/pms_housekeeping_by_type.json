@@ -1,0 +1,38 @@
+{
+ "name": "PMS Housekeeping by Type",
+ "module": "PMSOne",
+ "type": "summary",
+ "ref_doctype": "Housekeeping Task",
+ "roles": [
+  "System Manager",
+  "PMSOne Hospitality Management Viewer",
+  "PMSOne Hospitality Management Administrator"
+ ],
+ "description": "Housekeeping workload by cleaning type.",
+ "group_by": [
+  "cleaning_type"
+ ],
+ "measures": [
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "task_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "task_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "task_date",
+   "op": "<="
+  }
+ ]
+}

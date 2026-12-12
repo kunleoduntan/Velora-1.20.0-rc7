@@ -1,0 +1,17 @@
+{
+  "name": "Operational Automation Rule Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Automation Rule",
+  "description": "Operational Automation Rule Status summary report.",
+  "group_by": [
+    "trigger_domain",
+    "enabled"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Automation Rules"
+    }
+  ]
+}

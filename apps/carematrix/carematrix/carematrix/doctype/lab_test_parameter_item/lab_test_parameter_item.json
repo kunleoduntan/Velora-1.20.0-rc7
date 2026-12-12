@@ -1,0 +1,49 @@
+{
+  "name": "Lab Test Parameter Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "parameter_name",
+      "fieldtype": "Data",
+      "label": "Parameter Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "parameter_code",
+      "fieldtype": "Data",
+      "label": "Parameter Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "result_type",
+      "fieldtype": "Select",
+      "label": "Result Type",
+      "options": [
+        "Numeric",
+        "Text",
+        "Positive/Negative",
+        "Qualitative"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "normal_range_min",
+      "fieldtype": "Float",
+      "label": "Normal Range Min"
+    },
+    {
+      "fieldname": "normal_range_max",
+      "fieldtype": "Float",
+      "label": "Normal Range Max"
+    },
+    {
+      "fieldname": "unit_of_measure",
+      "fieldtype": "Data",
+      "label": "Unit of Measure"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,328 @@
+{
+ "name": "Medical Specialty",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "specialty_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Specialty Details"
+  },
+  {
+   "fieldname": "specialty_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "specialty_name",
+   "fieldtype": "Data",
+   "label": "Specialty Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "specialty_code",
+   "fieldtype": "Data",
+   "label": "Specialty Code",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "specialty_type",
+   "fieldtype": "Select",
+   "label": "Specialty Type",
+   "options": [
+    "Primary Care",
+    "Specialty Care",
+    "Sub-specialty",
+    "Super-specialty",
+    "Allied Health"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "parent_specialty",
+   "fieldtype": "Link",
+   "label": "Parent Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "display_order",
+   "fieldtype": "Int",
+   "label": "Display Order"
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Specialty Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "focus_areas",
+   "fieldtype": "Text",
+   "label": "Focus Areas"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "common_conditions",
+   "fieldtype": "Text",
+   "label": "Common Conditions Treated"
+  },
+  {
+   "fieldname": "common_procedures",
+   "fieldtype": "Text",
+   "label": "Common Procedures"
+  },
+  {
+   "fieldname": "department_tab",
+   "fieldtype": "Tab Break",
+   "label": "Department & Facilities"
+  },
+  {
+   "fieldname": "department_section",
+   "fieldtype": "Section Break",
+   "label": "Department Information"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "service_unit",
+   "fieldtype": "Link",
+   "label": "Service Unit",
+   "options": "Healthcare Service Unit"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "facility_requirements",
+   "fieldtype": "Text",
+   "label": "Facility Requirements"
+  },
+  {
+   "fieldname": "equipment_requirements",
+   "fieldtype": "Text",
+   "label": "Equipment Requirements"
+  },
+  {
+   "fieldname": "training_tab",
+   "fieldtype": "Tab Break",
+   "label": "Training & Certification"
+  },
+  {
+   "fieldname": "training_section",
+   "fieldtype": "Section Break",
+   "label": "Training Requirements"
+  },
+  {
+   "fieldname": "training_requirements",
+   "fieldtype": "Text",
+   "label": "Training Requirements"
+  },
+  {
+   "fieldname": "board_certifications",
+   "fieldtype": "Text",
+   "label": "Board Certifications"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "continuing_education_requirements",
+   "fieldtype": "Text",
+   "label": "Continuing Education Requirements"
+  },
+  {
+   "fieldname": "professional_associations",
+   "fieldtype": "Text",
+   "label": "Professional Associations"
+  },
+  {
+   "fieldname": "referral_tab",
+   "fieldtype": "Tab Break",
+   "label": "Referral Pathways"
+  },
+  {
+   "fieldname": "referral_section",
+   "fieldtype": "Section Break",
+   "label": "Referral Information"
+  },
+  {
+   "fieldname": "requires_referral",
+   "fieldtype": "Check",
+   "label": "Requires Referral",
+   "default": 0
+  },
+  {
+   "fieldname": "typical_referral_sources",
+   "fieldtype": "Text",
+   "label": "Typical Referral Sources"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "can_refer_to",
+   "fieldtype": "Text",
+   "label": "Can Refer To"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "consultation_fee_structure",
+   "fieldtype": "Text",
+   "label": "Consultation Fee Structure"
+  },
+  {
+   "fieldname": "insurance_coverage_notes",
+   "fieldtype": "Text",
+   "label": "Insurance Coverage Notes"
+  }
+ ],
+ "autoname": "field:specialty_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Analytics & Administration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Analytics & Administration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+(function(){velora.ui.form.on('HMO Capitation Run',{refresh(frm){if(velora.calc.draft(frm,'HMO Capitation Run'))frm.set_intro('Included lives and rate determine the draft total. Eligibility, cost of care and final amounts are checked on the server.');}});})();

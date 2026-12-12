@@ -1,0 +1,1 @@
+from pmsone.closure import PMSGuestRequestResolution

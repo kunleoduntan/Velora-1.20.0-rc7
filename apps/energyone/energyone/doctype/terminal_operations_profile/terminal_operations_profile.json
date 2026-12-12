@@ -1,0 +1,183 @@
+{
+ "name": "Terminal Operations Profile",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Operational configuration for petroleum depots, terminals and tank farms. No inventory, procurement, sales or financial records.",
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility",
+   "required": true,
+   "unique": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "terminal_classification",
+   "label": "Facility Classification",
+   "fieldtype": "Select",
+   "options": "Petroleum Depot\nCrude Oil Terminal\nProduct Terminal\nImport Terminal\nExport Terminal\nTank Farm\nMarine Terminal\nOther",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_status",
+   "label": "Operational Status",
+   "fieldtype": "Select",
+   "options": "Active\nCommissioning\nStandby\nShutdown\nUnder Maintenance\nSuspended\nClosed",
+   "default": "Active",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "operating_mode",
+   "label": "Operating Mode",
+   "fieldtype": "Select",
+   "options": "Receipt\nStorage\nDispatch\nReceipt and Dispatch\nCustody Transfer\nOther"
+  },
+  {
+   "fieldname": "nominal_throughput_capacity",
+   "label": "Nominal Throughput Capacity",
+   "fieldtype": "Float",
+   "description": "Operational throughput capacity; not an inventory balance."
+  },
+  {
+   "fieldname": "throughput_unit",
+   "label": "Throughput Unit",
+   "fieldtype": "Select",
+   "options": "m3/day\nbarrels/day\nMT/day\nMMscf/day\nOther"
+  },
+  {
+   "fieldname": "marine_facility",
+   "label": "Marine Facility",
+   "fieldtype": "Check",
+   "default": 0
+  },
+  {
+   "fieldname": "pipeline_connected",
+   "label": "Pipeline Connected",
+   "fieldtype": "Check",
+   "default": 0
+  },
+  {
+   "fieldname": "loading_bay_count",
+   "label": "Loading Bay Count",
+   "fieldtype": "Int",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "active_tank_count",
+   "label": "Active Tank Count",
+   "fieldtype": "Int",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "operational_storage_capacity",
+   "label": "Operational Storage Capacity",
+   "fieldtype": "Float",
+   "read_only": true,
+   "description": "Derived from linked active operational tanks. Does not represent ERP stock."
+  },
+  {
+   "fieldname": "operational_notes",
+   "label": "Operational Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Depot Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Terminal & Depot Terminal Depot User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Terminal & Depot Terminal Depot Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Terminal & Depot Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Terminal & Depot Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "series:TOP-.#####",
+ "title_field": "operational_facility"
+}

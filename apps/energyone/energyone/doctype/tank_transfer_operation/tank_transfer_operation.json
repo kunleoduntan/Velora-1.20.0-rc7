@@ -1,0 +1,189 @@
+{
+ "name": "Tank Transfer Operation",
+ "module": "EnergyOne",
+ "description": "Operational tank transfer operation record. Does not create inventory or accounting transactions.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "transfer_date",
+   "fieldtype": "Date",
+   "label": "Transfer Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "source_tank",
+   "fieldtype": "Link",
+   "label": "Source Tank",
+   "options": "Tank",
+   "required": true
+  },
+  {
+   "fieldname": "destination_tank",
+   "fieldtype": "Link",
+   "label": "Destination Tank",
+   "options": "Tank",
+   "required": true
+  },
+  {
+   "fieldname": "transfer_method",
+   "fieldtype": "Select",
+   "label": "Transfer Method",
+   "required": true,
+   "options": "Pump Transfer\nGravity Transfer\nPipeline Transfer\nOther"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Data",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Data",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "measured_volume",
+   "fieldtype": "Float",
+   "label": "Measured Transfer Volume",
+   "precision": 3,
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measurement_reference",
+   "fieldtype": "Data",
+   "label": "Measurement Reference"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nIn Progress\nCompleted\nAborted\nException",
+   "default": "Planned",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "discrepancy_volume",
+   "fieldtype": "Float",
+   "label": "Discrepancy Volume",
+   "precision": 3,
+   "default": 0
+  },
+  {
+   "fieldname": "discrepancy_reason",
+   "fieldtype": "Text",
+   "label": "Discrepancy Reason"
+  },
+  {
+   "fieldname": "operator_reference",
+   "fieldtype": "Data",
+   "label": "Operator Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Station Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Terminal & Depot Tank Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Terminal & Depot Tank Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Terminal & Depot Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Terminal & Depot Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:TA-.YYYY.-.#####"
+}

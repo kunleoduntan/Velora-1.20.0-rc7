@@ -1,0 +1,40 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Utility Tariff Band",
+  "editable_grid": 1,
+  "fields": [
+    {
+      "fieldname": "band_from",
+      "label": "From (units)",
+      "fieldtype": "Float",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "band_to",
+      "label": "To (units)",
+      "fieldtype": "Float",
+      "in_list_view": 1,
+      "description": "Leave blank for unlimited (top band)"
+    },
+    {
+      "fieldname": "rate_per_unit",
+      "label": "Rate per Unit (NGN)",
+      "fieldtype": "Currency",
+      "reqd": 1,
+      "in_list_view": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 1,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": []
+}

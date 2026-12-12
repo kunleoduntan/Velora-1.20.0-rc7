@@ -1,0 +1,70 @@
+{
+  "name": "AI Assistant Query Log",
+  "module": "NexEstate",
+  "autoname": "series:NEX-AI_ASSISTANT_QUERY.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "tenant",
+      "fieldtype": "Link",
+      "label": "Tenant",
+      "options": "Tenant",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "asked_by",
+      "fieldtype": "Data",
+      "label": "Asked By",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "intent",
+      "fieldtype": "Select",
+      "label": "Matched Intent",
+      "options": "Rent Balance\nRent Due Date\nService Charge Balance\nReport Maintenance\nUnrecognized",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "asked_on",
+      "fieldtype": "Datetime",
+      "label": "Asked On",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "query_text",
+      "fieldtype": "Data",
+      "label": "Question",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "response_text",
+      "fieldtype": "Text",
+      "label": "Answer",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

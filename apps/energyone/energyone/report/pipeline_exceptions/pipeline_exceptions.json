@@ -1,0 +1,17 @@
+{
+  "name": "Pipeline Exceptions",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Pipeline Operational Log",
+  "description": "Pipeline Exceptions midstream operational report.",
+  "group_by": [
+    "pipeline_segment",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Exceptions"
+    }
+  ]
+}

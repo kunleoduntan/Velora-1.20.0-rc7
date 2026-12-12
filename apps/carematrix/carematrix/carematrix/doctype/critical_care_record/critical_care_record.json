@@ -1,0 +1,878 @@
+{
+ "name": "Critical Care Record",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "record_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Record Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "record_date",
+   "fieldtype": "Date",
+   "label": "Record Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "record_time",
+   "fieldtype": "Data",
+   "label": "Record Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": [
+    "Morning",
+    "Afternoon",
+    "Evening",
+    "Night"
+   ]
+  },
+  {
+   "fieldname": "recorded_by",
+   "fieldtype": "Link",
+   "label": "Recorded By",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "icu_section",
+   "fieldtype": "Section Break",
+   "label": "ICU Details"
+  },
+  {
+   "fieldname": "icu_unit",
+   "fieldtype": "Link",
+   "label": "ICU Unit",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "bed",
+   "fieldtype": "Link",
+   "label": "Bed",
+   "options": "Bed"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "admission_diagnosis",
+   "fieldtype": "Text",
+   "label": "Admission Diagnosis"
+  },
+  {
+   "fieldname": "current_condition",
+   "fieldtype": "Select",
+   "label": "Current Condition",
+   "options": [
+    "Stable",
+    "Improving",
+    "Deteriorating",
+    "Critical"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "vital_signs_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "vitals_section",
+   "fieldtype": "Section Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature (°C)"
+  },
+  {
+   "fieldname": "blood_pressure",
+   "fieldtype": "Data",
+   "label": "Blood Pressure (mmHg)"
+  },
+  {
+   "fieldname": "mean_arterial_pressure",
+   "fieldtype": "Int",
+   "label": "MAP (mmHg)",
+   "read_only": true
+  },
+  {
+   "fieldname": "pulse",
+   "fieldtype": "Int",
+   "label": "Heart Rate (bpm)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Respiratory Rate (/min)"
+  },
+  {
+   "fieldname": "spo2",
+   "fieldtype": "Int",
+   "label": "SpO2 (%)"
+  },
+  {
+   "fieldname": "fio2",
+   "fieldtype": "Int",
+   "label": "FiO2 (%)"
+  },
+  {
+   "fieldname": "gcs_score",
+   "fieldtype": "Int",
+   "label": "GCS Score (3-15)"
+  },
+  {
+   "fieldname": "hemodynamic_tab",
+   "fieldtype": "Tab Break",
+   "label": "Hemodynamics"
+  },
+  {
+   "fieldname": "hemodynamic_section",
+   "fieldtype": "Section Break",
+   "label": "Hemodynamic Parameters"
+  },
+  {
+   "fieldname": "cvp",
+   "fieldtype": "Float",
+   "label": "CVP (cmH2O)"
+  },
+  {
+   "fieldname": "cardiac_output",
+   "fieldtype": "Float",
+   "label": "Cardiac Output (L/min)"
+  },
+  {
+   "fieldname": "cardiac_index",
+   "fieldtype": "Float",
+   "label": "Cardiac Index (L/min/m²)"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "svr",
+   "fieldtype": "Float",
+   "label": "SVR (dynes·sec/cm⁵)"
+  },
+  {
+   "fieldname": "lactate",
+   "fieldtype": "Float",
+   "label": "Lactate (mmol/L)"
+  },
+  {
+   "fieldname": "central_venous_saturation",
+   "fieldtype": "Int",
+   "label": "ScvO2 (%)"
+  },
+  {
+   "fieldname": "respiratory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Respiratory"
+  },
+  {
+   "fieldname": "respiratory_section",
+   "fieldtype": "Section Break",
+   "label": "Respiratory Support"
+  },
+  {
+   "fieldname": "ventilation_mode",
+   "fieldtype": "Select",
+   "label": "Ventilation Mode",
+   "options": [
+    "Room Air",
+    "Nasal Cannula",
+    "Face Mask",
+    "Non-Invasive Ventilation",
+    "Mechanical Ventilation - AC",
+    "Mechanical Ventilation - SIMV",
+    "Mechanical Ventilation - PSV",
+    "HFOV",
+    "ECMO"
+   ]
+  },
+  {
+   "fieldname": "ventilator_settings",
+   "fieldtype": "Text",
+   "label": "Ventilator Settings"
+  },
+  {
+   "fieldname": "peep",
+   "fieldtype": "Int",
+   "label": "PEEP (cmH2O)"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tidal_volume",
+   "fieldtype": "Int",
+   "label": "Tidal Volume (ml)"
+  },
+  {
+   "fieldname": "respiratory_compliance",
+   "fieldtype": "Float",
+   "label": "Compliance (ml/cmH2O)"
+  },
+  {
+   "fieldname": "abg_results",
+   "fieldtype": "Text",
+   "label": "ABG Results"
+  },
+  {
+   "fieldname": "neurological_tab",
+   "fieldtype": "Tab Break",
+   "label": "Neurological"
+  },
+  {
+   "fieldname": "neurological_section",
+   "fieldtype": "Section Break",
+   "label": "Neurological Assessment"
+  },
+  {
+   "fieldname": "consciousness_level",
+   "fieldtype": "Select",
+   "label": "Consciousness Level",
+   "options": [
+    "Alert",
+    "Confused",
+    "Drowsy",
+    "Stuporose",
+    "Comatose"
+   ]
+  },
+  {
+   "fieldname": "pupil_response",
+   "fieldtype": "Text",
+   "label": "Pupil Response"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sedation_level",
+   "fieldtype": "Select",
+   "label": "Sedation Level (RASS)",
+   "options": [
+    "+4 Combative",
+    "+3 Very Agitated",
+    "+2 Agitated",
+    "+1 Restless",
+    "0 Alert and Calm",
+    "-1 Drowsy",
+    "-2 Light Sedation",
+    "-3 Moderate Sedation",
+    "-4 Deep Sedation",
+    "-5 Unarousable"
+   ]
+  },
+  {
+   "fieldname": "seizure_activity",
+   "fieldtype": "Check",
+   "label": "Seizure Activity",
+   "default": 0
+  },
+  {
+   "fieldname": "intake_output_tab",
+   "fieldtype": "Tab Break",
+   "label": "Intake & Output"
+  },
+  {
+   "fieldname": "intake_section",
+   "fieldtype": "Section Break",
+   "label": "Fluid Management"
+  },
+  {
+   "fieldname": "oral_intake",
+   "fieldtype": "Float",
+   "label": "Oral Intake (ml)"
+  },
+  {
+   "fieldname": "iv_fluids",
+   "fieldtype": "Float",
+   "label": "IV Fluids (ml)"
+  },
+  {
+   "fieldname": "blood_products",
+   "fieldtype": "Float",
+   "label": "Blood Products (ml)"
+  },
+  {
+   "fieldname": "total_intake",
+   "fieldtype": "Float",
+   "label": "Total Intake (ml)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "urine_output",
+   "fieldtype": "Float",
+   "label": "Urine Output (ml)"
+  },
+  {
+   "fieldname": "drain_output",
+   "fieldtype": "Float",
+   "label": "Drain Output (ml)"
+  },
+  {
+   "fieldname": "other_output",
+   "fieldtype": "Float",
+   "label": "Other Output (ml)"
+  },
+  {
+   "fieldname": "total_output",
+   "fieldtype": "Float",
+   "label": "Total Output (ml)",
+   "read_only": true
+  },
+  {
+   "fieldname": "fluid_balance",
+   "fieldtype": "Float",
+   "label": "Fluid Balance (ml)",
+   "read_only": true
+  },
+  {
+   "fieldname": "medications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medications"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Current Medications"
+  },
+  {
+   "fieldname": "vasopressors",
+   "fieldtype": "Text",
+   "label": "Vasopressors/Inotropes"
+  },
+  {
+   "fieldname": "sedatives",
+   "fieldtype": "Text",
+   "label": "Sedatives/Analgesics"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "antibiotics",
+   "fieldtype": "Text",
+   "label": "Antibiotics"
+  },
+  {
+   "fieldname": "other_medications",
+   "fieldtype": "Text",
+   "label": "Other Medications"
+  },
+  {
+   "fieldname": "interventions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interventions"
+  },
+  {
+   "fieldname": "interventions_section",
+   "fieldtype": "Section Break",
+   "label": "Active Interventions"
+  },
+  {
+   "fieldname": "procedures_performed",
+   "fieldtype": "Text",
+   "label": "Procedures Performed"
+  },
+  {
+   "fieldname": "lines_catheters",
+   "fieldtype": "Text",
+   "label": "Lines & Catheters"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "respiratory_support",
+   "fieldtype": "Text",
+   "label": "Respiratory Support Details"
+  },
+  {
+   "fieldname": "dialysis",
+   "fieldtype": "Text",
+   "label": "Dialysis/CRRT"
+  },
+  {
+   "fieldname": "laboratory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Laboratory"
+  },
+  {
+   "fieldname": "laboratory_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Results"
+  },
+  {
+   "fieldname": "recent_lab_results",
+   "fieldtype": "Text",
+   "label": "Recent Lab Results"
+  },
+  {
+   "fieldname": "pending_investigations",
+   "fieldtype": "Text",
+   "label": "Pending Investigations"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment & Plan"
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Assessment"
+  },
+  {
+   "fieldname": "system_assessment",
+   "fieldtype": "Text",
+   "label": "System-by-System Assessment"
+  },
+  {
+   "fieldname": "clinical_progress",
+   "fieldtype": "Text",
+   "label": "Clinical Progress"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "concerns",
+   "fieldtype": "Text",
+   "label": "Concerns"
+  },
+  {
+   "fieldname": "plan",
+   "fieldtype": "Text",
+   "label": "Management Plan"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Notes"
+  },
+  {
+   "fieldname": "nursing_notes",
+   "fieldtype": "Text",
+   "label": "Nursing Notes"
+  },
+  {
+   "fieldname": "physician_notes",
+   "fieldtype": "Text",
+   "label": "Physician Notes"
+  },
+  {
+   "fieldname": "systolic_bp",
+   "fieldtype": "Int",
+   "label": "Systolic BP",
+   "read_only": true
+  },
+  {
+   "fieldname": "diastolic_bp",
+   "fieldtype": "Int",
+   "label": "Diastolic BP",
+   "read_only": true
+  },
+  {
+   "fieldname": "icu_stay_section",
+   "fieldtype": "Section Break",
+   "label": "ICU Stay"
+  },
+  {
+   "fieldname": "attending_intensivist",
+   "fieldtype": "Link",
+   "label": "Attending Intensivist",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "icu_care_level",
+   "fieldtype": "Select",
+   "label": "Level of Care",
+   "options": [
+    "Level 2 (high dependency)",
+    "Level 3 (intensive care)"
+   ]
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Text",
+   "label": "Primary Diagnosis",
+   "read_only": true
+  },
+  {
+   "fieldname": "icu_admission_datetime",
+   "fieldtype": "Datetime",
+   "label": "Admitted",
+   "read_only": true
+  },
+  {
+   "fieldname": "icu_discharge_datetime",
+   "fieldtype": "Datetime",
+   "label": "ICU Discharge",
+   "read_only": true
+  },
+  {
+   "fieldname": "icu_los_hours",
+   "fieldtype": "Float",
+   "label": "ICU Stay (hours)",
+   "read_only": true
+  },
+  {
+   "fieldname": "icu_los_days",
+   "fieldtype": "Float",
+   "label": "ICU Stay (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "support_section",
+   "fieldtype": "Section Break",
+   "label": "Support"
+  },
+  {
+   "fieldname": "on_supplemental_oxygen",
+   "fieldtype": "Check",
+   "label": "On Oxygen",
+   "read_only": true
+  },
+  {
+   "fieldname": "on_mechanical_ventilation",
+   "fieldtype": "Check",
+   "label": "On Mechanical Ventilation",
+   "read_only": true
+  },
+  {
+   "fieldname": "on_vasopressors",
+   "fieldtype": "Check",
+   "label": "On Vasopressors",
+   "read_only": true
+  },
+  {
+   "fieldname": "high_dose_vasopressors",
+   "fieldtype": "Check",
+   "label": "High-dose Vasopressors",
+   "description": "Tick when the dose is high (it raises the cardiovascular SOFA score to 4)"
+  },
+  {
+   "fieldname": "ventilator_mode",
+   "fieldtype": "Data",
+   "label": "Ventilator Mode",
+   "read_only": true
+  },
+  {
+   "fieldname": "set_resp_rate",
+   "fieldtype": "Int",
+   "label": "Set Respiratory Rate"
+  },
+  {
+   "fieldname": "plateau_pressure",
+   "fieldtype": "Float",
+   "label": "Plateau Pressure (cmH2O)"
+  },
+  {
+   "fieldname": "driving_pressure",
+   "fieldtype": "Float",
+   "label": "Driving Pressure (cmH2O)",
+   "read_only": true
+  },
+  {
+   "fieldname": "ideal_body_weight",
+   "fieldtype": "Float",
+   "label": "Ideal Body Weight (kg)",
+   "read_only": true
+  },
+  {
+   "fieldname": "tidal_volume_per_kg",
+   "fieldtype": "Float",
+   "label": "Tidal Volume (mL/kg IBW)",
+   "read_only": true
+  },
+  {
+   "fieldname": "sofa_section",
+   "fieldtype": "Section Break",
+   "label": "Organ Support Scoring (SOFA)"
+  },
+  {
+   "fieldname": "lab_units",
+   "fieldtype": "Select",
+   "label": "Lab Units",
+   "options": [
+    "SI (umol/L)",
+    "Conventional (mg/dL)"
+   ],
+   "default": "SI (umol/L)"
+  },
+  {
+   "fieldname": "pao2",
+   "fieldtype": "Float",
+   "label": "PaO2 (mmHg)"
+  },
+  {
+   "fieldname": "pao2_fio2_ratio",
+   "fieldtype": "Float",
+   "label": "PaO2/FiO2",
+   "read_only": true
+  },
+  {
+   "fieldname": "platelets",
+   "fieldtype": "Float",
+   "label": "Platelets (x10^9/L)"
+  },
+  {
+   "fieldname": "bilirubin",
+   "fieldtype": "Float",
+   "label": "Bilirubin"
+  },
+  {
+   "fieldname": "creatinine",
+   "fieldtype": "Float",
+   "label": "Creatinine"
+  },
+  {
+   "fieldname": "urine_output_24h",
+   "fieldtype": "Float",
+   "label": "Urine Output, 24 h (mL)"
+  },
+  {
+   "fieldname": "sofa_score",
+   "fieldtype": "Int",
+   "label": "SOFA Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "organ_failure_count",
+   "fieldtype": "Int",
+   "label": "Organs with Score 3 or 4",
+   "read_only": true
+  },
+  {
+   "fieldname": "dysfunctional_organs",
+   "fieldtype": "Text",
+   "label": "Organs Scoring 2 or More",
+   "read_only": true
+  },
+  {
+   "fieldname": "sofa_interpretation",
+   "fieldtype": "Data",
+   "label": "SOFA Context",
+   "read_only": true
+  },
+  {
+   "fieldname": "sofa_mortality_risk",
+   "fieldtype": "Data",
+   "label": "Approximate Mortality (population)",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:ICU-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

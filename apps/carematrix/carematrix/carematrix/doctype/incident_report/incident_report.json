@@ -1,0 +1,647 @@
+{
+ "name": "Incident Report",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "incident_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Incident Details"
+  },
+  {
+   "fieldname": "incident_section",
+   "fieldtype": "Section Break",
+   "label": "Incident Information"
+  },
+  {
+   "fieldname": "incident_date",
+   "fieldtype": "Date",
+   "label": "Incident Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "incident_time",
+   "fieldtype": "Data",
+   "label": "Incident Time",
+   "required": true
+  },
+  {
+   "fieldname": "incident_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Reported",
+    "Under Investigation",
+    "Investigation Completed",
+    "Actions Pending",
+    "Closed"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reported_by",
+   "fieldtype": "Data",
+   "label": "Reported By",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reported_date",
+   "fieldtype": "Date",
+   "label": "Reported Date",
+   "required": true
+  },
+  {
+   "fieldname": "incident_location",
+   "fieldtype": "Select",
+   "label": "Incident Location",
+   "options": [
+    "Emergency Department",
+    "ICU",
+    "Ward",
+    "Operation Theatre",
+    "Outpatient Clinic",
+    "Laboratory",
+    "Radiology",
+    "Pharmacy",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "classification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "classification_section",
+   "fieldtype": "Section Break",
+   "label": "Incident Classification"
+  },
+  {
+   "fieldname": "incident_type",
+   "fieldtype": "Select",
+   "label": "Incident Type",
+   "options": [
+    "Patient Fall",
+    "Medication Error",
+    "Surgical Complication",
+    "Infection",
+    "Equipment Failure",
+    "Procedural Error",
+    "Diagnostic Error",
+    "Patient Identification Error",
+    "Communication Failure",
+    "Documentation Error",
+    "Security Incident",
+    "Facility Issue",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "incident_category",
+   "fieldtype": "Select",
+   "label": "Incident Category",
+   "options": [
+    "Clinical Incident",
+    "Operational Incident",
+    "Administrative Incident",
+    "Security Incident",
+    "Environmental Incident"
+   ]
+  },
+  {
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "label": "Severity",
+   "options": [
+    "Minor",
+    "Moderate",
+    "Major",
+    "Catastrophic"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_safety_event",
+   "fieldtype": "Check",
+   "label": "Patient Safety Event",
+   "default": 0
+  },
+  {
+   "fieldname": "near_miss",
+   "fieldtype": "Check",
+   "label": "Near Miss",
+   "default": 0
+  },
+  {
+   "fieldname": "adverse_event",
+   "fieldtype": "Check",
+   "label": "Adverse Event",
+   "default": 0
+  },
+  {
+   "fieldname": "patient_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient_involved",
+   "fieldtype": "Check",
+   "label": "Patient Involved",
+   "default": 0
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Patient Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Patient Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Incident Description"
+  },
+  {
+   "fieldname": "incident_description",
+   "fieldtype": "Text",
+   "label": "Incident Description",
+   "required": true
+  },
+  {
+   "fieldname": "immediate_action_taken",
+   "fieldtype": "Text",
+   "label": "Immediate Action Taken"
+  },
+  {
+   "fieldname": "witnesses_tab",
+   "fieldtype": "Tab Break",
+   "label": "Witnesses"
+  },
+  {
+   "fieldname": "witnesses_section",
+   "fieldtype": "Section Break",
+   "label": "Witness Information"
+  },
+  {
+   "fieldname": "witnesses",
+   "fieldtype": "Text",
+   "label": "Witnesses"
+  },
+  {
+   "fieldname": "witness_statements",
+   "fieldtype": "Text",
+   "label": "Witness Statements"
+  },
+  {
+   "fieldname": "staff_involved_tab",
+   "fieldtype": "Tab Break",
+   "label": "Staff Involved"
+  },
+  {
+   "fieldname": "staff_section",
+   "fieldtype": "Section Break",
+   "label": "Staff Information"
+  },
+  {
+   "fieldname": "staff_involved",
+   "fieldtype": "Text",
+   "label": "Staff Involved"
+  },
+  {
+   "fieldname": "contributing_factors_tab",
+   "fieldtype": "Tab Break",
+   "label": "Contributing Factors"
+  },
+  {
+   "fieldname": "factors_section",
+   "fieldtype": "Section Break",
+   "label": "Analysis"
+  },
+  {
+   "fieldname": "contributing_factors",
+   "fieldtype": "Text",
+   "label": "Contributing Factors"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Text",
+   "label": "Root Cause"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "system_failures",
+   "fieldtype": "Text",
+   "label": "System Failures"
+  },
+  {
+   "fieldname": "human_factors",
+   "fieldtype": "Text",
+   "label": "Human Factors"
+  },
+  {
+   "fieldname": "harm_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Harm Assessment"
+  },
+  {
+   "fieldname": "harm_section",
+   "fieldtype": "Section Break",
+   "label": "Harm to Patient"
+  },
+  {
+   "fieldname": "harm_occurred",
+   "fieldtype": "Check",
+   "label": "Harm Occurred",
+   "default": 0
+  },
+  {
+   "fieldname": "harm_level",
+   "fieldtype": "Select",
+   "label": "Harm Level",
+   "options": [
+    "No Harm",
+    "Minor Harm",
+    "Moderate Harm",
+    "Severe Harm",
+    "Death"
+   ]
+  },
+  {
+   "fieldname": "harm_description",
+   "fieldtype": "Text",
+   "label": "Harm Description"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "treatment_required",
+   "fieldtype": "Check",
+   "label": "Treatment Required",
+   "default": 0
+  },
+  {
+   "fieldname": "treatment_provided",
+   "fieldtype": "Text",
+   "label": "Treatment Provided"
+  },
+  {
+   "fieldname": "investigation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigation"
+  },
+  {
+   "fieldname": "investigation_section",
+   "fieldtype": "Section Break",
+   "label": "Investigation Details"
+  },
+  {
+   "fieldname": "investigation_required",
+   "fieldtype": "Check",
+   "label": "Investigation Required",
+   "default": 0
+  },
+  {
+   "fieldname": "investigation_started",
+   "fieldtype": "Date",
+   "label": "Investigation Started"
+  },
+  {
+   "fieldname": "investigation_completed",
+   "fieldtype": "Date",
+   "label": "Investigation Completed"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "investigated_by",
+   "fieldtype": "Data",
+   "label": "Investigated By"
+  },
+  {
+   "fieldname": "investigation_findings",
+   "fieldtype": "Text",
+   "label": "Investigation Findings"
+  },
+  {
+   "fieldname": "corrective_actions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "actions_section",
+   "fieldtype": "Section Break",
+   "label": "Actions"
+  },
+  {
+   "fieldname": "corrective_actions",
+   "fieldtype": "Text",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "preventive_actions",
+   "fieldtype": "Text",
+   "label": "Preventive Actions"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_owner",
+   "fieldtype": "Data",
+   "label": "Action Owner"
+  },
+  {
+   "fieldname": "action_due_date",
+   "fieldtype": "Date",
+   "label": "Action Due Date"
+  },
+  {
+   "fieldname": "action_completed",
+   "fieldtype": "Check",
+   "label": "Action Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Details"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "follow_up_completed",
+   "fieldtype": "Check",
+   "label": "Follow-up Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_notes",
+   "fieldtype": "Text",
+   "label": "Follow-up Notes"
+  },
+  {
+   "fieldname": "notification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notification"
+  },
+  {
+   "fieldname": "notification_section",
+   "fieldtype": "Section Break",
+   "label": "Notifications"
+  },
+  {
+   "fieldname": "family_notified",
+   "fieldtype": "Check",
+   "label": "Family Notified",
+   "default": 0
+  },
+  {
+   "fieldname": "family_notification_date",
+   "fieldtype": "Date",
+   "label": "Family Notification Date"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "regulatory_notification_required",
+   "fieldtype": "Check",
+   "label": "Regulatory Notification Required",
+   "default": 0
+  },
+  {
+   "fieldname": "regulatory_body_notified",
+   "fieldtype": "Check",
+   "label": "Regulatory Body Notified",
+   "default": 0
+  },
+  {
+   "fieldname": "notification_date",
+   "fieldtype": "Date",
+   "label": "Notification Date"
+  },
+  {
+   "fieldname": "closure_tab",
+   "fieldtype": "Tab Break",
+   "label": "Closure"
+  },
+  {
+   "fieldname": "closure_section",
+   "fieldtype": "Section Break",
+   "label": "Incident Closure"
+  },
+  {
+   "fieldname": "incident_closed",
+   "fieldtype": "Check",
+   "label": "Incident Closed",
+   "default": 0
+  },
+  {
+   "fieldname": "closed_by",
+   "fieldtype": "Data",
+   "label": "Closed By"
+  },
+  {
+   "fieldname": "closure_date",
+   "fieldtype": "Date",
+   "label": "Closure Date"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "closure_notes",
+   "fieldtype": "Text",
+   "label": "Closure Notes"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "additional_notes",
+   "fieldtype": "Text",
+   "label": "Additional Notes"
+  }
+ ],
+ "autoname": "series:INC-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

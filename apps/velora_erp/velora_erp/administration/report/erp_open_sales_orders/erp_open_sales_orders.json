@@ -1,0 +1,48 @@
+{
+ "name": "ERP Open Sales Orders",
+ "module": "Finance",
+ "type": "summary",
+ "ref_doctype": "Sales Order",
+ "roles": [
+  "System Manager",
+  "Accounting Documents Viewer",
+  "Accounting Documents Administrator"
+ ],
+ "description": "Sales orders by status.",
+ "group_by": [
+  "document_status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "grand_total",
+   "label": "Value"
+  },
+  {
+   "fn": "avg",
+   "field": "per_billed",
+   "label": "Avg % billed"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "document_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "document_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "document_date",
+   "op": "<="
+  }
+ ]
+}

@@ -1,0 +1,214 @@
+{
+ "name": "Clinical Documentation Template",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "template_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Template Information"
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "label": "Template Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "intended_for",
+   "fieldtype": "Select",
+   "label": "Intended For",
+   "options": [
+    "Physician",
+    "Nurse",
+    "Therapist",
+    "All Staff"
+   ]
+  },
+  {
+   "fieldname": "effective_from",
+   "fieldtype": "Date",
+   "label": "Effective From"
+  },
+  {
+   "fieldname": "effective_to",
+   "fieldtype": "Date",
+   "label": "Effective To"
+  },
+  {
+   "fieldname": "sections_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sections"
+  },
+  {
+   "fieldname": "sections",
+   "fieldtype": "Table",
+   "label": "Template Sections",
+   "options": "Clinical Documentation Section"
+  },
+  {
+   "fieldname": "section_order",
+   "fieldtype": "Int",
+   "label": "Section Order",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "section_name",
+   "fieldtype": "Data",
+   "label": "Section Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "section_type",
+   "fieldtype": "Select",
+   "label": "Section Type",
+   "options": [
+    "Text Editor",
+    "Table",
+    "Check List",
+    "Number",
+    "Date",
+    "Select"
+   ]
+  },
+  {
+   "fieldname": "section_fields",
+   "fieldtype": "Text",
+   "label": "Section Fields",
+   "description": "Define the fields for this section if Table or Check List"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "additional_notes",
+   "fieldtype": "Text",
+   "label": "Additional Notes"
+  }
+ ],
+ "autoname": "series:CDT-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

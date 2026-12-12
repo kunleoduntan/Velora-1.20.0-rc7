@@ -1,0 +1,55 @@
+{
+  "name": "Student Guardian",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "guardian",
+      "fieldtype": "Link",
+      "options": "Guardian",
+      "label": "Guardian",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "guardian_name",
+      "fieldtype": "Data",
+      "label": "Guardian Name",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "relationship",
+      "fieldtype": "Select",
+      "label": "Relationship",
+      "options": "Father\nMother\nStepfather\nStepmother\nGrandfather\nGrandmother\nUncle\nAunt\nSibling\nLegal Guardian\nOther",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "is_primary_contact",
+      "fieldtype": "Check",
+      "label": "Primary Contact",
+      "default": 0,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "is_emergency_contact",
+      "fieldtype": "Check",
+      "label": "Emergency Contact",
+      "default": 0,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "authorized_pickup",
+      "fieldtype": "Check",
+      "label": "Authorized for Pickup",
+      "default": 0
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

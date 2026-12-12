@@ -1,0 +1,98 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "AI Assistant Query Log",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "tenant",
+      "label": "Tenant",
+      "fieldtype": "Link",
+      "options": "Tenant",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "asked_by",
+      "label": "Asked By",
+      "fieldtype": "Link",
+      "options": "User",
+      "read_only": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "intent",
+      "label": "Matched Intent",
+      "fieldtype": "Select",
+      "options": "Rent Balance\nRent Due Date\nService Charge Balance\nReport Maintenance\nUnrecognized",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "asked_on",
+      "label": "Asked On",
+      "fieldtype": "Datetime",
+      "default": "Now",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "query_text",
+      "label": "Question",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "response_text",
+      "label": "Answer",
+      "fieldtype": "Small Text",
+      "read_only": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

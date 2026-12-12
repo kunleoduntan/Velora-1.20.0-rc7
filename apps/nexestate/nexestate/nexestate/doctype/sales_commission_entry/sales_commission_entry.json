@@ -1,0 +1,85 @@
+{
+  "name": "Sales Commission Entry",
+  "module": "NexEstate",
+  "autoname": "series:NEX-SALES_COMMISSION_E.#####",
+  "istable": false,
+  "is_submittable": true,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "sales_agreement",
+      "fieldtype": "Link",
+      "label": "Sales Agreement",
+      "options": "Sales Agreement",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "commission_structure",
+      "fieldtype": "Link",
+      "label": "Commission Structure",
+      "options": "Sales Commission Structure",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "agent",
+      "fieldtype": "Data",
+      "label": "Agent (Employee)"
+    },
+    {
+      "fieldname": "agent_name",
+      "fieldtype": "Data",
+      "label": "Agent Name (external)"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "commission_amount",
+      "fieldtype": "Currency",
+      "label": "Commission Amount (NGN)",
+      "read_only": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Pending\nApproved\nPaid",
+      "read_only": true,
+      "in_list_view": true,
+      "default": "Pending"
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "payment_date",
+      "fieldtype": "Date",
+      "label": "Payment Date"
+    },
+    {
+      "fieldname": "payment_reference",
+      "fieldtype": "Data",
+      "label": "Payment Reference"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

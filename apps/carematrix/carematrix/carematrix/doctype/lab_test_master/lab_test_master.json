@@ -1,0 +1,616 @@
+{
+ "name": "Lab Test Master",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "test_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Test Details"
+  },
+  {
+   "fieldname": "test_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "test_code",
+   "fieldtype": "Data",
+   "label": "Test Code",
+   "unique": true,
+   "in_list_view": true,
+   "description": "Leave blank to generate (LT-2026-00001)"
+  },
+  {
+   "fieldname": "test_name",
+   "fieldtype": "Data",
+   "label": "Test Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_category",
+   "fieldtype": "Select",
+   "label": "Test Category",
+   "options": [
+    "Hematology",
+    "Clinical Chemistry",
+    "Immunology",
+    "Microbiology",
+    "Pathology",
+    "Molecular Diagnostics",
+    "Cytology",
+    "Histopathology",
+    "Serology",
+    "Virology",
+    "Toxicology",
+    "Endocrinology",
+    "Coagulation",
+    "Urinalysis",
+    "Other"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_type",
+   "fieldtype": "Select",
+   "label": "Test Type",
+   "options": [
+    "Single Test",
+    "Panel",
+    "Profile",
+    "Culture",
+    "Biopsy"
+   ]
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "display_order",
+   "fieldtype": "Int",
+   "label": "Display Order"
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "clinical_significance",
+   "fieldtype": "Text",
+   "label": "Clinical Significance"
+  },
+  {
+   "fieldname": "indications",
+   "fieldtype": "Text",
+   "label": "Indications"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contraindications",
+   "fieldtype": "Text",
+   "label": "Contraindications"
+  },
+  {
+   "fieldname": "clinical_interpretation",
+   "fieldtype": "Text",
+   "label": "Clinical Interpretation Guide"
+  },
+  {
+   "fieldname": "specimen_tab",
+   "fieldtype": "Tab Break",
+   "label": "Specimen Requirements"
+  },
+  {
+   "fieldname": "specimen_section",
+   "fieldtype": "Section Break",
+   "label": "Sample Collection"
+  },
+  {
+   "fieldname": "sample_type",
+   "fieldtype": "Link",
+   "label": "Sample Type",
+   "options": "Sample Type",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "sample_volume",
+   "fieldtype": "Data",
+   "label": "Sample Volume Required"
+  },
+  {
+   "fieldname": "sample_container",
+   "fieldtype": "Select",
+   "label": "Sample Container",
+   "options": [
+    "Plain Tube",
+    "EDTA Tube",
+    "Serum Tube",
+    "Fluoride Tube",
+    "Citrate Tube",
+    "Heparin Tube",
+    "Sterile Container",
+    "Special Container"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "collection_instructions",
+   "fieldtype": "Text",
+   "label": "Collection Instructions"
+  },
+  {
+   "fieldname": "special_handling",
+   "fieldtype": "Text",
+   "label": "Special Handling Requirements"
+  },
+  {
+   "fieldname": "sample_stability",
+   "fieldtype": "Data",
+   "label": "Sample Stability"
+  },
+  {
+   "fieldname": "parameters_tab",
+   "fieldtype": "Tab Break",
+   "label": "Test Parameters"
+  },
+  {
+   "fieldname": "parameters_section",
+   "fieldtype": "Section Break",
+   "label": "Parameters & Components"
+  },
+  {
+   "fieldname": "test_parameters",
+   "fieldtype": "Table",
+   "label": "Test Parameters",
+   "options": "Lab Test Parameter"
+  },
+  {
+   "fieldname": "methodology_tab",
+   "fieldtype": "Tab Break",
+   "label": "Methodology"
+  },
+  {
+   "fieldname": "methodology_section",
+   "fieldtype": "Section Break",
+   "label": "Test Methodology"
+  },
+  {
+   "fieldname": "test_method",
+   "fieldtype": "Data",
+   "label": "Test Method"
+  },
+  {
+   "fieldname": "test_principle",
+   "fieldtype": "Text",
+   "label": "Test Principle"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "equipment_required",
+   "fieldtype": "Text",
+   "label": "Equipment Required"
+  },
+  {
+   "fieldname": "reagents_required",
+   "fieldtype": "Text",
+   "label": "Reagents Required"
+  },
+  {
+   "fieldname": "turnaround_tab",
+   "fieldtype": "Tab Break",
+   "label": "Turnaround Time"
+  },
+  {
+   "fieldname": "turnaround_section",
+   "fieldtype": "Section Break",
+   "label": "TAT Details"
+  },
+  {
+   "fieldname": "routine_tat",
+   "fieldtype": "Data",
+   "label": "Routine TAT"
+  },
+  {
+   "fieldname": "stat_tat",
+   "fieldtype": "Data",
+   "label": "STAT TAT"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "processing_time",
+   "fieldtype": "Data",
+   "label": "Processing Time"
+  },
+  {
+   "fieldname": "reporting_time",
+   "fieldtype": "Data",
+   "label": "Reporting Time"
+  },
+  {
+   "fieldname": "quality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality Control"
+  },
+  {
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Requirements"
+  },
+  {
+   "fieldname": "quality_control_required",
+   "fieldtype": "Check",
+   "label": "Quality Control Required",
+   "default": 0
+  },
+  {
+   "fieldname": "calibration_required",
+   "fieldtype": "Check",
+   "label": "Calibration Required",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "proficiency_testing",
+   "fieldtype": "Check",
+   "label": "Proficiency Testing Required",
+   "default": 0
+  },
+  {
+   "fieldname": "accreditation_required",
+   "fieldtype": "Check",
+   "label": "Accreditation Required",
+   "default": 0
+  },
+  {
+   "fieldname": "reference_ranges_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reference Ranges"
+  },
+  {
+   "fieldname": "reference_section",
+   "fieldtype": "Section Break",
+   "label": "Normal Reference Ranges"
+  },
+  {
+   "fieldname": "reference_ranges",
+   "fieldtype": "Table",
+   "label": "Reference Ranges",
+   "options": "Lab Test Normal Range"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "standard_rate",
+   "fieldtype": "Currency",
+   "label": "Standard Rate"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "insurance_code",
+   "fieldtype": "Data",
+   "label": "Insurance Code"
+  },
+  {
+   "fieldname": "cpt_code",
+   "fieldtype": "Data",
+   "label": "CPT Code"
+  },
+  {
+   "fieldname": "authorization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Authorization"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Test Authorization"
+  },
+  {
+   "fieldname": "requires_physician_order",
+   "fieldtype": "Check",
+   "label": "Requires Physician Order",
+   "default": 0
+  },
+  {
+   "fieldname": "requires_fasting",
+   "fieldtype": "Check",
+   "label": "Requires Fasting",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consent_required",
+   "fieldtype": "Check",
+   "label": "Consent Required",
+   "default": 0
+  },
+  {
+   "fieldname": "age_restrictions",
+   "fieldtype": "Data",
+   "label": "Age Restrictions"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "patient_instructions",
+   "fieldtype": "Text",
+   "label": "Patient Instructions"
+  },
+  {
+   "fieldname": "lab_notes",
+   "fieldtype": "Text",
+   "label": "Lab Notes"
+  },
+  {
+   "fieldname": "coding_pricing_section",
+   "fieldtype": "Section Break",
+   "label": "Coding & Pricing"
+  },
+  {
+   "fieldname": "loinc_code",
+   "fieldtype": "Data",
+   "label": "LOINC Code"
+  },
+  {
+   "fieldname": "cost_price",
+   "fieldtype": "Currency",
+   "label": "Cost Price"
+  },
+  {
+   "fieldname": "profit_margin",
+   "fieldtype": "Float",
+   "label": "Margin %",
+   "read_only": true
+  },
+  {
+   "fieldname": "turnaround_section_2",
+   "fieldtype": "Section Break",
+   "label": "Turnaround"
+  },
+  {
+   "fieldname": "turnaround_hours",
+   "fieldtype": "Int",
+   "label": "Turnaround (hours)"
+  },
+  {
+   "fieldname": "turnaround_minutes",
+   "fieldtype": "Int",
+   "label": "Turnaround (minutes)"
+  },
+  {
+   "fieldname": "total_turnaround_minutes",
+   "fieldtype": "Int",
+   "label": "Total Turnaround (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "turnaround_display",
+   "fieldtype": "Data",
+   "label": "Turnaround",
+   "read_only": true
+  },
+  {
+   "fieldname": "primary_specimen",
+   "fieldtype": "Data",
+   "label": "Primary Specimen",
+   "read_only": true
+  },
+  {
+   "fieldname": "panel_section",
+   "fieldtype": "Section Break",
+   "label": "Panel Components"
+  },
+  {
+   "fieldname": "panel_components",
+   "fieldtype": "Table",
+   "label": "Tests in this Panel",
+   "options": "Lab Panel Component"
+  },
+  {
+   "fieldname": "is_panel",
+   "fieldtype": "Check",
+   "label": "Is Panel",
+   "read_only": true
+  },
+  {
+   "fieldname": "parameter_count",
+   "fieldtype": "Int",
+   "label": "Parameters",
+   "read_only": true
+  },
+  {
+   "fieldname": "panel_component_count",
+   "fieldtype": "Int",
+   "label": "Components",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:test_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "test_name"
+}

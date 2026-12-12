@@ -1,0 +1,27 @@
+{
+  "name": "Internal Bank Transfer Reconciliation",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Payment",
+  "roles": [
+    "System Manager",
+    "Finance Manager",
+    "Accountant",
+    "Auditor"
+  ],
+  "description": "Posted internal transfer legs; matching uses a shared reference without losing original bank references.",
+  "filters": [
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": [
+        "",
+        "Matched",
+        "Awaiting Receipt",
+        "Awaiting Payment",
+        "Exception"
+      ]
+    }
+  ]
+}

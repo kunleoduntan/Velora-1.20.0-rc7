@@ -1,0 +1,100 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Anomaly Review",
+ "module": "EnergyOne",
+ "description": "Review and classification of anomaly events.",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "anomaly_event",
+   "label": "Anomaly Event",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Operational Anomaly Event"
+  },
+  {
+   "fieldname": "review_datetime",
+   "label": "Review Date Time",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "reviewer",
+   "label": "Reviewer",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "review_outcome",
+   "label": "Outcome",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Confirmed\nFalse Positive\nNeeds Monitoring\nEscalated"
+  },
+  {
+   "fieldname": "review_notes",
+   "label": "Review Notes",
+   "fieldtype": "Text",
+   "reqd": 0
+  },
+  {
+   "fieldname": "action_reference",
+   "label": "Action Reference",
+   "fieldtype": "Data",
+   "reqd": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

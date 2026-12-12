@@ -1,0 +1,23 @@
+{
+  "name": "Quotation Rating Factor",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "factor_name",
+      "label": "Factor Name",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "factor_value",
+      "label": "Factor Value",
+      "fieldtype": "Data",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

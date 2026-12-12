@@ -1,0 +1,68 @@
+{
+  "name": "Collection Reminder Log",
+  "module": "NexEstate",
+  "autoname": "series:NEX-COLLECTION_REMINDE.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "debt_collection_case",
+      "fieldtype": "Link",
+      "label": "Debt Collection Case",
+      "options": "Debt Collection Case",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reminder_date",
+      "fieldtype": "Date",
+      "label": "Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "stage",
+      "fieldtype": "Select",
+      "label": "Stage at Time of Reminder",
+      "options": "Reminder\nDemand Notice\nFinal Notice\nRestriction\nLegal Action",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "channel",
+      "fieldtype": "Select",
+      "label": "Channel",
+      "options": "SMS\nEmail\nWhatsApp\nPhone Call\nLetter",
+      "default": "Email"
+    },
+    {
+      "fieldname": "sent_by",
+      "fieldtype": "Data",
+      "label": "Sent By",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "message_summary",
+      "fieldtype": "Text",
+      "label": "Message Summary"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

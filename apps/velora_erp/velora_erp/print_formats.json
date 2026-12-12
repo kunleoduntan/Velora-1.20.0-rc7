@@ -1,0 +1,56 @@
+[
+ {
+  "name": "Sales Invoice - Branded",
+  "doctype": "Sales Invoice",
+  "file": "print_formats/sales_invoice.html",
+  "default": true
+ },
+ {
+  "name": "Purchase Invoice - Branded",
+  "doctype": "Purchase Invoice",
+  "file": "print_formats/purchase_invoice.html",
+  "default": true
+ },
+ {
+  "name": "Sales Order - Branded",
+  "doctype": "Sales Order",
+  "file": "print_formats/sales_order.html",
+  "default": true
+ },
+ {
+  "name": "Purchase Order - Branded",
+  "doctype": "Purchase Order",
+  "file": "print_formats/purchase_order.html",
+  "default": true
+ },
+ {
+  "name": "Sales Quotation - Branded",
+  "doctype": "Sales Quotation",
+  "file": "print_formats/sales_quotation.html",
+  "default": true
+ },
+ {
+  "name": "Delivery Note - Branded",
+  "doctype": "Delivery Note",
+  "file": "print_formats/delivery_note.html",
+  "default": true
+ },
+ {
+  "name": "Payment - Branded",
+  "doctype": "Payment",
+  "file": "print_formats/payment.html",
+  "default": true
+ },
+ {
+  "name": "Journal Entry Voucher - Branded",
+  "doctype": "Journal Entry Voucher",
+  "file": "print_formats/journal_entry_voucher.html",
+  "default": true
+ },
+ {
+  "name": "Salary Slip - Branded",
+  "doctype": "Salary Slip",
+  "file": "print_formats/salary_slip.html",
+  "default": true
+ }
+]

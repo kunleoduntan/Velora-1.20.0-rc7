@@ -1,0 +1,48 @@
+Velora connected release qualification — local execution evidence
+Baseline: Consolidated Stabilisation Source (1.20.0rc7)
+All runtime application files unchanged.
+
+=== npm-online ===
+npm notice PING https://registry.npmjs.org/
+npm error code EAI_AGAIN
+npm error syscall getaddrinfo
+npm error errno EAI_AGAIN
+npm error request to https://registry.npmjs.org/-/ping failed, reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+npm error A complete log of this run can be found in: /home/oai/.npm/_logs/2026-12-05T09_18_20_475Z-debug-0.log
+npm ping exit: 1
+
+=== psycopg ===
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+ERROR: Could not find a version that satisfies the requirement psycopg[binary] (from versions: none)
+ERROR: No matching distribution found for psycopg[binary]
+psycopg install exit: 1
+
+=== apt-update ===
+Err:1 http://deb.debian.org/debian trixie InRelease
+  Temporary failure resolving 'deb.debian.org'
+Err:2 http://deb.debian.org/debian trixie-updates InRelease
+  Temporary failure resolving 'deb.debian.org'
+Err:3 http://deb.debian.org/debian-security trixie-security InRelease
+  Temporary failure resolving 'deb.debian.org'
+Reading package lists...
+W: Failed to fetch http://deb.debian.org/debian/dists/trixie/InRelease  Temporary failure resolving 'deb.debian.org'
+W: Failed to fetch http://deb.debian.org/debian/dists/trixie-updates/InRelease  Temporary failure resolving 'deb.debian.org'
+W: Failed to fetch http://deb.debian.org/debian-security/dists/trixie-security/InRelease  Temporary failure resolving 'deb.debian.org'
+W: Some index files failed to download. They have been ignored, or old ones used instead.
+apt update exit: 0
+
+=== release-gate ===
+== prerequisite checks (non-destructive)
+[BLOCKED] Python dependency missing: psycopg
+[BLOCKED] Offline npm cache incomplete (index check).
+[BLOCKED] Set VELORA_ERP_TEST_PG_URL and VELORA_ALLOW_DISPOSABLE_DB_TESTS=YES for a dedicated disposable QA database.
+release_gate exit: 1
+
+=== deployment-tests ===
+..........................                                               [100%]
+26 passed in 2.78s
+
+Actual offline build: exit 1, ENOTCACHED for yallist-3.1.1.tgz.
+PostgreSQL package simulation: no installation candidate; server and psycopg unavailable.
+Cache audit: 165/165 nonoptional archive URLs absent from npm request-cache index.
+Hosted workflow has not run.

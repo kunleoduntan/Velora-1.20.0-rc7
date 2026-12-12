@@ -1,0 +1,124 @@
+{
+ "name": "Underwriting Product Version",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "autoname": "series:NS-VER-.#####",
+ "fields": [
+  {
+   "fieldname": "insurance_product",
+   "label": "Underwriting Product",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Product"
+  },
+  {
+   "fieldname": "insurance_class",
+   "label": "Class of Business",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Class of Business"
+  },
+  {
+   "fieldname": "insurance_profile",
+   "label": "Insurer Profile",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Insurer Profile"
+  },
+  {
+   "fieldname": "effective_from",
+   "label": "Effective From",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "effective_to",
+   "label": "Effective To",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "coverages",
+   "label": "Coverages",
+   "fieldtype": "Table",
+   "required": true,
+   "options": "Product Version Coverage"
+  },
+  {
+   "fieldname": "factors",
+   "label": "Factors",
+   "fieldtype": "Table",
+   "required": false,
+   "options": "Product Version Factor"
+  },
+  {
+   "fieldname": "workflow_state",
+   "label": "Workflow State",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "release_evidence",
+   "label": "Product Release Evidence",
+   "fieldtype": "Text",
+   "description": "Approved product wording, rating validation and applicable regulatory authorisation reference."
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Insurance Configuration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Insurance Configuration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

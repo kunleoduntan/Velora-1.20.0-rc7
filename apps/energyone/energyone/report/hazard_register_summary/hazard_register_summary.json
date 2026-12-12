@@ -1,0 +1,17 @@
+{
+  "name": "Hazard Register Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "HSE Hazard Register",
+  "description": "Hazard Register Summary operational report.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Hazards"
+    }
+  ]
+}

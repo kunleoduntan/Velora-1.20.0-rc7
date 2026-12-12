@@ -1,0 +1,43 @@
+{
+ "name": "CareMatrix Lab Turnaround by Test",
+ "module": "CareMatrix",
+ "type": "summary",
+ "ref_doctype": "Lab Test Result",
+ "roles": [
+  "System Manager",
+  "Front Desk Viewer",
+  "Front Desk Administrator"
+ ],
+ "description": "Laboratory turnaround time per test.",
+ "group_by": [
+  "test_name"
+ ],
+ "measures": [
+  {
+   "fn": "avg",
+   "field": "actual_turnaround_minutes",
+   "label": "Avg minutes"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "result_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "result_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "result_date",
+   "op": "<="
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "doctype": "DocType",
+ "name": "Operational KPI Definition",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 31 Operational Performance & KPI Engine",
+ "fields": [
+  {
+   "fieldname": "kpi_code",
+   "label": "KPI Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "kpi_name",
+   "label": "KPI Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "domain",
+   "label": "Domain",
+   "fieldtype": "Select",
+   "options": "Production\nSafety\nReliability\nMaintenance\nIntegrity\nEnvironment\nEnergy\nLogistics\nCompliance\nField Operations"
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "unit",
+   "label": "Unit",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "calculation_method",
+   "label": "Calculation Method",
+   "fieldtype": "Select",
+   "options": "Sum\nAverage\nRatio\nRate\nCount\nDuration\nWeighted Average\nCustom Formula"
+  },
+  {
+   "fieldname": "numerator_field",
+   "label": "Numerator Field",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "denominator_field",
+   "label": "Denominator Field",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "source_doctype",
+   "label": "Source Doctype",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "source_field",
+   "label": "Source Field",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "formula_json",
+   "label": "Formula JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "target_value",
+   "label": "Target Value",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "warning_threshold",
+   "label": "Warning Threshold",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "critical_threshold",
+   "label": "Critical Threshold",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "higher_is_better",
+   "label": "Higher Is Better",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "frequency",
+   "label": "Frequency",
+   "fieldtype": "Select",
+   "options": "Hourly\nDaily\nWeekly\nMonthly\nQuarterly"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

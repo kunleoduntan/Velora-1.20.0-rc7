@@ -1,0 +1,32 @@
+{
+ "name": "Project Portfolio by Status",
+ "module": "Projects",
+ "type": "summary",
+ "ref_doctype": "Project",
+ "roles": [
+  "System Manager",
+  "ProjectOne Viewer",
+  "ProjectOne Administrator"
+ ],
+ "description": "Projects by status and health.",
+ "group_by": [
+  "status",
+  "health"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "approved_budget",
+   "label": "Budget"
+  },
+  {
+   "fn": "sum",
+   "field": "forecast_cost",
+   "label": "Forecast"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Payroll Liability Posting Audit",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Payroll Run",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Independent posted payroll deduction and employer contribution comparison; remittance reconciliation is separate.",
+  "filters": [
+    {
+      "fieldname": "payroll_run",
+      "label": "Payroll Run",
+      "fieldtype": "Link",
+      "options": "Payroll Run",
+      "required": true
+    }
+  ]
+}

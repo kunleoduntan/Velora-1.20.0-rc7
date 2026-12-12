@@ -1,0 +1,123 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Utility Meter",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "meter_number",
+      "label": "Meter Number",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "property",
+      "label": "Property",
+      "fieldtype": "Link",
+      "options": "Property",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "utility_type",
+      "label": "Utility Type",
+      "fieldtype": "Link",
+      "options": "Utility Type",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "meter_type",
+      "label": "Meter Type",
+      "fieldtype": "Select",
+      "options": "Prepaid\nPostpaid\nSmart Meter",
+      "default": "Postpaid"
+    },
+    {
+      "fieldname": "tariff",
+      "label": "Tariff",
+      "fieldtype": "Link",
+      "options": "Utility Tariff",
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Active\nFaulty\nDecommissioned",
+      "default": "Active",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "last_reading",
+      "label": "Last Reading",
+      "fieldtype": "Float",
+      "read_only": 1
+    },
+    {
+      "fieldname": "last_reading_date",
+      "label": "Last Reading Date",
+      "fieldtype": "Date",
+      "read_only": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "autoname": "field:meter_number",
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Estate Accountant",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

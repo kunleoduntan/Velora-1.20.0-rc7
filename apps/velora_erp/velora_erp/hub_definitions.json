@@ -1,0 +1,256 @@
+[
+ {
+  "id": "accounting-documents",
+  "title": "Accounting Documents",
+  "blurb": "Direct or conditional accounting postings; the ledger remains the source of truth.",
+  "icon": "bank",
+  "color": "#225fa8",
+  "new_tab": true,
+  "exclusive": false,
+  "groups": [
+   {
+    "name": "Receipts & Payments",
+    "doctypes": [
+     "Expense Batch",
+     "Payment",
+     "Payroll Payment",
+     "Purchase Receipt",
+     "Receipt",
+     "Stock Transfer Receipt",
+     "Unapplied Settlement"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Sales & Receivables",
+    "doctypes": [
+     "Delivery Note",
+     "Sales Invoice",
+     "Sales Return"
+    ],
+    "reports": [
+     "Sales Margin Analysis",
+     "VAT Return"
+    ]
+   },
+   {
+    "name": "Purchasing & Payables",
+    "doctypes": [
+     "Landed Cost Voucher",
+     "Purchase Invoice",
+     "Purchase Return"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Inventory",
+    "doctypes": [
+     "Inventory Valuation Closing",
+     "Opening Stock Entry",
+     "Stock Entry",
+     "Stock Reconciliation",
+     "Stock Revaluation",
+     "Stock Transfer"
+    ],
+    "reports": [
+     "Goods in Transit"
+    ]
+   },
+   {
+    "name": "Fixed Assets",
+    "doctypes": [
+     "Fixed Asset CGU Impairment",
+     "Fixed Asset CGU Impairment Reversal",
+     "Fixed Asset Component Adjustment",
+     "Fixed Asset Depreciation Run",
+     "Fixed Asset Disposal",
+     "Fixed Asset Impairment",
+     "Fixed Asset Lease",
+     "Fixed Asset Lease Modification",
+     "Fixed Asset Lease Termination",
+     "Fixed Asset Purchase",
+     "Fixed Asset Revaluation"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Payroll & Employees",
+    "doctypes": [
+     "Employee Advance",
+     "Employee Advance Settlement",
+     "Employee Loan",
+     "Employee Loan Repayment",
+     "Payroll Run"
+    ],
+    "reports": [
+     "Employee Advance Register",
+     "Employee Loan Register"
+    ]
+   },
+   {
+    "name": "Treasury & Investments",
+    "doctypes": [
+     "Financing Drawdown",
+     "Financing Repayment",
+     "Interest Accrual",
+     "Investment",
+     "Investment Transaction"
+    ],
+    "reports": [
+     "Investment Effective Interest Schedule"
+    ]
+   },
+   {
+    "name": "Ledger & Other Postings",
+    "doctypes": [
+     "Accrual",
+     "Batch Bank Transaction",
+     "Deferred Tax Posting Inbox",
+     "Expected Credit Loss Assessment",
+     "General Journal",
+     "Financial Voucher",
+     "Foreign Currency Revaluation",
+     "Journal Entry Voucher",
+     "Opening Balance Entry",
+     "Provision Entry"
+    ],
+    "reports": [
+     "Internal Bank Transfer Reconciliation",
+     "Batch Posting Monitor"
+    ]
+   },
+   {
+    "name": "Financial Control & Reconciliation",
+    "doctypes": [
+     "Financial Control Snapshot",
+     "Financial Control Exception"
+    ],
+    "reports": [
+     "Financial Control Reconciliation",
+     "Financial Control Exception Register",
+     "Financial Control Snapshot History",
+     "Financial Control Readiness",
+     "Posting Integrity Audit",
+     "Payroll Liability Posting Audit",
+     "Statutory Remittance Posting Audit"
+    ]
+   },
+   {
+    "name": "Business insight reports",
+    "doctypes": [],
+    "reports": [
+     "ERP Sales by Customer",
+     "ERP Sales by Month",
+     "ERP Sales by Payment Status",
+     "ERP Purchases by Supplier",
+     "ERP Purchases by Month",
+     "ERP Open Sales Orders",
+     "ERP Open Purchase Orders",
+     "ERP Payments by Method"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "stores",
+  "title": "Stores Management",
+  "blurb": "Stock receipts, issues, transfers, counts and warehouse control.",
+  "icon": "box",
+  "color": "#0f766e",
+  "new_tab": true,
+  "exclusive": false,
+  "groups": [
+   {
+    "name": "Receipts & Movement",
+    "doctypes": [
+     "Delivery Note",
+     "Opening Stock Entry",
+     "Purchase Receipt",
+     "Stock Entry",
+     "Stock Transfer",
+     "Stock Transfer Receipt"
+    ],
+    "reports": [
+     "Goods in Transit"
+    ]
+   },
+   {
+    "name": "Counts & Control",
+    "doctypes": [
+     "Cycle Count",
+     "Quality Inspection",
+     "Quality Inspection Template",
+     "Stock Ledger Record",
+     "Stock Reconciliation",
+     "Stock Reservation",
+     "Stock Revaluation"
+    ],
+    "reports": [
+     "Stock Ageing",
+     "Stock Availability",
+     "Stock Balance",
+     "Stock Ledger"
+    ]
+   },
+   {
+    "name": "Inventory Masters",
+    "doctypes": [
+     "Batch",
+     "Inventory Item",
+     "Item Group",
+     "Serial Number",
+     "Unit of Measure",
+     "Warehouse"
+    ],
+    "reports": [
+     "Batch Expiry",
+     "Reorder Status"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "procurement",
+  "title": "Procurement",
+  "blurb": "Requisitions, sourcing, suppliers, orders and receipt follow-up.",
+  "icon": "cart",
+  "color": "#7951bc",
+  "new_tab": true,
+  "exclusive": false,
+  "groups": [
+   {
+    "name": "Requisitions & Sourcing",
+    "doctypes": [
+     "Material Request",
+     "Request for Quotation",
+     "Supplier Quotation"
+    ],
+    "reports": [
+     "Quotation Comparison"
+    ]
+   },
+   {
+    "name": "Orders & Receipts",
+    "doctypes": [
+     "Purchase Invoice",
+     "Purchase Order",
+     "Purchase Receipt",
+     "Purchase Return"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Suppliers & Setup",
+    "doctypes": [
+     "Landed Cost Voucher",
+     "Supplier",
+     "Supplier Group"
+    ],
+    "reports": [
+     "Supplier Ledger",
+     "Supplier Statement"
+    ]
+   }
+  ]
+ }
+]

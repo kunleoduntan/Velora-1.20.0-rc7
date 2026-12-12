@@ -1,0 +1,31 @@
+{
+  "name": "Statutory Remittance Posting Audit",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Account",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Read-only review of statutory liability Payment source lines against GL postings and recorded payment references. Not a certification of remittance.",
+  "filters": [
+    {
+      "fieldname": "account",
+      "label": "Statutory Liability Account",
+      "fieldtype": "Link",
+      "options": "Account",
+      "required": true
+    },
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date",
+      "required": true
+    }
+  ]
+}

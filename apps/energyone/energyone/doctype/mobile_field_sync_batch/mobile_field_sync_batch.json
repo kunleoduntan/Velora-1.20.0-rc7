@@ -1,0 +1,117 @@
+{
+ "doctype": "DocType",
+ "name": "Mobile Field Sync Batch",
+ "module": "EnergyOne",
+ "description": "Idempotent sync batch audit for mobile field data.",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "device_identifier",
+   "label": "Device Identifier",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "batch_created_at",
+   "label": "Batch Created At",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "batch_received_at",
+   "label": "Batch Received At",
+   "fieldtype": "Datetime",
+   "reqd": 0
+  },
+  {
+   "fieldname": "record_count",
+   "label": "Record Count",
+   "fieldtype": "Int",
+   "reqd": 0
+  },
+  {
+   "fieldname": "accepted_count",
+   "label": "Accepted Count",
+   "fieldtype": "Int",
+   "reqd": 0
+  },
+  {
+   "fieldname": "rejected_count",
+   "label": "Rejected Count",
+   "fieldtype": "Int",
+   "reqd": 0
+  },
+  {
+   "fieldname": "batch_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Received\nProcessing\nCompleted\nFailed\nPartial"
+  },
+  {
+   "fieldname": "idempotency_key",
+   "label": "Idempotency Key",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "error_summary",
+   "label": "Error Summary",
+   "fieldtype": "Text",
+   "reqd": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Digital Field Operations Field Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

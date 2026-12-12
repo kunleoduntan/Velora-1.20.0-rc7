@@ -1,0 +1,232 @@
+{
+ "name": "Utility Bill",
+ "module": "NexEstate",
+ "autoname": "series:NEX-UTILITY_BILL.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "UTIL-.YYYY.-",
+   "default": "UTIL-.YYYY.-"
+  },
+  {
+   "fieldname": "meter",
+   "fieldtype": "Link",
+   "label": "Meter",
+   "options": "Utility Meter",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "utility_type",
+   "fieldtype": "Link",
+   "label": "Utility Type",
+   "options": "Utility Type",
+   "read_only": true
+  },
+  {
+   "fieldname": "meter_reading",
+   "fieldtype": "Link",
+   "label": "Meter Reading",
+   "options": "NexEstate Meter Reading",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "billing_date",
+   "fieldtype": "Date",
+   "label": "Billing Date",
+   "in_list_view": true,
+   "required": true
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Billing Request\nCancelled",
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Billing Request"
+  },
+  {
+   "fieldname": "section_break_charges",
+   "fieldtype": "Section Break",
+   "label": "Charges (NGN)"
+  },
+  {
+   "fieldname": "consumption",
+   "fieldtype": "Float",
+   "label": "Consumption (units)",
+   "read_only": true
+  },
+  {
+   "fieldname": "consumption_charge",
+   "fieldtype": "Currency",
+   "label": "Consumption Charge",
+   "read_only": true
+  },
+  {
+   "fieldname": "fixed_charge",
+   "fieldtype": "Currency",
+   "label": "Fixed Charge",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "tax_amount",
+   "fieldtype": "Currency",
+   "label": "Tax",
+   "read_only": true
+  },
+  {
+   "fieldname": "penalty_amount",
+   "fieldtype": "Currency",
+   "label": "Penalty (overdue prior balance)",
+   "default": 0
+  },
+  {
+   "fieldname": "previous_balance",
+   "fieldtype": "Currency",
+   "label": "Previous Balance",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_total",
+   "fieldtype": "Section Break",
+   "label": ""
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "outstanding_amount",
+   "fieldtype": "Currency",
+   "label": "Outstanding Amount",
+   "read_only": true,
+   "hidden": true
+  },
+  {
+   "fieldname": "section_break_erp",
+   "fieldtype": "Section Break",
+   "label": "VeloraERP billing authorisation"
+  },
+  {
+   "fieldname": "sales_invoice",
+   "fieldtype": "Data",
+   "label": "Sales Invoice",
+   "read_only": true,
+   "hidden": true
+  },
+  {
+   "fieldname": "lease",
+   "label": "Lease Agreement",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Lease Agreement"
+  },
+  {
+   "fieldname": "erp_customer",
+   "label": "ERP Customer ID",
+   "fieldtype": "Data",
+   "required": true,
+   "read_only": true
+  },
+  {
+   "fieldname": "erp_revenue_account",
+   "label": "Utility Income Account ID",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "utility_charge_evidence",
+   "label": "Contractual utility charge evidence",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "tax_review_reason",
+   "label": "Reviewed no-tax reason",
+   "fieldtype": "Data",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Utility Metering User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Utility Metering Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

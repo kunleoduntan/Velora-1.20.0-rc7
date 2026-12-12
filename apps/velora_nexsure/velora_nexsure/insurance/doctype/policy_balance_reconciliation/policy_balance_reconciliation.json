@@ -1,0 +1,124 @@
+{
+ "name": "Policy Balance Reconciliation",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-BRR-.#####",
+ "fields": [
+  {
+   "fieldname": "as_of_date",
+   "label": "As Of Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "balance_category",
+   "label": "Balance Category",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Premium Receivable\nClaim Liability\nReinsurance Recoverable\nReinsurance Payable\nIFRS 17 Liability\nIFRS 17 Asset"
+  },
+  {
+   "fieldname": "operational_reference",
+   "label": "Operational Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "accounting_reference",
+   "label": "Accounting Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "operational_balance",
+   "label": "Operational Balance",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "accounting_balance",
+   "label": "Accounting Balance",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "difference",
+   "label": "Difference",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "reconciliation_result",
+   "label": "Reconciliation Result",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Financial And Regulatory Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Financial And Regulatory Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

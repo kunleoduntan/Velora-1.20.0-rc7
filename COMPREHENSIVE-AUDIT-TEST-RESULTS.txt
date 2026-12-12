@@ -1,0 +1,285 @@
+Velora rc7 comprehensive source audit — executed evidence
+
+=== Dashboard, hub and recycle ===
+...................................................                      [100%]
+51 passed in 2.59s
+
+=== Workspace, security, company and connection tests ===
+.............................................................            [100%]
+61 passed, 15 warnings in 12.15s
+
+=== Native ERP cancellation contract ===
+..                                                                       [100%]
+2 passed in 5.07s
+
+=== ProjectOne ===
+...............                                                          [100%]
+15 passed in 0.48s
+
+=== Governance ===
+........................                                                 [100%]
+24 passed in 0.08s
+
+=== Admin ===
+........                                                                 [100%]
+8 passed in 0.44s
+
+=== EnergyOne ===
+.........                                                                [100%]
+9 passed in 0.26s
+
+=== CareMatrix focused ===
+...                                                                      [100%]
+3 passed, 4 deselected in 0.08s
+
+=== PMSOne console ===
+.                                                                        [100%]
+1 passed in 1.58s
+
+=== Static preflight ===
+[PASS] FRAMEWORK_VERSION: 1.20.0rc7
+[PASS] ERP_VERSION: module=2.106.33; package=2.106.33
+[PASS] FRAMEWORK_DEPENDENCY: ['velora>=1.19.41,<=1.20.0rc7', 'velora-projectone>=2.25.2']
+[PASS] ERP_TEST_IMPORT_PATH: pytest pythonpath includes apps/velora_erp
+[PASS] DOCTYPE_JSON_PARSE: 440 JSON files scanned; 0 invalid
+[PASS] DOCTYPE_DIRECTORY_NAME: 0 DocType name/path mismatches
+[PASS] LEGACY_APPS_RETIRED: Legacy apps must not be in the deployable apps directory.
+[PASS] ACTIVE_APP_LEGACY_REFERENCES: No legacy package references in active app source.
+[PASS] FRONTEND_LOCKFILE: package-lock.json
+Summary: 0 error(s), 0 warning(s)
+
+=== Retired UI check ===
+PASS: no retired Frappe UI assets in active application sources
+
+=== Wiring ===
+DocTypes: 1176 controller failures: 0
+hook paths checked: 113 unresolved: 0
+script reports: 150 broken: 0
+
+=== Native scripts ===
+{
+  "metadata": 1176,
+  "local_scripts": {
+    "form": 103,
+    "list": 14,
+    "component": 2
+  }
+}
+
+=== Standalone Node scripts (12 exit zero) ===
+==== scripts/test-automatic-doctype-navigation.cjs
+PASS company document joins unique Finance hub
+PASS module reassignment changes hub
+PASS ambiguous modules use separate module hub
+PASS new app-owned DocType joins uniquely matched declared hub
+PASS read-only document has no create shortcut
+PASS archived or unreadable doc absent from metadata catalogue stays absent
+PASS branded navigation retains unlisted readable documents
+PASS creation, update, archive and restore trigger refresh; previews never do
+8 navigation tests passed
+==== scripts/test-child-fetch.cjs
+PASS table lock prevents overlapping edits
+PASS independent table requests
+PASS reset/navigation rejects stale completion
+PASS final completion releases Save guard
+PASS row replacement/deletion cannot receive stale data
+PASS reselected link cannot receive old details
+6 child-fetch scenarios passed
+==== scripts/test-dashboard-projection.cjs
+PASS single category distribution remains a pie
+PASS multiple series are never added into one pie
+PASS missing, zero and negative values remain distinct
+PASS truncated source refuses incomplete pie
+PASS zero denominator does not render pie
+PASS negative values do not produce a pie
+PASS nonfinite and absent values remain missing
+7 dashboard projection tests passed
+==== scripts/test-doctype-typescript.cjs
+PASS native form and list compiled and executed
+PASS handwritten JS protected
+PASS module import rejected
+PASS invalid TypeScript rejected
+==== scripts/test-erp-form-previews.cjs
+PASS sales order bulk rows and removal
+PASS invoice rows, taxes and clearing
+PASS journal totals and difference
+PASS expense withholding totals
+PASS stock opening values
+PASS budget totals and child rows
+PASS material request
+PASS payroll payment rounding
+PASS overtime preview
+PASS submitted documents not recalculated
+10 scenarios passed
+PASS budget adjustment signed totals and deletion
+PASS fixed asset request estimates
+PASS book carrying amount respects residual floor
+PASS attendance preview and missing clock-out
+PASS tax journal explicit withholding only
+PASS landed charge totals, no guessed allocation
+PASS quality reading outcomes and rejection
+PASS deferred tax rows and totals, recovery basis
+PASS deferred tax approved proposal untouched
+PASS deferred tax inbox debit credit totals
+20 cumulative scenarios passed
+PASS lease present value and schedule at zero rate
+PASS lease discounted schedule and advance timing
+PASS invalid and approved lease preserved
+PASS Sales Return entered totals and deletion
+PASS Purchase Return entered totals and deletion
+PASS stock revaluation invalidates old ledger balance on item change
+PASS stale asynchronous response rejected
+27 total scenarios passed
+==== scripts/test-executive-intelligence.cjs
+PASS defaults use only permitted names
+PASS selection rejects unlisted and duplicate reports, bounded at four
+PASS valid dates and prior period equal inclusive length
+PASS invalid calendar day and reversed period rejected
+PASS bounded time range
+PASS known period reports get native date filters
+PASS unknown report date filters never guessed
+PASS required filters without default fail closed
+PASS required as-of report is not coerced to period
+PASS native previous value preserves zero
+PASS no comparison across companies or currencies
+PASS no inferred comparison for payroll overlap
+PASS duplicate and missing summary measures not compared
+PASS numeric missing not zero
+PASS donut complete positive partition
+PASS donut disallows subset, duplicate labels, negatives, null and all zero
+PASS line gaps do not interpolate missing data
+PASS native CareMatrix report uses exact registered name
+PASS trend uses monthly report rows and signed values
+PASS native grand total is copied without summing display rows
+20 executive intelligence tests passed
+PASS private layout revalidates report catalogue and widths
+PASS layout preserves intentional empty selection
+PASS widget move preserves other items
+PASS out of range move has no effect
+PASS bridge uses native cumulative balances incl negative and zero
+PASS incomplete or reordered bridge rejected
+PASS inconsistent cumulative bridge rejected
+PASS recruitment snapshot stage totals verified
+PASS stage counts must reconcile
+PASS energy measurement status exact report name
+PASS pharmacy activity counts not monetary amount
+11 additional module-intelligence tests passed
+3 personal target test groups passed
+PASS statement metric uses exact signed and zero native cells
+PASS statement rejects missing and text columns
+PASS statement rejects duplicate row or column codes
+PASS drag reorder only existing selected reports
+PASS hospital invoice counts retain currency labels without aggregating money
+PASS grouped operational charts preserve parent labels and omit subtotals
+PASS stock age projection uses days not mixed quantities
+PASS supplier lead-time comparison does not mix currencies
+8 rc4 tests passed
+PASS presets use only authorised reports
+PASS unknown module names do not gain presets
+PASS height persistence bounded to selected widgets
+PASS auto height omitted and invalid height rejected
+PASS foreground refresh waits for initial run and never schedules while busy or hidden
+PASS leave period semantics explicitly passed through
+PASS leave overlap not represented as period comparison
+PASS HMO denial chart uses counts not monetary totals
+PASS expired stock days remain negative
+PASS project widgets do not expose missing or unrelated records
+10 rc5 tests passed
+3 native statement comparison tests passed
+PASS company layout revalidates permissions on load
+PASS admin and project presets use only authorised registered reports
+PASS new project summary chart excludes totals and preserves grouped labels
+PASS large report chart allocates only bounded projection and discloses full count
+4 rc6 checks passed
+PASS project KPI copies authoritative grand total
+2 healthcare reconciliation projections passed (no mixed money or medication quantities)
+PASS EnergyOne reliability preset respects catalogue
+==== scripts/test-integrated-form-previews.cjs
+PASS EnergyOne meter reading and invalid range
+PASS Terminal rollover and changed meter config
+PASS Terminal loading
+PASS Well units and hours
+PASS Admin risk classification
+PASS Governance risk fallback and explicit residual
+PASS Sustainability risk invalid values
+PASS Sustainability progress parent and child
+PASS Project risk
+PASS Project timesheet row changes and removal
+PASS Submitted measurement untouched
+PASS Board resolution vote counts and threshold
+12 integrated form scenarios passed
+==== scripts/test-link-reliability.cjs
+PASS concurrent read coalescing and null clearing
+PASS failures retry and completed reads not stale cached
+PASS company-switch stale response protection
+PASS preview invalidation and reset
+PASS opt-in refresh after first explicit preview
+PASS failed automatic preview avoids retry loop and supports explicit refresh
+PASS preview responses cannot cross company contexts
+PASS preview reset clears automatic refresh registration
+PASS read-only preview of approved draft does not mark document fields current
+9 reliability scenarios passed
+==== scripts/test-report-layout.cjs
+PASS blank values exclude zeros and false
+PASS all rows and totals inspected
+PASS default hides empty nonessential fields
+PASS explicit blank reveal and hide
+PASS disable auto-hide
+PASS no result rows preserve columns
+PASS reorder retains first
+PASS stale corrupt preferences normalized
+PASS group collapse retains subtotal and total
+PASS nested collapse
+PASS freeze leading columns and offsets
+PASS source unchanged
+12 report layout tests passed
+PASS bounded width scan and unchanged numeric formatting (2 additional cases)
+==== scripts/test-script-isolation.cjs
+PASS stale company script ignored
+PASS stale failure cannot evict new company cache
+PASS failed script registration rolls back
+PASS current failure permits retry
+4 script isolation scenarios passed
+==== scripts/test-session-restore.cjs
+PASS pending authenticated profile remains unresolved until session is verified
+PASS expired session returns signed out only after 401
+PASS temporary failure does not become sign-out; retry can restore
+PASS failed auth config does not use stale developer identity
+PASS malformed config fails closed
+PASS explicit developer configuration preserves developer support
+PASS malformed successful profile rejected
+PASS cancelled initialization cannot publish profile or emit unauthorized event
+8 session restoration tests passed
+==== scripts/test-visualisation.cjs
+PASS empty catalogue exposes no modules
+PASS core module separation
+PASS HR and payroll split by source ownership
+PASS industry Finance module cannot collide with ERP Finance
+PASS industry applications remain visible independently
+PASS unreadable source prevents report listing
+PASS cross-functional ERP reports routed once
+PASS custom modules separated from ERP and from each other
+PASS hub metric must belong to the declaring application and permitted module
+PASS report priority and count targets use known accessible records
+PASS round trip module and report route including reserved characters
+PASS new tab preserves active company and route
+PASS chart preserves negatives, zeros and missing values; excludes totals
+PASS chart rejects unknown reports, mismatched results, and unexpected schema
+PASS chart projection bounded and source unmodified
+PASS headcount grouping honours actual report field
+PASS CareMatrix activity charts use record counts only
+PASS stock chart distinguishes warehouse and batch; never sums quantities
+18 visualisation tests passed
+PASS compact directory searches all authorised entries and clamps pages
+PASS submittable visualisation widgets exclude cancelled records
+
+=== npm registry prerequisite (failed) ===
+npm notice PING https://registry.npmjs.org/
+npm error code EAI_AGAIN
+npm error syscall getaddrinfo
+npm error errno EAI_AGAIN
+npm error request to https://registry.npmjs.org/-/ping failed, reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+npm error A complete log of this run can be found in: /home/oai/.npm/_logs/2026-12-05T06_44_58_412Z-debug-0.log
+
+CareMatrix wider invocation: timed out after eight progress indicators, no final summary, not counted.
+253 TS/TSX syntax checks passed together; one newly added DOM test file checked separately, zero syntax errors. Strict typecheck of dashboardProjection.ts and visualDirectory.ts passed. New DOM tests not run. No PostgreSQL or browser run.

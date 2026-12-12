@@ -1,0 +1,31 @@
+{
+ "name": "NexEstate Service Charge Outstanding by Estate",
+ "module": "NexEstate",
+ "type": "summary",
+ "ref_doctype": "Service Charge Invoice",
+ "roles": [
+  "System Manager",
+  "NexEstate Viewer",
+  "NexEstate Administrator"
+ ],
+ "description": "Service charge billed and unpaid per estate.",
+ "group_by": [
+  "estate"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "total_amount",
+   "label": "Billed"
+  },
+  {
+   "fn": "sum",
+   "field": "outstanding_amount",
+   "label": "Outstanding"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

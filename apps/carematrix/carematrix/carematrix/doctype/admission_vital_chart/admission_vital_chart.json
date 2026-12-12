@@ -1,0 +1,65 @@
+{
+  "name": "Admission Vital Chart",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "date_time",
+      "fieldtype": "Datetime",
+      "label": "Date & Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "temperature",
+      "fieldtype": "Float",
+      "label": "Temperature (\u00b0C)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "pulse",
+      "fieldtype": "Int",
+      "label": "Pulse",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "respiratory_rate",
+      "fieldtype": "Int",
+      "label": "Resp Rate"
+    },
+    {
+      "fieldname": "bp_systolic",
+      "fieldtype": "Int",
+      "label": "BP Systolic"
+    },
+    {
+      "fieldname": "bp_diastolic",
+      "fieldtype": "Int",
+      "label": "BP Diastolic"
+    },
+    {
+      "fieldname": "oxygen_saturation",
+      "fieldtype": "Float",
+      "label": "SpO2"
+    },
+    {
+      "fieldname": "consciousness_level",
+      "fieldtype": "Select",
+      "label": "Consciousness",
+      "options": [
+        "Alert",
+        "Confused",
+        "Drowsy",
+        "Unconscious"
+      ]
+    },
+    {
+      "fieldname": "recorded_by",
+      "fieldtype": "Link",
+      "label": "Recorded By",
+      "options": "Healthcare Practitioner"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

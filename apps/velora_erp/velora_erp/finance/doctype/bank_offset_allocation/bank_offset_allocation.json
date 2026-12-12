@@ -1,0 +1,102 @@
+{
+  "name": "Bank Offset Allocation",
+  "module": "Finance",
+  "istable": true,
+  "fields": [
+    {
+      "fieldname": "bank_reference",
+      "label": "Bank Reference",
+      "fieldtype": "Data",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "account",
+      "label": "Offset Account",
+      "fieldtype": "Link",
+      "options": "Account",
+      "required": true,
+      "in_list_view": true,
+      "link_filters": [
+        [
+          "is_group",
+          "=",
+          0
+        ],
+        [
+          "disabled",
+          "=",
+          0
+        ]
+      ]
+    },
+    {
+      "fieldname": "entry_side",
+      "label": "Entry Side",
+      "fieldtype": "Select",
+      "options": [
+        "Debit",
+        "Credit"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "description",
+      "label": "Description",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "party_type",
+      "label": "Party Type",
+      "fieldtype": "Select",
+      "options": [
+        "",
+        "Customer",
+        "Supplier",
+        "Employee"
+      ]
+    },
+    {
+      "fieldname": "party",
+      "label": "Party",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "cost_centre",
+      "label": "Cost Centre",
+      "fieldtype": "Link",
+      "options": "Cost Centre"
+    },
+    {
+      "fieldname": "business_unit",
+      "label": "Business Unit",
+      "fieldtype": "Link",
+      "options": "Business Unit"
+    },
+    {
+      "fieldname": "dimensions",
+      "label": "Accounting Dimensions",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "invoice_reference",
+      "label": "Invoice Reference",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "allocation_amount",
+      "label": "Invoice Allocation Amount",
+      "fieldtype": "Currency",
+      "default": 0
+    }
+  ],
+  "description": "Accounting splits linked to exactly one bank transaction reference. Net accounting offsets must equal the statement amount."
+}

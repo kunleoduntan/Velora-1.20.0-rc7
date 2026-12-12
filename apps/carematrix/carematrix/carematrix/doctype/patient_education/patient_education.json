@@ -1,0 +1,596 @@
+{
+ "name": "Patient Education",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "education_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Education Details"
+  },
+  {
+   "fieldname": "education_section",
+   "fieldtype": "Section Break",
+   "label": "Education Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "education_date",
+   "fieldtype": "Date",
+   "label": "Education Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "education_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Incomplete",
+    "Cancelled"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "education_type",
+   "fieldtype": "Select",
+   "label": "Education Type",
+   "options": [
+    "Disease Management",
+    "Medication Education",
+    "Pre-Operative Education",
+    "Post-Operative Education",
+    "Discharge Education",
+    "Diet & Nutrition",
+    "Lifestyle Modification",
+    "Self-Care"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Low",
+    "Medium",
+    "High",
+    "Urgent"
+   ]
+  },
+  {
+   "fieldname": "topic_tab",
+   "fieldtype": "Tab Break",
+   "label": "Topic"
+  },
+  {
+   "fieldname": "topic_section",
+   "fieldtype": "Section Break",
+   "label": "Education Topic"
+  },
+  {
+   "fieldname": "education_topic",
+   "fieldtype": "Data",
+   "label": "Education Topic",
+   "required": true
+  },
+  {
+   "fieldname": "diagnosis_related",
+   "fieldtype": "Link",
+   "label": "Related Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "procedure_related",
+   "fieldtype": "Link",
+   "label": "Related Procedure",
+   "options": "Medical Procedure"
+  },
+  {
+   "fieldname": "medication_related",
+   "fieldtype": "Link",
+   "label": "Related Medication",
+   "options": "Medication Order"
+  },
+  {
+   "fieldname": "content_tab",
+   "fieldtype": "Tab Break",
+   "label": "Content"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "Education Content"
+  },
+  {
+   "fieldname": "education_content",
+   "fieldtype": "Text",
+   "label": "Education Content",
+   "required": true
+  },
+  {
+   "fieldname": "learning_objectives",
+   "fieldtype": "Text",
+   "label": "Learning Objectives"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "key_messages",
+   "fieldtype": "Text",
+   "label": "Key Messages"
+  },
+  {
+   "fieldname": "materials_provided",
+   "fieldtype": "Text",
+   "label": "Materials Provided"
+  },
+  {
+   "fieldname": "delivery_tab",
+   "fieldtype": "Tab Break",
+   "label": "Delivery"
+  },
+  {
+   "fieldname": "delivery_section",
+   "fieldtype": "Section Break",
+   "label": "Delivery Method"
+  },
+  {
+   "fieldname": "delivery_method",
+   "fieldtype": "Select",
+   "label": "Delivery Method",
+   "options": [
+    "One-on-One",
+    "Group Session",
+    "Video",
+    "Written Materials",
+    "Demonstration",
+    "Online Module",
+    "Combination"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "educator",
+   "fieldtype": "Link",
+   "label": "Educator",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "education_duration",
+   "fieldtype": "Int",
+   "label": "Education Duration (minutes)"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "language_used",
+   "fieldtype": "Data",
+   "label": "Language Used"
+  },
+  {
+   "fieldname": "interpreter_required",
+   "fieldtype": "Check",
+   "label": "Interpreter Required",
+   "default": 0
+  },
+  {
+   "fieldname": "interpreter_name",
+   "fieldtype": "Data",
+   "label": "Interpreter Name"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Knowledge Assessment"
+  },
+  {
+   "fieldname": "pre_assessment",
+   "fieldtype": "Text",
+   "label": "Pre-Assessment"
+  },
+  {
+   "fieldname": "baseline_knowledge",
+   "fieldtype": "Select",
+   "label": "Baseline Knowledge",
+   "options": [
+    "None",
+    "Minimal",
+    "Moderate",
+    "Good",
+    "Excellent"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "post_assessment",
+   "fieldtype": "Text",
+   "label": "Post-Assessment"
+  },
+  {
+   "fieldname": "knowledge_gained",
+   "fieldtype": "Select",
+   "label": "Knowledge Gained",
+   "options": [
+    "None",
+    "Minimal",
+    "Moderate",
+    "Significant",
+    "Excellent"
+   ]
+  },
+  {
+   "fieldname": "comprehension_tab",
+   "fieldtype": "Tab Break",
+   "label": "Comprehension"
+  },
+  {
+   "fieldname": "comprehension_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Comprehension"
+  },
+  {
+   "fieldname": "patient_comprehension",
+   "fieldtype": "Select",
+   "label": "Patient Comprehension",
+   "options": [
+    "Poor",
+    "Fair",
+    "Good",
+    "Very Good",
+    "Excellent"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "teach_back_performed",
+   "fieldtype": "Check",
+   "label": "Teach-Back Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "questions_answered",
+   "fieldtype": "Check",
+   "label": "All Questions Answered",
+   "default": 0
+  },
+  {
+   "fieldname": "concerns_addressed",
+   "fieldtype": "Check",
+   "label": "All Concerns Addressed",
+   "default": 0
+  },
+  {
+   "fieldname": "barriers_tab",
+   "fieldtype": "Tab Break",
+   "label": "Barriers"
+  },
+  {
+   "fieldname": "barriers_section",
+   "fieldtype": "Section Break",
+   "label": "Learning Barriers"
+  },
+  {
+   "fieldname": "learning_barriers",
+   "fieldtype": "Text",
+   "label": "Learning Barriers Identified"
+  },
+  {
+   "fieldname": "literacy_level",
+   "fieldtype": "Select",
+   "label": "Literacy Level",
+   "options": [
+    "Low",
+    "Moderate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cultural_considerations",
+   "fieldtype": "Text",
+   "label": "Cultural Considerations"
+  },
+  {
+   "fieldname": "accommodations_made",
+   "fieldtype": "Text",
+   "label": "Accommodations Made"
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Plan"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reinforcement_needed",
+   "fieldtype": "Check",
+   "label": "Reinforcement Needed",
+   "default": 0
+  },
+  {
+   "fieldname": "additional_resources",
+   "fieldtype": "Text",
+   "label": "Additional Resources Recommended"
+  },
+  {
+   "fieldname": "documentation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documentation"
+  },
+  {
+   "fieldname": "documentation_section",
+   "fieldtype": "Section Break",
+   "label": "Materials Documentation"
+  },
+  {
+   "fieldname": "materials_given",
+   "fieldtype": "Check",
+   "label": "Materials Given to Patient",
+   "default": 0
+  },
+  {
+   "fieldname": "handouts_provided",
+   "fieldtype": "Text",
+   "label": "Handouts Provided"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "videos_shown",
+   "fieldtype": "Text",
+   "label": "Videos Shown"
+  },
+  {
+   "fieldname": "websites_recommended",
+   "fieldtype": "Text",
+   "label": "Websites Recommended"
+  },
+  {
+   "fieldname": "effectiveness_tab",
+   "fieldtype": "Tab Break",
+   "label": "Effectiveness"
+  },
+  {
+   "fieldname": "effectiveness_section",
+   "fieldtype": "Section Break",
+   "label": "Education Effectiveness"
+  },
+  {
+   "fieldname": "effectiveness_rating",
+   "fieldtype": "Select",
+   "label": "Effectiveness Rating",
+   "options": [
+    "Poor",
+    "Fair",
+    "Good",
+    "Very Good",
+    "Excellent"
+   ]
+  },
+  {
+   "fieldname": "patient_satisfaction",
+   "fieldtype": "Select",
+   "label": "Patient Satisfaction",
+   "options": [
+    "Very Dissatisfied",
+    "Dissatisfied",
+    "Neutral",
+    "Satisfied",
+    "Very Satisfied"
+   ]
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "behavior_change_observed",
+   "fieldtype": "Check",
+   "label": "Behavior Change Observed",
+   "default": 0
+  },
+  {
+   "fieldname": "goals_achieved",
+   "fieldtype": "Check",
+   "label": "Learning Goals Achieved",
+   "default": 0
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Education Notes"
+  },
+  {
+   "fieldname": "education_notes",
+   "fieldtype": "Text",
+   "label": "Education Notes"
+  },
+  {
+   "fieldname": "caregiver_involvement",
+   "fieldtype": "Text",
+   "label": "Caregiver Involvement"
+  }
+ ],
+ "autoname": "series:EDU-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

@@ -1,0 +1,113 @@
+{
+ "name": "Revenue Estimate",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "required": true
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Link",
+   "label": "Fiscal Year",
+   "options": "Financial Year",
+   "required": true
+  },
+  {
+   "fieldname": "mda",
+   "fieldtype": "Link",
+   "label": "Mda",
+   "options": "MDA",
+   "required": true
+  },
+  {
+   "fieldname": "estimate_type",
+   "fieldtype": "Select",
+   "label": "Estimate Type",
+   "options": [
+    "Original",
+    "Revised",
+    "Supplementary"
+   ],
+   "default": "Original",
+   "required": true
+  },
+  {
+   "fieldname": "lines",
+   "fieldtype": "Table",
+   "label": "Lines",
+   "options": "Revenue Estimate Line",
+   "required": true
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_reference",
+   "fieldtype": "Data",
+   "label": "Approval reference",
+   "description": "Documented authority for this estimate; required on submission."
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "autoname": "series:GOV-RE-.########",
+ "track_changes": true,
+ "is_submittable": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Revenue Planning User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Revenue Planning Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "name": "Student",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "student_photo",
+   "fieldtype": "Data",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "column_break_photo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "admission_number",
+   "fieldtype": "Data",
+   "label": "Admission Number",
+   "unique": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nAlumni\nWithdrawn\nSuspended\nGraduated\nTransferred Out",
+   "default": "Active",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "section_break_identity",
+   "fieldtype": "Section Break",
+   "label": "Identity"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "required": true
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "in_list_view": 1,
+   "in_global_search": 1,
+   "required": true
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_identity",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": "Male\nFemale\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "required": true
+  },
+  {
+   "fieldname": "nationality",
+   "fieldtype": "Data",
+   "label": "Nationality"
+  },
+  {
+   "fieldname": "blood_group",
+   "fieldtype": "Select",
+   "label": "Blood Group",
+   "options": "\nA+\nA-\nB+\nB-\nAB+\nAB-\nO+\nO-"
+  },
+  {
+   "fieldname": "section_break_enrollment",
+   "fieldtype": "Section Break",
+   "label": "Current Enrollment"
+  },
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "options": "School",
+   "label": "School",
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "campus",
+   "fieldtype": "Link",
+   "options": "Campus",
+   "label": "Campus",
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "admission_date",
+   "fieldtype": "Date",
+   "label": "Admission Date",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_enrollment",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "current_academic_session",
+   "fieldtype": "Link",
+   "options": "Academic Session",
+   "label": "Current Academic Session",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "current_class",
+   "fieldtype": "Link",
+   "options": "Class",
+   "label": "Current Class",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "current_section",
+   "fieldtype": "Link",
+   "options": "Class Section",
+   "label": "Current Section",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "section_break_guardians",
+   "fieldtype": "Section Break",
+   "label": "Guardians"
+  },
+  {
+   "fieldname": "guardians",
+   "fieldtype": "Table",
+   "options": "Student Guardian",
+   "label": "Guardians"
+  },
+  {
+   "fieldname": "section_break_contact",
+   "fieldtype": "Section Break",
+   "label": "Contact & Address",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "student_email",
+   "fieldtype": "Data",
+   "label": "Student Email"
+  },
+  {
+   "fieldname": "student_phone",
+   "fieldtype": "Data",
+   "label": "Student Phone"
+  },
+  {
+   "fieldname": "column_break_address",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "state_province",
+   "fieldtype": "Data",
+   "label": "State / Province"
+  },
+  {
+   "fieldname": "section_break_previous_school",
+   "fieldtype": "Section Break",
+   "label": "Previous School",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "previous_school_name",
+   "fieldtype": "Data",
+   "label": "Previous School Name"
+  },
+  {
+   "fieldname": "transfer_certificate_number",
+   "fieldtype": "Data",
+   "label": "Transfer Certificate Number"
+  },
+  {
+   "fieldname": "section_break_optional_services",
+   "fieldtype": "Section Break",
+   "label": "Optional Services",
+   "collapsible": 1,
+   "description": "What this student is opted into beyond the standard Fee Structure (Transport, Feeding, etc.) — the automatic billing job reads this table when generating each term's charges."
+  },
+  {
+   "fieldname": "source_applicant",
+   "fieldtype": "Link",
+   "label": "Source Applicant",
+   "options": "Applicant",
+   "read_only": true
+  },
+  {
+   "fieldname": "source_admission_offer",
+   "fieldtype": "Link",
+   "label": "Source Admission Offer",
+   "options": "Admission Offer",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Student And Staff User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Student And Staff Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-STUDENT.#####"
+}

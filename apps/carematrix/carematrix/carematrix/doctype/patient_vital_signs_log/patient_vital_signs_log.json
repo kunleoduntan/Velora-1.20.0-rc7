@@ -1,0 +1,594 @@
+{
+ "name": "Patient Vital Signs Log",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "vital_signs_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient & Recording Info"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recording_date",
+   "fieldtype": "Date",
+   "label": "Recording Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "recording_time",
+   "fieldtype": "Data",
+   "label": "Recording Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "recorded_by",
+   "fieldtype": "Link",
+   "label": "Recorded By",
+   "options": "Healthcare Practitioner",
+   "read_only": true,
+   "description": "Set automatically from the logged-in practitioner"
+  },
+  {
+   "fieldname": "vital_measurements_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vital Measurements"
+  },
+  {
+   "fieldname": "temperature_section",
+   "fieldtype": "Section Break",
+   "label": "Temperature"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "temperature_unit",
+   "fieldtype": "Select",
+   "label": "Unit",
+   "options": [
+    "°C",
+    "°F"
+   ]
+  },
+  {
+   "fieldname": "temperature_location",
+   "fieldtype": "Select",
+   "label": "Location",
+   "options": [
+    "Oral",
+    "Axillary",
+    "Tympanic",
+    "Rectal",
+    "Temporal"
+   ]
+  },
+  {
+   "fieldname": "cardiovascular_section",
+   "fieldtype": "Section Break",
+   "label": "Cardiovascular"
+  },
+  {
+   "fieldname": "pulse",
+   "fieldtype": "Int",
+   "label": "Pulse (bpm)",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "pulse_rhythm",
+   "fieldtype": "Select",
+   "label": "Pulse Rhythm",
+   "options": [
+    "Regular",
+    "Irregular"
+   ]
+  },
+  {
+   "fieldname": "bp_systolic",
+   "fieldtype": "Int",
+   "label": "BP Systolic (mmHg)",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "bp_diastolic",
+   "fieldtype": "Int",
+   "label": "BP Diastolic (mmHg)",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "bp_position",
+   "fieldtype": "Select",
+   "label": "BP Position",
+   "options": [
+    "Sitting",
+    "Standing",
+    "Lying",
+    "Supine"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "heart_rate",
+   "fieldtype": "Int",
+   "label": "Heart Rate (bpm)"
+  },
+  {
+   "fieldname": "peripheral_pulse",
+   "fieldtype": "Select",
+   "label": "Peripheral Pulse",
+   "options": [
+    "Strong",
+    "Weak",
+    "Absent"
+   ]
+  },
+  {
+   "fieldname": "capillary_refill",
+   "fieldtype": "Select",
+   "label": "Capillary Refill",
+   "options": [
+    "< 2 seconds",
+    "> 2 seconds"
+   ]
+  },
+  {
+   "fieldname": "respiratory_section",
+   "fieldtype": "Section Break",
+   "label": "Respiratory"
+  },
+  {
+   "fieldname": "respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Respiratory Rate (per min)"
+  },
+  {
+   "fieldname": "oxygen_saturation",
+   "fieldtype": "Float",
+   "label": "SpO2 (%)"
+  },
+  {
+   "fieldname": "oxygen_therapy",
+   "fieldtype": "Check",
+   "label": "On Oxygen Therapy",
+   "default": 0
+  },
+  {
+   "fieldname": "oxygen_flow_rate",
+   "fieldtype": "Float",
+   "label": "O2 Flow Rate (L/min)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "respiratory_effort",
+   "fieldtype": "Select",
+   "label": "Respiratory Effort",
+   "options": [
+    "Normal",
+    "Labored",
+    "Shallow"
+   ]
+  },
+  {
+   "fieldname": "breath_sounds",
+   "fieldtype": "Select",
+   "label": "Breath Sounds",
+   "options": [
+    "Clear",
+    "Wheezing",
+    "Crackles",
+    "Diminished"
+   ]
+  },
+  {
+   "fieldname": "anthropometric_tab",
+   "fieldtype": "Tab Break",
+   "label": "Anthropometric"
+  },
+  {
+   "fieldname": "measurements_section",
+   "fieldtype": "Section Break",
+   "label": "Body Measurements"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight"
+  },
+  {
+   "fieldname": "weight_unit",
+   "fieldtype": "Select",
+   "label": "Weight Unit",
+   "options": [
+    "kg",
+    "lbs"
+   ]
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height"
+  },
+  {
+   "fieldname": "height_unit",
+   "fieldtype": "Select",
+   "label": "Height Unit",
+   "options": [
+    "cm",
+    "inches"
+   ]
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bmi",
+   "fieldtype": "Float",
+   "label": "BMI",
+   "read_only": true
+  },
+  {
+   "fieldname": "head_circumference",
+   "fieldtype": "Float",
+   "label": "Head Circumference (cm)"
+  },
+  {
+   "fieldname": "waist_circumference",
+   "fieldtype": "Float",
+   "label": "Waist Circumference (cm)"
+  },
+  {
+   "fieldname": "pain_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pain Assessment"
+  },
+  {
+   "fieldname": "pain_section",
+   "fieldtype": "Section Break",
+   "label": "Pain Measurement"
+  },
+  {
+   "fieldname": "pain_scale",
+   "fieldtype": "Select",
+   "label": "Pain Scale (0-10)",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+   ]
+  },
+  {
+   "fieldname": "pain_location",
+   "fieldtype": "Data",
+   "label": "Pain Location"
+  },
+  {
+   "fieldname": "pain_description",
+   "fieldtype": "Text",
+   "label": "Pain Description"
+  },
+  {
+   "fieldname": "glucose_tab",
+   "fieldtype": "Tab Break",
+   "label": "Glucose"
+  },
+  {
+   "fieldname": "glucose_section",
+   "fieldtype": "Section Break",
+   "label": "Blood Glucose"
+  },
+  {
+   "fieldname": "blood_glucose",
+   "fieldtype": "Float",
+   "label": "Blood Glucose (mg/dL)"
+  },
+  {
+   "fieldname": "glucose_timing",
+   "fieldtype": "Select",
+   "label": "Timing",
+   "options": [
+    "Fasting",
+    "Random",
+    "Post-prandial",
+    "Bedtime"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hba1c",
+   "fieldtype": "Float",
+   "label": "HbA1c (%)"
+  },
+  {
+   "fieldname": "ketones",
+   "fieldtype": "Select",
+   "label": "Ketones",
+   "options": [
+    "Negative",
+    "Trace",
+    "Small",
+    "Moderate",
+    "Large"
+   ]
+  },
+  {
+   "fieldname": "additional_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional"
+  },
+  {
+   "fieldname": "additional_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Observations"
+  },
+  {
+   "fieldname": "consciousness_level",
+   "fieldtype": "Select",
+   "label": "Consciousness Level",
+   "options": [
+    "Alert",
+    "Confused",
+    "Drowsy",
+    "Unconscious"
+   ]
+  },
+  {
+   "fieldname": "pupil_response",
+   "fieldtype": "Select",
+   "label": "Pupil Response",
+   "options": [
+    "PERRLA",
+    "Sluggish",
+    "Fixed",
+    "Unequal"
+   ]
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "context_section",
+   "fieldtype": "Section Break",
+   "label": "Context"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Calculated Assessment"
+  },
+  {
+   "fieldname": "mean_arterial_pressure",
+   "fieldtype": "Float",
+   "label": "Mean Arterial Pressure",
+   "read_only": true
+  },
+  {
+   "fieldname": "pulse_pressure",
+   "fieldtype": "Float",
+   "label": "Pulse Pressure",
+   "read_only": true
+  },
+  {
+   "fieldname": "bp_status",
+   "fieldtype": "Data",
+   "label": "BP Status",
+   "read_only": true
+  },
+  {
+   "fieldname": "hr_status",
+   "fieldtype": "Data",
+   "label": "Heart Rate Status",
+   "read_only": true
+  },
+  {
+   "fieldname": "temp_status",
+   "fieldtype": "Data",
+   "label": "Temperature Status",
+   "read_only": true
+  },
+  {
+   "fieldname": "spo2_status",
+   "fieldtype": "Data",
+   "label": "SpO2 Status",
+   "read_only": true
+  },
+  {
+   "fieldname": "glucose_status",
+   "fieldtype": "Data",
+   "label": "Glucose Status",
+   "read_only": true
+  },
+  {
+   "fieldname": "dashboard_section",
+   "fieldtype": "Section Break",
+   "label": "Dashboard"
+  }
+ ],
+ "autoname": "series:VS-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

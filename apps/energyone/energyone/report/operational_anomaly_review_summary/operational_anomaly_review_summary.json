@@ -1,0 +1,14 @@
+{
+  "doctype": "Report",
+  "name": "Operational Anomaly Review Summary",
+  "report_name": "Operational Anomaly Review Summary",
+  "ref_doctype": "Operational Anomaly Review",
+  "report_type": "Script Report",
+  "is_standard": "Yes",
+  "module": "EnergyOne",
+  "roles": [
+    "EnergyOne Manager",
+    "EnergyOne Operator",
+    "System Manager"
+  ]
+}

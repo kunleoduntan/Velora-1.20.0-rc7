@@ -1,0 +1,49 @@
+{
+  "name": "Radiology Finding",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "finding_category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": [
+        "Normal",
+        "Abnormal",
+        "Incidental",
+        "Critical"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "finding",
+      "fieldtype": "Data",
+      "label": "Finding",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": [
+        "Mild",
+        "Moderate",
+        "Severe"
+      ]
+    },
+    {
+      "fieldname": "body_site",
+      "fieldtype": "Link",
+      "label": "Body Site",
+      "options": "Body Part"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

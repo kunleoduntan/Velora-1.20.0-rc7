@@ -1,0 +1,83 @@
+{
+ "name": "Procurement Method",
+ "module": "GovernmentOne",
+ "autoname": "field:method_name",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "method_name",
+   "fieldtype": "Data",
+   "label": "Method Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "in_list_view": true,
+   "default": 1
+  },
+  {
+   "fieldname": "competitive",
+   "fieldtype": "Check",
+   "label": "Competitive",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "minimum_bids",
+   "fieldtype": "Int",
+   "label": "Minimum Bids",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "create": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "GovernmentOne Financial And Procurement Configuration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Financial And Procurement Configuration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

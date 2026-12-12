@@ -1,0 +1,216 @@
+{
+ "name": "Maintenance Work Order",
+ "module": "EnergyOne",
+ "description": "Operational maintenance maintenance work order record. No financial asset or accounting lifecycle.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_reference",
+   "fieldtype": "Data",
+   "label": "Equipment / ERP Asset Reference",
+   "required": true
+  },
+  {
+   "fieldname": "equipment_type",
+   "fieldtype": "Data",
+   "label": "Equipment Type"
+  },
+  {
+   "fieldname": "maintenance_request",
+   "fieldtype": "Link",
+   "label": "Operational Maintenance Request",
+   "options": "Operational Maintenance Request"
+  },
+  {
+   "fieldname": "work_order_type",
+   "fieldtype": "Select",
+   "label": "Work Order Type",
+   "required": true,
+   "options": "Preventive\nCorrective\nInspection\nBreakdown\nReliability\nOther"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "required": true,
+   "options": "Low\nNormal\nHigh\nUrgent",
+   "default": "Normal",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "planned_start",
+   "fieldtype": "Data",
+   "label": "Planned Start Date/Time"
+  },
+  {
+   "fieldname": "planned_end",
+   "fieldtype": "Data",
+   "label": "Planned End Date/Time"
+  },
+  {
+   "fieldname": "actual_start",
+   "fieldtype": "Data",
+   "label": "Actual Start Date/Time"
+  },
+  {
+   "fieldname": "actual_end",
+   "fieldtype": "Data",
+   "label": "Actual End Date/Time"
+  },
+  {
+   "fieldname": "job_instructions",
+   "fieldtype": "Text",
+   "label": "Job Instructions",
+   "required": true
+  },
+  {
+   "fieldname": "isolation_requirements",
+   "fieldtype": "Text",
+   "label": "Isolation / Safety Requirements"
+  },
+  {
+   "fieldname": "technician_reference",
+   "fieldtype": "Data",
+   "label": "Technician / Crew Reference"
+  },
+  {
+   "fieldname": "downtime_minutes",
+   "fieldtype": "Int",
+   "label": "Operational Downtime Minutes",
+   "default": 0
+  },
+  {
+   "fieldname": "failure_code",
+   "fieldtype": "Data",
+   "label": "Failure / Defect Code"
+  },
+  {
+   "fieldname": "failure_cause",
+   "fieldtype": "Text",
+   "label": "Failure Cause"
+  },
+  {
+   "fieldname": "work_performed",
+   "fieldtype": "Text",
+   "label": "Work Performed"
+  },
+  {
+   "fieldname": "test_result",
+   "fieldtype": "Text",
+   "label": "Test / Return-to-Service Result"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Planned\nScheduled\nIn Progress\nOn Hold\nCompleted\nCancelled",
+   "default": "Planned",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "completion_notes",
+   "fieldtype": "Text",
+   "label": "Completion Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Maintenance Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Maintenance User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Maintenance Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:MAI-.YYYY.-.#####"
+}

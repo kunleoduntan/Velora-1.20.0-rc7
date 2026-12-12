@@ -1,0 +1,51 @@
+{
+  "name": "Financial Control Snapshot History",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Financial Control Snapshot",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Administrator-only reconciliation evidence. No accounting entries created.",
+  "filters": [
+    {
+      "fieldname": "snapshot",
+      "label": "Reconciliation Snapshot",
+      "fieldtype": "Link",
+      "options": "Financial Control Snapshot",
+      "required": true
+    },
+    {
+      "fieldname": "scope",
+      "label": "Control Area",
+      "fieldtype": "Select",
+      "options": [
+        "All",
+        "Receivables",
+        "Payables",
+        "Inventory",
+        "Fixed Assets",
+        "Employee Finance",
+        "Payroll",
+        "Investments",
+        "Other Controls"
+      ],
+      "default": "All"
+    },
+    {
+      "fieldname": "status",
+      "label": "Result",
+      "fieldtype": "Select",
+      "options": [
+        "All",
+        "Needs attention",
+        "Exception",
+        "Review",
+        "Incomplete",
+        "Not covered",
+        "Reconciled"
+      ],
+      "default": "All"
+    }
+  ]
+}

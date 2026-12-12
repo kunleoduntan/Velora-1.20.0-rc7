@@ -1,0 +1,120 @@
+{
+  "name": "HMO Claim Batch Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "insurance_claim",
+      "fieldtype": "Link",
+      "label": "Claim",
+      "options": "Insurance Claim",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "patient",
+      "fieldtype": "Link",
+      "label": "Patient",
+      "options": "Healthcare Patient",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "patient_invoice",
+      "fieldtype": "Link",
+      "label": "Invoice",
+      "options": "Patient Invoice",
+      "read_only": true
+    },
+    {
+      "fieldname": "claim_amount",
+      "fieldtype": "Currency",
+      "label": "Claimed",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "authorization_codes",
+      "fieldtype": "Data",
+      "label": "Approval Codes",
+      "read_only": true
+    },
+    {
+      "fieldname": "diagnosis_code",
+      "fieldtype": "Data",
+      "label": "Diagnosis Code",
+      "read_only": true
+    },
+    {
+      "fieldname": "item_status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Included",
+        "Queried",
+        "Approved",
+        "Partially Approved",
+        "Denied",
+        "Paid"
+      ],
+      "read_only": true,
+      "in_list_view": true,
+      "default": "Included"
+    },
+    {
+      "fieldname": "vetted_amount",
+      "fieldtype": "Currency",
+      "label": "Approved by HMO",
+      "read_only": true
+    },
+    {
+      "fieldname": "paid_amount",
+      "fieldtype": "Currency",
+      "label": "Paid",
+      "read_only": true
+    },
+    {
+      "fieldname": "denial_reason_code",
+      "fieldtype": "Link",
+      "label": "Denial Reason",
+      "options": "HMO Denial Reason",
+      "read_only": true
+    },
+    {
+      "fieldname": "query_note",
+      "fieldtype": "Text",
+      "label": "HMO Query",
+      "read_only": true
+    },
+    {
+      "fieldname": "issues",
+      "fieldtype": "Text",
+      "label": "Problems Found",
+      "read_only": true
+    },
+    {
+      "fieldname": "blocking",
+      "fieldtype": "Check",
+      "label": "Blocks Submission",
+      "read_only": true
+    },
+    {
+      "fieldname": "hard_block",
+      "fieldtype": "Check",
+      "label": "Cannot Be Overridden",
+      "read_only": true
+    },
+    {
+      "fieldname": "override_reason",
+      "fieldtype": "Text",
+      "label": "Reason to Submit Anyway"
+    },
+    {
+      "fieldname": "override_by",
+      "fieldtype": "Data",
+      "label": "Override Approved By"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

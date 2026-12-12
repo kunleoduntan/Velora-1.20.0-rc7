@@ -1,0 +1,17 @@
+{
+  "name": "Telemetry Device Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Telemetry Device",
+  "description": "Telemetry Device operational summary.",
+  "group_by": [
+    "operational_facility",
+    "connectivity_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Devices"
+    }
+  ]
+}

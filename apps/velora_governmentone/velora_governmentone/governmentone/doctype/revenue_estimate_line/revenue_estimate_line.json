@@ -1,0 +1,51 @@
+{
+  "name": "Revenue Estimate Line",
+  "module": "GovernmentOne",
+  "fields": [
+    {
+      "fieldname": "account",
+      "fieldtype": "Link",
+      "label": "Account",
+      "options": "Account",
+      "required": true
+    },
+    {
+      "fieldname": "fund",
+      "fieldtype": "Link",
+      "label": "Fund",
+      "options": "Fund"
+    },
+    {
+      "fieldname": "programme",
+      "fieldtype": "Link",
+      "label": "Programme",
+      "options": "Programme"
+    },
+    {
+      "fieldname": "phasing",
+      "fieldtype": "Link",
+      "label": "Phasing",
+      "options": "Revenue Phasing",
+      "required": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "required": true
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Data",
+      "label": "Description"
+    },
+    {
+      "fieldname": "monthly_snapshot",
+      "fieldtype": "Text",
+      "label": "Approved monthly allocation",
+      "read_only": true,
+      "hidden": true
+    }
+  ],
+  "istable": true
+}

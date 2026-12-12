@@ -1,0 +1,120 @@
+{
+ "name": "Property Reservation",
+ "module": "NexEstate",
+ "autoname": "series:NEX-PROPERTY_RESERVATI.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "RES-.YYYY.-",
+   "default": "RES-.YYYY.-"
+  },
+  {
+   "fieldname": "lead",
+   "fieldtype": "Link",
+   "label": "Lead",
+   "options": "Property Lead"
+  },
+  {
+   "fieldname": "buyer",
+   "fieldtype": "Link",
+   "label": "Buyer",
+   "options": "Property Buyer",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "reservation_date",
+   "fieldtype": "Date",
+   "label": "Reservation Date",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiry Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reservation_deposit",
+   "fieldtype": "Currency",
+   "label": "Reservation Deposit (NGN)"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nExpired\nConverted\nCancelled",
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Active"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Contracts And Billing Authorisations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Contracts And Billing Authorisations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

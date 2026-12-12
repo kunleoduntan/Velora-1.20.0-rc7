@@ -1,0 +1,809 @@
+{
+ "name": "Infection Outbreak",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "outbreak_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Outbreak Information"
+  },
+  {
+   "fieldname": "outbreak_name",
+   "fieldtype": "Data",
+   "label": "Outbreak Name / Identifier",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "outbreak_type",
+   "fieldtype": "Select",
+   "label": "Outbreak Type",
+   "options": [
+    "Healthcare-Associated Infection (HAI) Outbreak",
+    "Community-Acquired Infection Outbreak",
+    "Foodborne Outbreak",
+    "Waterborne Outbreak",
+    "Airborne Outbreak",
+    "Vector-Borne Outbreak",
+    "Zoonotic Outbreak",
+    "Bloodborne Pathogen Outbreak",
+    "Multidrug-Resistant Organism (MDRO) Outbreak",
+    "Viral Hemorrhagic Fever",
+    "Respiratory Virus Outbreak",
+    "Gastrointestinal Outbreak",
+    "Surgical Site Infection Cluster",
+    "Neonatal Unit Outbreak",
+    "ICU Outbreak",
+    "Unknown Source"
+   ],
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "causative_organism",
+   "fieldtype": "Data",
+   "label": "Causative Organism",
+   "required": true
+  },
+  {
+   "fieldname": "organism_details",
+   "fieldtype": "Text",
+   "label": "Organism Details / Strain"
+  },
+  {
+   "fieldname": "antibiotic_resistance_pattern",
+   "fieldtype": "Data",
+   "label": "Antibiotic Resistance Pattern"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "outbreak_status",
+   "fieldtype": "Select",
+   "label": "Outbreak Status",
+   "options": [
+    "Suspected",
+    "Active",
+    "Contained",
+    "Declared Over",
+    "Closed",
+    "Archived"
+   ],
+   "required": true,
+   "default": "Active"
+  },
+  {
+   "fieldname": "declaration_date",
+   "fieldtype": "Date",
+   "label": "Declaration Date",
+   "required": true
+  },
+  {
+   "fieldname": "declared_by",
+   "fieldtype": "Data",
+   "label": "Declared By"
+  },
+  {
+   "fieldname": "closure_date",
+   "fieldtype": "Date",
+   "label": "Closure / Declared Over Date"
+  },
+  {
+   "fieldname": "duration_days",
+   "fieldtype": "Int",
+   "label": "Duration (Days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "severity_level",
+   "fieldtype": "Select",
+   "label": "Severity Level",
+   "options": [
+    "Low",
+    "Moderate",
+    "High",
+    "Critical",
+    "Public Health Emergency"
+   ]
+  },
+  {
+   "fieldname": "location_scope_section",
+   "fieldtype": "Section Break",
+   "label": "Location & Scope"
+  },
+  {
+   "fieldname": "affected_wards_table",
+   "fieldtype": "Table",
+   "label": "Affected Wards / Units",
+   "options": "Outbreak Affected Ward",
+   "required": true
+  },
+  {
+   "fieldname": "affected_facilities_table",
+   "fieldtype": "Table",
+   "label": "Affected Facilities",
+   "options": "Outbreak Affected Facility"
+  },
+  {
+   "fieldname": "scope",
+   "fieldtype": "Select",
+   "label": "Scope",
+   "options": [
+    "Single Ward",
+    "Multiple Wards",
+    "Single Facility",
+    "Multiple Facilities",
+    "Regional",
+    "National",
+    "International"
+   ]
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "first_case_date",
+   "fieldtype": "Date",
+   "label": "First Case Date",
+   "required": true
+  },
+  {
+   "fieldname": "last_case_date",
+   "fieldtype": "Date",
+   "label": "Last Case Date"
+  },
+  {
+   "fieldname": "total_duration_days",
+   "fieldtype": "Int",
+   "label": "Total Outbreak Duration (Days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "epidemiology_tab",
+   "fieldtype": "Tab Break",
+   "label": "Epidemiology"
+  },
+  {
+   "fieldname": "total_cases",
+   "fieldtype": "Int",
+   "label": "Total Cases",
+   "required": true
+  },
+  {
+   "fieldname": "confirmed_cases",
+   "fieldtype": "Int",
+   "label": "Confirmed Cases"
+  },
+  {
+   "fieldname": "probable_cases",
+   "fieldtype": "Int",
+   "label": "Probable Cases"
+  },
+  {
+   "fieldname": "suspected_cases",
+   "fieldtype": "Int",
+   "label": "Suspected Cases"
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_deaths",
+   "fieldtype": "Int",
+   "label": "Total Deaths"
+  },
+  {
+   "fieldname": "case_fatality_rate",
+   "fieldtype": "Float",
+   "label": "Case Fatality Rate",
+   "read_only": true
+  },
+  {
+   "fieldname": "attack_rate",
+   "fieldtype": "Float",
+   "label": "Attack Rate",
+   "read_only": true
+  },
+  {
+   "fieldname": "attack_rate_population",
+   "fieldtype": "Data",
+   "label": "Attack Rate Population Description"
+  },
+  {
+   "fieldname": "population_at_risk",
+   "fieldtype": "Int",
+   "label": "Population at Risk"
+  },
+  {
+   "fieldname": "exposed_population",
+   "fieldtype": "Int",
+   "label": "Exposed Population"
+  },
+  {
+   "fieldname": "clinical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical"
+  },
+  {
+   "fieldname": "clinical_presentation",
+   "fieldtype": "Text",
+   "label": "Clinical Presentation"
+  },
+  {
+   "fieldname": "typical_symptoms",
+   "fieldtype": "Text",
+   "label": "Typical Symptoms"
+  },
+  {
+   "fieldname": "severity_distribution",
+   "fieldtype": "Text",
+   "label": "Severity Distribution"
+  },
+  {
+   "fieldname": "column_break_21",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "incubation_period_min",
+   "fieldtype": "Int",
+   "label": "Incubation Period (Min Days)"
+  },
+  {
+   "fieldname": "incubation_period_max",
+   "fieldtype": "Int",
+   "label": "Incubation Period (Max Days)"
+  },
+  {
+   "fieldname": "median_incubation",
+   "fieldtype": "Float",
+   "label": "Median Incubation (Days)"
+  },
+  {
+   "fieldname": "duration_of_illness_min",
+   "fieldtype": "Int",
+   "label": "Duration of Illness (Min Days)"
+  },
+  {
+   "fieldname": "duration_of_illness_max",
+   "fieldtype": "Int",
+   "label": "Duration of Illness (Max Days)"
+  },
+  {
+   "fieldname": "case_definitions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Case Definitions"
+  },
+  {
+   "fieldname": "confirmed_case_definition",
+   "fieldtype": "Text",
+   "label": "Confirmed Case Definition",
+   "required": true
+  },
+  {
+   "fieldname": "probable_case_definition",
+   "fieldtype": "Text",
+   "label": "Probable Case Definition"
+  },
+  {
+   "fieldname": "suspected_case_definition",
+   "fieldtype": "Text",
+   "label": "Suspected Case Definition"
+  },
+  {
+   "fieldname": "column_break_26",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "screening_criteria",
+   "fieldtype": "Text",
+   "label": "Screening Criteria"
+  },
+  {
+   "fieldname": "testing_criteria",
+   "fieldtype": "Text",
+   "label": "Testing Criteria"
+  },
+  {
+   "fieldname": "laboratory_criteria",
+   "fieldtype": "Text",
+   "label": "Laboratory Criteria"
+  },
+  {
+   "fieldname": "outbreak_management_tab",
+   "fieldtype": "Tab Break",
+   "label": "Outbreak Management"
+  },
+  {
+   "fieldname": "incident_commander",
+   "fieldtype": "Data",
+   "label": "Incident Commander"
+  },
+  {
+   "fieldname": "outbreak_team",
+   "fieldtype": "Table",
+   "label": "Outbreak Response Team",
+   "options": "Outbreak Team Member"
+  },
+  {
+   "fieldname": "daily_meeting_time",
+   "fieldtype": "Data",
+   "label": "Daily Meeting Time"
+  },
+  {
+   "fieldname": "war_room_location",
+   "fieldtype": "Data",
+   "label": "War Room / Command Center Location"
+  },
+  {
+   "fieldname": "column_break_31",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "communication_plan",
+   "fieldtype": "Text",
+   "label": "Communication Plan"
+  },
+  {
+   "fieldname": "stakeholder_notifications",
+   "fieldtype": "Text",
+   "label": "Stakeholder Notifications"
+  },
+  {
+   "fieldname": "public_communication",
+   "fieldtype": "Text",
+   "label": "Public Communication"
+  },
+  {
+   "fieldname": "media_statement_issued",
+   "fieldtype": "Check",
+   "label": "Media Statement Issued",
+   "default": 0
+  },
+  {
+   "fieldname": "control_measures_section",
+   "fieldtype": "Section Break",
+   "label": "Control Measures"
+  },
+  {
+   "fieldname": "isolation_measures",
+   "fieldtype": "Text",
+   "label": "Isolation Measures"
+  },
+  {
+   "fieldname": "cohorting_implemented",
+   "fieldtype": "Check",
+   "label": "Cohorting Implemented",
+   "default": 0
+  },
+  {
+   "fieldname": "cohorting_details",
+   "fieldtype": "Text",
+   "label": "Cohorting Details"
+  },
+  {
+   "fieldname": "enhanced_cleaning",
+   "fieldtype": "Check",
+   "label": "Enhanced Cleaning Implemented",
+   "default": 0
+  },
+  {
+   "fieldname": "cleaning_frequency",
+   "fieldtype": "Data",
+   "label": "Cleaning Frequency"
+  },
+  {
+   "fieldname": "column_break_36",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ppe_requirements",
+   "fieldtype": "Text",
+   "label": "PPE Requirements"
+  },
+  {
+   "fieldname": "staff_screening",
+   "fieldtype": "Check",
+   "label": "Staff Screening Implemented",
+   "default": 0
+  },
+  {
+   "fieldname": "visitor_restrictions",
+   "fieldtype": "Text",
+   "label": "Visitor Restrictions"
+  },
+  {
+   "fieldname": "ward_closure",
+   "fieldtype": "Check",
+   "label": "Ward Closure Implemented",
+   "default": 0
+  },
+  {
+   "fieldname": "ward_closure_dates",
+   "fieldtype": "Text",
+   "label": "Ward Closure Dates"
+  },
+  {
+   "fieldname": "investigation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigation"
+  },
+  {
+   "fieldname": "source_of_outbreak",
+   "fieldtype": "Text",
+   "label": "Source of Outbreak"
+  },
+  {
+   "fieldname": "mode_of_transmission",
+   "fieldtype": "Select",
+   "label": "Mode of Transmission",
+   "options": [
+    "Contact",
+    "Droplet",
+    "Airborne",
+    "Vector-borne",
+    "Foodborne",
+    "Waterborne",
+    "Bloodborne",
+    "Vertical",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "contributing_factors",
+   "fieldtype": "Text",
+   "label": "Contributing Factors"
+  },
+  {
+   "fieldname": "environmental_investigation",
+   "fieldtype": "Text",
+   "label": "Environmental Investigation"
+  },
+  {
+   "fieldname": "column_break_41",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "root_cause_analysis",
+   "fieldtype": "Text",
+   "label": "Root Cause Analysis"
+  },
+  {
+   "fieldname": "fishbone_analysis",
+   "fieldtype": "Data",
+   "label": "Fishbone / Ishikawa Diagram"
+  },
+  {
+   "fieldname": "investigation_report",
+   "fieldtype": "Data",
+   "label": "Investigation Report"
+  },
+  {
+   "fieldname": "laboratory_investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Investigations"
+  },
+  {
+   "fieldname": "environmental_samples_collected",
+   "fieldtype": "Int",
+   "label": "Environmental Samples Collected"
+  },
+  {
+   "fieldname": "environmental_samples_positive",
+   "fieldtype": "Int",
+   "label": "Environmental Samples Positive"
+  },
+  {
+   "fieldname": "staff_screening_conducted",
+   "fieldtype": "Check",
+   "label": "Staff Screening Conducted",
+   "default": 0
+  },
+  {
+   "fieldname": "staff_positive_cases",
+   "fieldtype": "Int",
+   "label": "Staff Positive Cases"
+  },
+  {
+   "fieldname": "column_break_46",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "isolate_typing_performed",
+   "fieldtype": "Check",
+   "label": "Isolate Typing Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "typing_results",
+   "fieldtype": "Text",
+   "label": "Typing Results"
+  },
+  {
+   "fieldname": "whole_genome_sequencing",
+   "fieldtype": "Check",
+   "label": "Whole Genome Sequencing Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "phylogenetic_analysis",
+   "fieldtype": "Data",
+   "label": "Phylogenetic Analysis"
+  },
+  {
+   "fieldname": "case_management_tab",
+   "fieldtype": "Tab Break",
+   "label": "Case Management"
+  },
+  {
+   "fieldname": "treatment_protocol",
+   "fieldtype": "Text",
+   "label": "Treatment Protocol"
+  },
+  {
+   "fieldname": "prophylaxis_offered",
+   "fieldtype": "Check",
+   "label": "Prophylaxis Offered",
+   "default": 0
+  },
+  {
+   "fieldname": "prophylaxis_details",
+   "fieldtype": "Text",
+   "label": "Prophylaxis Details"
+  },
+  {
+   "fieldname": "clinical_outcomes",
+   "fieldtype": "Text",
+   "label": "Clinical Outcomes"
+  },
+  {
+   "fieldname": "column_break_51",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "referrals_made",
+   "fieldtype": "Int",
+   "label": "Referrals Made"
+  },
+  {
+   "fieldname": "transfer_details",
+   "fieldtype": "Text",
+   "label": "Transfer Details"
+  },
+  {
+   "fieldname": "icu_admissions",
+   "fieldtype": "Int",
+   "label": "ICU Admissions"
+  },
+  {
+   "fieldname": "ventilator_requirements",
+   "fieldtype": "Int",
+   "label": "Ventilator Requirements"
+  },
+  {
+   "fieldname": "communication_tab",
+   "fieldtype": "Tab Break",
+   "label": "Communication"
+  },
+  {
+   "fieldname": "internal_communications",
+   "fieldtype": "Text",
+   "label": "Internal Communications"
+  },
+  {
+   "fieldname": "regulatory_notifications",
+   "fieldtype": "Text",
+   "label": "Regulatory Notifications"
+  },
+  {
+   "fieldname": "regulatory_bodies_notified",
+   "fieldtype": "Text",
+   "label": "Regulatory Bodies Notified"
+  },
+  {
+   "fieldname": "column_break_56",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "public_health_notifications",
+   "fieldtype": "Text",
+   "label": "Public Health Notifications"
+  },
+  {
+   "fieldname": "media_communications",
+   "fieldtype": "Text",
+   "label": "Media Communications"
+  },
+  {
+   "fieldname": "family_communications",
+   "fieldtype": "Text",
+   "label": "Family Communications"
+  },
+  {
+   "fieldname": "action_tracking_tab",
+   "fieldtype": "Tab Break",
+   "label": "Action Tracking"
+  },
+  {
+   "fieldname": "outbreak_actions",
+   "fieldtype": "Table",
+   "label": "Outbreak Actions",
+   "options": "Outbreak Action Item"
+  },
+  {
+   "fieldname": "lessons_learned_tab",
+   "fieldtype": "Tab Break",
+   "label": "Lessons Learned"
+  },
+  {
+   "fieldname": "what_went_well",
+   "fieldtype": "Text",
+   "label": "What Went Well"
+  },
+  {
+   "fieldname": "challenges_encountered",
+   "fieldtype": "Text",
+   "label": "Challenges Encountered"
+  },
+  {
+   "fieldname": "improvement_opportunities",
+   "fieldtype": "Text",
+   "label": "Improvement Opportunities"
+  },
+  {
+   "fieldname": "column_break_61",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_items_prevention",
+   "fieldtype": "Text",
+   "label": "Action Items for Prevention"
+  },
+  {
+   "fieldname": "policy_changes_required",
+   "fieldtype": "Text",
+   "label": "Policy Changes Required"
+  },
+  {
+   "fieldname": "training_needs_identified",
+   "fieldtype": "Text",
+   "label": "Training Needs Identified"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "supporting_documents",
+   "fieldtype": "Table",
+   "label": "Supporting Documents",
+   "options": "Evidence Attachments"
+  },
+  {
+   "fieldname": "daily_sitreps",
+   "fieldtype": "Table",
+   "label": "Daily SitReps",
+   "options": "Evidence Attachments"
+  },
+  {
+   "fieldname": "dashboard_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard"
+  }
+ ],
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "autoname": "series:IO-.#####"
+}

@@ -1,0 +1,150 @@
+{
+ "name": "Revenue Remittance",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "fiscal_year",
+   "label": "Financial Year",
+   "fieldtype": "Link",
+   "options": "Financial Year",
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "mda",
+   "label": "MDA",
+   "fieldtype": "Link",
+   "options": "MDA",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "fund",
+   "label": "Fund",
+   "fieldtype": "Link",
+   "options": "Fund"
+  },
+  {
+   "fieldname": "programme",
+   "label": "Programme",
+   "fieldtype": "Link",
+   "options": "Programme"
+  },
+  {
+   "fieldname": "treasury_account",
+   "label": "Treasury Account",
+   "fieldtype": "Link",
+   "options": "Treasury Account",
+   "required": true
+  },
+  {
+   "fieldname": "receipt_reference",
+   "label": "Draft Native Receipt Reference",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true,
+   "description": "Exact native draft Receipt name. Authorise this record before submitting the native Receipt."
+  },
+  {
+   "fieldname": "posting_date",
+   "label": "Posting Date",
+   "fieldtype": "Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "bank_reference",
+   "label": "Bank/Collection Reference",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "gross_amount",
+   "label": "Gross Revenue",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "deductions_total",
+   "label": "Agent Deductions",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "net_amount",
+   "label": "Net Cash Received",
+   "fieldtype": "Currency",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "approval_reference",
+   "label": "Approval / Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "reason",
+   "label": "Description",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "account_snapshot",
+   "label": "Approved account allocation",
+   "fieldtype": "Text",
+   "read_only": true,
+   "hidden": true
+  }
+ ],
+ "track_changes": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Revenue And Treasury User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Revenue And Treasury Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:GOV-RM-.########"
+}

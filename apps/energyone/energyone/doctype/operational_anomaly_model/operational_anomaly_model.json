@@ -1,0 +1,125 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Anomaly Model",
+ "module": "EnergyOne",
+ "description": "Configurable, transparent operational anomaly detection models.",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "model_name",
+   "label": "Model Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "domain",
+   "label": "Domain",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Production\nEquipment\nTelemetry\nEnergy\nEnvironmental\nProcess"
+  },
+  {
+   "fieldname": "facility",
+   "label": "Facility",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "target_metric",
+   "label": "Target Metric",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "baseline_method",
+   "label": "Baseline Method",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Rolling Average\nRolling Median\nFixed Threshold\nRate of Change\nSeasonal Baseline"
+  },
+  {
+   "fieldname": "baseline_window",
+   "label": "Baseline Window",
+   "fieldtype": "Int",
+   "reqd": 0
+  },
+  {
+   "fieldname": "deviation_threshold",
+   "label": "Deviation Threshold",
+   "fieldtype": "Float",
+   "reqd": 0
+  },
+  {
+   "fieldname": "severity",
+   "label": "Default Severity",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Low\nMedium\nHigh\nCritical"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "reqd": 0
+  },
+  {
+   "fieldname": "response_instructions",
+   "label": "Response Instructions",
+   "fieldtype": "Text",
+   "reqd": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

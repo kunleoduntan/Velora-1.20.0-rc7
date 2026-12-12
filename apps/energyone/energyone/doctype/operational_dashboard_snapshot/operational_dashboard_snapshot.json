@@ -1,0 +1,106 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Dashboard Snapshot",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Captured operational dashboard snapshot for reporting and comparison",
+ "fields": [
+  {
+   "fieldname": "dashboard_profile",
+   "label": "Dashboard Profile",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "snapshot_datetime",
+   "label": "Snapshot Datetime",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "period_start",
+   "label": "Period Start",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "period_end",
+   "label": "Period End",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "snapshot_payload_json",
+   "label": "Snapshot Payload JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "checksum",
+   "label": "Checksum",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nCaptured\nReviewed\nArchived"
+  },
+  {
+   "fieldname": "review_reference",
+   "label": "Review Reference",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

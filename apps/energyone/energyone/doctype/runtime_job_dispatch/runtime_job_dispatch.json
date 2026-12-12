@@ -1,0 +1,117 @@
+{
+ "doctype": "DocType",
+ "name": "Runtime Job Dispatch",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Runtime dispatch and idempotent claim tracking.",
+ "fields": [
+  {
+   "fieldname": "dispatch_key",
+   "label": "Dispatch Key",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "job_type",
+   "label": "Job Type",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "scheduled_for",
+   "label": "Scheduled For",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "dispatch_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Queued\nClaimed\nDispatched\nFailed\nDuplicate\nCancelled"
+  },
+  {
+   "fieldname": "idempotency_key",
+   "label": "Idempotency Key",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "worker_reference",
+   "label": "Worker Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "claimed_at",
+   "label": "Claimed At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "dispatched_at",
+   "label": "Dispatched At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "failure_detail",
+   "label": "Failure Detail",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Automation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Automation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

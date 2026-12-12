@@ -1,0 +1,11 @@
+Targeted GovernmentOne, theme, report and list export regression
+........................................................................ [ 65%]
+......................................                                   [100%]
+110 passed, 1 deselected in 12.61s
+
+Desk build evidence (previous development turn):
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: /home/oai/.npm/_logs/2026-12-06T06_05_12_315Z-debug-0.log
+
+Desk manifest verification: failed — inputs changed; fresh build required.

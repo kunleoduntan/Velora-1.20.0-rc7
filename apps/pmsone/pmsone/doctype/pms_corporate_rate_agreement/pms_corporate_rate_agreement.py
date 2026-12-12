@@ -1,0 +1,1 @@
+from pmsone.commercial import PMSCorporateRateAgreement

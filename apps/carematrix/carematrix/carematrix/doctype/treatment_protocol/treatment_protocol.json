@@ -1,0 +1,496 @@
+{
+ "name": "Treatment Protocol",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "protocol_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Protocol Details"
+  },
+  {
+   "fieldname": "protocol_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "protocol_name",
+   "fieldtype": "Data",
+   "label": "Protocol Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "protocol_code",
+   "fieldtype": "Data",
+   "label": "Protocol Code",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "protocol_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Clinical Pathway",
+    "Treatment Algorithm",
+    "Care Bundle",
+    "Best Practice Guideline",
+    "Emergency Protocol",
+    "Screening Protocol"
+   ]
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "condition_disease",
+   "fieldtype": "Link",
+   "label": "Condition/Disease",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 1
+  },
+  {
+   "fieldname": "version",
+   "fieldtype": "Data",
+   "label": "Version"
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Protocol Description"
+  },
+  {
+   "fieldname": "indications",
+   "fieldtype": "Text",
+   "label": "Indications"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contraindications",
+   "fieldtype": "Text",
+   "label": "Contraindications"
+  },
+  {
+   "fieldname": "target_population",
+   "fieldtype": "Text",
+   "label": "Target Population"
+  },
+  {
+   "fieldname": "inclusion_criteria_section",
+   "fieldtype": "Section Break",
+   "label": "Eligibility Criteria"
+  },
+  {
+   "fieldname": "inclusion_criteria",
+   "fieldtype": "Table",
+   "label": "Inclusion Criteria",
+   "options": "Clinical Guideline Criteria"
+  },
+  {
+   "fieldname": "exclusion_criteria",
+   "fieldtype": "Text",
+   "label": "Exclusion Criteria"
+  },
+  {
+   "fieldname": "pathway_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment Pathway"
+  },
+  {
+   "fieldname": "pathway_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Pathway Steps"
+  },
+  {
+   "fieldname": "protocol_steps",
+   "fieldtype": "Table",
+   "label": "Protocol Steps",
+   "options": "Treatment Protocol Step"
+  },
+  {
+   "fieldname": "expected_duration",
+   "fieldtype": "Data",
+   "label": "Expected Duration"
+  },
+  {
+   "fieldname": "medications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medications"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Medication Protocols"
+  },
+  {
+   "fieldname": "standard_medications",
+   "fieldtype": "Text",
+   "label": "Standard Medications"
+  },
+  {
+   "fieldname": "alternative_medications",
+   "fieldtype": "Text",
+   "label": "Alternative Medications"
+  },
+  {
+   "fieldname": "investigations_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigations & Monitoring"
+  },
+  {
+   "fieldname": "investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Required Investigations"
+  },
+  {
+   "fieldname": "required_investigations",
+   "fieldtype": "Text",
+   "label": "Required Investigations"
+  },
+  {
+   "fieldname": "monitoring_parameters",
+   "fieldtype": "Text",
+   "label": "Monitoring Parameters"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "monitoring_frequency",
+   "fieldtype": "Text",
+   "label": "Monitoring Frequency"
+  },
+  {
+   "fieldname": "goals_tab",
+   "fieldtype": "Tab Break",
+   "label": "Goals & Outcomes"
+  },
+  {
+   "fieldname": "goals_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Goals"
+  },
+  {
+   "fieldname": "treatment_goals",
+   "fieldtype": "Text",
+   "label": "Treatment Goals"
+  },
+  {
+   "fieldname": "success_criteria",
+   "fieldtype": "Text",
+   "label": "Success Criteria"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "outcome_measures",
+   "fieldtype": "Text",
+   "label": "Outcome Measures"
+  },
+  {
+   "fieldname": "quality_indicators",
+   "fieldtype": "Text",
+   "label": "Quality Indicators"
+  },
+  {
+   "fieldname": "guidelines_tab",
+   "fieldtype": "Tab Break",
+   "label": "Guidelines & Evidence"
+  },
+  {
+   "fieldname": "guidelines_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Guidelines"
+  },
+  {
+   "fieldname": "clinical_guidelines",
+   "fieldtype": "Text",
+   "label": "Clinical Guidelines Reference"
+  },
+  {
+   "fieldname": "evidence_level",
+   "fieldtype": "Select",
+   "label": "Evidence Level",
+   "options": [
+    "Level 1 (Strong)",
+    "Level 2 (Moderate)",
+    "Level 3 (Weak)",
+    "Expert Opinion",
+    "Consensus"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "guideline_source",
+   "fieldtype": "Data",
+   "label": "Guideline Source"
+  },
+  {
+   "fieldname": "last_updated",
+   "fieldtype": "Date",
+   "label": "Last Updated"
+  },
+  {
+   "fieldname": "next_review_date",
+   "fieldtype": "Date",
+   "label": "Next Review Date"
+  },
+  {
+   "fieldname": "decision_support_tab",
+   "fieldtype": "Tab Break",
+   "label": "Decision Support"
+  },
+  {
+   "fieldname": "decision_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Decision Support"
+  },
+  {
+   "fieldname": "decision_criteria",
+   "fieldtype": "Table",
+   "label": "Decision Criteria",
+   "options": "Clinical Guideline Criteria"
+  },
+  {
+   "fieldname": "escalation_criteria",
+   "fieldtype": "Text",
+   "label": "Escalation Criteria"
+  },
+  {
+   "fieldname": "documentation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documentation"
+  },
+  {
+   "fieldname": "documentation_section",
+   "fieldtype": "Section Break",
+   "label": "Documentation Requirements"
+  },
+  {
+   "fieldname": "required_documentation",
+   "fieldtype": "Text",
+   "label": "Required Documentation"
+  },
+  {
+   "fieldname": "reporting_requirements",
+   "fieldtype": "Text",
+   "label": "Reporting Requirements"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approval_status",
+   "fieldtype": "Select",
+   "label": "Approval",
+   "options": [
+    "Draft",
+    "Approved",
+    "Retired"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "statistics_section",
+   "fieldtype": "Section Break",
+   "label": "Statistics"
+  },
+  {
+   "fieldname": "step_count",
+   "fieldtype": "Int",
+   "label": "Steps",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_duration_days",
+   "fieldtype": "Int",
+   "label": "Total Duration (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "medication_count",
+   "fieldtype": "Int",
+   "label": "Medication Steps",
+   "read_only": true
+  },
+  {
+   "fieldname": "investigation_count",
+   "fieldtype": "Int",
+   "label": "Investigation Steps",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:protocol_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

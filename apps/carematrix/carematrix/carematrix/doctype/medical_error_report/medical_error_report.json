@@ -1,0 +1,728 @@
+{
+ "name": "Medical Error Report",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "error_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Error Information"
+  },
+  {
+   "fieldname": "error_type",
+   "fieldtype": "Select",
+   "label": "Error / Incident Type",
+   "options": [
+    "Medication — Wrong Drug",
+    "Medication — Wrong Dose",
+    "Medication — Wrong Route",
+    "Medication — Wrong Patient",
+    "Medication — Wrong Time",
+    "Medication — Omission",
+    "Medication — Adverse Drug Reaction",
+    "Surgical — Wrong Site",
+    "Surgical — Wrong Procedure",
+    "Surgical — Wrong Patient",
+    "Surgical — Retained Foreign Body",
+    "Surgical — Anaesthesia Error",
+    "Surgical — Post-op Complication",
+    "Diagnosis — Delayed Diagnosis",
+    "Diagnosis — Missed Diagnosis",
+    "Diagnosis — Wrong Diagnosis",
+    "Diagnosis — Test Error",
+    "Treatment — Delay in Treatment",
+    "Treatment — Inappropriate Treatment",
+    "Treatment — Equipment Failure",
+    "Patient Identification Error",
+    "Fall — Assisted",
+    "Fall — Unassisted",
+    "Fall — With Injury",
+    "Transfusion — Wrong Blood Type",
+    "Transfusion — Reaction",
+    "Blood Product Error",
+    "Infection Control Breach",
+    "Documentation Error",
+    "Communication Failure",
+    "Handoff Error",
+    "Discharge Error",
+    "Consent Issue",
+    "Privacy Breach",
+    "Patient Elopement",
+    "Violence / Aggression",
+    "Restraint Injury",
+    "Equipment Malfunction",
+    "Supply Shortage",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "error_class",
+   "fieldtype": "Select",
+   "label": "Error Class",
+   "options": [
+    "Medication Error",
+    "Surgical Error",
+    "Diagnostic Error",
+    "Treatment Error",
+    "Patient Safety Incident",
+    "Communication Error",
+    "Documentation Error",
+    "Equipment Failure",
+    "Transfusion Error",
+    "Infection Control Error",
+    "Administrative Error",
+    "Other"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "harm_category",
+   "fieldtype": "Select",
+   "label": "NCC-MERP Harm Category",
+   "options": [
+    "A — No Error / Near Miss",
+    "B — Error, No Harm",
+    "C — Error, Monitoring Required",
+    "D — Error, Intervention Required",
+    "E — Temporary Harm, Intervention",
+    "F — Prolonged Hospitalisation",
+    "G — Permanent Harm",
+    "H — Near-Death Intervention",
+    "I — Death"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "harm_score",
+   "fieldtype": "Int",
+   "label": "Harm Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "severity_classification",
+   "fieldtype": "Select",
+   "label": "Severity Classification",
+   "options": [
+    "Near Miss",
+    "Minor",
+    "Moderate",
+    "Major",
+    "Catastrophic"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_executive_review",
+   "fieldtype": "Check",
+   "label": "Requires Executive Review",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "error_date",
+   "fieldtype": "Date",
+   "label": "Error Date",
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "error_time",
+   "fieldtype": "Data",
+   "label": "Error Time"
+  },
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "reporting_delay_hours",
+   "fieldtype": "Int",
+   "label": "Reporting Delay (Hours)",
+   "read_only": true
+  },
+  {
+   "fieldname": "report_status",
+   "fieldtype": "Select",
+   "label": "Report Status",
+   "options": [
+    "Draft",
+    "Submitted",
+    "Under Review",
+    "Investigation",
+    "Closed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "never_event_section",
+   "fieldtype": "Section Break",
+   "label": "Never Event & Mandatory Reporting"
+  },
+  {
+   "fieldname": "is_never_event",
+   "fieldtype": "Check",
+   "label": "Is Never Event",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "mandatory_reporting",
+   "fieldtype": "Check",
+   "label": "Mandatory Reporting Required",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "regulatory_notification_date",
+   "fieldtype": "Date",
+   "label": "Regulatory Notification Date",
+   "mandatory_depends_on": "eval:doc.mandatory_reporting"
+  },
+  {
+   "fieldname": "regulatory_reference",
+   "fieldtype": "Data",
+   "label": "Regulatory Reference / Case #"
+  },
+  {
+   "fieldname": "reporting_deadline",
+   "fieldtype": "Date",
+   "label": "Reporting Deadline",
+   "read_only": true
+  },
+  {
+   "fieldname": "late_reporting",
+   "fieldtype": "Check",
+   "label": "Late Reporting",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sentinel_event_alert",
+   "fieldtype": "Check",
+   "label": "Sentinel Event Alert Sent",
+   "default": 0
+  },
+  {
+   "fieldname": "external_reporting_completed",
+   "fieldtype": "Check",
+   "label": "External Reporting Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "reporting_authority",
+   "fieldtype": "Select",
+   "label": "Reporting Authority",
+   "options": [
+    "Ministry of Health",
+    "State Health Department",
+    "Joint Commission",
+    "CMS",
+    "FDA",
+    "CDC",
+    "Professional Licensing Board",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "pharmacy_review_section",
+   "fieldtype": "Section Break",
+   "label": "Pharmacy Review (for Medication Errors)"
+  },
+  {
+   "fieldname": "pharmacy_reviewer",
+   "fieldtype": "Data",
+   "label": "Pharmacy Reviewer"
+  },
+  {
+   "fieldname": "pharmacy_review_assigned",
+   "fieldtype": "Date",
+   "label": "Review Assigned Date"
+  },
+  {
+   "fieldname": "pharmacy_review_completed",
+   "fieldtype": "Check",
+   "label": "Review Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "pharmacy_review_notes",
+   "fieldtype": "Text",
+   "label": "Pharmacy Review Notes"
+  },
+  {
+   "fieldname": "patient_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "fetch_from": "patient.patient_name"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "label": "Age"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": [
+    "Male",
+    "Female",
+    "Other",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "mrn",
+   "fieldtype": "Data",
+   "label": "MRN / Hospital ID"
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "required": true,
+   "description": "Optional ERP reference: Department. Validate in the active backend."
+  },
+  {
+   "fieldname": "location_of_incident",
+   "fieldtype": "Data",
+   "label": "Location of Incident"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": [
+    "Day Shift (7am-3pm)",
+    "Evening Shift (3pm-11pm)",
+    "Night Shift (11pm-7am)",
+    "Weekend",
+    "Holiday"
+   ]
+  },
+  {
+   "fieldname": "attending_staff",
+   "fieldtype": "Data",
+   "label": "Attending Staff"
+  },
+  {
+   "fieldname": "witnesses",
+   "fieldtype": "Text",
+   "label": "Witnesses"
+  },
+  {
+   "fieldname": "error_description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Error Description"
+  },
+  {
+   "fieldname": "error_description",
+   "fieldtype": "Text",
+   "label": "Error Description",
+   "required": true
+  },
+  {
+   "fieldname": "contributing_factors",
+   "fieldtype": "Text",
+   "label": "Contributing Factors"
+  },
+  {
+   "fieldname": "immediate_action_taken",
+   "fieldtype": "Text",
+   "label": "Immediate Action Taken"
+  },
+  {
+   "fieldname": "column_break_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "personnel_involved",
+   "fieldtype": "Table",
+   "label": "Personnel Involved",
+   "options": "Error Personnel Detail"
+  },
+  {
+   "fieldname": "equipment_involved",
+   "fieldtype": "Table",
+   "label": "Equipment / Device Involved",
+   "options": "Error Equipment Detail"
+  },
+  {
+   "fieldname": "medication_involved",
+   "fieldtype": "Table",
+   "label": "Medication Involved",
+   "options": "Error Medication Detail"
+  },
+  {
+   "fieldname": "investigation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigation"
+  },
+  {
+   "fieldname": "investigation_status",
+   "fieldtype": "Select",
+   "label": "Investigation Status",
+   "options": [
+    "Not Started",
+    "In Progress",
+    "Completed",
+    "Pending Review"
+   ]
+  },
+  {
+   "fieldname": "investigation_lead",
+   "fieldtype": "Data",
+   "label": "Investigation Lead"
+  },
+  {
+   "fieldname": "investigation_method",
+   "fieldtype": "Select",
+   "label": "Investigation Method",
+   "options": [
+    "Root Cause Analysis (RCA)",
+    "5-Why Analysis",
+    "Fishbone Diagram",
+    "Failure Mode Effects Analysis (FMEA)",
+    "Healthcare Failure Mode Effects Analysis (HFMEA)",
+    "Apparent Cause Analysis",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "investigation_date",
+   "fieldtype": "Date",
+   "label": "Investigation Date"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Text",
+   "label": "Root Cause"
+  },
+  {
+   "fieldname": "column_break_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contributing_system_factors",
+   "fieldtype": "Text",
+   "label": "Contributing System Factors"
+  },
+  {
+   "fieldname": "human_factors",
+   "fieldtype": "Text",
+   "label": "Human Factors"
+  },
+  {
+   "fieldname": "organizational_factors",
+   "fieldtype": "Text",
+   "label": "Organizational Factors"
+  },
+  {
+   "fieldname": "investigation_report_attachment",
+   "fieldtype": "Data",
+   "label": "Investigation Report"
+  },
+  {
+   "fieldname": "corrective_actions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Text",
+   "label": "Corrective Action Plan"
+  },
+  {
+   "fieldname": "preventive_measures",
+   "fieldtype": "Text",
+   "label": "Preventive Measures"
+  },
+  {
+   "fieldname": "action_assignee",
+   "fieldtype": "Data",
+   "label": "Action Assignee"
+  },
+  {
+   "fieldname": "action_due_date",
+   "fieldtype": "Date",
+   "label": "Action Due Date"
+  },
+  {
+   "fieldname": "action_completion_date",
+   "fieldtype": "Date",
+   "label": "Action Completion Date"
+  },
+  {
+   "fieldname": "column_break_30",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "implementation_status",
+   "fieldtype": "Select",
+   "label": "Implementation Status",
+   "options": [
+    "Not Started",
+    "In Progress",
+    "Completed",
+    "Verified",
+    "Not Implemented"
+   ]
+  },
+  {
+   "fieldname": "effectiveness_check_date",
+   "fieldtype": "Date",
+   "label": "Effectiveness Check Date"
+  },
+  {
+   "fieldname": "effectiveness_check_result",
+   "fieldtype": "Select",
+   "label": "Effectiveness Check Result",
+   "options": [
+    "Effective",
+    "Partially Effective",
+    "Not Effective",
+    "Pending"
+   ]
+  },
+  {
+   "fieldname": "effectiveness_check_notes",
+   "fieldtype": "Text",
+   "label": "Effectiveness Check Notes"
+  },
+  {
+   "fieldname": "lessons_learned_section",
+   "fieldtype": "Section Break",
+   "label": "Lessons Learned"
+  },
+  {
+   "fieldname": "lessons_learned",
+   "fieldtype": "Text",
+   "label": "Lessons Learned"
+  },
+  {
+   "fieldname": "closure_summary",
+   "fieldtype": "Text",
+   "label": "Closure Summary"
+  },
+  {
+   "fieldname": "closure_date",
+   "fieldtype": "Date",
+   "label": "Closure Date"
+  },
+  {
+   "fieldname": "closed_by",
+   "fieldtype": "Data",
+   "label": "Closed By"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "evidence_attachments",
+   "fieldtype": "Table",
+   "label": "Evidence Attachments",
+   "options": "Evidence Attachments"
+  },
+  {
+   "fieldname": "dashboard_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard"
+  },
+  {
+   "fieldname": "reported_by",
+   "fieldtype": "Data",
+   "label": "Reported By",
+   "read_only": true
+  },
+  {
+   "fieldname": "injury_occurred",
+   "fieldtype": "Check",
+   "label": "Injury Occurred",
+   "read_only": true
+  },
+  {
+   "fieldname": "renamed_from",
+   "fieldtype": "Data",
+   "label": "Renamed From",
+   "read_only": true
+  }
+ ],
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "autoname": "series:MER-.#####",
+ "title_field": "patient_name"
+}

@@ -1,0 +1,132 @@
+{
+ "name": "Policy Loan Estimate",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-PLOAN-.#####",
+ "fields": [
+  {
+   "fieldname": "insurance_contract",
+   "label": "Policy Contract",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Policy Contract"
+  },
+  {
+   "fieldname": "life_terms",
+   "label": "Life Terms",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Life Product Terms"
+  },
+  {
+   "fieldname": "valuation_date",
+   "label": "Valuation Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "documented_eligible_cash_value",
+   "label": "Documented Eligible Cash Value",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "maximum_advance_percent",
+   "label": "Maximum Advance Percent",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "requested_principal",
+   "label": "Requested Principal",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "annual_interest_percent",
+   "label": "Annual Interest Percent",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "maximum_loan",
+   "label": "Maximum Loan",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "illustrative_annual_interest",
+   "label": "Illustrative Annual Interest",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Life Assurance Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Life Assurance Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

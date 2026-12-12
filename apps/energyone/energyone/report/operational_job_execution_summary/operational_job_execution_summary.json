@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Job Execution Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Job Execution",
+  "description": "Batch 37 job summary",
+  "type": "summary",
+  "group_by": [
+    "job_type",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

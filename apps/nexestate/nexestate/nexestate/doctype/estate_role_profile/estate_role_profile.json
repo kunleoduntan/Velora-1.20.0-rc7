@@ -1,0 +1,47 @@
+{
+  "name": "Estate Role Profile",
+  "module": "NexEstate",
+  "autoname": "series:NEX-ESTATE_ROLE_PROFIL.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "user",
+      "fieldtype": "Data",
+      "label": "User",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "estate",
+      "fieldtype": "Link",
+      "label": "Estate",
+      "options": "Estate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Select",
+      "label": "Role at this Estate",
+      "options": "Estate Manager\nProperty Manager\nFacility Manager\nSecurity Manager\nEstate Accountant",
+      "required": true,
+      "in_list_view": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

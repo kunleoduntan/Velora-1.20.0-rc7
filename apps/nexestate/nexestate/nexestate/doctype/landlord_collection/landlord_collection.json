@@ -1,0 +1,187 @@
+{
+ "name": "Landlord Collection",
+ "module": "NexEstate",
+ "autoname": "series:NEX-LANDLORD_COLLECTION.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Landlord And Deposit Accounting User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Landlord And Deposit Accounting Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "fields": [
+  {
+   "fieldname": "landlord",
+   "fieldtype": "Link",
+   "label": "Landlord",
+   "options": "Landlord",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "lease",
+   "fieldtype": "Link",
+   "label": "Lease Agreement",
+   "options": "Lease Agreement",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "tenant",
+   "fieldtype": "Link",
+   "label": "Tenant",
+   "options": "Tenant",
+   "required": false
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property",
+   "required": false
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "collection_date",
+   "fieldtype": "Date",
+   "label": "Collection Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "payment_reference",
+   "fieldtype": "Data",
+   "label": "Payment Reference",
+   "required": true,
+   "description": "Bank or cash reference of the money received. Each reference can be used once."
+  },
+  {
+   "fieldname": "payment_method",
+   "fieldtype": "Select",
+   "label": "Payment Method",
+   "options": "Bank Transfer\nCash\nCheque\nCard\nMobile Money\nOther",
+   "default": "Bank Transfer",
+   "required": true
+  },
+  {
+   "fieldname": "section_break_amounts",
+   "fieldtype": "Section Break",
+   "label": "Amounts (NGN)"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Rent Collected",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "commission_percent",
+   "fieldtype": "Float",
+   "label": "Management Commission %",
+   "read_only": true,
+   "description": "Taken from the landlord record."
+  },
+  {
+   "fieldname": "commission_amount",
+   "fieldtype": "Currency",
+   "label": "Commission Earned",
+   "read_only": true
+  },
+  {
+   "fieldname": "landlord_amount",
+   "fieldtype": "Currency",
+   "label": "Held for Landlord",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_erp",
+   "fieldtype": "Section Break",
+   "label": "Accounting (VeloraERP)"
+  },
+  {
+   "fieldname": "bank_account",
+   "fieldtype": "Data",
+   "label": "ERP Bank Account",
+   "required": true
+  },
+  {
+   "fieldname": "landlord_liability_account",
+   "fieldtype": "Data",
+   "label": "Landlord Funds Payable Account",
+   "required": true,
+   "description": "A liability account. It must be the same account for every landlord document."
+  },
+  {
+   "fieldname": "commission_income_account",
+   "fieldtype": "Data",
+   "label": "Commission Income Account",
+   "required": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "read_only": true,
+   "options": "Collection Request\nCancelled",
+   "default": "Collection Request",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "receipt",
+   "fieldtype": "Data",
+   "label": "ERP Receipt",
+   "read_only": true,
+   "hidden": true
+  }
+ ]
+}

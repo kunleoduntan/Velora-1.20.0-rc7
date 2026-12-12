@@ -1,0 +1,112 @@
+{
+ "doctype": "DocType",
+ "name": "Offline Field Data Package",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 30 Digital Field Operations & Offline Capture",
+ "fields": [
+  {
+   "fieldname": "package_id",
+   "label": "Package ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "session",
+   "label": "Session",
+   "fieldtype": "Link",
+   "options": "Digital Field Operation Session"
+  },
+  {
+   "fieldname": "package_version",
+   "label": "Package Version",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "payload_json",
+   "label": "Payload JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "checksum",
+   "label": "Checksum",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "created_at",
+   "label": "Created At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "expires_at",
+   "label": "Expires At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "package_status",
+   "label": "Package Status",
+   "fieldtype": "Select",
+   "options": "Prepared\nDownloaded\nExpired\nInvalidated"
+  },
+  {
+   "fieldname": "record_count",
+   "label": "Record Count",
+   "fieldtype": "Int"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Patient Survey Question Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "question_number",
+      "fieldtype": "Int",
+      "label": "Question Number",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "question_text",
+      "fieldtype": "Text",
+      "label": "Question Text",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "question_type",
+      "fieldtype": "Select",
+      "label": "Question Type",
+      "options": [
+        "Rating Scale",
+        "Yes/No",
+        "Multiple Choice",
+        "Text Response"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "response",
+      "fieldtype": "Text",
+      "label": "Response",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rating",
+      "fieldtype": "Int",
+      "label": "Rating (1-5)"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

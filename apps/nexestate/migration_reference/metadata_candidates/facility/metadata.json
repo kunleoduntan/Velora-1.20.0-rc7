@@ -1,0 +1,122 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Facility",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "facility_name",
+      "label": "Facility Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "estate",
+      "label": "Estate",
+      "fieldtype": "Link",
+      "options": "Estate",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "facility_type",
+      "label": "Facility Type",
+      "fieldtype": "Select",
+      "options": "Road\nDrainage\nStreetlight\nGenerator\nTransformer\nWater Treatment Plant\nBorehole\nSewage System\nPump\nElevator\nCCTV\nSecurity System\nGate\nClubhouse\nSwimming Pool\nOther",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Operational\nUnder Maintenance\nFaulty\nDecommissioned",
+      "default": "Operational",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "location",
+      "label": "Location/Description",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "installation_date",
+      "label": "Installation Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "section_break_assets",
+      "label": "Linked ERPNext Assets",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "assets",
+      "label": "Assets",
+      "fieldtype": "Table",
+      "options": "Facility Asset Link"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Facility Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "Maintenance Technician",
+      "read": 1,
+      "write": 1,
+      "report": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

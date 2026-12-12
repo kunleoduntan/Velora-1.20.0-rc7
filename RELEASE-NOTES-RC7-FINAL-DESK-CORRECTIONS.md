@@ -1,0 +1,34 @@
+# Velora 1.20.0rc7 — Final Desk navigation and performance corrections
+
+## Scope
+This source release supersedes Velora-1.20.0-rc7-PMSOne-a16-Desk-Corrections.zip. It retains the user's latest rc7 source, the cumulative ERP advance application/refund correction, and PMSOne 1.0.0a16. No financial engine or schema change, new feature batch, or version-number increment. PMSOne console document and report links have also been corrected; prefilled native transaction actions remain native document actions, not external shortcuts.
+
+## Navigation contract
+- Standard list-view New (including empty-list create) and opening existing list records: current tab.
+- Editable parent/child Link field +: new tab; no creation in ordinary lookup filters. A 128-bit per-field return reference correlates a successful save with the exact field. The receiver checks company, user, DocType, ticket, unchanged original value, editable state and current lookup scope; native lookup filters and permissions validate the returned name. Changed/unmounted fields and unrelated record creations are ignored. A failed validation is displayed on the original field. Requires supported BroadcastChannel and same-origin tabs. The child or parent form's normal server-side save validation remains authoritative. No browser interaction test has been executed.
+- Sidebar menu, App Hub tiles and shortcuts (including favourites and hub creation shortcuts), Shortcut Hub including pinned/recent records, workspace widgets, application area register/report/quick action links, visualisation report/register/overview widget shortcuts, Tax/Treasury explicit shortcut groups and PMSOne console document/report links: new browser tab with company selection carried in the URL and noopener. Local back/overview navigation and normal in-form actions are not treated as shortcuts. Existing native report drill-downs retain their separate-tab behavior.
+
+## Performance corrections
+- Publish successful DocType, report and hub catalogue results independently, while tracking full catalogue completion/failure. Do not wait for the slowest response before displaying navigation. Distinguish a deep-linked visualisation report still loading from a genuinely unavailable report.
+- Application Areas consumes the already loaded Desk catalogue instead of repeating its two requests. Area metrics use at most two concurrent requests and discard/cancel obsolete results when changing area or refreshing. The Shortcut Hub uses a Set for creatable DocTypes instead of searching all DocTypes for each rendered entry.
+- Preserve a mounted native document form when the asynchronous installed-app extension list arrives. Do not reload unsaved form data solely on extension registration.
+- Validate newly created links with a bounded lookup (exact name filter where possible and limit 1). Abort outstanding validation when field scope changes or is unmounted. Read-only fields do not open a return notification channel.
+- Retain the prior release's bulk permission/share catalogue queries, reduced focus reloads, bounded API timeouts and responsive visualisation register tiles. No permission bypass or cross-company cache added. Server speed and connection utilization have not been measured on the user's VPS; client abort does not prove cancellation of an executing server-side SQL query.
+
+## Verification
+16 targeted backend tests passed on SQLite in this turn (catalogue query bounds, permission enforcement, Link reliability, Link selection permission, search row policy). 18 modified TS/TSX files passed syntax/transpilation checks using installed TypeScript; isolated Node assertions for shortcut routing, company, URL filter preservation, current-tab create, new-tab link return, and mismatched return references passed. PMSOne console JavaScript passed Node syntax check. Existing React tests were updated and new regression cases added, but could not run. npm ci --offline failed because yallist 3.1.1 is not cached; prior online install was also unavailable. A full TypeScript typecheck, fresh Vite build, browser interactions, VPS performance, PostgreSQL and production qualification were not executed. The 104 backend passes reported in the predecessor release (including 67 PMSOne tests) are historical results, not freshly rerun in this release. No financial or database source changes were made in this turn.
+
+## Deployment — mandatory build
+The archive is full source, with the previous compiled Desk assets retained. Those compiled assets do not contain these frontend fixes. Do not deploy them as if corrected. Extract on staging; from the extracted root with Node.js 22 LTS and access to locked npm packages run:
+
+    bash scripts/build-desk.sh
+
+The script installs locked dependencies, compiles native DocType scripts, typechecks, builds and verifies Desk assets. If this fails, resolve the dependency/build error before deploying. The existing full-source installer `deploy/install.sh --source /absolute/extracted/root` also performs the Desk build; use existing deployment settings and backup first. If the immediately previous merged source is already installed, this increment changes Desk source and PMSOne console JS only; rebuild/reinstall corrected framework assets and refresh the PMSOne application assets through your existing deployment procedure. If earlier source is installed, follow the previous release's full integration/migration instructions. Verify active code paths and clear old browser assets (Ctrl+Shift+R). Do not uninstall existing apps or purge company data.
+
+## Staging acceptance checklist
+1. New on list stays in same tab. Open a document from its list. Create linked records via + in a parent and a child row, including two concurrent fields of the same DocType; only the exact waiting field should update after save. Confirm denied/filtered records, changes to original field, popup settings, and switching companies do not cause an unintended return.
+2. Open sidebar, App Hub, workspace, favourite, visualisation, Tax/Treasury and PMSOne report/register shortcuts. Check original page remains open and destination uses correct company, including companies in different tabs. Verify theme, responsive visualisation layout and permissions.
+3. Compare actual login, catalogue, list, link lookup and visualisation request durations on the VPS. Inspect journalctl and pg_stat_activity if errors continue. Avoid changing pool/connection limits or bypassing permission checks without measured evidence.
+
+## Closure status
+No feature expansion. Remaining production blockers from prior releases include ERP-wide immutable account and stock ledger cancellation, credit notes, cash drops/payouts, atomic mixed-tender settlement, event billing, group reconciliation, and PostgreSQL/browser/release qualification. This is a corrective staging source bundle, not a production-certified binary.

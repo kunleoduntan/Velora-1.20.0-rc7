@@ -1,0 +1,27 @@
+{
+ "name": "NexEstate Properties by Type and Status",
+ "module": "NexEstate",
+ "type": "summary",
+ "ref_doctype": "Property",
+ "roles": [
+  "System Manager",
+  "NexEstate Viewer",
+  "NexEstate Administrator"
+ ],
+ "description": "Inventory by type and availability.",
+ "group_by": [
+  "property_type",
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "current_valuation",
+   "label": "Valuation"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Integrity Inspection Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Integrity Inspection",
+  "description": "Integrity inspection records by condition and method.",
+  "group_by": [
+    "condition_rating",
+    "inspection_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

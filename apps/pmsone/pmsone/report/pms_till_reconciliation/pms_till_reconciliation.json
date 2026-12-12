@@ -1,0 +1,14 @@
+{
+  "name": "PMS Till Reconciliation",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Till Opening",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Partner Lab Test",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "lab_test",
+      "fieldtype": "Link",
+      "label": "Test",
+      "options": "Lab Test Master",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "partner_test_code",
+      "fieldtype": "Data",
+      "label": "Partner Test Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "partner_price",
+      "fieldtype": "Currency",
+      "label": "Partner Price",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "turnaround_hours",
+      "fieldtype": "Int",
+      "label": "Turnaround (hours)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

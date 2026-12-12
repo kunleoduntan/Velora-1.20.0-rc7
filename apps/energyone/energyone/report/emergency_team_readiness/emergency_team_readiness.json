@@ -1,0 +1,17 @@
+{
+  "name": "Emergency Team Readiness",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Emergency Response Team",
+  "description": "Emergency Team Readiness summary report.",
+  "group_by": [
+    "team_type",
+    "team_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Teams"
+    }
+  ]
+}

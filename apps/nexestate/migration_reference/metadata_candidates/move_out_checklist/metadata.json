@@ -1,0 +1,173 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Move Out Checklist",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "tenant",
+      "label": "Tenant",
+      "fieldtype": "Link",
+      "options": "Tenant",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "property",
+      "label": "Property",
+      "fieldtype": "Link",
+      "options": "Property",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "lease",
+      "label": "Lease Agreement",
+      "fieldtype": "Link",
+      "options": "Lease Agreement"
+    },
+    {
+      "fieldname": "exit_notice_date",
+      "label": "Exit Notice Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "move_out_date",
+      "label": "Move-out Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "default": "Today",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\nCompleted",
+      "default": "Draft",
+      "in_list_view": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "inspected_by",
+      "label": "Inspected By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "section_break_damage",
+      "label": "Damage Assessment",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "damage_items",
+      "label": "Damage Items",
+      "fieldtype": "Table",
+      "options": "Move Out Damage Item"
+    },
+    {
+      "fieldname": "section_break_deposit",
+      "label": "Deposit & Final Billing (NGN)",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "deposit_amount",
+      "label": "Deposit Amount Held",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "final_utility_bill",
+      "label": "Final Utility Bill",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "deposit_deductions",
+      "label": "Deposit Deductions (Damages + Bills)",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "deposit_refund_amount",
+      "label": "Deposit Refund Amount",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "section_break_handover",
+      "label": "Handover",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "key_returned",
+      "label": "Keys Returned",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "access_card_cancelled",
+      "label": "Access Card Cancelled",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "inspection_notes",
+      "label": "Inspection Notes",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 1,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Property Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

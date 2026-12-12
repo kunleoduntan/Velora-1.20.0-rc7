@@ -1,0 +1,494 @@
+{
+ "name": "Clinical Diagnosis",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "diagnosis_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Diagnosis Details"
+  },
+  {
+   "fieldname": "diagnosis_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "diagnosis_code",
+   "fieldtype": "Data",
+   "label": "Diagnosis Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "diagnosis_name",
+   "fieldtype": "Data",
+   "label": "Diagnosis Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "diagnosis_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Infectious Disease",
+    "Neoplasm",
+    "Endocrine Disorder",
+    "Metabolic Disorder",
+    "Cardiovascular Disease",
+    "Respiratory Disease",
+    "Gastrointestinal Disease",
+    "Neurological Disorder",
+    "Psychiatric Disorder",
+    "Musculoskeletal Disorder",
+    "Dermatological Condition",
+    "Ophthalmologic Condition",
+    "Otorhinolaryngologic Condition",
+    "Genitourinary Disorder",
+    "Congenital Condition",
+    "Injury",
+    "Poisoning",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "icd_10_code",
+   "fieldtype": "Data",
+   "label": "ICD-10 Code",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "icd_11_code",
+   "fieldtype": "Data",
+   "label": "ICD-11 Code"
+  },
+  {
+   "fieldname": "snomed_code",
+   "fieldtype": "Data",
+   "label": "SNOMED CT Code"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "synonyms",
+   "fieldtype": "Text",
+   "label": "Synonyms/Alternative Names"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "body_system",
+   "fieldtype": "Select",
+   "label": "Body System",
+   "options": [
+    "Cardiovascular",
+    "Respiratory",
+    "Gastrointestinal",
+    "Neurological",
+    "Musculoskeletal",
+    "Endocrine",
+    "Immune",
+    "Integumentary",
+    "Urinary",
+    "Reproductive",
+    "Multiple Systems"
+   ]
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Primary Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "classification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "classification_section",
+   "fieldtype": "Section Break",
+   "label": "Disease Classification"
+  },
+  {
+   "fieldname": "disease_category",
+   "fieldtype": "Select",
+   "label": "Disease Category",
+   "options": [
+    "Acute",
+    "Chronic",
+    "Sub-acute",
+    "Recurrent"
+   ]
+  },
+  {
+   "fieldname": "severity_classification",
+   "fieldtype": "Select",
+   "label": "Severity Classification",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Life-threatening",
+    "Variable"
+   ]
+  },
+  {
+   "fieldname": "chronicity",
+   "fieldtype": "Select",
+   "label": "Chronicity",
+   "options": [
+    "Acute (<4 weeks)",
+    "Sub-acute (4-12 weeks)",
+    "Chronic (>12 weeks)"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reportable_disease",
+   "fieldtype": "Check",
+   "label": "Reportable Disease",
+   "default": 0
+  },
+  {
+   "fieldname": "notifiable_disease",
+   "fieldtype": "Check",
+   "label": "Notifiable Disease",
+   "default": 0
+  },
+  {
+   "fieldname": "priority_level",
+   "fieldtype": "Select",
+   "label": "Priority Level",
+   "options": [
+    "Routine",
+    "Urgent",
+    "Emergent",
+    "Critical"
+   ]
+  },
+  {
+   "fieldname": "clinical_guidelines_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Guidelines"
+  },
+  {
+   "fieldname": "guidelines_section",
+   "fieldtype": "Section Break",
+   "label": "Diagnostic Guidelines"
+  },
+  {
+   "fieldname": "typical_symptoms",
+   "fieldtype": "Text",
+   "label": "Typical Symptoms"
+  },
+  {
+   "fieldname": "diagnostic_criteria",
+   "fieldtype": "Text",
+   "label": "Diagnostic Criteria"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "differential_diagnoses",
+   "fieldtype": "Text",
+   "label": "Differential Diagnoses"
+  },
+  {
+   "fieldname": "red_flags",
+   "fieldtype": "Text",
+   "label": "Red Flags/Warning Signs"
+  },
+  {
+   "fieldname": "treatment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment"
+  },
+  {
+   "fieldname": "treatment_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Guidelines"
+  },
+  {
+   "fieldname": "standard_treatment",
+   "fieldtype": "Text",
+   "label": "Standard Treatment Approach"
+  },
+  {
+   "fieldname": "common_medications",
+   "fieldtype": "Text",
+   "label": "Common Medications"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "typical_duration",
+   "fieldtype": "Data",
+   "label": "Typical Duration/Course"
+  },
+  {
+   "fieldname": "prognosis",
+   "fieldtype": "Select",
+   "label": "Typical Prognosis",
+   "options": [
+    "Excellent",
+    "Good",
+    "Fair",
+    "Poor",
+    "Variable"
+   ]
+  },
+  {
+   "fieldname": "complications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Complications & Prevention"
+  },
+  {
+   "fieldname": "complications_section",
+   "fieldtype": "Section Break",
+   "label": "Complications"
+  },
+  {
+   "fieldname": "common_complications",
+   "fieldtype": "Text",
+   "label": "Common Complications"
+  },
+  {
+   "fieldname": "risk_factors",
+   "fieldtype": "Text",
+   "label": "Risk Factors"
+  },
+  {
+   "fieldname": "prevention_section",
+   "fieldtype": "Section Break",
+   "label": "Prevention"
+  },
+  {
+   "fieldname": "prevention_measures",
+   "fieldtype": "Text",
+   "label": "Prevention Measures"
+  },
+  {
+   "fieldname": "screening_recommendations",
+   "fieldtype": "Text",
+   "label": "Screening Recommendations"
+  },
+  {
+   "fieldname": "flags_section",
+   "fieldtype": "Section Break",
+   "label": "Flags"
+  },
+  {
+   "fieldname": "is_chronic",
+   "fieldtype": "Check",
+   "label": "Chronic Condition",
+   "description": "New diagnoses of this type default to chronic on the visit"
+  },
+  {
+   "fieldname": "is_infectious",
+   "fieldtype": "Check",
+   "label": "Infectious"
+  },
+  {
+   "fieldname": "requires_isolation",
+   "fieldtype": "Check",
+   "label": "Needs Isolation"
+  },
+  {
+   "fieldname": "diagnosis_display",
+   "fieldtype": "Data",
+   "label": "Display Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "icd_version",
+   "fieldtype": "Data",
+   "label": "Classification",
+   "read_only": true,
+   "default": "ICD-10"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:diagnosis_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "name": "Telemetry Device",
+ "module": "EnergyOne",
+ "description": "Operational telemetry device, connectivity, facility/equipment associations and status.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "device_identifier",
+   "fieldtype": "Data",
+   "label": "Device Identifier",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "device_type",
+   "fieldtype": "Select",
+   "label": "Device Type",
+   "options": "Sensor\nGateway\nMeter Interface\nPLC\nRTU\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true
+  },
+  {
+   "fieldname": "equipment_reference",
+   "fieldtype": "Data",
+   "label": "Equipment Reference"
+  },
+  {
+   "fieldname": "protocol",
+   "fieldtype": "Select",
+   "label": "Protocol",
+   "options": "Modbus\nOPC UA\nMQTT\nHTTP\nOther"
+  },
+  {
+   "fieldname": "connectivity_status",
+   "fieldtype": "Select",
+   "label": "Connectivity Status",
+   "options": "Online\nOffline\nIntermittent\nUnknown",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "last_seen",
+   "fieldtype": "Datetime",
+   "label": "Last Seen"
+  },
+  {
+   "fieldname": "installation_date",
+   "fieldtype": "Date",
+   "label": "Installation Date"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nDisabled\nMaintenance\nRetired",
+   "required": true
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Telemetry & Automation Telemetry User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Telemetry Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:TDEV-.YYYY.-.#####"
+}

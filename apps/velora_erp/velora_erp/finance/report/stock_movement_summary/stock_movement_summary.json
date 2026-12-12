@@ -1,0 +1,59 @@
+{
+  "name": "Stock Movement Summary",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Stock Ledger Record",
+  "roles": [
+    "System Manager",
+    "Finance Manager",
+    "Inventory Manager",
+    "Storekeeper",
+    "Auditor"
+  ],
+  "description": "Period movements from permission-visible stock ledger rows; grouped by item, warehouse, batch and serial. Net changes, not closing balances. Value-only changes included; cancelled postings removed by the ERP cancellation engine are not included.",
+  "filters": [
+    {
+      "fieldname": "item_code",
+      "label": "Item",
+      "fieldtype": "Link",
+      "options": "Inventory Item",
+      "multiple": true
+    },
+    {
+      "fieldname": "warehouse",
+      "label": "Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse",
+      "multiple": true
+    },
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "voucher_type",
+      "label": "Voucher Type",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "batch",
+      "label": "Batch",
+      "fieldtype": "Link",
+      "options": "Batch",
+      "multiple": true
+    },
+    {
+      "fieldname": "serial_number",
+      "label": "Serial Number",
+      "fieldtype": "Link",
+      "options": "Serial Number",
+      "multiple": true
+    }
+  ]
+}

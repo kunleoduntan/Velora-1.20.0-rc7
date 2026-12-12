@@ -1,0 +1,23 @@
+{
+  "name": "Loading Volume by Bay",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Terminal Loading Operation",
+  "description": "Measured loading volume and operation count by bay",
+  "group_by": [
+    "loading_bay",
+    "operation_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Operations"
+    },
+    {
+      "fn": "sum",
+      "field": "measured_volume",
+      "label": "Measured Volume"
+    }
+  ],
+  "filters": []
+}

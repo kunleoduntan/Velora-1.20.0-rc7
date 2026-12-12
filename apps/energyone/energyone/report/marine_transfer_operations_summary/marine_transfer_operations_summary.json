@@ -1,0 +1,22 @@
+{
+  "name": "Marine Transfer Operations Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Marine Transfer Operation",
+  "description": "Marine Transfer Operations Summary operational report.",
+  "group_by": [
+    "marine_terminal_berth",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "measured_volume",
+      "label": "Measured Volume"
+    },
+    {
+      "fn": "count",
+      "label": "Operation Count"
+    }
+  ]
+}

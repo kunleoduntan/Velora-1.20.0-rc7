@@ -1,0 +1,111 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Dashboard Widget",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Reusable operational dashboard widget definition",
+ "fields": [
+  {
+   "fieldname": "widget_code",
+   "label": "Widget Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "widget_name",
+   "label": "Widget Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "widget_type",
+   "label": "Widget Type",
+   "fieldtype": "Select",
+   "options": "Number Card\nTrend Chart\nBar Chart\nPie Chart\nTable\nStatus Board\nMap\nAlert List"
+  },
+  {
+   "fieldname": "source_doctype",
+   "label": "Source Doctype",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "source_fields_json",
+   "label": "Source Fields JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "aggregation_json",
+   "label": "Aggregation JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "filter_json",
+   "label": "Filter JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "drilldown_route",
+   "label": "Drilldown Route",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

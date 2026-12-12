@@ -1,0 +1,12 @@
+{
+ "status": "proposed native registration; normalized snapshot calculations only",
+ "export": "xlsx_only",
+ "workspaces": [
+ {"name":"Property and Commercial Centre","reports":["Property occupancy","Sales pipeline","Lease expiry","Reservation status"]},
+ {"name":"Estate Financial Centre","reports":["Rent collection","Service charge collection","Utility collection","Property sales collection","Budget versus actual","Landlord settlements","Receivables ageing"]},
+ {"name":"Facilities and Compliance Centre","reports":["Work order status","Contractor SLA","Security incident status","Insurance expiry","Legal case status"]},
+ {"name":"Investment and Executive Centre","reports":["Portfolio valuation","Investment performance","Occupancy","Collection efficiency"]}
+ ],
+ "implemented_calculations": ["status_summary","collection_report","budget_report","occupancy","visible_columns"],
+ "required_native_controls": ["permission-scoped queries","drill-down permission checks","source adapters","snapshot date semantics","native Excel export","navigation registration"]
+}

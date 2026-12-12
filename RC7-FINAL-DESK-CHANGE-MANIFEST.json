@@ -1,0 +1,117 @@
+{
+  "base_archive": "Velora-1.20.0-rc7-PMSOne-a16-Desk-Corrections.zip",
+  "base_sha256": "64ed493457ebb184cefcb6fc5bbc5898557387b41bdf0bdfb967691ea7f57cc7",
+  "previous_manifest": "RC7-PMSONE-CHANGE-MANIFEST.json is historical for the predecessor archive",
+  "changes": [
+    {
+      "path": "QUALIFICATION-RC7-FINAL-DESK-CORRECTIONS.txt",
+      "before": null,
+      "after": "36e294904a1367cda1e554746d1a48543f98370acbf5c9a451c158002c748744"
+    },
+    {
+      "path": "RELEASE-NOTES-RC7-FINAL-DESK-CORRECTIONS.md",
+      "before": null,
+      "after": "262cfe6f534c85d200da59691e352ca9325e7f3b253db2c70382f5081a686ff0"
+    },
+    {
+      "path": "apps/pmsone/pmsone/public/operations_console.js",
+      "before": "ee0c3de78273a115c1d9e3e471add5300656834f4124f7c837723b9e5d3610e6",
+      "after": "9e790c4793d99f3fc81d99b53907d3b1ac9a22511dec6fdca2ea12d23bf6b3ba"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "before": "ec2b84ce03ecf42d3acaba72e1d6b624134e76b32858b37613f9092a5a4f4d06",
+      "after": "9fc283fc2ba442e7152619c74331e17d177d8703ec26953a19c61efbe131916a"
+    },
+    {
+      "path": "frontend/src/components/AppHub.tsx",
+      "before": "2c1e5695f757734de32933f1f3b9dbb710f32bca0e72cc663f869cc76f0ad4bf",
+      "after": "5400df703decce30669512002ac5f4e8c380d6413c24311bd3bb22715425fb4b"
+    },
+    {
+      "path": "frontend/src/components/ApplicationAreas.tsx",
+      "before": "5e3b9269d86c67966c2fff39786f7455c428c46c49f540d6de355f146ea0a8f6",
+      "after": "1cf2b3ce797a67a54cd218be88bac7f5f47145bfdbfe5165219029eea5cf4c4b"
+    },
+    {
+      "path": "frontend/src/components/ExecutiveIntelligence.tsx",
+      "before": "abddaecff10838927ebc387f67381cfecc52ba2389bd8b4389c9cb2b6528b9a3",
+      "after": "7719452b7b309e94324ad6488262ef3567bd4cdd602e4aad1201700a9a83fb49"
+    },
+    {
+      "path": "frontend/src/components/FormView.tsx",
+      "before": "98baf41fe365b64d126b3c17167e0e09fd34254d2eed43f414296f881e7d37c5",
+      "after": "5f7749da695806e6d559a908a499946c11a04c64829a2cf92a4e2a8ae6b070cf"
+    },
+    {
+      "path": "frontend/src/components/LinkField.tsx",
+      "before": "c0b128b91444ea16ab2dc08d8b78182384c26f0064aacd63a7644a06df1a04bf",
+      "after": "79c4bf51217ebaa1330d064954a34927dfe49c7c7809ee9f6df8dd1e2a00559d"
+    },
+    {
+      "path": "frontend/src/components/ShortcutHub.tsx",
+      "before": "a7ede942ae7988b91752717d4d32179801465e995ce4b29e00c47d0ecfa79e20",
+      "after": "542bbafd6c829061c7f51ff0f04a86e4ac73235d8563233706af9e58b5a4d12b"
+    },
+    {
+      "path": "frontend/src/components/TaxCentre.tsx",
+      "before": "3a2f61fe345ba36ef087c6b13b0e5c2d94ca664e09cc77730d754bf03cad3a9b",
+      "after": "a0d3d1c7e4d4e84a5d04e348f0d87d4083213eec8f0f58aeb9ffbeba0c6e6612"
+    },
+    {
+      "path": "frontend/src/components/TreasuryCentre.tsx",
+      "before": "d1d92289adf1ec0fb76ce8cc033edc96aefe692afc6e614d74559c97d8da6df8",
+      "after": "ecdc4e0af5a71f6082b529f14f52e136ba4869ce8bb6904000e8eda6615bdbb3"
+    },
+    {
+      "path": "frontend/src/components/VisualisationCentre.tsx",
+      "before": "2bf156bc4ffe373c67a3746e6fdef94447148e2825139a39ac399c9367ad7489",
+      "after": "30b8f175333233d348c0a21a9b6bc9cb151fdc59f45c1b53fd4696f01a5c6cb6"
+    },
+    {
+      "path": "frontend/src/components/WorkspaceDesigner.tsx",
+      "before": "97dfd1655b2fd204aee2d1e92be2520074f109978cf7ea3ff46dd6dd29bff508",
+      "after": "ae5b770de5750e2621eaf6fc455b2a39b63db053cfed94cd217095621b62cbd2"
+    },
+    {
+      "path": "frontend/src/components/WorkspaceLanding.tsx",
+      "before": "a95fcd0e8e3d85a7e3525d7d27963463468784e9a3f4353c52e8bb75ea8bebf5",
+      "after": "b74767580b8586ba7c291949fa8343f8021d0091ce70c571766a211ab24821f3"
+    },
+    {
+      "path": "frontend/src/linkReturn.ts",
+      "before": null,
+      "after": "67ee80e66a2cdb90c2e70409b73e20ff3f42ba865f14f5c3a890c40d5ca82388"
+    },
+    {
+      "path": "frontend/src/router.ts",
+      "before": "5821aa19ae79caa2cbf5ec14c06be5b17aa672fb41246c8e59099671b33ad5c8",
+      "after": "7c0e9221c6a4f5c9e5c3683bfc092a0394f32cb84446f77e8a1f51571f945801"
+    },
+    {
+      "path": "frontend/src/shortcutNavigation.ts",
+      "before": null,
+      "after": "0d0795756b507e1bd4ebf908dd3055baf40ca1941ebfd4a70cfc1c269431eff8"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "before": "6daca0f0ff669b4f396b940626c108f8580b180b3cd0dcf01ef38df815401072",
+      "after": "5ca228aac04793714b506dea9334670cbce858202e7d1bb5846cc9a70116eae5"
+    },
+    {
+      "path": "frontend/src/tests/LinkField.test.tsx",
+      "before": "985c831a46721b386d1a83c6fe326d001daf3186bd2eb4510c7c9fe4cf0b133a",
+      "after": "f84298b1b60f7a091c4c4c89ac6b2519a6e962810db62dabf83810fd42c7be49"
+    },
+    {
+      "path": "frontend/src/tests/MetadataHub.test.tsx",
+      "before": "df596b8000ccb69603505025af24f150293df1e5534ac9e3d6dd384ff2944e10",
+      "after": "7b7d66ddffa9ec4e7713dfeb9f9dfb255b3297ce74a7c552fae5195fda4e46ef"
+    },
+    {
+      "path": "frontend/src/tests/ShortcutNavigation.test.ts",
+      "before": null,
+      "after": "9a9940a1ec86fafed456cb47aac9dfd62ee1d325557221f358e3bd91ceb3718a"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "doctype": "DocType",
+  "name": "EnergyOne Navigation Item",
+  "module": "EnergyOne",
+  "autoname": "hash",
+  "description": "Navigation entry child table",
+  "fields": [
+    {
+      "fieldname": "label",
+      "label": "Label",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "route",
+      "label": "Route",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "icon",
+      "label": "Icon",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "group_label",
+      "label": "Group Label",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "sequence",
+      "label": "Sequence",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "visibility_json",
+      "label": "Visibility JSON",
+      "fieldtype": "Text"
+    },
+    {
+      "fieldname": "enabled",
+      "label": "Enabled",
+      "fieldtype": "Check"
+    }
+  ],
+  "permissions": [],
+  "istable": true
+}

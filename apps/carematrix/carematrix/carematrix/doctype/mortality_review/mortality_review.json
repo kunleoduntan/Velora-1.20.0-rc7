@@ -1,0 +1,732 @@
+{
+ "name": "Mortality Review",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "review_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Review Information"
+  },
+  {
+   "fieldname": "review_title",
+   "fieldtype": "Data",
+   "label": "Review Title",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "review_status",
+   "fieldtype": "Select",
+   "label": "Review Status",
+   "options": [
+    "Draft",
+    "Under Review",
+    "Completed",
+    "Verified",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "review_priority",
+   "fieldtype": "Select",
+   "label": "Review Priority",
+   "options": [
+    "1 — Critical (Immediate)",
+    "2 — High (Within 7 days)",
+    "3 — Medium (Within 30 days)",
+    "4 — Low (Within 60 days)",
+    "5 — Routine"
+   ]
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Date",
+   "label": "Review Date",
+   "required": true
+  },
+  {
+   "fieldname": "reviewer",
+   "fieldtype": "Data",
+   "label": "Reviewer / Committee"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "death_date",
+   "fieldtype": "Date",
+   "label": "Death Date",
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "death_time",
+   "fieldtype": "Data",
+   "label": "Death Time"
+  },
+  {
+   "fieldname": "death_type",
+   "fieldtype": "Select",
+   "label": "Death Type",
+   "options": [
+    "Unexpected Death",
+    "Expected Death",
+    "Perioperative Death",
+    "ICU Death",
+    "Medical Death",
+    "Surgical Death",
+    "Cardiac Death",
+    "Neurological Death",
+    "Cancer/Palliative",
+    "Neonatal Death",
+    "Maternal Death",
+    "Infant Death",
+    "Pediatric Death",
+    "Trauma Death",
+    "ED Death",
+    "Out-of-Hospital Death",
+    "Unknown"
+   ],
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "death_location",
+   "fieldtype": "Select",
+   "label": "Death Location",
+   "options": [
+    "ICU",
+    "ED",
+    "General Ward",
+    "Operating Room",
+    "Recovery Room",
+    "Step-down Unit",
+    "Nursing Home",
+    "Home",
+    "Other Facility",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "death_certificate_completed",
+   "fieldtype": "Check",
+   "label": "Death Certificate Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "patient_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "fetch_from": "patient.patient_name"
+  },
+  {
+   "fieldname": "age_at_death",
+   "fieldtype": "Int",
+   "label": "Age at Death (Years)",
+   "read_only": true
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": [
+    "Male",
+    "Female",
+    "Other",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "mrn",
+   "fieldtype": "Data",
+   "label": "MRN / Hospital ID"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "admission_date",
+   "fieldtype": "Date",
+   "label": "Admission Date"
+  },
+  {
+   "fieldname": "admission_diagnosis",
+   "fieldtype": "Text",
+   "label": "Admission Diagnosis"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "description": "Optional ERP reference: Department. Validate in the active backend."
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward / Unit",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "attending_physician",
+   "fieldtype": "Data",
+   "label": "Attending Physician"
+  },
+  {
+   "fieldname": "clinical_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Text",
+   "label": "Primary Diagnosis"
+  },
+  {
+   "fieldname": "secondary_diagnosis",
+   "fieldtype": "Text",
+   "label": "Secondary Diagnosis"
+  },
+  {
+   "fieldname": "cause_of_death_part_1",
+   "fieldtype": "Text",
+   "label": "Cause of Death (Part 1)"
+  },
+  {
+   "fieldname": "cause_of_death_part_2",
+   "fieldtype": "Text",
+   "label": "Cause of Death (Part 2)"
+  },
+  {
+   "fieldname": "contributing_conditions",
+   "fieldtype": "Text",
+   "label": "Contributing Conditions"
+  },
+  {
+   "fieldname": "column_break_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "symptom_onset_date",
+   "fieldtype": "Date",
+   "label": "Symptom Onset Date"
+  },
+  {
+   "fieldname": "icu_admission_date",
+   "fieldtype": "Date",
+   "label": "ICU Admission Date"
+  },
+  {
+   "fieldname": "icu_days",
+   "fieldtype": "Int",
+   "label": "ICU Length of Stay (Days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "ventilator_days",
+   "fieldtype": "Int",
+   "label": "Ventilator Days"
+  },
+  {
+   "fieldname": "resuscitation_attempted",
+   "fieldtype": "Check",
+   "label": "Resuscitation Attempted",
+   "default": 0
+  },
+  {
+   "fieldname": "timeline_metrics_section",
+   "fieldtype": "Section Break",
+   "label": "Timeline Metrics"
+  },
+  {
+   "fieldname": "length_of_stay_days",
+   "fieldtype": "Int",
+   "label": "Length of Stay (Days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "days_to_review",
+   "fieldtype": "Int",
+   "label": "Days to Review",
+   "read_only": true
+  },
+  {
+   "fieldname": "days_from_onset_to_death",
+   "fieldtype": "Int",
+   "label": "Days from Onset to Death",
+   "read_only": true
+  },
+  {
+   "fieldname": "death_timing_class",
+   "fieldtype": "Select",
+   "label": "Death Timing Classification",
+   "options": [
+    "Early In-Hospital Death (<24h)",
+    "Acute Death (1-2 days)",
+    "Sub-Acute Death (3-7 days)",
+    "Late In-Hospital Death (>7 days)",
+    "Out-of-Hospital Death"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "autopsy_performed",
+   "fieldtype": "Check",
+   "label": "Autopsy Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "autopsy_date",
+   "fieldtype": "Date",
+   "label": "Autopsy Date",
+   "depends_on": "eval:doc.autopsy_performed"
+  },
+  {
+   "fieldname": "autopsy_findings",
+   "fieldtype": "Text",
+   "label": "Autopsy Findings",
+   "depends_on": "eval:doc.autopsy_performed"
+  },
+  {
+   "fieldname": "autopsy_reference",
+   "fieldtype": "Data",
+   "label": "Autopsy Report Reference",
+   "depends_on": "eval:doc.autopsy_performed"
+  },
+  {
+   "fieldname": "preventability_tab",
+   "fieldtype": "Tab Break",
+   "label": "Preventability"
+  },
+  {
+   "fieldname": "preventability_assessment",
+   "fieldtype": "Select",
+   "label": "Preventability Assessment",
+   "options": [
+    "Definitely Preventable",
+    "Probably Preventable",
+    "Possibly Preventable",
+    "Unlikely Preventable",
+    "Not Preventable",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "preventability_score",
+   "fieldtype": "Int",
+   "label": "Preventability Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "is_potentially_preventable",
+   "fieldtype": "Check",
+   "label": "Is Potentially Preventable",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "sentinel_event",
+   "fieldtype": "Check",
+   "label": "Sentinel Event",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_27",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contributing_factors",
+   "fieldtype": "Text",
+   "label": "Contributing Factors"
+  },
+  {
+   "fieldname": "contributing_factors_category",
+   "fieldtype": "JSON",
+   "label": "Contributing Factors Category"
+  },
+  {
+   "fieldname": "preventability_notes",
+   "fieldtype": "Text",
+   "label": "Preventability Notes"
+  },
+  {
+   "fieldname": "quality_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality Assessment"
+  },
+  {
+   "fieldname": "diagnosis_accuracy",
+   "fieldtype": "Select",
+   "label": "Diagnosis Accuracy",
+   "options": [
+    "Correct",
+    "Partially Correct",
+    "Incorrect",
+    "Undetermined"
+   ]
+  },
+  {
+   "fieldname": "treatment_appropriateness",
+   "fieldtype": "Select",
+   "label": "Treatment Appropriateness",
+   "options": [
+    "Appropriate",
+    "Partially Appropriate",
+    "Inappropriate",
+    "Not Applicable"
+   ]
+  },
+  {
+   "fieldname": "documentation_quality",
+   "fieldtype": "Select",
+   "label": "Documentation Quality",
+   "options": [
+    "Complete",
+    "Adequate",
+    "Incomplete",
+    "Missing"
+   ]
+  },
+  {
+   "fieldname": "care_quality_score",
+   "fieldtype": "Float",
+   "label": "Care Quality Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_32",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quality_issues_identified",
+   "fieldtype": "Text",
+   "label": "Quality Issues Identified"
+  },
+  {
+   "fieldname": "quality_improvement_opportunities",
+   "fieldtype": "Text",
+   "label": "Quality Improvement Opportunities"
+  },
+  {
+   "fieldname": "peer_review_comments",
+   "fieldtype": "Text",
+   "label": "Peer Review Comments"
+  },
+  {
+   "fieldname": "investigation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigation"
+  },
+  {
+   "fieldname": "investigation_status",
+   "fieldtype": "Select",
+   "label": "Investigation Status",
+   "options": [
+    "Not Started",
+    "In Progress",
+    "Completed",
+    "Pending Review"
+   ]
+  },
+  {
+   "fieldname": "investigation_lead",
+   "fieldtype": "Data",
+   "label": "Investigation Lead"
+  },
+  {
+   "fieldname": "investigation_findings",
+   "fieldtype": "Text",
+   "label": "Investigation Findings"
+  },
+  {
+   "fieldname": "root_cause_analysis",
+   "fieldtype": "Text",
+   "label": "Root Cause Analysis"
+  },
+  {
+   "fieldname": "column_break_36",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "corrective_actions",
+   "fieldtype": "Text",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "action_assignee",
+   "fieldtype": "Data",
+   "label": "Action Assignee"
+  },
+  {
+   "fieldname": "action_due_date",
+   "fieldtype": "Date",
+   "label": "Action Due Date"
+  },
+  {
+   "fieldname": "action_completion_date",
+   "fieldtype": "Date",
+   "label": "Action Completion Date"
+  },
+  {
+   "fieldname": "learning_tab",
+   "fieldtype": "Tab Break",
+   "label": "Learning & Recommendations"
+  },
+  {
+   "fieldname": "learning_points",
+   "fieldtype": "Text",
+   "label": "Learning Points"
+  },
+  {
+   "fieldname": "system_changes_recommended",
+   "fieldtype": "Text",
+   "label": "System Changes Recommended"
+  },
+  {
+   "fieldname": "policy_updates_required",
+   "fieldtype": "Text",
+   "label": "Policy Updates Required"
+  },
+  {
+   "fieldname": "training_needs_identified",
+   "fieldtype": "Text",
+   "label": "Training Needs Identified"
+  },
+  {
+   "fieldname": "column_break_40",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recommendations",
+   "fieldtype": "Text",
+   "label": "Recommendations"
+  },
+  {
+   "fieldname": "follow_up_actions",
+   "fieldtype": "Text",
+   "label": "Follow-up Actions"
+  },
+  {
+   "fieldname": "follow_up_by",
+   "fieldtype": "Data",
+   "label": "Follow-up By"
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "mandatory_reporting_section",
+   "fieldtype": "Section Break",
+   "label": "Mandatory Reporting"
+  },
+  {
+   "fieldname": "mandatory_notification_required",
+   "fieldtype": "Check",
+   "label": "Mandatory Notification Required",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "notification_date",
+   "fieldtype": "Date",
+   "label": "Notification Date"
+  },
+  {
+   "fieldname": "notification_reference",
+   "fieldtype": "Data",
+   "label": "Notification Reference"
+  },
+  {
+   "fieldname": "notifying_authority",
+   "fieldtype": "Data",
+   "label": "Notifying Authority"
+  },
+  {
+   "fieldname": "notified_by",
+   "fieldtype": "Data",
+   "label": "Notified By"
+  },
+  {
+   "fieldname": "column_break_45",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "regulatory_body_notified",
+   "fieldtype": "Select",
+   "label": "Regulatory Body Notified",
+   "options": [
+    "Ministry of Health",
+    "State Health Department",
+    "Coroner/Medical Examiner",
+    "Patient Safety Authority",
+    "Licensing Board",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "sentinel_event_reported",
+   "fieldtype": "Check",
+   "label": "Sentinel Event Reported",
+   "default": 0
+  },
+  {
+   "fieldname": "sentinel_event_date",
+   "fieldtype": "Date",
+   "label": "Sentinel Event Report Date"
+  },
+  {
+   "fieldname": "sentinel_event_reference",
+   "fieldtype": "Data",
+   "label": "Sentinel Event Reference"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "evidence_attachments",
+   "fieldtype": "Table",
+   "label": "Evidence Attachments",
+   "options": "Evidence Attachments"
+  },
+  {
+   "fieldname": "dashboard_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard"
+  },
+  {
+   "fieldname": "closed_by",
+   "fieldtype": "Data",
+   "label": "Closed By",
+   "read_only": true
+  },
+  {
+   "fieldname": "closure_date",
+   "fieldtype": "Date",
+   "label": "Closure Date",
+   "read_only": true
+  }
+ ],
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "autoname": "series:MR-.#####",
+ "title_field": "patient_name"
+}

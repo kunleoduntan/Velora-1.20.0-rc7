@@ -1,0 +1,27 @@
+{
+  "name": "LPG Plant Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "LPG Operational Plant Profile",
+  "description": "LPG Operational Plant Profile operational summary.",
+  "group_by": [
+    "operational_facility",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Plants"
+    },
+    {
+      "fn": "sum",
+      "field": "processing_capacity",
+      "label": "Processing Capacity"
+    },
+    {
+      "fn": "sum",
+      "field": "storage_capacity",
+      "label": "Storage Capacity"
+    }
+  ]
+}

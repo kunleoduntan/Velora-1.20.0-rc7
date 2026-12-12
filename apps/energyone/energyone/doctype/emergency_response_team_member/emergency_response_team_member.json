@@ -1,0 +1,76 @@
+{
+  "name": "Emergency Response Team Member",
+  "module": "EnergyOne",
+  "description": "Child table for emergency response team members.",
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "team",
+      "label": "Response Team",
+      "fieldtype": "Link",
+      "options": "Emergency Response Team",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "member_reference",
+      "label": "Member Reference",
+      "fieldtype": "Data",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "role",
+      "label": "Response Role",
+      "fieldtype": "Data",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "contact_reference",
+      "label": "Contact Reference",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "availability_status",
+      "label": "Availability",
+      "fieldtype": "Select",
+      "options": "Available\nUnavailable\nOn Duty\nOff Duty",
+      "in_list_view": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Energy Operations Manager",
+      "read": true,
+      "write": true,
+      "create": true,
+      "delete": false,
+      "report": true,
+      "export": true,
+      "print": true
+    },
+    {
+      "role": "EnergyOne Administrator",
+      "read": true,
+      "write": true,
+      "create": true,
+      "delete": true,
+      "report": true,
+      "export": true,
+      "print": true
+    },
+    {
+      "role": "EnergyOne Auditor",
+      "read": true,
+      "write": false,
+      "create": false,
+      "delete": false,
+      "report": true,
+      "export": true,
+      "print": true
+    }
+  ],
+  "istable": true
+}

@@ -1,0 +1,583 @@
+{
+ "name": "Patient Encounter",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "encounter_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Encounter Details"
+  },
+  {
+   "fieldname": "encounter_section",
+   "fieldtype": "Section Break",
+   "label": "Patient & Encounter Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_sex",
+   "fieldtype": "Data",
+   "label": "Sex",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "encounter_date",
+   "fieldtype": "Date",
+   "label": "Encounter Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "encounter_time",
+   "fieldtype": "Data",
+   "label": "Encounter Time",
+   "required": true
+  },
+  {
+   "fieldname": "encounter_type",
+   "fieldtype": "Select",
+   "label": "Encounter Type",
+   "options": [
+    "Outpatient",
+    "Inpatient",
+    "Emergency",
+    "Home Visit",
+    "Telehealth"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "practitioner_section",
+   "fieldtype": "Section Break",
+   "label": "Practitioner Details"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "medical_department",
+   "fieldtype": "Link",
+   "label": "Medical Department",
+   "options": "Medical Department",
+   "hidden": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "appointment",
+   "fieldtype": "Link",
+   "label": "Appointment",
+   "options": "Patient Appointment"
+  },
+  {
+   "fieldname": "visit_type",
+   "fieldtype": "Select",
+   "label": "Visit Type",
+   "options": [
+    "New Patient",
+    "Follow-up",
+    "Routine Check-up",
+    "Urgent",
+    "Walk-in"
+   ]
+  },
+  {
+   "fieldname": "encounter_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "In Progress"
+  },
+  {
+   "fieldname": "vital_signs_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "vitals_section",
+   "fieldtype": "Section Break",
+   "label": "Vital Signs Measurements"
+  },
+  {
+   "fieldname": "vitals",
+   "fieldtype": "Table",
+   "label": "Vital Signs",
+   "options": "Consultation Vital Signs"
+  },
+  {
+   "fieldname": "symptoms_diagnosis_tab",
+   "fieldtype": "Tab Break",
+   "label": "Symptoms & Diagnosis"
+  },
+  {
+   "fieldname": "symptoms_section",
+   "fieldtype": "Section Break",
+   "label": "Symptoms & Chief Complaint"
+  },
+  {
+   "fieldname": "symptoms",
+   "fieldtype": "Table",
+   "label": "Symptoms",
+   "options": "Consultation Symptom"
+  },
+  {
+   "fieldname": "chief_complaint",
+   "fieldtype": "Text",
+   "label": "Chief Complaint"
+  },
+  {
+   "fieldname": "examination_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Examination"
+  },
+  {
+   "fieldname": "examination_findings",
+   "fieldtype": "Text",
+   "label": "Examination Findings"
+  },
+  {
+   "fieldname": "clinical_notes",
+   "fieldtype": "Table",
+   "label": "Clinical Notes",
+   "options": "Consultation Clinical Note"
+  },
+  {
+   "fieldname": "diagnosis_section",
+   "fieldtype": "Section Break",
+   "label": "Diagnosis"
+  },
+  {
+   "fieldname": "diagnoses",
+   "fieldtype": "Table",
+   "label": "Diagnoses",
+   "options": "Consultation Diagnosis"
+  },
+  {
+   "fieldname": "treatment_orders_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment & Orders"
+  },
+  {
+   "fieldname": "prescriptions_section",
+   "fieldtype": "Section Break",
+   "label": "Prescriptions"
+  },
+  {
+   "fieldname": "prescriptions",
+   "fieldtype": "Table",
+   "label": "Medications Prescribed",
+   "options": "Consultation Prescription Item"
+  },
+  {
+   "fieldname": "lab_tests_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Tests"
+  },
+  {
+   "fieldname": "lab_tests",
+   "fieldtype": "Table",
+   "label": "Lab Tests Ordered",
+   "options": "Consultation Lab Test Item"
+  },
+  {
+   "fieldname": "radiology_section",
+   "fieldtype": "Section Break",
+   "label": "Radiology & Imaging"
+  },
+  {
+   "fieldname": "radiology_tests",
+   "fieldtype": "Table",
+   "label": "Radiology Tests Ordered",
+   "options": "Consultation Radiology Item"
+  },
+  {
+   "fieldname": "procedures_section",
+   "fieldtype": "Section Break",
+   "label": "Procedures"
+  },
+  {
+   "fieldname": "procedures",
+   "fieldtype": "Table",
+   "label": "Procedures",
+   "options": "Consultation Procedure Item"
+  },
+  {
+   "fieldname": "referrals_followup_tab",
+   "fieldtype": "Tab Break",
+   "label": "Referrals & Follow-up"
+  },
+  {
+   "fieldname": "referrals_section",
+   "fieldtype": "Section Break",
+   "label": "Referrals"
+  },
+  {
+   "fieldname": "referrals",
+   "fieldtype": "Table",
+   "label": "Referrals",
+   "options": "Consultation Referral"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Instructions"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_ups",
+   "fieldtype": "Table",
+   "label": "Follow-up Details",
+   "options": "Consultation Follow Up"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Services & Billing"
+  },
+  {
+   "fieldname": "services_rendered",
+   "fieldtype": "Table",
+   "label": "Services Rendered",
+   "options": "Healthcare Service Item"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "additional_info_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "patient_instructions",
+   "fieldtype": "Text",
+   "label": "Patient Instructions"
+  },
+  {
+   "fieldname": "clinical_impression",
+   "fieldtype": "Text",
+   "label": "Clinical Impression"
+  },
+  {
+   "fieldname": "encounter_notes",
+   "fieldtype": "Text",
+   "label": "Encounter Notes"
+  },
+  {
+   "fieldname": "visit_summary_section",
+   "fieldtype": "Section Break",
+   "label": "Visit Summary"
+  },
+  {
+   "fieldname": "patient_blood_group",
+   "fieldtype": "Data",
+   "label": "Blood Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Data",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "encounter_duration",
+   "fieldtype": "Int",
+   "label": "Duration (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "diagnosis_summary",
+   "fieldtype": "Data",
+   "label": "Diagnoses",
+   "read_only": true
+  },
+  {
+   "fieldname": "symptom_summary",
+   "fieldtype": "Data",
+   "label": "Symptoms",
+   "read_only": true
+  },
+  {
+   "fieldname": "has_critical_vitals",
+   "fieldtype": "Check",
+   "label": "Critical Vital Signs",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_vital_summary",
+   "fieldtype": "Text",
+   "label": "Critical Vitals",
+   "read_only": true
+  },
+  {
+   "fieldname": "follow_up_section_2",
+   "fieldtype": "Section Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date",
+   "depends_on": "follow_up_required"
+  },
+  {
+   "fieldname": "follow_up_appointment",
+   "fieldtype": "Link",
+   "label": "Follow-up Appointment",
+   "options": "Patient Appointment",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "assessment_completed",
+   "fieldtype": "Check",
+   "label": "Nursing Assessment Done",
+   "read_only": true
+  },
+  {
+   "fieldname": "assessment_reference",
+   "fieldtype": "Link",
+   "label": "Nursing Assessment",
+   "options": "Patient Assessment",
+   "read_only": true
+  },
+  {
+   "fieldname": "confidentiality_section",
+   "fieldtype": "Section Break",
+   "label": "Confidentiality"
+  },
+  {
+   "fieldname": "is_confidential",
+   "fieldtype": "Check",
+   "label": "Confidential",
+   "description": "Hide this visit from the health folio unless sensitive access is requested with a reason"
+  }
+ ],
+ "autoname": "series:ENC-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

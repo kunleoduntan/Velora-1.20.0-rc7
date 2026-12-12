@@ -1,0 +1,16 @@
+{
+  "name": "Schedule Review Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Schedule Review",
+  "description": "Operational schedule review summary.",
+  "group_by": [
+    "review_period"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Staff Mentioned",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "staff_name",
+      "fieldtype": "Data",
+      "label": "Staff Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "staff_role",
+      "fieldtype": "Select",
+      "label": "Staff Role",
+      "options": [
+        "Physician",
+        "Nurse",
+        "Nurse Assistant",
+        "Technician",
+        "Therapist",
+        "Administrative",
+        "Housekeeping",
+        "Food Service",
+        "Security",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "mention_type",
+      "fieldtype": "Select",
+      "label": "Mention Type",
+      "options": [
+        "Positive Mention",
+        "Negative Mention",
+        "Mixed Feedback",
+        "General Comment"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "comment",
+      "fieldtype": "Text",
+      "label": "Comment"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

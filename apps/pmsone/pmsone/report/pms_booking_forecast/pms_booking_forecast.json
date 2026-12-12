@@ -1,0 +1,24 @@
+{
+  "name": "PMS Booking Forecast",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Room",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "required": true
+    }
+  ]
+}

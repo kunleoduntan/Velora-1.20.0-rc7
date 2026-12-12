@@ -1,0 +1,2807 @@
+{
+  "doctypes": 111,
+  "parent": 94,
+  "children": 17,
+  "field_types": {
+    "Link": 208,
+    "Column Break": 129,
+    "Select": 161,
+    "Datetime": 25,
+    "Section Break": 107,
+    "Data": 119,
+    "Small Text": 42,
+    "Dynamic Link": 9,
+    "Date": 81,
+    "Attach": 8,
+    "Int": 17,
+    "Currency": 102,
+    "Check": 18,
+    "Float": 20,
+    "Table": 17,
+    "Time": 6,
+    "Percent": 7,
+    "Attach Image": 3,
+    "Signature": 3
+  },
+  "references": [
+    {
+      "doctype": "AI Assistant Query Log",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "AI Assistant Query Log",
+      "field": "asked_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "AI Prediction Log",
+      "field": "reference_doctype",
+      "target": "DocType",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "AI Prediction Log",
+      "field": "created_by_user",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Access Card",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Cash Flow Forecast",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Cash Flow Forecast",
+      "field": "prediction_log",
+      "target": "AI Prediction Log",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Collection Reminder Log",
+      "field": "debt_collection_case",
+      "target": "Debt Collection Case",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Collection Reminder Log",
+      "field": "sent_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Communication Log",
+      "field": "reference_doctype",
+      "target": "DocType",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Communication Log",
+      "field": "sent_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Complaint",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Complaint",
+      "field": "category",
+      "target": "Complaint Category",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Debt Collection Case",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Debt Collection Case",
+      "field": "legal_case",
+      "target": "Legal Case",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Delivery Authorization",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Delivery Authorization",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Emergency Incident",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Emergency Incident",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Emergency Incident",
+      "field": "reported_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Estate",
+      "field": "company",
+      "target": "Company",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Estate",
+      "field": "country",
+      "target": "Country",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Estate",
+      "field": "phases",
+      "target": "Estate Phase Link",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Estate",
+      "field": "estate_manager",
+      "target": "Employee",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Estate",
+      "field": "holding_company",
+      "target": "Company",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Estate Announcement",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Budget",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Budget",
+      "field": "service_charge_budget",
+      "target": "Service Charge Budget",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Building",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Building",
+      "field": "street",
+      "target": "Estate Street",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Event",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Expenditure",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Expenditure",
+      "field": "category",
+      "target": "Service Charge Category",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Expenditure",
+      "field": "service_charge_budget",
+      "target": "Service Charge Budget",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Expenditure",
+      "field": "supplier",
+      "target": "Supplier",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Estate Expenditure",
+      "field": "purchase_invoice",
+      "target": "Purchase Invoice",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Estate Floor",
+      "field": "building",
+      "target": "Estate Building",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Phase",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Phase Link",
+      "field": "phase",
+      "target": "Estate Phase",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Poll",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Poll",
+      "field": "options",
+      "target": "Poll Option",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Role Profile",
+      "field": "user",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Estate Role Profile",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Street",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Street",
+      "field": "zone",
+      "target": "Estate Zone",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Zone",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Estate Zone",
+      "field": "phase",
+      "target": "Estate Phase",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Facility",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Facility",
+      "field": "assets",
+      "target": "Facility Asset Link",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Facility Asset Link",
+      "field": "asset",
+      "target": "Asset",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Facility Booking",
+      "field": "booking_type",
+      "target": "Facility Booking Type",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Facility Booking",
+      "field": "facility",
+      "target": "Facility",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Facility Booking Type",
+      "field": "facility",
+      "target": "Facility",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Gas Refill Log",
+      "field": "gas_tank",
+      "target": "Gas Tank",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Gas Refill Log",
+      "field": "supplier",
+      "target": "Supplier",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Gas Tank",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Gate Log",
+      "field": "logged_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Inspection Checklist Template",
+      "field": "items",
+      "target": "Inspection Checklist Template Item",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Installment Schedule",
+      "field": "sales_agreement",
+      "target": "Sales Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Installment Schedule",
+      "field": "buyer",
+      "target": "Property Buyer",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Installment Schedule",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Installment Schedule",
+      "field": "sales_invoice",
+      "target": "Sales Invoice",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Insurance Policy",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Insurance Policy",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Insurance Policy",
+      "field": "claims",
+      "target": "Insurance Claim",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "IoT Device",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "IoT Device",
+      "field": "facility",
+      "target": "Facility",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "IoT Device",
+      "field": "utility_meter",
+      "target": "Utility Meter",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Landlord",
+      "field": "portal_user",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Landlord Settlement",
+      "field": "landlord",
+      "target": "Landlord",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Landlord Statement",
+      "field": "landlord",
+      "target": "Landlord",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Landlord Statement",
+      "field": "properties",
+      "target": "Landlord Statement Detail",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Landlord Statement Detail",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Lease Agreement",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Lease Agreement",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Lease Agreement",
+      "field": "landlord",
+      "target": "Landlord",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Lease Agreement",
+      "field": "escalation_rule",
+      "target": "Rent Escalation Rule",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Lease Renewal",
+      "field": "lease",
+      "target": "Lease Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Legal Case",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Legal Case",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Legal Case",
+      "field": "debt_collection_case",
+      "target": "Debt Collection Case",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Legal Notice",
+      "field": "legal_case",
+      "target": "Legal Case",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Legal Notice",
+      "field": "debt_collection_case",
+      "target": "Debt Collection Case",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Maintenance Failure Prediction",
+      "field": "facility",
+      "target": "Facility",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Maintenance Failure Prediction",
+      "field": "prediction_log",
+      "target": "AI Prediction Log",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Maintenance Request",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Maintenance Request",
+      "field": "reported_by_tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Maintenance Request",
+      "field": "work_order",
+      "target": "Work Order",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Meter Reading",
+      "field": "meter",
+      "target": "Utility Meter",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Move In Checklist",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Move In Checklist",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Move In Checklist",
+      "field": "lease",
+      "target": "Lease Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Move In Checklist",
+      "field": "inspected_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Move In Checklist",
+      "field": "inventory_items",
+      "target": "Move In Inventory Item",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Move Out Checklist",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Move Out Checklist",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Move Out Checklist",
+      "field": "lease",
+      "target": "Lease Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Move Out Checklist",
+      "field": "inspected_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Move Out Checklist",
+      "field": "damage_items",
+      "target": "Move Out Damage Item",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "NexEstate Settings",
+      "field": "default_country",
+      "target": "Country",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Owner Statement",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Parking Allocation",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Parking Allocation",
+      "field": "vehicle",
+      "target": "Vehicle",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Poll Response",
+      "field": "poll",
+      "target": "Estate Poll",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Poll Response",
+      "field": "respondent",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Preventive Maintenance Schedule",
+      "field": "facility",
+      "target": "Facility",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Preventive Maintenance Schedule",
+      "field": "assigned_to",
+      "target": "Employee",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Preventive Maintenance Schedule",
+      "field": "checklist_template",
+      "target": "Inspection Checklist Template",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "phase",
+      "target": "Estate Phase",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "zone",
+      "target": "Estate Zone",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "street",
+      "target": "Estate Street",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "building",
+      "target": "Estate Building",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "floor",
+      "target": "Estate Floor",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "property_type",
+      "target": "Property Type",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "classification",
+      "target": "Property Classification",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "documents",
+      "target": "Property Document",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "valuations",
+      "target": "Property Valuation",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "ownership_log",
+      "target": "Property Ownership Log",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Property",
+      "field": "occupancy_log",
+      "target": "Property Occupancy Log",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Property Allocation",
+      "field": "sales_agreement",
+      "target": "Sales Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Allocation",
+      "field": "buyer",
+      "target": "Property Buyer",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Allocation",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Allocation",
+      "field": "previous_property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Buyer",
+      "field": "portal_user",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Property Buyer",
+      "field": "kyc_documents",
+      "target": "Buyer KYC Document",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Property Inspection",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Inspection",
+      "field": "inspected_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Property Inspection",
+      "field": "checklist_template",
+      "target": "Inspection Checklist Template",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Inspection",
+      "field": "checklist_items",
+      "target": "Property Inspection Item",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Property Lead",
+      "field": "lead_source",
+      "target": "Lead Source",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Lead",
+      "field": "property_interest",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Lead",
+      "field": "assigned_to",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Property Lead",
+      "field": "buyer",
+      "target": "Property Buyer",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Offer Letter",
+      "field": "quotation",
+      "target": "Property Quotation",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Offer Letter",
+      "field": "buyer",
+      "target": "Property Buyer",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Offer Letter",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Quotation",
+      "field": "reservation",
+      "target": "Property Reservation",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Quotation",
+      "field": "buyer",
+      "target": "Property Buyer",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Quotation",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Quotation",
+      "field": "payment_plan",
+      "target": "Estate Payment Plan",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Reservation",
+      "field": "lead",
+      "target": "Property Lead",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Reservation",
+      "field": "buyer",
+      "target": "Property Buyer",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Property Reservation",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Purchase Agreement",
+      "field": "sales_agreement",
+      "target": "Sales Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Purchase Agreement",
+      "field": "buyer",
+      "target": "Property Buyer",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Purchase Agreement",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Invoice",
+      "field": "lease",
+      "target": "Lease Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Invoice",
+      "field": "rent_schedule",
+      "target": "Rent Schedule",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Invoice",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Invoice",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Invoice",
+      "field": "sales_invoice",
+      "target": "Sales Invoice",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Rent Price Prediction",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Price Prediction",
+      "field": "prediction_log",
+      "target": "AI Prediction Log",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Restructuring Request",
+      "field": "lease",
+      "target": "Lease Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Schedule",
+      "field": "lease",
+      "target": "Lease Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Schedule",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Schedule",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Schedule",
+      "field": "rent_invoice",
+      "target": "Rent Invoice",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Waiver",
+      "field": "lease",
+      "target": "Lease Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Waiver",
+      "field": "rent_invoice",
+      "target": "Rent Invoice",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Rent Waiver",
+      "field": "approved_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Sales Agreement",
+      "field": "offer_letter",
+      "target": "Property Offer Letter",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Sales Agreement",
+      "field": "buyer",
+      "target": "Property Buyer",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Sales Agreement",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Sales Agreement",
+      "field": "payment_plan",
+      "target": "Estate Payment Plan",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Sales Commission Entry",
+      "field": "sales_agreement",
+      "target": "Sales Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Sales Commission Entry",
+      "field": "commission_structure",
+      "target": "Sales Commission Structure",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Sales Commission Entry",
+      "field": "agent",
+      "target": "Employee",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Security Deposit",
+      "field": "lease",
+      "target": "Lease Agreement",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Security Deposit",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Security Deposit",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Security Incident",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Security Incident",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Security Incident",
+      "field": "reported_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Service Charge Allocation Rule",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Service Charge Budget",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Service Charge Budget",
+      "field": "items",
+      "target": "Service Charge Budget Item",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Service Charge Budget Item",
+      "field": "category",
+      "target": "Service Charge Category",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Service Charge Invoice",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Service Charge Invoice",
+      "field": "estate",
+      "target": "Estate",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Service Charge Invoice",
+      "field": "service_charge_budget",
+      "target": "Service Charge Budget",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Service Charge Invoice",
+      "field": "sales_invoice",
+      "target": "Sales Invoice",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Smart Alert Log",
+      "field": "alert_rule",
+      "target": "Smart Alert Rule",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Smart Alert Log",
+      "field": "device",
+      "target": "IoT Device",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Smart Alert Log",
+      "field": "resolved_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Smart Alert Rule",
+      "field": "notify_role",
+      "target": "Role",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Smart Meter Reading Log",
+      "field": "device",
+      "target": "IoT Device",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Smart Meter Reading Log",
+      "field": "utility_meter",
+      "target": "Utility Meter",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Smart Meter Reading Log",
+      "field": "meter_reading",
+      "target": "Meter Reading",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Tenant",
+      "field": "current_property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Tenant",
+      "field": "portal_user",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Tenant Application",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Tenant Application",
+      "field": "tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Tenant Guarantor",
+      "field": "tenant_application",
+      "target": "Tenant Application",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Tenant Reference Check",
+      "field": "tenant_application",
+      "target": "Tenant Application",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Tenant Reference Check",
+      "field": "verified_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Utility Bill",
+      "field": "meter",
+      "target": "Utility Meter",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Utility Bill",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Utility Bill",
+      "field": "utility_type",
+      "target": "Utility Type",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Utility Bill",
+      "field": "meter_reading",
+      "target": "Meter Reading",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Utility Bill",
+      "field": "sales_invoice",
+      "target": "Sales Invoice",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Utility Meter",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Utility Meter",
+      "field": "utility_type",
+      "target": "Utility Type",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Utility Meter",
+      "field": "tariff",
+      "target": "Utility Tariff",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Utility Tariff",
+      "field": "utility_type",
+      "target": "Utility Type",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Utility Tariff",
+      "field": "bands",
+      "target": "Utility Tariff Band",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Vehicle",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Vehicle Access Log",
+      "field": "vehicle",
+      "target": "Vehicle",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Vehicle Access Log",
+      "field": "logged_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Visitor",
+      "field": "host_property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Visitor",
+      "field": "host_tenant",
+      "target": "Tenant",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Visitor",
+      "field": "vehicle",
+      "target": "Vehicle",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Visitor Pass",
+      "field": "visitor",
+      "target": "Visitor",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Visitor Pass",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Visitor Pass",
+      "field": "approved_by",
+      "target": "User",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Work Order",
+      "field": "maintenance_request",
+      "target": "Maintenance Request",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Work Order",
+      "field": "preventive_maintenance_schedule",
+      "target": "Preventive Maintenance Schedule",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Work Order",
+      "field": "facility",
+      "target": "Facility",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Work Order",
+      "field": "property",
+      "target": "Property",
+      "kind": "Link",
+      "internal": true
+    },
+    {
+      "doctype": "Work Order",
+      "field": "technician",
+      "target": "Employee",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Work Order",
+      "field": "materials",
+      "target": "Work Order Material",
+      "kind": "Table",
+      "internal": true
+    },
+    {
+      "doctype": "Work Order",
+      "field": "warehouse",
+      "target": "Warehouse",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Work Order",
+      "field": "stock_entry",
+      "target": "Stock Entry",
+      "kind": "Link",
+      "internal": false
+    },
+    {
+      "doctype": "Work Order Material",
+      "field": "item_code",
+      "target": "Item",
+      "kind": "Link",
+      "internal": false
+    }
+  ],
+  "removed_company_fields": [
+    [
+      "Estate",
+      "company"
+    ]
+  ],
+  "metadata_issues": [],
+  "dependencies": [
+    {
+      "path": "nexestate/nexestate/nexestate/page/estate_command_centre/estate_command_centre.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/page/executive_intelligence_suite/executive_intelligence_suite.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/page/landlord_owner_relations/landlord_owner_relations.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/gas_refill_log/gas_refill_log.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_payment_plan/estate_payment_plan.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/ai_prediction_log/ai_prediction_log.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_reservation/property_reservation.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_quotation/property_quotation.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_building/estate_building.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/tenant/tenant.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/tenant/tenant.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_announcement/estate_announcement.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_announcement/estate_announcement.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/utility_bill/utility_bill.py",
+      "markers": [
+        "frappe",
+        "erpnext",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/utility_bill/utility_bill.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/maintenance_failure_prediction/maintenance_failure_prediction.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/maintenance_failure_prediction/maintenance_failure_prediction.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/delivery_authorization/delivery_authorization.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/delivery_authorization/delivery_authorization.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/lead_source/lead_source.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/service_charge_budget_item/service_charge_budget_item.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/poll_option/poll_option.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/emergency_incident/emergency_incident.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/emergency_incident/emergency_incident.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/utility_type/utility_type.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/rent_invoice/rent_invoice.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/rent_invoice/rent_invoice.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/rent_price_prediction/rent_price_prediction.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions",
+        "frappe.db.sql"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/rent_price_prediction/rent_price_prediction.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/tenant_reference_check/tenant_reference_check.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_lead/property_lead.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_lead/property_lead.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/owner_statement/owner_statement.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions",
+        "frappe.db.sql"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/owner_statement/owner_statement.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_inspection_item/property_inspection_item.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_expenditure/estate_expenditure.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/sales_agreement/sales_agreement.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/sales_agreement/sales_agreement.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/nexestate_settings/nexestate_settings.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/service_charge_allocation_rule/service_charge_allocation_rule.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/landlord_settlement/landlord_settlement.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/landlord_settlement/landlord_settlement.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/facility/facility.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_occupancy_log/property_occupancy_log.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/facility_booking_type/facility_booking_type.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_budget/estate_budget.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/landlord_statement_detail/landlord_statement_detail.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/purchase_agreement/purchase_agreement.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/move_out_damage_item/move_out_damage_item.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/gas_tank/gas_tank.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/access_card/access_card.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_ownership_log/property_ownership_log.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/insurance_policy/insurance_policy.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/insurance_policy/insurance_policy.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_poll/estate_poll.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_poll/estate_poll.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/visitor_pass/visitor_pass.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/visitor_pass/visitor_pass.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/meter_reading/meter_reading.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/meter_reading/meter_reading.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/service_charge_category/service_charge_category.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/security_deposit/security_deposit.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/service_charge_invoice/service_charge_invoice.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/service_charge_invoice/service_charge_invoice.py",
+      "markers": [
+        "frappe",
+        "erpnext",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_offer_letter/property_offer_letter.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/smart_alert_log/smart_alert_log.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/smart_alert_log/smart_alert_log.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/sales_commission_structure/sales_commission_structure.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/work_order_material/work_order_material.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/inspection_checklist_template/inspection_checklist_template.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/rent_schedule/rent_schedule.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate/estate.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_valuation/property_valuation.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/communication_log/communication_log.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_event/estate_event.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_inspection/property_inspection.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/service_charge_budget/service_charge_budget.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/service_charge_budget/service_charge_budget.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_phase_link/estate_phase_link.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/move_in_inventory_item/move_in_inventory_item.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/utility_tariff/utility_tariff.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property/property.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property/property.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/utility_tariff_band/utility_tariff_band.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_buyer/property_buyer.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/debt_collection_case/debt_collection_case.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/debt_collection_case/debt_collection_case.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/visitor/visitor.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_phase/estate_phase.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/work_order/work_order.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/work_order/work_order.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/lease_agreement/lease_agreement.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/lease_agreement/lease_agreement.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/preventive_maintenance_schedule/preventive_maintenance_schedule.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/poll_response/poll_response.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/parking_allocation/parking_allocation.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/facility_asset_link/facility_asset_link.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/tenant_guarantor/tenant_guarantor.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/lease_renewal/lease_renewal.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_type/property_type.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/landlord/landlord.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/landlord/landlord.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_role_profile/estate_role_profile.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/legal_case/legal_case.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/rent_waiver/rent_waiver.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/installment_schedule/installment_schedule.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/installment_schedule/installment_schedule.py",
+      "markers": [
+        "frappe",
+        "erpnext",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/rent_restructuring_request/rent_restructuring_request.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_classification/property_classification.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/inspection_checklist_template_item/inspection_checklist_template_item.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/rent_escalation_rule/rent_escalation_rule.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/vehicle/vehicle.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_floor/estate_floor.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/facility_booking/facility_booking.py",
+      "markers": [
+        "frappe",
+        "frappe.db.sql"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/facility_booking/facility_booking.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/gate_log/gate_log.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_allocation/property_allocation.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/move_out_checklist/move_out_checklist.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_street/estate_street.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/estate_zone/estate_zone.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/legal_notice/legal_notice.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/sales_commission_entry/sales_commission_entry.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/sales_commission_entry/sales_commission_entry.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/insurance_claim/insurance_claim.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/ai_assistant_query_log/ai_assistant_query_log.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/tenant_application/tenant_application.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/tenant_application/tenant_application.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/smart_meter_reading_log/smart_meter_reading_log.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/property_document/property_document.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/security_incident/security_incident.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/iot_device/iot_device.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/iot_device/iot_device.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/landlord_statement/landlord_statement.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/collection_reminder_log/collection_reminder_log.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/vehicle_access_log/vehicle_access_log.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/buyer_kyc_document/buyer_kyc_document.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/cash_flow_forecast/cash_flow_forecast.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/complaint/complaint.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/utility_meter/utility_meter.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/complaint_category/complaint_category.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/smart_alert_rule/smart_alert_rule.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/move_in_checklist/move_in_checklist.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/maintenance_request/maintenance_request.js",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/nexestate/doctype/maintenance_request/maintenance_request.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/landlord-portal/index.html",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/landlord-portal/index.py",
+      "markers": [
+        "frappe",
+        "frappe.db.sql"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/resident-portal/maintenance.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/resident-portal/index.html",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/resident-portal/visitors.html",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/resident-portal/index.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/resident-portal/visitors.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/resident-portal/maintenance.html",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/buyer-portal/index.html",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/www/buyer-portal/index.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/utility_calc.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/gate_log_utils.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/owner_resolution.py",
+      "markers": [
+        "frappe",
+        "erpnext"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/prediction_log.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/rent_calc.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/portal_api.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/erpnext_bridge.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/permissions.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/hooks.py",
+      "markers": [
+        "frappe",
+        "erpnext"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/notify.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions",
+        "frappe.db.sql"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/payment_sync.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/alert_utils.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/sales_calc.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/portal_utils.py",
+      "markers": [
+        "frappe"
+      ]
+    },
+    {
+      "path": "nexestate/nexestate/tasks.py",
+      "markers": [
+        "frappe",
+        "ignore_permissions",
+        "frappe.db.sql"
+      ]
+    }
+  ],
+  "schedules": {
+    "daily": [
+      "nexestate.tasks.generate_due_rent_invoices",
+      "nexestate.tasks.send_lease_expiry_alerts",
+      "nexestate.tasks.flag_overdue_rent_invoices",
+      "nexestate.tasks.flag_overdue_invoices",
+      "nexestate.tasks.flag_overdue_bills",
+      "nexestate.tasks.expire_stale_visitor_passes",
+      "nexestate.tasks.release_expired_reservations",
+      "nexestate.tasks.flag_overdue_installments",
+      "nexestate.tasks.open_debt_collection_cases"
+    ],
+    "hourly": [
+      "nexestate.tasks.poll_smart_meters",
+      "nexestate.tasks.evaluate_alert_rules"
+    ],
+    "weekly": [
+      "nexestate.tasks.generate_owner_statements",
+      "nexestate.tasks.refresh_cash_flow_forecast"
+    ],
+    "monthly": [
+      "nexestate.tasks.run_preventive_maintenance_schedule"
+    ]
+  },
+  "source_paths": {
+    "Gas Refill Log": "nexestate/nexestate/nexestate/doctype/gas_refill_log/gas_refill_log.json",
+    "Estate Payment Plan": "nexestate/nexestate/nexestate/doctype/estate_payment_plan/estate_payment_plan.json",
+    "AI Prediction Log": "nexestate/nexestate/nexestate/doctype/ai_prediction_log/ai_prediction_log.json",
+    "Property Reservation": "nexestate/nexestate/nexestate/doctype/property_reservation/property_reservation.json",
+    "Property Quotation": "nexestate/nexestate/nexestate/doctype/property_quotation/property_quotation.json",
+    "Estate Building": "nexestate/nexestate/nexestate/doctype/estate_building/estate_building.json",
+    "Tenant": "nexestate/nexestate/nexestate/doctype/tenant/tenant.json",
+    "Estate Announcement": "nexestate/nexestate/nexestate/doctype/estate_announcement/estate_announcement.json",
+    "Utility Bill": "nexestate/nexestate/nexestate/doctype/utility_bill/utility_bill.json",
+    "Maintenance Failure Prediction": "nexestate/nexestate/nexestate/doctype/maintenance_failure_prediction/maintenance_failure_prediction.json",
+    "Delivery Authorization": "nexestate/nexestate/nexestate/doctype/delivery_authorization/delivery_authorization.json",
+    "Lead Source": "nexestate/nexestate/nexestate/doctype/lead_source/lead_source.json",
+    "Service Charge Budget Item": "nexestate/nexestate/nexestate/doctype/service_charge_budget_item/service_charge_budget_item.json",
+    "Poll Option": "nexestate/nexestate/nexestate/doctype/poll_option/poll_option.json",
+    "Emergency Incident": "nexestate/nexestate/nexestate/doctype/emergency_incident/emergency_incident.json",
+    "Utility Type": "nexestate/nexestate/nexestate/doctype/utility_type/utility_type.json",
+    "Rent Invoice": "nexestate/nexestate/nexestate/doctype/rent_invoice/rent_invoice.json",
+    "Rent Price Prediction": "nexestate/nexestate/nexestate/doctype/rent_price_prediction/rent_price_prediction.json",
+    "Tenant Reference Check": "nexestate/nexestate/nexestate/doctype/tenant_reference_check/tenant_reference_check.json",
+    "Property Lead": "nexestate/nexestate/nexestate/doctype/property_lead/property_lead.json",
+    "Owner Statement": "nexestate/nexestate/nexestate/doctype/owner_statement/owner_statement.json",
+    "Property Inspection Item": "nexestate/nexestate/nexestate/doctype/property_inspection_item/property_inspection_item.json",
+    "Estate Expenditure": "nexestate/nexestate/nexestate/doctype/estate_expenditure/estate_expenditure.json",
+    "Sales Agreement": "nexestate/nexestate/nexestate/doctype/sales_agreement/sales_agreement.json",
+    "NexEstate Settings": "nexestate/nexestate/nexestate/doctype/nexestate_settings/nexestate_settings.json",
+    "Service Charge Allocation Rule": "nexestate/nexestate/nexestate/doctype/service_charge_allocation_rule/service_charge_allocation_rule.json",
+    "Landlord Settlement": "nexestate/nexestate/nexestate/doctype/landlord_settlement/landlord_settlement.json",
+    "Facility": "nexestate/nexestate/nexestate/doctype/facility/facility.json",
+    "Property Occupancy Log": "nexestate/nexestate/nexestate/doctype/property_occupancy_log/property_occupancy_log.json",
+    "Facility Booking Type": "nexestate/nexestate/nexestate/doctype/facility_booking_type/facility_booking_type.json",
+    "Estate Budget": "nexestate/nexestate/nexestate/doctype/estate_budget/estate_budget.json",
+    "Landlord Statement Detail": "nexestate/nexestate/nexestate/doctype/landlord_statement_detail/landlord_statement_detail.json",
+    "Purchase Agreement": "nexestate/nexestate/nexestate/doctype/purchase_agreement/purchase_agreement.json",
+    "Move Out Damage Item": "nexestate/nexestate/nexestate/doctype/move_out_damage_item/move_out_damage_item.json",
+    "Gas Tank": "nexestate/nexestate/nexestate/doctype/gas_tank/gas_tank.json",
+    "Access Card": "nexestate/nexestate/nexestate/doctype/access_card/access_card.json",
+    "Property Ownership Log": "nexestate/nexestate/nexestate/doctype/property_ownership_log/property_ownership_log.json",
+    "Insurance Policy": "nexestate/nexestate/nexestate/doctype/insurance_policy/insurance_policy.json",
+    "Estate Poll": "nexestate/nexestate/nexestate/doctype/estate_poll/estate_poll.json",
+    "Visitor Pass": "nexestate/nexestate/nexestate/doctype/visitor_pass/visitor_pass.json",
+    "Meter Reading": "nexestate/nexestate/nexestate/doctype/meter_reading/meter_reading.json",
+    "Service Charge Category": "nexestate/nexestate/nexestate/doctype/service_charge_category/service_charge_category.json",
+    "Security Deposit": "nexestate/nexestate/nexestate/doctype/security_deposit/security_deposit.json",
+    "Service Charge Invoice": "nexestate/nexestate/nexestate/doctype/service_charge_invoice/service_charge_invoice.json",
+    "Property Offer Letter": "nexestate/nexestate/nexestate/doctype/property_offer_letter/property_offer_letter.json",
+    "Smart Alert Log": "nexestate/nexestate/nexestate/doctype/smart_alert_log/smart_alert_log.json",
+    "Sales Commission Structure": "nexestate/nexestate/nexestate/doctype/sales_commission_structure/sales_commission_structure.json",
+    "Work Order Material": "nexestate/nexestate/nexestate/doctype/work_order_material/work_order_material.json",
+    "Inspection Checklist Template": "nexestate/nexestate/nexestate/doctype/inspection_checklist_template/inspection_checklist_template.json",
+    "Rent Schedule": "nexestate/nexestate/nexestate/doctype/rent_schedule/rent_schedule.json",
+    "Estate": "nexestate/nexestate/nexestate/doctype/estate/estate.json",
+    "Property Valuation": "nexestate/nexestate/nexestate/doctype/property_valuation/property_valuation.json",
+    "Communication Log": "nexestate/nexestate/nexestate/doctype/communication_log/communication_log.json",
+    "Estate Event": "nexestate/nexestate/nexestate/doctype/estate_event/estate_event.json",
+    "Property Inspection": "nexestate/nexestate/nexestate/doctype/property_inspection/property_inspection.json",
+    "Service Charge Budget": "nexestate/nexestate/nexestate/doctype/service_charge_budget/service_charge_budget.json",
+    "Estate Phase Link": "nexestate/nexestate/nexestate/doctype/estate_phase_link/estate_phase_link.json",
+    "Move In Inventory Item": "nexestate/nexestate/nexestate/doctype/move_in_inventory_item/move_in_inventory_item.json",
+    "Utility Tariff": "nexestate/nexestate/nexestate/doctype/utility_tariff/utility_tariff.json",
+    "Property": "nexestate/nexestate/nexestate/doctype/property/property.json",
+    "Utility Tariff Band": "nexestate/nexestate/nexestate/doctype/utility_tariff_band/utility_tariff_band.json",
+    "Property Buyer": "nexestate/nexestate/nexestate/doctype/property_buyer/property_buyer.json",
+    "Debt Collection Case": "nexestate/nexestate/nexestate/doctype/debt_collection_case/debt_collection_case.json",
+    "Visitor": "nexestate/nexestate/nexestate/doctype/visitor/visitor.json",
+    "Estate Phase": "nexestate/nexestate/nexestate/doctype/estate_phase/estate_phase.json",
+    "Work Order": "nexestate/nexestate/nexestate/doctype/work_order/work_order.json",
+    "Lease Agreement": "nexestate/nexestate/nexestate/doctype/lease_agreement/lease_agreement.json",
+    "Preventive Maintenance Schedule": "nexestate/nexestate/nexestate/doctype/preventive_maintenance_schedule/preventive_maintenance_schedule.json",
+    "Poll Response": "nexestate/nexestate/nexestate/doctype/poll_response/poll_response.json",
+    "Parking Allocation": "nexestate/nexestate/nexestate/doctype/parking_allocation/parking_allocation.json",
+    "Facility Asset Link": "nexestate/nexestate/nexestate/doctype/facility_asset_link/facility_asset_link.json",
+    "Tenant Guarantor": "nexestate/nexestate/nexestate/doctype/tenant_guarantor/tenant_guarantor.json",
+    "Lease Renewal": "nexestate/nexestate/nexestate/doctype/lease_renewal/lease_renewal.json",
+    "Property Type": "nexestate/nexestate/nexestate/doctype/property_type/property_type.json",
+    "Landlord": "nexestate/nexestate/nexestate/doctype/landlord/landlord.json",
+    "Estate Role Profile": "nexestate/nexestate/nexestate/doctype/estate_role_profile/estate_role_profile.json",
+    "Legal Case": "nexestate/nexestate/nexestate/doctype/legal_case/legal_case.json",
+    "Rent Waiver": "nexestate/nexestate/nexestate/doctype/rent_waiver/rent_waiver.json",
+    "Installment Schedule": "nexestate/nexestate/nexestate/doctype/installment_schedule/installment_schedule.json",
+    "Rent Restructuring Request": "nexestate/nexestate/nexestate/doctype/rent_restructuring_request/rent_restructuring_request.json",
+    "Property Classification": "nexestate/nexestate/nexestate/doctype/property_classification/property_classification.json",
+    "Inspection Checklist Template Item": "nexestate/nexestate/nexestate/doctype/inspection_checklist_template_item/inspection_checklist_template_item.json",
+    "Rent Escalation Rule": "nexestate/nexestate/nexestate/doctype/rent_escalation_rule/rent_escalation_rule.json",
+    "Vehicle": "nexestate/nexestate/nexestate/doctype/vehicle/vehicle.json",
+    "Estate Floor": "nexestate/nexestate/nexestate/doctype/estate_floor/estate_floor.json",
+    "Facility Booking": "nexestate/nexestate/nexestate/doctype/facility_booking/facility_booking.json",
+    "Gate Log": "nexestate/nexestate/nexestate/doctype/gate_log/gate_log.json",
+    "Property Allocation": "nexestate/nexestate/nexestate/doctype/property_allocation/property_allocation.json",
+    "Move Out Checklist": "nexestate/nexestate/nexestate/doctype/move_out_checklist/move_out_checklist.json",
+    "Estate Street": "nexestate/nexestate/nexestate/doctype/estate_street/estate_street.json",
+    "Estate Zone": "nexestate/nexestate/nexestate/doctype/estate_zone/estate_zone.json",
+    "Legal Notice": "nexestate/nexestate/nexestate/doctype/legal_notice/legal_notice.json",
+    "Sales Commission Entry": "nexestate/nexestate/nexestate/doctype/sales_commission_entry/sales_commission_entry.json",
+    "Insurance Claim": "nexestate/nexestate/nexestate/doctype/insurance_claim/insurance_claim.json",
+    "AI Assistant Query Log": "nexestate/nexestate/nexestate/doctype/ai_assistant_query_log/ai_assistant_query_log.json",
+    "Tenant Application": "nexestate/nexestate/nexestate/doctype/tenant_application/tenant_application.json",
+    "Smart Meter Reading Log": "nexestate/nexestate/nexestate/doctype/smart_meter_reading_log/smart_meter_reading_log.json",
+    "Property Document": "nexestate/nexestate/nexestate/doctype/property_document/property_document.json",
+    "Security Incident": "nexestate/nexestate/nexestate/doctype/security_incident/security_incident.json",
+    "IoT Device": "nexestate/nexestate/nexestate/doctype/iot_device/iot_device.json",
+    "Landlord Statement": "nexestate/nexestate/nexestate/doctype/landlord_statement/landlord_statement.json",
+    "Collection Reminder Log": "nexestate/nexestate/nexestate/doctype/collection_reminder_log/collection_reminder_log.json",
+    "Vehicle Access Log": "nexestate/nexestate/nexestate/doctype/vehicle_access_log/vehicle_access_log.json",
+    "Buyer KYC Document": "nexestate/nexestate/nexestate/doctype/buyer_kyc_document/buyer_kyc_document.json",
+    "Cash Flow Forecast": "nexestate/nexestate/nexestate/doctype/cash_flow_forecast/cash_flow_forecast.json",
+    "Complaint": "nexestate/nexestate/nexestate/doctype/complaint/complaint.json",
+    "Utility Meter": "nexestate/nexestate/nexestate/doctype/utility_meter/utility_meter.json",
+    "Complaint Category": "nexestate/nexestate/nexestate/doctype/complaint_category/complaint_category.json",
+    "Smart Alert Rule": "nexestate/nexestate/nexestate/doctype/smart_alert_rule/smart_alert_rule.json",
+    "Move In Checklist": "nexestate/nexestate/nexestate/doctype/move_in_checklist/move_in_checklist.json",
+    "Maintenance Request": "nexestate/nexestate/nexestate/doctype/maintenance_request/maintenance_request.json"
+  }
+}

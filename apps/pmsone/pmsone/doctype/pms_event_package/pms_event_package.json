@@ -1,0 +1,149 @@
+{
+ "name": "PMS Event Package",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Hospitality Property",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "package_name",
+   "fieldtype": "Data",
+   "label": "Package Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "venue",
+   "fieldtype": "Link",
+   "label": "Venue",
+   "options": "Event Venue",
+   "required": true
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Date",
+   "label": "Valid From",
+   "required": true
+  },
+  {
+   "fieldname": "valid_to",
+   "fieldtype": "Date",
+   "label": "Valid To (Exclusive)",
+   "required": true
+  },
+  {
+   "fieldname": "min_attendees",
+   "fieldtype": "Int",
+   "label": "Minimum Attendees",
+   "required": true
+  },
+  {
+   "fieldname": "max_attendees",
+   "fieldtype": "Int",
+   "label": "Maximum Attendees",
+   "required": true
+  },
+  {
+   "fieldname": "flat_fee",
+   "fieldtype": "Currency",
+   "label": "Net Fixed Fee",
+   "required": true
+  },
+  {
+   "fieldname": "per_attendee",
+   "fieldtype": "Currency",
+   "label": "Net Fee Per Attendee",
+   "required": true
+  },
+  {
+   "fieldname": "inclusions",
+   "fieldtype": "Text",
+   "label": "Package Inclusions",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "PMSOne Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true
+  },
+  {
+   "role": "PMSOne Front Desk",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Commercial And Guest Intelligence User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Commercial And Guest Intelligence Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": true,
+ "hide_from_menu": false,
+ "autoname": "series:PMS-EP-.#####"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Admin Contract Status",
+  "module": "Administration",
+  "type": "summary",
+  "ref_doctype": "Contract",
+  "description": "Current authorised Contract records grouped by contract_type, status. Counts include draft records where applicable; cancelled submittable records excluded.",
+  "group_by": [
+    "contract_type",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

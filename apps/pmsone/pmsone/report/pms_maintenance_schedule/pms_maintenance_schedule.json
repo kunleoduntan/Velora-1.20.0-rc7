@@ -1,0 +1,14 @@
+{
+  "name": "PMS Maintenance Schedule",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Room Maintenance",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

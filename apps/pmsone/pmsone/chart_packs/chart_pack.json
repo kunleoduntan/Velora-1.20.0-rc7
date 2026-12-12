@@ -1,0 +1,255 @@
+{
+ "id": "pmsone",
+ "title": "PMSOne - Hotels and Hospitality",
+ "description": "Rooms, food and beverage, events and spa revenue with guest ledgers and departmental costs.",
+ "accounts": [
+  {
+   "code": "71501",
+   "name": "Hotel revenue",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71502",
+   "name": "Room revenue",
+   "parent": "71501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71503",
+   "name": "Food revenue",
+   "parent": "71501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71504",
+   "name": "Beverage revenue",
+   "parent": "71501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71505",
+   "name": "Banqueting and events",
+   "parent": "71501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71506",
+   "name": "Spa and wellness",
+   "parent": "71501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71507",
+   "name": "Laundry income",
+   "parent": "71501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71508",
+   "name": "Parking and other services",
+   "parent": "71501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71509",
+   "name": "Service charge income - hotel",
+   "parent": "71501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "21501",
+   "name": "Guest ledgers",
+   "parent": "2200",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 1
+  },
+  {
+   "code": "21502",
+   "name": "Guest ledger",
+   "parent": "21501",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21503",
+   "name": "City ledger - corporate accounts",
+   "parent": "21501",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21504",
+   "name": "Travel agent receivable",
+   "parent": "21501",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21505",
+   "name": "Online booking channel receivable",
+   "parent": "21501",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41501",
+   "name": "Guest liabilities",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 1
+  },
+  {
+   "code": "41502",
+   "name": "Guest deposits and advances",
+   "parent": "41501",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41503",
+   "name": "Gift vouchers outstanding",
+   "parent": "41501",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41504",
+   "name": "Loyalty points liability",
+   "parent": "41501",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41505",
+   "name": "Tourism and VAT levies payable",
+   "parent": "41501",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "81501",
+   "name": "Departmental costs",
+   "parent": "7500",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 1
+  },
+  {
+   "code": "81502",
+   "name": "Cost of food sold",
+   "parent": "81501",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81503",
+   "name": "Cost of beverages sold",
+   "parent": "81501",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81504",
+   "name": "Rooms department costs",
+   "parent": "81501",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81505",
+   "name": "Laundry and linen costs",
+   "parent": "81501",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81506",
+   "name": "Guest amenities",
+   "parent": "81501",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81507",
+   "name": "Hotel operating costs",
+   "parent": "8000",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 1
+  },
+  {
+   "code": "81508",
+   "name": "Online travel agent commissions",
+   "parent": "81507",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81509",
+   "name": "Card processing charges",
+   "parent": "81507",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81510",
+   "name": "Energy and fuel",
+   "parent": "81507",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81511",
+   "name": "Property maintenance",
+   "parent": "81507",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81512",
+   "name": "Bad debts - city ledger",
+   "parent": "81507",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  }
+ ]
+}

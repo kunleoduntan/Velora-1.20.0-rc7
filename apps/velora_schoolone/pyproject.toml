@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "velora_schoolone"
+version = "0.9.8"
+description = "SchoolOne native Velora functional closure candidate"
+requires-python = ">=3.10"
+dependencies = ["velora==1.20.0rc7"]
+[tool.setuptools.packages.find]
+include = ["velora_schoolone*"]
+[tool.setuptools.package-data]
+velora_schoolone = ["roles_catalogue.json", "print_formats.json", "doctype/*/*.json", "patches.txt", "report/*/*.json", "print_formats/*.html", "chart_packs/*.json", "fixtures/*.json"]
+[project.entry-points."velora.api_routes"]
+schoolone = "velora_schoolone.api_routes"

@@ -1,0 +1,24 @@
+{
+  "name": "CareMatrix Financial Event Reconciliation",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "CareMatrix Financial Event",
+  "roles": [
+    "Billing Officer",
+    "Cashier",
+    "System Manager"
+  ],
+  "description": "Current permission-visible operational records grouped by event_type. Not a statutory or historical balance report.",
+  "filters": [
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Property Document",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "document_type",
+      "fieldtype": "Select",
+      "label": "Document Type",
+      "options": "Deed\nCertificate of Occupancy\nSurvey Plan\nLease Agreement\nAllocation Letter\nOther",
+      "required": true
+    },
+    {
+      "fieldname": "attachment",
+      "fieldtype": "Text",
+      "label": "Attachment",
+      "required": true
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date"
+    }
+  ],
+  "permissions": []
+}

@@ -1,0 +1,158 @@
+{
+ "name": "Terminal Loading Bay",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Operational loading bay profile for depot and terminal facilities. Commercial dispatch, sales and inventory transactions remain in ERP.",
+ "fields": [
+  {
+   "fieldname": "bay_code",
+   "label": "Bay Code",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "bay_name",
+   "label": "Bay Name",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "loading_method",
+   "label": "Loading Method",
+   "fieldtype": "Select",
+   "options": "Top Loading\nBottom Loading\nPipeline\nMarine\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "operational_status",
+   "label": "Operational Status",
+   "fieldtype": "Select",
+   "options": "Active\nStandby\nUnder Maintenance\nOut of Service",
+   "default": "Active",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "meter_reference",
+   "label": "Operational Meter Reference",
+   "fieldtype": "Data",
+   "description": "Reference to the operational metering equipment; no inventory or sales transaction is created."
+  },
+  {
+   "fieldname": "nominal_loading_rate",
+   "label": "Nominal Loading Rate",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "loading_rate_unit",
+   "label": "Loading Rate Unit",
+   "fieldtype": "Select",
+   "options": "m3/hour\nbarrels/hour\nMT/hour\nOther"
+  },
+  {
+   "fieldname": "erp_asset_reference",
+   "label": "ERP Asset Reference",
+   "fieldtype": "Data",
+   "description": "Optional reference to ERP asset; financial asset data remains in ERP."
+  },
+  {
+   "fieldname": "operational_notes",
+   "label": "Operational Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Terminal & Depot Terminal Depot User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Terminal & Depot Terminal Depot Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Terminal & Depot Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Terminal & Depot Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "field:bay_code",
+ "title_field": "bay_name"
+}

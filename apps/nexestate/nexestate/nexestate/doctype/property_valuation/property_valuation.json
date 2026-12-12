@@ -1,0 +1,34 @@
+{
+  "name": "Property Valuation",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "valuation_date",
+      "fieldtype": "Date",
+      "label": "Valuation Date",
+      "required": true
+    },
+    {
+      "fieldname": "valuation_amount",
+      "fieldtype": "Currency",
+      "label": "Valuation Amount (NGN)",
+      "required": true
+    },
+    {
+      "fieldname": "valuer",
+      "fieldtype": "Data",
+      "label": "Valuer/Surveyor"
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Text",
+      "label": "Remarks"
+    }
+  ],
+  "permissions": []
+}

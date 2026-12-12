@@ -1,0 +1,77 @@
+{
+  "name": "Audit Criteria Detail",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "criterion_name",
+      "fieldtype": "Data",
+      "label": "Criterion Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "criterion_description",
+      "fieldtype": "Text",
+      "label": "Description",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "standard_reference",
+      "fieldtype": "Data",
+      "label": "Standard Reference"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "total_possible",
+      "fieldtype": "Float",
+      "label": "Total Possible",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "total_achieved",
+      "fieldtype": "Float",
+      "label": "Total Achieved",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "compliance_percentage",
+      "fieldtype": "Float",
+      "label": "Compliance %",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "gap",
+      "fieldtype": "Float",
+      "label": "Gap",
+      "read_only": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Not Assessed",
+        "Critical Gap",
+        "Needs Improvement",
+        "Acceptable",
+        "Excellent"
+      ],
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "comments",
+      "fieldtype": "Text",
+      "label": "Comments"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,574 @@
+{
+ "name": "Patient Medical History",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "read_only": true
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assessment_date",
+   "fieldtype": "Date",
+   "label": "Assessment Date",
+   "required": true,
+   "in_list_view": true,
+   "default": "Today"
+  },
+  {
+   "fieldname": "assessed_by",
+   "fieldtype": "Link",
+   "label": "Assessed By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "next_review_date",
+   "fieldtype": "Date",
+   "label": "Next Review Date"
+  },
+  {
+   "fieldname": "past_medical_history_tab",
+   "fieldtype": "Tab Break",
+   "label": "Past Medical History"
+  },
+  {
+   "fieldname": "chronic_conditions_section",
+   "fieldtype": "Section Break",
+   "label": "Chronic Conditions"
+  },
+  {
+   "fieldname": "chronic_conditions",
+   "fieldtype": "Text",
+   "label": "Chronic Conditions"
+  },
+  {
+   "fieldname": "past_surgeries_section",
+   "fieldtype": "Section Break",
+   "label": "Past Surgeries"
+  },
+  {
+   "fieldname": "past_surgeries",
+   "fieldtype": "Text",
+   "label": "Past Surgeries"
+  },
+  {
+   "fieldname": "hospitalizations_section",
+   "fieldtype": "Section Break",
+   "label": "Past Hospitalizations"
+  },
+  {
+   "fieldname": "past_hospitalizations",
+   "fieldtype": "Text",
+   "label": "Past Hospitalizations"
+  },
+  {
+   "fieldname": "illnesses_section",
+   "fieldtype": "Section Break",
+   "label": "Significant Illnesses"
+  },
+  {
+   "fieldname": "significant_illnesses",
+   "fieldtype": "Text",
+   "label": "Significant Illnesses"
+  },
+  {
+   "fieldname": "childhood_illnesses",
+   "fieldtype": "Text",
+   "label": "Childhood Illnesses"
+  },
+  {
+   "fieldname": "social_history_tab",
+   "fieldtype": "Tab Break",
+   "label": "Social History"
+  },
+  {
+   "fieldname": "lifestyle_section",
+   "fieldtype": "Section Break",
+   "label": "Lifestyle & Social Factors"
+  },
+  {
+   "fieldname": "smoking_status",
+   "fieldtype": "Select",
+   "label": "Smoking Status",
+   "options": [
+    "Never Smoker",
+    "Current Smoker",
+    "Former Smoker"
+   ]
+  },
+  {
+   "fieldname": "alcohol_consumption",
+   "fieldtype": "Select",
+   "label": "Alcohol Consumption",
+   "options": [
+    "None",
+    "Occasional",
+    "Moderate",
+    "Heavy"
+   ]
+  },
+  {
+   "fieldname": "substance_use",
+   "fieldtype": "Select",
+   "label": "Substance Use",
+   "options": [
+    "None",
+    "Past",
+    "Current"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "exercise_frequency",
+   "fieldtype": "Select",
+   "label": "Exercise Frequency",
+   "options": [
+    "Sedentary",
+    "1-2 times/week",
+    "3-4 times/week",
+    "5+ times/week"
+   ]
+  },
+  {
+   "fieldname": "diet_type",
+   "fieldtype": "Select",
+   "label": "Diet Type",
+   "options": [
+    "Regular",
+    "Vegetarian",
+    "Vegan",
+    "Pescatarian",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "living_situation",
+   "fieldtype": "Select",
+   "label": "Living Situation",
+   "options": [
+    "Alone",
+    "With Family",
+    "With Spouse",
+    "Assisted Living",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "occupational_hazards",
+   "fieldtype": "Text",
+   "label": "Occupational Hazards"
+  },
+  {
+   "fieldname": "family_history_tab",
+   "fieldtype": "Tab Break",
+   "label": "Family History"
+  },
+  {
+   "fieldname": "family_conditions_section",
+   "fieldtype": "Section Break",
+   "label": "Family Medical Conditions"
+  },
+  {
+   "fieldname": "family_conditions",
+   "fieldtype": "Table",
+   "label": "Family Medical Conditions",
+   "options": "Patient Family History Item"
+  },
+  {
+   "fieldname": "gynecological_history_tab",
+   "fieldtype": "Tab Break",
+   "label": "Gynecological History"
+  },
+  {
+   "fieldname": "gynecological_section",
+   "fieldtype": "Section Break",
+   "label": "Gynecological & Reproductive History"
+  },
+  {
+   "fieldname": "is_female",
+   "fieldtype": "Check",
+   "label": "Applicable",
+   "default": 0
+  },
+  {
+   "fieldname": "menstrual_status",
+   "fieldtype": "Select",
+   "label": "Menstrual Status",
+   "options": [
+    "Pre-menopausal",
+    "Peri-menopausal",
+    "Post-menopausal",
+    "N/A"
+   ]
+  },
+  {
+   "fieldname": "lmp",
+   "fieldtype": "Date",
+   "label": "Last Menstrual Period (LMP)"
+  },
+  {
+   "fieldname": "gravida",
+   "fieldtype": "Int",
+   "label": "Gravida (Total Pregnancies)"
+  },
+  {
+   "fieldname": "para",
+   "fieldtype": "Int",
+   "label": "Para (Live Births)"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contraception_method",
+   "fieldtype": "Data",
+   "label": "Contraception Method"
+  },
+  {
+   "fieldname": "menopause_age",
+   "fieldtype": "Int",
+   "label": "Age at Menopause"
+  },
+  {
+   "fieldname": "hrt_use",
+   "fieldtype": "Select",
+   "label": "HRT Use",
+   "options": [
+    "No",
+    "Current",
+    "Past"
+   ]
+  },
+  {
+   "fieldname": "health_screenings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Health Screenings"
+  },
+  {
+   "fieldname": "screening_section",
+   "fieldtype": "Section Break",
+   "label": "Preventive Health Screenings"
+  },
+  {
+   "fieldname": "last_physical_exam",
+   "fieldtype": "Date",
+   "label": "Last Physical Exam"
+  },
+  {
+   "fieldname": "last_dental_exam",
+   "fieldtype": "Date",
+   "label": "Last Dental Exam"
+  },
+  {
+   "fieldname": "last_eye_exam",
+   "fieldtype": "Date",
+   "label": "Last Eye Exam"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_mammogram",
+   "fieldtype": "Date",
+   "label": "Last Mammogram"
+  },
+  {
+   "fieldname": "last_pap_smear",
+   "fieldtype": "Date",
+   "label": "Last Pap Smear"
+  },
+  {
+   "fieldname": "last_colonoscopy",
+   "fieldtype": "Date",
+   "label": "Last Colonoscopy"
+  },
+  {
+   "fieldname": "immunization_status",
+   "fieldtype": "Select",
+   "label": "Immunization Status",
+   "options": [
+    "Up to Date",
+    "Incomplete",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "additional_information_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Link",
+   "label": "Reviewed By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Date",
+   "label": "Review Date"
+  },
+  {
+   "fieldname": "derived_section",
+   "fieldtype": "Section Break",
+   "label": "Derived"
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "current_weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)",
+   "read_only": true
+  },
+  {
+   "fieldname": "current_height",
+   "fieldtype": "Float",
+   "label": "Height (cm)",
+   "read_only": true
+  },
+  {
+   "fieldname": "current_bmi",
+   "fieldtype": "Float",
+   "label": "BMI",
+   "read_only": true
+  },
+  {
+   "fieldname": "blood_group",
+   "fieldtype": "Data",
+   "label": "Blood Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "completion_score",
+   "fieldtype": "Float",
+   "label": "Completeness %",
+   "read_only": true
+  },
+  {
+   "fieldname": "identified_risk_factors",
+   "fieldtype": "Text",
+   "label": "Risk Factors Noted",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_updated",
+   "fieldtype": "Datetime",
+   "label": "Last Updated",
+   "read_only": true
+  },
+  {
+   "fieldname": "updated_by",
+   "fieldtype": "Data",
+   "label": "Updated By",
+   "read_only": true
+  },
+  {
+   "fieldname": "family_history_diabetes",
+   "fieldtype": "Check",
+   "label": "Family History: Diabetes",
+   "read_only": true
+  },
+  {
+   "fieldname": "family_history_cardiac",
+   "fieldtype": "Check",
+   "label": "Family History: Heart Disease",
+   "read_only": true
+  },
+  {
+   "fieldname": "family_history_cancer",
+   "fieldtype": "Check",
+   "label": "Family History: Cancer",
+   "read_only": true
+  },
+  {
+   "fieldname": "family_history_hypertension",
+   "fieldtype": "Check",
+   "label": "Family History: Hypertension",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Clinical & Outpatient Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "series:MH-.#####",
+ "title_field": "patient_name"
+}

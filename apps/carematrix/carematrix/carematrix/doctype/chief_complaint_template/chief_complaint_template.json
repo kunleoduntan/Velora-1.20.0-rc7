@@ -1,0 +1,403 @@
+{
+ "name": "Chief Complaint Template",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "template_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Template Details"
+  },
+  {
+   "fieldname": "template_section",
+   "fieldtype": "Section Break",
+   "label": "Template Information"
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "label": "Template Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "complaint_category",
+   "fieldtype": "Select",
+   "label": "Complaint Category",
+   "options": [
+    "Pain",
+    "Fever",
+    "Respiratory",
+    "Gastrointestinal",
+    "Cardiovascular",
+    "Neurological",
+    "Musculoskeletal",
+    "Dermatological",
+    "Genitourinary",
+    "Psychiatric",
+    "ENT",
+    "Ophthalmologic",
+    "Other"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "use_count",
+   "fieldtype": "Int",
+   "label": "Use Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_used",
+   "fieldtype": "Datetime",
+   "label": "Last Used",
+   "read_only": true
+  },
+  {
+   "fieldname": "complaint_tab",
+   "fieldtype": "Tab Break",
+   "label": "Chief Complaint"
+  },
+  {
+   "fieldname": "complaint_section",
+   "fieldtype": "Section Break",
+   "label": "Complaint Template"
+  },
+  {
+   "fieldname": "chief_complaint_text",
+   "fieldtype": "Text",
+   "label": "Chief Complaint Text"
+  },
+  {
+   "fieldname": "complaint_description",
+   "fieldtype": "Text",
+   "label": "Complaint Description"
+  },
+  {
+   "fieldname": "hpi_template_tab",
+   "fieldtype": "Tab Break",
+   "label": "HPI Template"
+  },
+  {
+   "fieldname": "hpi_section",
+   "fieldtype": "Section Break",
+   "label": "History of Present Illness"
+  },
+  {
+   "fieldname": "hpi_template",
+   "fieldtype": "Text",
+   "label": "HPI Template"
+  },
+  {
+   "fieldname": "onset_questions",
+   "fieldtype": "Text",
+   "label": "Onset Questions"
+  },
+  {
+   "fieldname": "duration_questions",
+   "fieldtype": "Text",
+   "label": "Duration Questions"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "severity_questions",
+   "fieldtype": "Text",
+   "label": "Severity Questions"
+  },
+  {
+   "fieldname": "aggravating_factors",
+   "fieldtype": "Text",
+   "label": "Aggravating Factors to Ask"
+  },
+  {
+   "fieldname": "relieving_factors",
+   "fieldtype": "Text",
+   "label": "Relieving Factors to Ask"
+  },
+  {
+   "fieldname": "ros_tab",
+   "fieldtype": "Tab Break",
+   "label": "Review of Systems"
+  },
+  {
+   "fieldname": "ros_section",
+   "fieldtype": "Section Break",
+   "label": "Review of Systems Template"
+  },
+  {
+   "fieldname": "associated_symptoms",
+   "fieldtype": "Text",
+   "label": "Associated Symptoms to Screen"
+  },
+  {
+   "fieldname": "review_of_systems_template",
+   "fieldtype": "Text",
+   "label": "Review of Systems Template"
+  },
+  {
+   "fieldname": "examination_tab",
+   "fieldtype": "Tab Break",
+   "label": "Examination"
+  },
+  {
+   "fieldname": "examination_section",
+   "fieldtype": "Section Break",
+   "label": "Examination Template"
+  },
+  {
+   "fieldname": "examination_template",
+   "fieldtype": "Text",
+   "label": "Physical Examination Template"
+  },
+  {
+   "fieldname": "pertinent_positives",
+   "fieldtype": "Text",
+   "label": "Pertinent Positives to Document"
+  },
+  {
+   "fieldname": "pertinent_negatives",
+   "fieldtype": "Text",
+   "label": "Pertinent Negatives to Document"
+  },
+  {
+   "fieldname": "investigations_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigations"
+  },
+  {
+   "fieldname": "investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Recommended Investigations"
+  },
+  {
+   "fieldname": "recommended_labs",
+   "fieldtype": "Text",
+   "label": "Recommended Lab Tests"
+  },
+  {
+   "fieldname": "recommended_imaging",
+   "fieldtype": "Text",
+   "label": "Recommended Imaging"
+  },
+  {
+   "fieldname": "differential_tab",
+   "fieldtype": "Tab Break",
+   "label": "Differential & Red Flags"
+  },
+  {
+   "fieldname": "differential_section",
+   "fieldtype": "Section Break",
+   "label": "Differential Diagnoses"
+  },
+  {
+   "fieldname": "differential_diagnoses",
+   "fieldtype": "Text",
+   "label": "Common Differential Diagnoses"
+  },
+  {
+   "fieldname": "red_flags",
+   "fieldtype": "Text",
+   "label": "Red Flags to Screen"
+  },
+  {
+   "fieldname": "defaults_section",
+   "fieldtype": "Section Break",
+   "label": "Defaults"
+  },
+  {
+   "fieldname": "template_code",
+   "fieldtype": "Data",
+   "label": "Code",
+   "unique": true
+  },
+  {
+   "fieldname": "default_duration",
+   "fieldtype": "Data",
+   "label": "Usual Duration"
+  },
+  {
+   "fieldname": "urgency_level",
+   "fieldtype": "Select",
+   "label": "Urgency",
+   "options": [
+    "Routine",
+    "Urgent",
+    "Emergency"
+   ]
+  },
+  {
+   "fieldname": "follow_up_questions",
+   "fieldtype": "Text",
+   "label": "Follow-up Questions"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:template_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

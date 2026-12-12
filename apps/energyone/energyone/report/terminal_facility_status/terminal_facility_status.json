@@ -1,0 +1,34 @@
+{
+  "name": "Terminal Facilities by Classification and Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Terminal Operations Profile",
+  "description": "Operational terminal/depot profile count by classification and status.",
+  "group_by": [
+    "terminal_classification",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Facilities"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "terminal_classification",
+      "label": "Classification",
+      "fieldtype": "Select",
+      "options": [
+        "Petroleum Depot",
+        "Crude Oil Terminal",
+        "Product Terminal",
+        "Import Terminal",
+        "Export Terminal",
+        "Tank Farm",
+        "Marine Terminal",
+        "Other"
+      ]
+    }
+  ]
+}

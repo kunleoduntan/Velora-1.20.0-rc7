@@ -1,0 +1,8 @@
+.................................................................        [100%]
+65 passed in 68.65s (0:01:08)
+
+
+NexSure 1.0.0a9: uplift checks (Velora 1.20.0rc7 framework, VeloraERP 2.106.33, SQLite)
+- tests/: 67 passed (65 existing and 2 new in tests/test_uplift.py).
+- test_uplift.py: System Manager permissions on all 51 DocTypes and every role published; starter masters added once and not re-added; chart pack applied, then Underwriting Accounting Settings maps the four accounts by name and leaves mapped fields alone.
+- Not run: PostgreSQL, browser, or server installation checks.

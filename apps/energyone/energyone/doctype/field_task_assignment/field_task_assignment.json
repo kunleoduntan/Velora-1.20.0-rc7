@@ -1,0 +1,122 @@
+{
+ "doctype": "DocType",
+ "name": "Field Task Assignment",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Field task assignment with experience profile and checklist references",
+ "fields": [
+  {
+   "fieldname": "task_reference",
+   "label": "Task Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "assigned_to_reference",
+   "label": "Assigned To Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "facility_reference",
+   "label": "Facility Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "profile",
+   "label": "Experience Profile",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "checklist",
+   "label": "Checklist",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "scheduled_start",
+   "label": "Scheduled Start",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "scheduled_end",
+   "label": "Scheduled End",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "priority",
+   "label": "Priority",
+   "fieldtype": "Select",
+   "options": "Low\nNormal\nHigh\nCritical"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nAssigned\nAccepted\nIn Progress\nSubmitted\nReviewed\nCancelled"
+  },
+  {
+   "fieldname": "submission_reference",
+   "label": "Submission Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "review_reference",
+   "label": "Review Reference",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

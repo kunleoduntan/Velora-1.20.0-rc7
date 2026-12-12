@@ -1,0 +1,36 @@
+{
+ "name": "NexEstate Landlord Settlements by Landlord",
+ "module": "NexEstate",
+ "type": "summary",
+ "ref_doctype": "Landlord Settlement",
+ "roles": [
+  "System Manager",
+  "NexEstate Viewer",
+  "NexEstate Administrator"
+ ],
+ "description": "What each landlord has earned and been paid.",
+ "group_by": [
+  "landlord"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "rent_received",
+   "label": "Rent received"
+  },
+  {
+   "fn": "sum",
+   "field": "management_fee",
+   "label": "Management fee"
+  },
+  {
+   "fn": "sum",
+   "field": "net_payable",
+   "label": "Net payable"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

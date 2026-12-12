@@ -1,0 +1,526 @@
+[
+ {
+  "name": "Front Desk Register Book User",
+  "description": "Can work with register & book in Front Desk"
+ },
+ {
+  "name": "Front Desk Register Book Manager",
+  "description": "Can manage and approve register & book in Front Desk"
+ },
+ {
+  "name": "Front Desk Walk In Admission User",
+  "description": "Can work with walk-in & admission in Front Desk"
+ },
+ {
+  "name": "Front Desk Walk In Admission Manager",
+  "description": "Can manage and approve walk-in & admission in Front Desk"
+ },
+ {
+  "name": "Front Desk Pay At The Desk User",
+  "description": "Can work with pay at the desk in Front Desk"
+ },
+ {
+  "name": "Front Desk Pay At The Desk Manager",
+  "description": "Can manage and approve pay at the desk in Front Desk"
+ },
+ {
+  "name": "Front Desk Insurance Authorisation User",
+  "description": "Can work with insurance & authorisation in Front Desk"
+ },
+ {
+  "name": "Front Desk Insurance Authorisation Manager",
+  "description": "Can manage and approve insurance & authorisation in Front Desk"
+ },
+ {
+  "name": "Front Desk Consent Communication User",
+  "description": "Can work with consent & communication in Front Desk"
+ },
+ {
+  "name": "Front Desk Consent Communication Manager",
+  "description": "Can manage and approve consent & communication in Front Desk"
+ },
+ {
+  "name": "Front Desk Clinic Schedules User",
+  "description": "Can work with clinic schedules in Front Desk"
+ },
+ {
+  "name": "Front Desk Clinic Schedules Manager",
+  "description": "Can manage and approve clinic schedules in Front Desk"
+ },
+ {
+  "name": "Front Desk Viewer",
+  "description": "Read-only access to everything in Front Desk"
+ },
+ {
+  "name": "Front Desk Administrator",
+  "description": "Full access to everything in Front Desk"
+ },
+ {
+  "name": "Clinical & Outpatient Daily Operations User",
+  "description": "Can work with daily operations in Clinical & Outpatient"
+ },
+ {
+  "name": "Clinical & Outpatient Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Clinical & Outpatient"
+ },
+ {
+  "name": "Clinical & Outpatient Records User",
+  "description": "Can work with records in Clinical & Outpatient"
+ },
+ {
+  "name": "Clinical & Outpatient Records Manager",
+  "description": "Can manage and approve records in Clinical & Outpatient"
+ },
+ {
+  "name": "Clinical & Outpatient Setup Reference User",
+  "description": "Can work with setup & reference in Clinical & Outpatient"
+ },
+ {
+  "name": "Clinical & Outpatient Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Clinical & Outpatient"
+ },
+ {
+  "name": "Clinical & Outpatient Viewer",
+  "description": "Read-only access to everything in Clinical & Outpatient"
+ },
+ {
+  "name": "Clinical & Outpatient Administrator",
+  "description": "Full access to everything in Clinical & Outpatient"
+ },
+ {
+  "name": "Emergency & Trauma Daily Operations User",
+  "description": "Can work with daily operations in Emergency & Trauma"
+ },
+ {
+  "name": "Emergency & Trauma Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Emergency & Trauma"
+ },
+ {
+  "name": "Emergency & Trauma Records User",
+  "description": "Can work with records in Emergency & Trauma"
+ },
+ {
+  "name": "Emergency & Trauma Records Manager",
+  "description": "Can manage and approve records in Emergency & Trauma"
+ },
+ {
+  "name": "Emergency & Trauma Viewer",
+  "description": "Read-only access to everything in Emergency & Trauma"
+ },
+ {
+  "name": "Emergency & Trauma Administrator",
+  "description": "Full access to everything in Emergency & Trauma"
+ },
+ {
+  "name": "Inpatient, Wards & Nursing Daily Operations User",
+  "description": "Can work with daily operations in Inpatient, Wards & Nursing"
+ },
+ {
+  "name": "Inpatient, Wards & Nursing Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Inpatient, Wards & Nursing"
+ },
+ {
+  "name": "Inpatient, Wards & Nursing Records User",
+  "description": "Can work with records in Inpatient, Wards & Nursing"
+ },
+ {
+  "name": "Inpatient, Wards & Nursing Records Manager",
+  "description": "Can manage and approve records in Inpatient, Wards & Nursing"
+ },
+ {
+  "name": "Inpatient, Wards & Nursing Setup Reference User",
+  "description": "Can work with setup & reference in Inpatient, Wards & Nursing"
+ },
+ {
+  "name": "Inpatient, Wards & Nursing Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Inpatient, Wards & Nursing"
+ },
+ {
+  "name": "Inpatient, Wards & Nursing Viewer",
+  "description": "Read-only access to everything in Inpatient, Wards & Nursing"
+ },
+ {
+  "name": "Inpatient, Wards & Nursing Administrator",
+  "description": "Full access to everything in Inpatient, Wards & Nursing"
+ },
+ {
+  "name": "Theatre & Surgery Daily Operations User",
+  "description": "Can work with daily operations in Theatre & Surgery"
+ },
+ {
+  "name": "Theatre & Surgery Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Theatre & Surgery"
+ },
+ {
+  "name": "Theatre & Surgery Records User",
+  "description": "Can work with records in Theatre & Surgery"
+ },
+ {
+  "name": "Theatre & Surgery Records Manager",
+  "description": "Can manage and approve records in Theatre & Surgery"
+ },
+ {
+  "name": "Theatre & Surgery Setup Reference User",
+  "description": "Can work with setup & reference in Theatre & Surgery"
+ },
+ {
+  "name": "Theatre & Surgery Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Theatre & Surgery"
+ },
+ {
+  "name": "Theatre & Surgery Viewer",
+  "description": "Read-only access to everything in Theatre & Surgery"
+ },
+ {
+  "name": "Theatre & Surgery Administrator",
+  "description": "Full access to everything in Theatre & Surgery"
+ },
+ {
+  "name": "Laboratory Daily Operations User",
+  "description": "Can work with daily operations in Laboratory"
+ },
+ {
+  "name": "Laboratory Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Laboratory"
+ },
+ {
+  "name": "Laboratory Records User",
+  "description": "Can work with records in Laboratory"
+ },
+ {
+  "name": "Laboratory Records Manager",
+  "description": "Can manage and approve records in Laboratory"
+ },
+ {
+  "name": "Laboratory Setup Reference User",
+  "description": "Can work with setup & reference in Laboratory"
+ },
+ {
+  "name": "Laboratory Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Laboratory"
+ },
+ {
+  "name": "Laboratory Viewer",
+  "description": "Read-only access to everything in Laboratory"
+ },
+ {
+  "name": "Laboratory Administrator",
+  "description": "Full access to everything in Laboratory"
+ },
+ {
+  "name": "Radiology & Imaging Daily Operations User",
+  "description": "Can work with daily operations in Radiology & Imaging"
+ },
+ {
+  "name": "Radiology & Imaging Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Radiology & Imaging"
+ },
+ {
+  "name": "Radiology & Imaging Records User",
+  "description": "Can work with records in Radiology & Imaging"
+ },
+ {
+  "name": "Radiology & Imaging Records Manager",
+  "description": "Can manage and approve records in Radiology & Imaging"
+ },
+ {
+  "name": "Radiology & Imaging Setup Reference User",
+  "description": "Can work with setup & reference in Radiology & Imaging"
+ },
+ {
+  "name": "Radiology & Imaging Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Radiology & Imaging"
+ },
+ {
+  "name": "Radiology & Imaging Viewer",
+  "description": "Read-only access to everything in Radiology & Imaging"
+ },
+ {
+  "name": "Radiology & Imaging Administrator",
+  "description": "Full access to everything in Radiology & Imaging"
+ },
+ {
+  "name": "Pharmacy & Medication Daily Operations User",
+  "description": "Can work with daily operations in Pharmacy & Medication"
+ },
+ {
+  "name": "Pharmacy & Medication Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Pharmacy & Medication"
+ },
+ {
+  "name": "Pharmacy & Medication Setup Reference User",
+  "description": "Can work with setup & reference in Pharmacy & Medication"
+ },
+ {
+  "name": "Pharmacy & Medication Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Pharmacy & Medication"
+ },
+ {
+  "name": "Pharmacy & Medication Viewer",
+  "description": "Read-only access to everything in Pharmacy & Medication"
+ },
+ {
+  "name": "Pharmacy & Medication Administrator",
+  "description": "Full access to everything in Pharmacy & Medication"
+ },
+ {
+  "name": "Billing & Revenue Daily Operations User",
+  "description": "Can work with daily operations in Billing & Revenue"
+ },
+ {
+  "name": "Billing & Revenue Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Billing & Revenue"
+ },
+ {
+  "name": "Billing & Revenue Setup Reference User",
+  "description": "Can work with setup & reference in Billing & Revenue"
+ },
+ {
+  "name": "Billing & Revenue Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Billing & Revenue"
+ },
+ {
+  "name": "Billing & Revenue Viewer",
+  "description": "Read-only access to everything in Billing & Revenue"
+ },
+ {
+  "name": "Billing & Revenue Administrator",
+  "description": "Full access to everything in Billing & Revenue"
+ },
+ {
+  "name": "Insurance & HMO Daily Operations User",
+  "description": "Can work with daily operations in Insurance & HMO"
+ },
+ {
+  "name": "Insurance & HMO Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Insurance & HMO"
+ },
+ {
+  "name": "Insurance & HMO Setup Reference User",
+  "description": "Can work with setup & reference in Insurance & HMO"
+ },
+ {
+  "name": "Insurance & HMO Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Insurance & HMO"
+ },
+ {
+  "name": "Insurance & HMO Viewer",
+  "description": "Read-only access to everything in Insurance & HMO"
+ },
+ {
+  "name": "Insurance & HMO Administrator",
+  "description": "Full access to everything in Insurance & HMO"
+ },
+ {
+  "name": "Equipment, Stores & Facilities Daily Operations User",
+  "description": "Can work with daily operations in Equipment, Stores & Facilities"
+ },
+ {
+  "name": "Equipment, Stores & Facilities Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Equipment, Stores & Facilities"
+ },
+ {
+  "name": "Equipment, Stores & Facilities Records User",
+  "description": "Can work with records in Equipment, Stores & Facilities"
+ },
+ {
+  "name": "Equipment, Stores & Facilities Records Manager",
+  "description": "Can manage and approve records in Equipment, Stores & Facilities"
+ },
+ {
+  "name": "Equipment, Stores & Facilities Viewer",
+  "description": "Read-only access to everything in Equipment, Stores & Facilities"
+ },
+ {
+  "name": "Equipment, Stores & Facilities Administrator",
+  "description": "Full access to everything in Equipment, Stores & Facilities"
+ },
+ {
+  "name": "Quality, Safety & Compliance Daily Operations User",
+  "description": "Can work with daily operations in Quality, Safety & Compliance"
+ },
+ {
+  "name": "Quality, Safety & Compliance Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Quality, Safety & Compliance"
+ },
+ {
+  "name": "Quality, Safety & Compliance Records User",
+  "description": "Can work with records in Quality, Safety & Compliance"
+ },
+ {
+  "name": "Quality, Safety & Compliance Records Manager",
+  "description": "Can manage and approve records in Quality, Safety & Compliance"
+ },
+ {
+  "name": "Quality, Safety & Compliance Setup Reference User",
+  "description": "Can work with setup & reference in Quality, Safety & Compliance"
+ },
+ {
+  "name": "Quality, Safety & Compliance Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Quality, Safety & Compliance"
+ },
+ {
+  "name": "Quality, Safety & Compliance Viewer",
+  "description": "Read-only access to everything in Quality, Safety & Compliance"
+ },
+ {
+  "name": "Quality, Safety & Compliance Administrator",
+  "description": "Full access to everything in Quality, Safety & Compliance"
+ },
+ {
+  "name": "Staff & Rosters Daily Operations User",
+  "description": "Can work with daily operations in Staff & Rosters"
+ },
+ {
+  "name": "Staff & Rosters Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Staff & Rosters"
+ },
+ {
+  "name": "Staff & Rosters Records User",
+  "description": "Can work with records in Staff & Rosters"
+ },
+ {
+  "name": "Staff & Rosters Records Manager",
+  "description": "Can manage and approve records in Staff & Rosters"
+ },
+ {
+  "name": "Staff & Rosters Viewer",
+  "description": "Read-only access to everything in Staff & Rosters"
+ },
+ {
+  "name": "Staff & Rosters Administrator",
+  "description": "Full access to everything in Staff & Rosters"
+ },
+ {
+  "name": "Specialty & Remote Care Daily Operations User",
+  "description": "Can work with daily operations in Specialty & Remote Care"
+ },
+ {
+  "name": "Specialty & Remote Care Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Specialty & Remote Care"
+ },
+ {
+  "name": "Specialty & Remote Care Viewer",
+  "description": "Read-only access to everything in Specialty & Remote Care"
+ },
+ {
+  "name": "Specialty & Remote Care Administrator",
+  "description": "Full access to everything in Specialty & Remote Care"
+ },
+ {
+  "name": "Analytics & Administration Daily Operations User",
+  "description": "Can work with daily operations in Analytics & Administration"
+ },
+ {
+  "name": "Analytics & Administration Daily Operations Manager",
+  "description": "Can manage and approve daily operations in Analytics & Administration"
+ },
+ {
+  "name": "Analytics & Administration Records User",
+  "description": "Can work with records in Analytics & Administration"
+ },
+ {
+  "name": "Analytics & Administration Records Manager",
+  "description": "Can manage and approve records in Analytics & Administration"
+ },
+ {
+  "name": "Analytics & Administration Setup Reference User",
+  "description": "Can work with setup & reference in Analytics & Administration"
+ },
+ {
+  "name": "Analytics & Administration Setup Reference Manager",
+  "description": "Can manage and approve setup & reference in Analytics & Administration"
+ },
+ {
+  "name": "Analytics & Administration Viewer",
+  "description": "Read-only access to everything in Analytics & Administration"
+ },
+ {
+  "name": "Analytics & Administration Administrator",
+  "description": "Full access to everything in Analytics & Administration"
+ },
+ {
+  "name": "Accounts User",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Billing Officer",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Biomedical Engineer",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Cashier",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Consultant",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Doctor",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "HMO Officer",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "HR Manager",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Hospital Administrator",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Internal Auditor",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Laboratory Scientist",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Medical Director",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Medical Records Officer",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Midwife",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Nurse",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Pharmacist",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Quality Assurance Officer",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Radiographer",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Receptionist",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Storekeeper",
+  "description": "Role used by carematrix permissions"
+ },
+ {
+  "name": "Theatre Staff",
+  "description": "Role used by carematrix permissions"
+ }
+]

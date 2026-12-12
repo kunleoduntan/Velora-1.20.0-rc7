@@ -1,0 +1,730 @@
+{
+ "name": "Health Insurance Policy",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "policy_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Policy Details"
+  },
+  {
+   "fieldname": "col_policy_left",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "policy_number",
+   "fieldtype": "Data",
+   "label": "Policy Number",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true,
+   "fetch_from": "patient.patient_name"
+  },
+  {
+   "fieldname": "insurance_company",
+   "fieldtype": "Link",
+   "label": "Insurance Company",
+   "options": "Healthcare Insurance Company",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "insurance_company_name",
+   "fieldtype": "Data",
+   "label": "Insurance Company Name",
+   "read_only": true,
+   "fetch_from": "insurance_company.insurance_company_name"
+  },
+  {
+   "fieldname": "col_policy_right",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "policy_status",
+   "fieldtype": "Select",
+   "label": "Policy Status",
+   "options": [
+    "Active",
+    "Pending",
+    "Expired",
+    "Suspended",
+    "Cancelled"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Active"
+  },
+  {
+   "fieldname": "policy_type",
+   "fieldtype": "Select",
+   "label": "Policy Type",
+   "options": [
+    "Individual",
+    "Family",
+    "Group",
+    "Corporate",
+    "Government",
+    "HMO"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "policy_holder_name",
+   "fieldtype": "Data",
+   "label": "Policy Holder Name"
+  },
+  {
+   "fieldname": "relationship_to_patient",
+   "fieldtype": "Select",
+   "label": "Relationship to Patient",
+   "options": [
+    "Self",
+    "Spouse",
+    "Child",
+    "Parent",
+    "Sibling",
+    "Other"
+   ],
+   "default": "Self"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Policy Start Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Policy Expiry Date",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "coverage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Coverage & Benefits"
+  },
+  {
+   "fieldname": "col_coverage_left",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "coverage_percentage",
+   "fieldtype": "Float",
+   "label": "Coverage Percentage (%)",
+   "required": true,
+   "default": 80.0,
+   "description": "Percentage of eligible medical costs covered by the insurer"
+  },
+  {
+   "fieldname": "copay_percentage",
+   "fieldtype": "Float",
+   "label": "Copay Percentage (%)",
+   "default": 20.0,
+   "description": "The patient's co-payment on the covered part: the insurer pays coverage% x (1 - co-pay%)"
+  },
+  {
+   "fieldname": "annual_deductible",
+   "fieldtype": "Currency",
+   "label": "Annual Deductible",
+   "default": 0.0,
+   "description": "Fixed amount patient must pay before insurance coverage begins each year"
+  },
+  {
+   "fieldname": "deductible_met",
+   "fieldtype": "Currency",
+   "label": "Deductible Met This Year",
+   "read_only": true
+  },
+  {
+   "fieldname": "annual_benefit_limit",
+   "fieldtype": "Currency",
+   "label": "Annual Benefit Limit",
+   "description": "Maximum amount insurer will pay per policy year (leave blank for unlimited)"
+  },
+  {
+   "fieldname": "col_coverage_right",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "out_of_pocket_maximum",
+   "fieldtype": "Currency",
+   "label": "Out-of-Pocket Maximum",
+   "description": "Maximum the patient will pay in a policy year; insurer covers 100% beyond this"
+  },
+  {
+   "fieldname": "inpatient_limit",
+   "fieldtype": "Currency",
+   "label": "Inpatient Benefit Limit"
+  },
+  {
+   "fieldname": "outpatient_limit",
+   "fieldtype": "Currency",
+   "label": "Outpatient Benefit Limit"
+  },
+  {
+   "fieldname": "maternity_limit",
+   "fieldtype": "Currency",
+   "label": "Maternity Benefit Limit"
+  },
+  {
+   "fieldname": "dental_limit",
+   "fieldtype": "Currency",
+   "label": "Dental Benefit Limit"
+  },
+  {
+   "fieldname": "optical_limit",
+   "fieldtype": "Currency",
+   "label": "Optical Benefit Limit"
+  },
+  {
+   "fieldname": "pharmacy_limit",
+   "fieldtype": "Currency",
+   "label": "Pharmacy Benefit Limit"
+  },
+  {
+   "fieldname": "preauthorization_required",
+   "fieldtype": "Check",
+   "label": "Pre-Authorisation Required",
+   "default": 1
+  },
+  {
+   "fieldname": "utilisation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Utilisation"
+  },
+  {
+   "fieldname": "col_util_left",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_utilized",
+   "fieldtype": "Currency",
+   "label": "Total Utilised (This Year)",
+   "read_only": true
+  },
+  {
+   "fieldname": "remaining_benefit",
+   "fieldtype": "Currency",
+   "label": "Remaining Benefit",
+   "read_only": true
+  },
+  {
+   "fieldname": "utilization_percentage",
+   "fieldtype": "Float",
+   "label": "Utilisation Percentage",
+   "read_only": true
+  },
+  {
+   "fieldname": "col_util_right",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "active_claims",
+   "fieldtype": "Int",
+   "label": "Active Claims",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_claims_count",
+   "fieldtype": "Int",
+   "label": "Total Claims Submitted",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_claim_date",
+   "fieldtype": "Date",
+   "label": "Last Claim Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_claim_amount",
+   "fieldtype": "Currency",
+   "label": "Last Claim Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "exclusions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Exclusions & Waiting Periods"
+  },
+  {
+   "fieldname": "exclusions",
+   "fieldtype": "Table",
+   "label": "Service Category Exclusions",
+   "options": "Health Insurance Policy Exclusion",
+   "description": "Service categories explicitly excluded from this policy's coverage"
+  },
+  {
+   "fieldname": "sec_waiting",
+   "fieldtype": "Section Break",
+   "label": "Waiting Periods"
+  },
+  {
+   "fieldname": "col_waiting_left",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "general_waiting_days",
+   "fieldtype": "Int",
+   "label": "General Waiting Period (days)",
+   "default": 0
+  },
+  {
+   "fieldname": "maternity_waiting_days",
+   "fieldtype": "Int",
+   "label": "Maternity Waiting Period (days)",
+   "default": 270
+  },
+  {
+   "fieldname": "col_waiting_right",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pre_existing_condition_waiting_days",
+   "fieldtype": "Int",
+   "label": "Pre-Existing Condition Waiting Period (days)",
+   "default": 365
+  },
+  {
+   "fieldname": "covers_pre_existing",
+   "fieldtype": "Check",
+   "label": "Covers Pre-Existing Conditions",
+   "default": 0
+  },
+  {
+   "fieldname": "admin_tab",
+   "fieldtype": "Tab Break",
+   "label": "Administration"
+  },
+  {
+   "fieldname": "col_admin_left",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "group_number",
+   "fieldtype": "Data",
+   "label": "Group / Scheme Number"
+  },
+  {
+   "fieldname": "member_id",
+   "fieldtype": "Data",
+   "label": "Member ID"
+  },
+  {
+   "fieldname": "plan_name",
+   "fieldtype": "Data",
+   "label": "Plan / Tier Name",
+   "description": "e.g. Gold, Silver, Bronze, Comprehensive"
+  },
+  {
+   "fieldname": "broker_name",
+   "fieldtype": "Data",
+   "label": "Broker / Agent Name"
+  },
+  {
+   "fieldname": "broker_phone",
+   "fieldtype": "Data",
+   "label": "Broker Phone"
+  },
+  {
+   "fieldname": "col_admin_right",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "renewal_type",
+   "fieldtype": "Select",
+   "label": "Renewal Type",
+   "options": [
+    "Annual",
+    "Monthly",
+    "One-Time",
+    "Lifetime"
+   ]
+  },
+  {
+   "fieldname": "auto_renewal",
+   "fieldtype": "Check",
+   "label": "Auto Renewal",
+   "default": 1
+  },
+  {
+   "fieldname": "renewal_reminder_days",
+   "fieldtype": "Int",
+   "label": "Renewal Reminder (days before expiry)",
+   "default": 30
+  },
+  {
+   "fieldname": "premium_amount",
+   "fieldtype": "Currency",
+   "label": "Annual Premium Amount"
+  },
+  {
+   "fieldname": "premium_frequency",
+   "fieldtype": "Select",
+   "label": "Premium Payment Frequency",
+   "options": [
+    "Annual",
+    "Semi-Annual",
+    "Quarterly",
+    "Monthly"
+   ]
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Data",
+   "label": "Currency",
+   "default": "NGN",
+   "description": "Optional ERP reference: Currency. Validate in the active backend."
+  },
+  {
+   "fieldname": "documents_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documents & Notes"
+  },
+  {
+   "fieldname": "policy_document",
+   "fieldtype": "Data",
+   "label": "Policy Document (PDF)"
+  },
+  {
+   "fieldname": "member_card",
+   "fieldtype": "Data",
+   "label": "Insurance Card / Member Certificate"
+  },
+  {
+   "fieldname": "expected_turnaround_days",
+   "fieldtype": "Int",
+   "label": "Expected Claims Turnaround (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes / Special Conditions"
+  },
+  {
+   "fieldname": "policy_billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "is_primary",
+   "fieldtype": "Check",
+   "label": "Primary Policy",
+   "default": 1,
+   "description": "Billing uses the primary active policy"
+  },
+  {
+   "fieldname": "waiting_ends",
+   "fieldtype": "Date",
+   "label": "General Waiting Period Ends",
+   "read_only": true
+  },
+  {
+   "fieldname": "category_used_section",
+   "fieldtype": "Section Break",
+   "label": "Benefit Used by Category"
+  },
+  {
+   "fieldname": "inpatient_used",
+   "fieldtype": "Currency",
+   "label": "Inpatient Used",
+   "read_only": true
+  },
+  {
+   "fieldname": "outpatient_used",
+   "fieldtype": "Currency",
+   "label": "Outpatient Used",
+   "read_only": true
+  },
+  {
+   "fieldname": "maternity_used",
+   "fieldtype": "Currency",
+   "label": "Maternity Used",
+   "read_only": true
+  },
+  {
+   "fieldname": "dental_used",
+   "fieldtype": "Currency",
+   "label": "Dental Used",
+   "read_only": true
+  },
+  {
+   "fieldname": "optical_used",
+   "fieldtype": "Currency",
+   "label": "Optical Used",
+   "read_only": true
+  },
+  {
+   "fieldname": "pharmacy_used",
+   "fieldtype": "Currency",
+   "label": "Pharmacy Used",
+   "read_only": true
+  },
+  {
+   "fieldname": "hmo_enrollee_section",
+   "fieldtype": "Section Break",
+   "label": "HMO Enrollee"
+  },
+  {
+   "fieldname": "hmo_plan",
+   "fieldtype": "Link",
+   "label": "HMO Plan",
+   "options": "HMO Plan",
+   "description": "Blank limits and cover below are filled from the plan"
+  },
+  {
+   "fieldname": "enrollee_id",
+   "fieldtype": "Data",
+   "label": "Enrollee ID (the HMO's member number)",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "enrollee_type",
+   "fieldtype": "Select",
+   "label": "Enrollee Type",
+   "options": [
+    "Principal",
+    "Spouse",
+    "Child",
+    "Dependant",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "principal_enrollee_id",
+   "fieldtype": "Data",
+   "label": "Principal's Enrollee ID",
+   "depends_on": "eval:doc.enrollee_type && doc.enrollee_type!=\"Principal\""
+  },
+  {
+   "fieldname": "scheme_or_employer",
+   "fieldtype": "Data",
+   "label": "Scheme / Employer"
+  },
+  {
+   "fieldname": "pcp_facility",
+   "fieldtype": "Data",
+   "label": "Primary Care Provider (facility)"
+  },
+  {
+   "fieldname": "is_our_facility_pcp",
+   "fieldtype": "Check",
+   "label": "We Are the Primary Care Provider"
+  },
+  {
+   "fieldname": "capitated",
+   "fieldtype": "Check",
+   "label": "Paid by Capitation",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_verified_on",
+   "fieldtype": "Datetime",
+   "label": "Last Verified",
+   "read_only": true
+  },
+  {
+   "fieldname": "verification_status",
+   "fieldtype": "Select",
+   "label": "Verification",
+   "options": [
+    "Verified",
+    "Not Verified",
+    "Not Eligible"
+   ],
+   "read_only": true
+  }
+ ],
+ "autoname": "series:HIP-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Accounts User",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Front Desk Insurance Authorisation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Insurance Authorisation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Insurance & HMO Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Insurance & HMO Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

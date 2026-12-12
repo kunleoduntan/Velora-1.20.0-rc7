@@ -1,0 +1,442 @@
+{
+ "name": "Healthcare Regulation",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "regulation_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Regulation Information"
+  },
+  {
+   "fieldname": "regulation_name",
+   "fieldtype": "Data",
+   "label": "Regulation Name",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "regulation_type",
+   "fieldtype": "Select",
+   "label": "Regulation Type",
+   "options": [
+    "Licensing Standard",
+    "Accreditation Standard",
+    "Clinical Practice Guideline",
+    "Patient Safety Standard",
+    "Infection Control Regulation",
+    "Medication Management Standard",
+    "Facility Safety Requirement",
+    "Privacy & Confidentiality",
+    "Laboratory Standard",
+    "Radiology Standard",
+    "Emergency Preparedness",
+    "Human Resources Requirement",
+    "Training Requirement",
+    "Quality Improvement Standard",
+    "Corporate Compliance",
+    "Other"
+   ],
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "regulatory_body",
+   "fieldtype": "Select",
+   "label": "Regulatory Body",
+   "options": [
+    "Ministry of Health",
+    "Joint Commission International (JCI)",
+    "Healthcare Facilities Accreditation Program",
+    "Center for Medicare & Medicaid Services (CMS)",
+    "Occupational Safety and Health Administration",
+    "College of American Pathologists",
+    "American Association of Blood Banks",
+    "The Joint Commission",
+    "National Committee for Quality Assurance",
+    "DNV GL Healthcare",
+    "Local Health Authority",
+    "Professional Licensing Board",
+    "Other"
+   ],
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "regulation_code",
+   "fieldtype": "Data",
+   "label": "Regulation Code / Reference"
+  },
+  {
+   "fieldname": "jurisdiction",
+   "fieldtype": "Data",
+   "label": "Jurisdiction"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date",
+   "required": true
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiry / Renewal Date"
+  },
+  {
+   "fieldname": "days_to_expiry",
+   "fieldtype": "Int",
+   "label": "Days to Expiry",
+   "read_only": true
+  },
+  {
+   "fieldname": "is_overdue",
+   "fieldtype": "Check",
+   "label": "Is Overdue",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "last_amendment_date",
+   "fieldtype": "Date",
+   "label": "Last Amendment Date"
+  },
+  {
+   "fieldname": "regulation_status",
+   "fieldtype": "Select",
+   "label": "Regulation Status",
+   "options": [
+    "Draft",
+    "Active",
+    "Under Review",
+    "Expiring Soon",
+    "Expired",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "documentation_section",
+   "fieldtype": "Section Break",
+   "label": "Documentation"
+  },
+  {
+   "fieldname": "regulation_document",
+   "fieldtype": "Data",
+   "label": "Regulation Document"
+  },
+  {
+   "fieldname": "regulation_summary",
+   "fieldtype": "Text",
+   "label": "Regulation Summary"
+  },
+  {
+   "fieldname": "key_provisions",
+   "fieldtype": "Text",
+   "label": "Key Provisions"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "applicable_departments",
+   "fieldtype": "JSON",
+   "label": "Applicable Departments"
+  },
+  {
+   "fieldname": "applicable_facilities",
+   "fieldtype": "JSON",
+   "label": "Applicable Facilities"
+  },
+  {
+   "fieldname": "compliance_requirements_tab",
+   "fieldtype": "Tab Break",
+   "label": "Compliance Requirements"
+  },
+  {
+   "fieldname": "compliance_requirements",
+   "fieldtype": "Table",
+   "label": "Compliance Requirements",
+   "options": "Compliance Requirement Detail",
+   "required": true
+  },
+  {
+   "fieldname": "compliance_summary_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance Summary"
+  },
+  {
+   "fieldname": "compliance_score",
+   "fieldtype": "Float",
+   "label": "Compliance Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "compliance_level",
+   "fieldtype": "Select",
+   "label": "Compliance Level",
+   "options": [
+    "Fully Compliant",
+    "Substantially Compliant",
+    "Partially Compliant",
+    "Non-Compliant",
+    "Not Assessed"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "total_requirements",
+   "fieldtype": "Int",
+   "label": "Total Requirements",
+   "read_only": true
+  },
+  {
+   "fieldname": "compliant_count",
+   "fieldtype": "Int",
+   "label": "Compliant Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "partial_count",
+   "fieldtype": "Int",
+   "label": "Partially Compliant Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "non_compliant_count",
+   "fieldtype": "Int",
+   "label": "Non-Compliant Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "overdue_requirements",
+   "fieldtype": "Int",
+   "label": "Overdue Requirements",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_non_compliant",
+   "fieldtype": "Int",
+   "label": "Critical Non-Compliant",
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_immediate_action",
+   "fieldtype": "Check",
+   "label": "Requires Immediate Action",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "audit_section",
+   "fieldtype": "Section Break",
+   "label": "Audit & Oversight"
+  },
+  {
+   "fieldname": "last_audit_date",
+   "fieldtype": "Date",
+   "label": "Last Audit Date"
+  },
+  {
+   "fieldname": "last_audit_reference",
+   "fieldtype": "Data",
+   "label": "Last Audit Reference"
+  },
+  {
+   "fieldname": "last_audit_doctype",
+   "fieldtype": "Data",
+   "label": "Last Audit Doctype",
+   "hidden": true
+  },
+  {
+   "fieldname": "next_audit_date",
+   "fieldtype": "Date",
+   "label": "Next Scheduled Audit"
+  },
+  {
+   "fieldname": "days_to_next_audit",
+   "fieldtype": "Int",
+   "label": "Days to Next Audit",
+   "read_only": true
+  },
+  {
+   "fieldname": "audit_overdue",
+   "fieldtype": "Check",
+   "label": "Audit Overdue",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "audit_findings",
+   "fieldtype": "Text",
+   "label": "Audit Findings"
+  },
+  {
+   "fieldname": "corrective_action_plan",
+   "fieldtype": "Text",
+   "label": "Corrective Action Plan"
+  },
+  {
+   "fieldname": "responsible_officer",
+   "fieldtype": "Data",
+   "label": "Responsible Officer"
+  },
+  {
+   "fieldname": "action_tracking_tab",
+   "fieldtype": "Tab Break",
+   "label": "Action Tracking"
+  },
+  {
+   "fieldname": "action_items",
+   "fieldtype": "Table",
+   "label": "Action Items",
+   "options": "Regulation Action Item"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments & Evidence"
+  },
+  {
+   "fieldname": "supporting_documents",
+   "fieldtype": "Table",
+   "label": "Supporting Documents",
+   "options": "Evidence Attachments"
+  },
+  {
+   "fieldname": "compliance_evidence",
+   "fieldtype": "Table",
+   "label": "Compliance Evidence",
+   "options": "Healthcare Compliance Evidence"
+  },
+  {
+   "fieldname": "dashboard_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard"
+  }
+ ],
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Analytics & Administration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Analytics & Administration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "autoname": "series:HCR-.#####"
+}

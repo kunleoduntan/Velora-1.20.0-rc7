@@ -1,0 +1,13 @@
+<style>
+.rc{font-family:{{ brand.font_stack|safe }};max-width:80mm;margin:0 auto;font-size:11px;color:#111}
+.rc h1{font-size:15px;text-align:center;margin:4px 0;color:{{ brand.primary }}}
+.rc .c{text-align:center}.rc hr{border:0;border-top:1px dashed #666;margin:8px 0}
+.rc table{width:100%;border-collapse:collapse}.rc td{padding:2px 0}.rc .r{text-align:right}
+.rc .big{font-size:14px;font-weight:700}
+</style>
+<span data-brand-header hidden></span><span data-brand-footer hidden></span>
+<div class="rc"><div class="c">{{ brand.logo_html }}</div><h1>{{ brand.company_name }}</h1><div class="c">{{ brand.address }}<br>{{ brand.phone }}</div><hr>
+<div>{{ doc.doctype or "Receipt" }} <b>{{ doc.name }}</b></div><div>{{ doc.posting_date }} · {{ doc.customer_name or doc.customer or doc.party }}</div><hr>
+<table>{% for row in doc.items %}<tr><td>{{ row.item_name or row.description or row.item_code }}<br><small>{{ row.qty or row.quantity }} × {{ row.get_formatted("rate") }}</small></td><td class="r">{{ row.get_formatted("amount") }}</td></tr>{% endfor %}</table><hr>
+<table><tr><td class="big">Total</td><td class="r big">{{ doc.get_formatted("grand_total") or doc.get_formatted("amount") }}</td></tr></table><hr>
+<div class="c">{{ brand.tagline or "Thank you" }}</div></div>

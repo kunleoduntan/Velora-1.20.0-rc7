@@ -1,0 +1,107 @@
+{
+ "schoolone-foundation": {
+  "order": [
+   "Institution",
+   "Student and staff",
+   "Admissions",
+   "Enrollment & nursery",
+   "Academic planning",
+   "Assessment",
+   "Digital learning",
+   "Fees and billing",
+   "Library",
+   "Transport",
+   "Hostel and boarding",
+   "Health and welfare",
+   "Discipline and activities",
+   "Meals",
+   "Self-service access",
+   "Enrolment and admissions reports",
+   "Fees reports",
+   "Academic reports",
+   "Student services reports",
+   "Business insight reports"
+  ],
+  "split": {
+   "Student services": [
+    [
+     "Library",
+     [
+      "library"
+     ]
+    ],
+    [
+     "Transport",
+     [
+      "transport"
+     ]
+    ],
+    [
+     "Hostel and boarding",
+     [
+      "hostel"
+     ]
+    ],
+    [
+     "Health and welfare",
+     [
+      "medical",
+      "clinic"
+     ]
+    ],
+    [
+     "Discipline and activities",
+     [
+      "disciplin",
+      "activity",
+      "activities"
+     ]
+    ],
+    [
+     "Meals",
+     [
+      "meal"
+     ]
+    ]
+   ],
+   "School management reports": [
+    [
+     "Enrolment and admissions reports",
+     [
+      "enrollment",
+      "enrolment",
+      "admission",
+      "attendance"
+     ]
+    ],
+    [
+     "Fees reports",
+     [
+      "fee",
+      "billing"
+     ]
+    ],
+    [
+     "Academic reports",
+     [
+      "academic",
+      "subject",
+      "teacher",
+      "nursery"
+     ]
+    ],
+    [
+     "Student services reports",
+     [
+      "library",
+      "transport",
+      "hostel",
+      "clinic",
+      "meal"
+     ]
+    ]
+   ]
+  },
+  "rest": "More records"
+ }
+}

@@ -1,0 +1,40 @@
+# Velora v1.20.0-rc6 — Final Visualisation Centre completion candidate
+
+Baseline: exact `velora-v1.20.0-rc5-module-dashboards-integrated-source.zip`. Framework version 1.20.0rc6; Velora Admin 1.9.4, ProjectOne 2.25.5. ERP 2.106.32, CareMatrix 2.7.2, EnergyOne 0.88.10 and Governance 11.12.2 unchanged in business functionality. Six bundled app compatibility declarations and built-in Notification/Search requirements admit this candidate. Future releases must update these explicit bounds. No additional DocTypes, GL posting changes or alternative financial engine.
+
+## Changes
+
+- Company-published dashboard arrangements use existing company-local report layout storage with a reserved key namespace and owner. System Manager or Administrator can publish; all other authenticated users may load an arrangement filtered to currently accessible registered reports. Private preference endpoints reject reserved keys; the client also checks module membership on load. Personal settings are not overwritten; load is explicit, not forced. Stored data is limited to up to four report names and their validated widths/heights. No business data, user filters or permission grants are stored. Publication is administrator-controlled, not an approval workflow; publication revision history, departmental sharing and fine-grained publishing permissions are not implemented.
+- Eight native declarative reports: Admin Request Status, Admin Renewal Status, Admin Facility Work Orders, Admin Contract Status, Project Portfolio Status, Project Milestone Status, Project Task Status, Project Risk Status. Count/group summaries reuse the framework runner and its row/field permissions; cancelled submittable rows excluded, drafts included. Native grand totals supply KPIs. Counts are operational records, not profitability, budget consumption, schedule progress or earned value. Two populated report tests cover cancellation exclusion, count totals and Excel exports on synthetic records in actual migrated tables; all eight reports execute and reject an unauthorised session. No clinical or accounting data is generated.
+- Additional CareMatrix standalone activity/reconciliation preset with financial-event counts by type/currency and stock-issue counts by grouping/medication. This does not aggregate mixed-currency amounts, compare medication quantities, certify balances or replace ERP stock/financial reports. Existing clinical and HMO presets retained.
+- EnergyOne asset reliability and integration preset based on Maintenance Request Summary, Maintenance Work Order Summary, Operational Exceptions by Facility and Integration Reconciliation Summary, with record counts, not inferred throughput or loss. Existing native reports are reused; no production unit aggregation.
+- Financial statement panel selects a saved layout automatically only when exactly one is accessible. A sole numeric statement column can select native highlighted rows on execution; selecting another published column updates its highlighted rows. Manual indicator selection and native comparison columns remain. No automatic chart-of-accounts mappings, new ratio calculation or default statutory layouts generated. Native budget and financial statements remain authoritative.
+- Native browser Fullscreen API presentation toggle, responsive presentation stylesheet and clear fallback error; no claim of browser acceptance. Existing sizing, drag ordering, personal persistence, foreground refresh and separate module pages retained.
+- Chart projection traverses the result once and retains only the first 12 detail rows and total detail count, rather than allocating an entire data-row list and prefix map. 10,001-row logic case passed; no whole-query or browser load benchmark. Existing grouped labels, signed values, zero and missing values retained.
+- Packaging corrected: Admin wheel initially omitted report JSON definitions. Added package-data declaration. Release asset verifier now verifies registered report JSON byte-for-byte alongside DocType JSON and JS. Built-in Notification/Search initially rejected the prerelease framework during installed-wheel quickstart; updated their explicit compatibility bounds, not generic prerelease validation. The installed-wheel diagnostic then passed.
+
+## Batches 41–50
+
+41: Native saved statement selection/highlight improvements; configured layouts still required.
+42: Native budget/variance and personal target comparisons retained; approved corporate KPI target/threshold configuration and server automation deferred.
+43: Company-published layout implemented; department-level sharing and approval/version history deferred.
+44: Administration four native summary reports; existing procurement reports retained. Advanced supplier SLA/contract cost analysis not newly implemented.
+45: Four ProjectOne delivery/risk status reports; project profitability and earned-value dashboard integration deferred.
+46: Existing CareMatrix hospital dashboard expanded with financial-event and stock-issue activity counts; comprehensive clinical/security qualification and live financial reconciliation remain outstanding.
+47: EnergyOne operational reliability and integration preset added; live telemetry and comprehensive command centre qualification outstanding.
+48: Full-screen presentation source and responsive styles added; browser validation outstanding.
+49: Bounded chart projection, permission checks, report asset verification; full large-data query and browser benchmarking outstanding.
+50: Targeted regression, two full app suites and installed-wheel diagnostic complete; production release gate blocked at prerequisites.
+
+## Executed validation
+
+- Final selected framework SQLite and quickstart suite: 41 passed (report preferences, hub metadata, financial layouts/providers, built-in version compatibility and source quickstart).
+- Full Velora Admin suite: 69 passed; full ProjectOne suite: 276 passed. Both executed before final built-in compatibility declaration and additional chart-only edits. New actual migrated-table report test included in Admin suite; eight reports executed, populated totals and Excel exports for two, unauthorised access rejected for all eight.
+- Executive JS/TS logic: 63 test/assertion groups (55 baseline + 8 rc6). Existing visualisation 18, report layout 14, automatic navigation 8, session restoration 8. Total 111 frontend logic tests/groups. Six changed TS/TSX files syntax-transpiled, not full typecheck. No live browser claim.
+- Python AST and JSON parse checks: 3,450 Python files, 1,444 JSON files, all successful (source archive baseline plus new report packages). Static preflight 0 errors, 0 warnings. No retired Frappe UI assets detected.
+- Final installed-wheel diagnostic: 7 wheels built, all nine package imports succeeded from isolated installed directory, clean SQLite framework quickstart succeeded. Byte-for-byte asset verification: 119 native JS files, 1,104 DocType definitions and 272 report definitions. This diagnostic retained the historical Desk; it is not an all-app production deployment qualification.
+- Full release gate attempted; blocked at prerequisite checks: psycopg unavailable, offline npm cache incomplete, no dedicated disposable PostgreSQL QA database. Chromium available. No full React build, browser/print qualification, PostgreSQL concurrency, all-app regression, upgrade/recovery or production sign-off.
+
+## Closure recommendation
+
+Freeze this bounded visualisation enhancement at rc6 and handle remaining requirements as explicitly controlled backlog/maintenance, not another open-ended feature programme. Do not deploy updated backend with the old compiled Desk. On provisioned isolated staging run `sh scripts/release_gate.sh`; only a fresh build and actual passed qualification permit installation approval. Never point the PostgreSQL gate at production. CareMatrix remains independently installable, and existing unresolved clinical and historical financial reconciliation constraints are unchanged. Candidate versions are not production certified.

@@ -1,0 +1,22 @@
+{
+  "name": "Tank Transfer Variance",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Tank Transfer Operation",
+  "description": "Tank Transfer Variance \u2014 operational measurement reporting only.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Transfers"
+    },
+    {
+      "fn": "sum",
+      "field": "discrepancy_volume",
+      "label": "Discrepancy Volume"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Project Milestone Status",
+  "module": "Projects",
+  "type": "summary",
+  "ref_doctype": "Project Milestone",
+  "description": "Current authorised Project Milestone records grouped by status. Counts include draft records where applicable; cancelled submittable records excluded.",
+  "group_by": [
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

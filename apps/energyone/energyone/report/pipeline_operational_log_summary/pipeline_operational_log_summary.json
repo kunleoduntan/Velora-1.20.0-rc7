@@ -1,0 +1,22 @@
+{
+  "name": "Pipeline Operational Log Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Pipeline Operational Log",
+  "description": "Pipeline Operational Log Summary midstream operational report.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Logs"
+    },
+    {
+      "fn": "sum",
+      "field": "flow_volume",
+      "label": "Measured Flow Volume"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Tenant Guarantor",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "tenant_application",
+      "label": "Tenant Application",
+      "fieldtype": "Link",
+      "options": "Tenant Application",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "guarantor_name",
+      "label": "Guarantor Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "relationship",
+      "label": "Relationship to Applicant",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "phone",
+      "label": "Phone",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "email",
+      "label": "Email",
+      "fieldtype": "Data",
+      "options": "Email"
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "Employment & ID",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "employer",
+      "label": "Employer",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "monthly_income",
+      "label": "Monthly Income (NGN)",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "address",
+      "label": "Address",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "id_document",
+      "label": "ID Document",
+      "fieldtype": "Attach"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Property Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

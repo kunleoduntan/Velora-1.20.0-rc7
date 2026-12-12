@@ -1,0 +1,32 @@
+{
+  "name": "Utility Tariff Band",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "band_from",
+      "fieldtype": "Float",
+      "label": "From (units)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "band_to",
+      "fieldtype": "Float",
+      "label": "To (units)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rate_per_unit",
+      "fieldtype": "Currency",
+      "label": "Rate per Unit (NGN)",
+      "required": true,
+      "in_list_view": true
+    }
+  ],
+  "permissions": []
+}

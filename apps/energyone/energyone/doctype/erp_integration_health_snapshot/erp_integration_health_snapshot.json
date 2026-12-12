@@ -1,0 +1,168 @@
+{
+ "name": "ERP Integration Health Snapshot",
+ "module": "EnergyOne",
+ "description": "Operational integration health, backlog, failure and reconciliation monitoring snapshot.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "integration_name",
+   "fieldtype": "Data",
+   "label": "Integration Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "integration_type",
+   "fieldtype": "Select",
+   "label": "Integration Type",
+   "options": "ERP Adapter\nTelemetry\nExternal API\nFile Exchange\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "integration_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Healthy\nDegraded\nFailed\nDisabled\nUnknown",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "checked_at",
+   "fieldtype": "Datetime",
+   "label": "Checked At",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "last_success_at",
+   "fieldtype": "Datetime",
+   "label": "Last Successful Event"
+  },
+  {
+   "fieldname": "last_failure_at",
+   "fieldtype": "Datetime",
+   "label": "Last Failure"
+  },
+  {
+   "fieldname": "pending_count",
+   "fieldtype": "Int",
+   "label": "Pending Events"
+  },
+  {
+   "fieldname": "failed_count",
+   "fieldtype": "Int",
+   "label": "Failed Events"
+  },
+  {
+   "fieldname": "retry_count",
+   "fieldtype": "Int",
+   "label": "Retry Count"
+  },
+  {
+   "fieldname": "error_reference",
+   "fieldtype": "Data",
+   "label": "Error Reference"
+  },
+  {
+   "fieldname": "capability_summary",
+   "fieldtype": "Text",
+   "label": "Capability Summary"
+  },
+  {
+   "fieldname": "reconciliation_status",
+   "fieldtype": "Select",
+   "label": "Reconciliation Status",
+   "options": "Not Run\nMatched\nDifferences\nFailed",
+   "required": true
+  },
+  {
+   "fieldname": "reconciliation_reference",
+   "fieldtype": "Data",
+   "label": "Reconciliation Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Commercial & Finance Integration Erp Integration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Commercial & Finance Integration Erp Integration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Commercial & Finance Integration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Commercial & Finance Integration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:IHS-.YYYY.-.#####"
+}

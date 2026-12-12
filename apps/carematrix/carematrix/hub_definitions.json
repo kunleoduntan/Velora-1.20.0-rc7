@@ -1,0 +1,1358 @@
+[
+ {
+  "id": "front-desk",
+  "title": "Front Desk",
+  "blurb": "Reception from start to finish: register, book, check in, collect payment, verify insurance and take consent",
+  "icon": "person",
+  "color": "#2563eb",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Register & Book",
+    "doctypes": [
+     "Healthcare Patient",
+     "Patient Appointment",
+     "Patient Referral"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Walk-in & Admission",
+    "doctypes": [
+     "Emergency Visit",
+     "Patient Admission"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Pay at the Desk",
+    "doctypes": [
+     "Patient Payment",
+     "Patient Invoice"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Insurance & Authorisation",
+    "doctypes": [
+     "Health Insurance Policy",
+     "HMO Authorization"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Consent & Communication",
+    "doctypes": [
+     "Patient Consent",
+     "Patient Consent Form",
+     "Patient Communication"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Clinic Schedules",
+    "doctypes": [
+     "Practitioner Schedule",
+     "Practitioner Availability",
+     "Appointment Type",
+     "Practitioner Specialization"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Desk Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Appointment Activity",
+     "CareMatrix Invoice Activity"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "appointments-by-status",
+    "kind": "status",
+    "target": "Patient Appointment",
+    "label": "Appointments by status"
+   },
+   {
+    "id": "waiting-to-be-seen",
+    "kind": "metric",
+    "target": "Patient Appointment",
+    "label": "Checked in, waiting to be seen",
+    "operation": "count",
+    "unit": "records",
+    "description": "Patients who have arrived and are still waiting for the clinician.",
+    "filters": [
+     [
+      "status",
+      "=",
+      "Checked In"
+     ]
+    ]
+   },
+   {
+    "id": "deposits-outstanding",
+    "kind": "metric",
+    "target": "Patient Appointment",
+    "label": "Deposits outstanding",
+    "operation": "count",
+    "unit": "records",
+    "description": "Booked appointments whose deposit has not been paid.",
+    "filters": [
+     [
+      "status",
+      "in",
+      [
+       "Scheduled",
+       "Confirmed"
+      ]
+     ],
+     [
+      "deposit_status",
+      "=",
+      "Outstanding"
+     ]
+    ]
+   },
+   {
+    "id": "appointments-30d",
+    "kind": "metric",
+    "target": "Patient Appointment",
+    "label": "Appointments, last 30 days",
+    "operation": "count",
+    "unit": "records",
+    "description": "Appointments that were booked, seen or completed in the period.",
+    "date_field": "appointment_date",
+    "filters": [
+     [
+      "status",
+      "in",
+      [
+       "Scheduled",
+       "Confirmed",
+       "Checked In",
+       "In Progress",
+       "Completed"
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "no-shows-30d",
+    "kind": "metric",
+    "target": "Patient Appointment",
+    "label": "No-shows, last 30 days",
+    "operation": "count",
+    "unit": "records",
+    "description": "Patients who did not arrive for a booked appointment.",
+    "date_field": "appointment_date",
+    "filters": [
+     [
+      "status",
+      "=",
+      "No Show"
+     ]
+    ]
+   },
+   {
+    "id": "new-patients-30d",
+    "kind": "metric",
+    "target": "Healthcare Patient",
+    "label": "New patients, last 30 days",
+    "operation": "count",
+    "unit": "records",
+    "description": "Patients registered in the period.",
+    "date_field": "registration_date"
+   },
+   {
+    "id": "emergency-arrivals",
+    "kind": "metric",
+    "target": "Emergency Visit",
+    "label": "Emergency arrivals awaiting triage",
+    "operation": "count",
+    "unit": "records",
+    "description": "Emergency visits that have arrived and are not yet triaged.",
+    "filters": [
+     [
+      "visit_status",
+      "=",
+      "Arrived"
+     ]
+    ]
+   },
+   {
+    "id": "payments-awaiting-approval",
+    "kind": "metric",
+    "target": "Patient Payment",
+    "label": "Payments awaiting approval",
+    "operation": "count",
+    "unit": "records",
+    "description": "Patient payments held for finance approval before they post.",
+    "filters": [
+     [
+      "approval_status",
+      "=",
+      "Pending Approval"
+     ]
+    ]
+   },
+   {
+    "id": "invoices-unpaid",
+    "kind": "metric",
+    "target": "Patient Invoice",
+    "label": "Invoices still owed",
+    "operation": "count",
+    "unit": "records",
+    "description": "Submitted patient invoices that are unpaid or part-paid.",
+    "filters": [
+     [
+      "payment_status",
+      "in",
+      [
+       "Unpaid",
+       "Partially Paid"
+      ]
+     ]
+    ],
+    "submitted_only": true
+   },
+   {
+    "id": "authorisations-requested",
+    "kind": "metric",
+    "target": "HMO Authorization",
+    "label": "Authorisations awaiting a decision",
+    "operation": "count",
+    "unit": "records",
+    "description": "HMO authorisation requests sent and not yet answered.",
+    "filters": [
+     [
+      "status",
+      "=",
+      "Requested"
+     ]
+    ]
+   },
+   {
+    "id": "policies-unverified",
+    "kind": "metric",
+    "target": "Health Insurance Policy",
+    "label": "Policies not yet verified",
+    "operation": "count",
+    "unit": "records",
+    "description": "Insurance policies that still need eligibility verification.",
+    "filters": [
+     [
+      "verification_status",
+      "=",
+      "Not Verified"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clinical",
+  "title": "Clinical & Outpatient",
+  "blurb": "Encounters, diagnoses, observations, orders and telemedicine",
+  "icon": "activity",
+  "color": "#0891b2",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Patient Encounter",
+     "Medical Consultation",
+     "Clinical Order",
+     "Telemedicine Consultation",
+     "Clinical Alert"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Clinical Diagnosis",
+     "Clinical Observation",
+     "Patient Problem List",
+     "Allergy Intolerance",
+     "Patient Medical History",
+     "Medical Certificate"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Treatment Protocol",
+     "Clinical Pathway",
+     "Care Plan Template",
+     "Care Team",
+     "Clinical Documentation",
+     "Clinical Documentation Template",
+     "Clinical Examination Template",
+     "Chief Complaint Template",
+     "Doctor Consultation Template",
+     "Clinical Symptom",
+     "Clinical Score",
+     "Clinical Score Type",
+     "Clinical Result",
+     "Diagnosis",
+     "Diagnosis Category",
+     "Body Part",
+     "Patient Education",
+     "Patient Growth Chart",
+     "Patient Immunization Record",
+     "Follow-up Task Tracker",
+     "Procedure Category"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Appointments by Practitioner"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Patient Encounter",
+    "label": "Patient Encounter records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "Patient Encounter",
+    "label": "Encounters in progress",
+    "operation": "count",
+    "unit": "records",
+    "description": "Encounters in progress.",
+    "filters": [
+     [
+      "encounter_status",
+      "=",
+      "In Progress"
+     ]
+    ]
+   },
+   {
+    "id": "kpi-2",
+    "kind": "metric",
+    "target": "Telemedicine Consultation",
+    "label": "Telemedicine waiting",
+    "operation": "count",
+    "unit": "records",
+    "description": "Telemedicine waiting.",
+    "filters": [
+     [
+      "consultation_status",
+      "=",
+      "Waiting Room"
+     ]
+    ]
+   },
+   {
+    "id": "kpi-3",
+    "kind": "metric",
+    "target": "Clinical Alert",
+    "label": "Critical alerts",
+    "operation": "count",
+    "unit": "records",
+    "description": "Critical alerts.",
+    "filters": [
+     [
+      "alert_status",
+      "in",
+      [
+       "Active",
+       "Acknowledged"
+      ]
+     ],
+     [
+      "alert_priority",
+      "in",
+      [
+       "High",
+       "Critical"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "emergency",
+  "title": "Emergency & Trauma",
+  "blurb": "Triage, emergency visits, resuscitation and ambulance dispatch",
+  "icon": "activity",
+  "color": "#dc2626",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Emergency Visit",
+     "Triage Assessment",
+     "Code Blue Event",
+     "Ambulance Service"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Resuscitation Record",
+     "Trauma Registry",
+     "Patient Assessment"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Emergency Activity"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Emergency Visit",
+    "label": "Emergency Visit records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "Emergency Visit",
+    "label": "In emergency now",
+    "operation": "count",
+    "unit": "records",
+    "description": "In emergency now.",
+    "filters": [
+     [
+      "visit_status",
+      "in",
+      [
+       "Arrived",
+       "Triaged",
+       "In Progress",
+       "Under Observation"
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "kpi-2",
+    "kind": "metric",
+    "target": "Emergency Visit",
+    "label": "Red/Orange waiting",
+    "operation": "count",
+    "unit": "records",
+    "description": "Red/Orange waiting.",
+    "filters": [
+     [
+      "visit_status",
+      "in",
+      [
+       "Arrived",
+       "Triaged"
+      ]
+     ],
+     [
+      "triage_category",
+      "in",
+      [
+       "Resuscitation (Red)",
+       "Emergent (Orange)"
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "kpi-3",
+    "kind": "metric",
+    "target": "Code Blue Event",
+    "label": "Active code blue",
+    "operation": "count",
+    "unit": "records",
+    "description": "Active code blue.",
+    "filters": [
+     [
+      "event_status",
+      "=",
+      "Active"
+     ]
+    ]
+   },
+   {
+    "id": "kpi-4",
+    "kind": "metric",
+    "target": "Ambulance Service",
+    "label": "Ambulances active",
+    "operation": "count",
+    "unit": "records",
+    "description": "Ambulances active.",
+    "filters": [
+     [
+      "service_status",
+      "in",
+      [
+       "Requested",
+       "Dispatched",
+       "En Route",
+       "On Scene",
+       "Transporting"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "inpatient",
+  "title": "Inpatient, Wards & Nursing",
+  "blurb": "Admissions, beds, nursing care, ICU and discharge",
+  "icon": "home",
+  "color": "#7c3aed",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Patient Admission",
+     "Bed",
+     "Patient Discharge",
+     "Medication Administration Record",
+     "Patient Vital Signs Log",
+     "ICU Admission"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Bed Management",
+     "Nursing Care Plan",
+     "Care Plan",
+     "Patient Health Event",
+     "Folio Access",
+     "Critical Care Record",
+     "Inpatient Record"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Ward",
+     "Growth Reference",
+     "Nursing Station",
+     "Healthcare Service Unit",
+     "Healthcare Service Unit Type"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Admission Activity",
+     "CareMatrix Admissions by Ward"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Patient Admission",
+    "label": "Patient Admission records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "Patient Discharge",
+    "label": "Planned discharges",
+    "operation": "count",
+    "unit": "records",
+    "description": "Planned discharges.",
+    "filters": [
+     [
+      "discharge_status",
+      "=",
+      "Planned"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "theatre",
+  "title": "Theatre & Surgery",
+  "blurb": "Surgical bookings, theatre lists, anaesthesia and recovery",
+  "icon": "activity",
+  "color": "#0d9488",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Surgery Booking",
+     "Surgery",
+     "OT Booking",
+     "Pre Operative Assessment"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Anesthesia Record",
+     "Post Operative Note",
+     "Surgical Team",
+     "Implant Registry"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Operation Theatre",
+     "Surgical Table",
+     "Surgery Type"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Theatre Activity"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Surgery Booking",
+    "label": "Surgery Booking records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "Surgery",
+    "label": "In theatre now",
+    "operation": "count",
+    "unit": "records",
+    "description": "In theatre now.",
+    "filters": [
+     [
+      "surgery_status",
+      "=",
+      "In Progress"
+     ]
+    ]
+   },
+   {
+    "id": "kpi-2",
+    "kind": "metric",
+    "target": "Surgery Booking",
+    "label": "Emergency bookings pending",
+    "operation": "count",
+    "unit": "records",
+    "description": "Emergency bookings pending.",
+    "filters": [
+     [
+      "surgery_priority",
+      "in",
+      [
+       "Emergency",
+       "Scheduled Emergency"
+      ]
+     ],
+     [
+      "booking_status",
+      "in",
+      [
+       "Scheduled",
+       "Confirmed"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "laboratory",
+  "title": "Laboratory",
+  "blurb": "Test orders, specimens, results, quality control",
+  "icon": "chart",
+  "color": "#16a34a",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Lab Test Request",
+     "Lab Sample Collection",
+     "Lab Test Result"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Lab Quality Control",
+     "Lab Equipment"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Lab Test Master",
+     "Lab Test Category",
+     "Lab Test Group",
+     "Lab Reference Range",
+     "Sample Type",
+     "Partner Facility",
+     "Lab Department"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Laboratory Activity",
+     "CareMatrix Lab Turnaround by Test"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Lab Test Request",
+    "label": "Lab Test Request records"
+   }
+  ]
+ },
+ {
+  "id": "radiology",
+  "title": "Radiology & Imaging",
+  "blurb": "Imaging requests, studies, reports, PACS and partner imaging centres",
+  "icon": "chart",
+  "color": "#4f46e5",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Radiology Request",
+     "Radiology Study",
+     "Radiology Report"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "PACS Integration Log"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Radiology Examination"
+    ],
+    "reports": []
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Radiology Request",
+    "label": "Radiology Request records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "PACS Integration Log",
+    "label": "PACS transfers failed",
+    "operation": "count",
+    "unit": "records",
+    "description": "PACS transfers failed.",
+    "filters": [
+     [
+      "integration_status",
+      "=",
+      "Failed"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "title": "Pharmacy & Medication",
+  "blurb": "Prescriptions, dispensing, stock, formulary",
+  "icon": "bag",
+  "color": "#db2777",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Prescription",
+     "Pharmacy Dispensing",
+     "Medication Order",
+     "Prescription Refill Request"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Healthcare Medication",
+     "Drug Formulary",
+     "Dosage Form",
+     "Route of Administration"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Pharmacy Activity"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Prescription",
+    "label": "Prescription records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "Medication Order",
+    "label": "Orders to verify",
+    "operation": "count",
+    "unit": "records",
+    "description": "Orders to verify.",
+    "filters": [
+     [
+      "order_status",
+      "=",
+      "Pending"
+     ]
+    ]
+   },
+   {
+    "id": "kpi-2",
+    "kind": "metric",
+    "target": "Prescription Refill Request",
+    "label": "Refills awaiting a doctor",
+    "operation": "count",
+    "unit": "records",
+    "description": "Refills awaiting a doctor.",
+    "filters": [
+     [
+      "status",
+      "in",
+      [
+       "Pending",
+       "Under Review"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "billing",
+  "title": "Billing & Revenue",
+  "blurb": "Invoices, payments, tariffs and patient statements",
+  "icon": "bank",
+  "color": "#ca8a04",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Patient Invoice",
+     "Patient Payment",
+     "Billing Statement"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Healthcare Service",
+     "Medical Procedure",
+     "Healthcare Service Type",
+     "Healthcare Price List",
+     "Fee Schedule",
+     "Healthcare Package"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Invoice Activity",
+     "Patient Refund Linkage Review",
+     "CareMatrix Revenue by Month",
+     "CareMatrix Outstanding by Insurer",
+     "CareMatrix Invoices by Payment Status"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Patient Invoice",
+    "label": "Patient Invoice records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "Patient Invoice",
+    "label": "Overdue",
+    "operation": "count",
+    "unit": "records",
+    "description": "Overdue.",
+    "filters": [
+     [
+      "invoice_status",
+      "=",
+      "Overdue"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "insurance",
+  "title": "Insurance & HMO",
+  "blurb": "Insurers, policies, authorisations and claims",
+  "icon": "bank",
+  "color": "#0e7490",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "HMO Verification",
+     "HMO Authorization",
+     "HMO Claim Batch",
+     "HMO Remittance",
+     "HMO Capitation Run",
+     "Insurance Claim",
+     "Health Insurance Policy"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Healthcare Insurance Company",
+     "Insurance Coverage Type",
+     "HMO Plan",
+     "HMO Denial Reason"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Reports",
+    "doctypes": [],
+    "reports": [
+     "CareMatrix Remittance Activity",
+     "HMO Authorization Turnaround",
+     "HMO Denial Analysis",
+     "HMO Receivables Ageing"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "HMO Verification",
+    "label": "HMO Verification records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "HMO Authorization",
+    "label": "Authorizations awaiting the HMO",
+    "operation": "count",
+    "unit": "records",
+    "description": "Authorizations awaiting the HMO.",
+    "filters": [
+     [
+      "status",
+      "=",
+      "Requested"
+     ]
+    ]
+   },
+   {
+    "id": "kpi-2",
+    "kind": "metric",
+    "target": "HMO Claim Batch",
+    "label": "Batches in progress",
+    "operation": "count",
+    "unit": "records",
+    "description": "Batches in progress.",
+    "filters": [
+     [
+      "status",
+      "in",
+      [
+       "Draft",
+       "Validated",
+       "Submitted",
+       "Acknowledged",
+       "Under Vetting",
+       "Partially Paid"
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "kpi-3",
+    "kind": "metric",
+    "target": "Insurance Claim",
+    "label": "Claims to file",
+    "operation": "count",
+    "unit": "records",
+    "description": "Claims to file.",
+    "filters": [
+     [
+      "claim_status",
+      "=",
+      "Draft"
+     ]
+    ]
+   },
+   {
+    "id": "kpi-4",
+    "kind": "metric",
+    "target": "Insurance Claim",
+    "label": "Claims pending",
+    "operation": "count",
+    "unit": "records",
+    "description": "Claims pending.",
+    "filters": [
+     [
+      "claim_status",
+      "in",
+      [
+       "Submitted",
+       "Pending",
+       "Under Review",
+       "Resubmitted"
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "kpi-5",
+    "kind": "metric",
+    "target": "Insurance Claim",
+    "label": "Claims denied",
+    "operation": "count",
+    "unit": "records",
+    "description": "Claims denied.",
+    "filters": [
+     [
+      "claim_status",
+      "in",
+      [
+       "Denied",
+       "Partially Approved"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "facilities",
+  "title": "Equipment, Stores & Facilities",
+  "blurb": "Biomedical equipment, supplies, housekeeping, laundry, diet",
+  "icon": "box",
+  "color": "#475569",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Medical Equipment",
+     "Housekeeping Service",
+     "Laundry Service",
+     "Dietary Service"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Supply Consumption",
+     "Instrument Set"
+    ],
+    "reports": []
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Medical Equipment",
+    "label": "Medical Equipment records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "Medical Equipment",
+    "label": "Equipment out of service",
+    "operation": "count",
+    "unit": "records",
+    "description": "Equipment out of service.",
+    "filters": [
+     [
+      "availability_status",
+      "in",
+      [
+       "Out of Service",
+       "Under Maintenance"
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "kpi-2",
+    "kind": "metric",
+    "target": "Housekeeping Service",
+    "label": "Housekeeping open",
+    "operation": "count",
+    "unit": "records",
+    "description": "Housekeeping open.",
+    "filters": [
+     [
+      "service_status",
+      "in",
+      [
+       "Requested",
+       "Scheduled",
+       "Assigned",
+       "In Progress"
+      ]
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quality",
+  "title": "Quality, Safety & Compliance",
+  "blurb": "Incidents, adverse events, audits, infection control",
+  "icon": "folder",
+  "color": "#ea580c",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Incident Report",
+     "Adverse Event",
+     "Adverse Drug Reaction",
+     "Medical Error Report"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Mortality Review",
+     "Infection Control Record",
+     "Infection Outbreak",
+     "Clinical Audit",
+     "Quality Audit",
+     "Compliance Check",
+     "Patient Satisfaction Survey",
+     "Clinical Audit Trail",
+     "Infection Control Log",
+     "Patient Survey"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Quality Indicator",
+     "Accreditation"
+    ],
+    "reports": []
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Incident Report",
+    "label": "Incident Report records"
+   }
+  ]
+ },
+ {
+  "id": "staff",
+  "title": "Staff & Rosters",
+  "blurb": "Practitioners, shift schedules and rosters",
+  "icon": "person",
+  "color": "#0369a1",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Staff Roster",
+     "Healthcare Shift Schedule"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Healthcare Practitioner",
+     "Staff Communication"
+    ],
+    "reports": []
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Staff Roster",
+    "label": "Staff Roster records"
+   },
+   {
+    "id": "kpi-1",
+    "kind": "metric",
+    "target": "Healthcare Practitioner",
+    "label": "Practitioners on leave",
+    "operation": "count",
+    "unit": "records",
+    "description": "Practitioners on leave.",
+    "filters": [
+     [
+      "status",
+      "=",
+      "On Leave"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "specialty",
+  "title": "Specialty & Remote Care",
+  "blurb": "Therapy, dialysis, oncology, fertility, telemedicine and remote monitoring",
+  "icon": "folder",
+  "color": "#0f766e",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Physical Therapy Session",
+     "Occupational Therapy Session",
+     "Speech Therapy Session",
+     "Cardiac Rehabilitation Session",
+     "Dialysis Session",
+     "Chemotherapy Session",
+     "Fertility Clinic",
+     "Embryology Lab Record",
+     "Virtual Visit",
+     "Remote Patient Monitoring",
+     "Remote Patient Monitoring Record",
+     "Remote Monitoring Alert"
+    ],
+    "reports": []
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Physical Therapy Session",
+    "label": "Physical Therapy Session records"
+   }
+  ]
+ },
+ {
+  "id": "admin",
+  "title": "Analytics & Administration",
+  "blurb": "Dashboards, reports, settings and regulation",
+  "icon": "grid",
+  "color": "#334155",
+  "new_tab": false,
+  "groups": [
+   {
+    "name": "Daily operations",
+    "doctypes": [
+     "Clinical Dashboard",
+     "Healthcare Analytics"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Records",
+    "doctypes": [
+     "Performance Report",
+     "Message Queue"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Setup & reference",
+    "doctypes": [
+     "Healthcare Regulation",
+     "Company Policy Document",
+     "Notification Template",
+     "CareMatrix Settings",
+     "Medical Department",
+     "Medical Specialty"
+    ],
+    "reports": []
+   }
+  ],
+  "overview": [
+   {
+    "id": "count-primary",
+    "kind": "count",
+    "target": "Clinical Dashboard",
+    "label": "Clinical Dashboard records"
+   }
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "Drilling Operation Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Drilling Operation",
+  "description": "Drilling Operation Summary upstream drilling operations report.",
+  "group_by": [
+    "well",
+    "operation_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Operations"
+    }
+  ]
+}

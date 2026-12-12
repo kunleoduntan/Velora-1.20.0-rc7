@@ -1,0 +1,31 @@
+Qualification evidence — rc7 updated baseline
+
+Framework permissions/link/navigation API tests
+.........................                                                [100%]
+25 passed in 1.86s
+
+Catalogue efficiency and security tests
+........                                                                 [100%]
+8 passed in 2.12s
+
+ERP advance application/refund/reversal
+....                                                                     [100%]
+4 passed in 10.94s
+
+PMSOne integration group
+....                                                                     [100%]
+4 passed in 9.42s
+
+PMSOne regression group 1
+..................................                                       [100%]
+34 passed in 22.47s
+
+PMSOne regression group 2
+.............................                                            [100%]
+29 passed in 36.01s
+
+Totals: 33 framework tests, 4 targeted ERP tests, 67 PMSOne tests (104 passing test executions across the recorded groups).
+Initial PMSOne deposit test failed on duplicate seeded account code 2100; test-only blank-chart fixture added and affected tests rerun successfully.
+14 changed TypeScript/TSX files checked by TypeScript transpileModule; PMSOne operations_console.js node --check passed. This is not a full TypeScript typecheck, Vitest run or browser test.
+Frontend npm ci --offline failed: yallist 3.1.1 unavailable in cache. Online npm ci failed with npm exit-handler error. No fresh build generated.
+Not executed: PostgreSQL performance/concurrency, browser UAT, full all-app regression, full database upgrade/recovery, deployment.

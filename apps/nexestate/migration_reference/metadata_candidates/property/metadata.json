@@ -1,0 +1,261 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Property",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "property_id",
+      "label": "Property ID",
+      "fieldtype": "Data",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "naming_series",
+      "label": "Naming Series",
+      "fieldtype": "Select",
+      "options": "PROP-.YYYY.-",
+      "default": "PROP-.YYYY.-"
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "estate",
+      "label": "Estate",
+      "fieldtype": "Link",
+      "options": "Estate",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "phase",
+      "label": "Phase",
+      "fieldtype": "Link",
+      "options": "Estate Phase"
+    },
+    {
+      "fieldname": "zone",
+      "label": "Zone",
+      "fieldtype": "Link",
+      "options": "Estate Zone"
+    },
+    {
+      "fieldname": "street",
+      "label": "Street",
+      "fieldtype": "Link",
+      "options": "Estate Street"
+    },
+    {
+      "fieldname": "building",
+      "label": "Building",
+      "fieldtype": "Link",
+      "options": "Estate Building"
+    },
+    {
+      "fieldname": "floor",
+      "label": "Floor",
+      "fieldtype": "Link",
+      "options": "Estate Floor"
+    },
+    {
+      "fieldname": "section_break_type",
+      "label": "Classification",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "property_type",
+      "label": "Property Type",
+      "fieldtype": "Link",
+      "options": "Property Type",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "classification",
+      "label": "Classification",
+      "fieldtype": "Link",
+      "options": "Property Classification"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "status",
+      "label": "Occupancy Status",
+      "fieldtype": "Select",
+      "options": "Available\nReserved\nSold\nAllocated\nOccupied\nVacant\nUnder Maintenance",
+      "default": "Available",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "ownership_type",
+      "label": "Ownership Type",
+      "fieldtype": "Select",
+      "options": "Company Owned\nLandlord Owned\nSold to Buyer"
+    },
+    {
+      "fieldname": "section_break_dims",
+      "label": "Dimensions & Specs",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "land_size_sqm",
+      "label": "Land Size (sqm)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "building_size_sqm",
+      "label": "Building Size (sqm)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "number_of_rooms",
+      "label": "Number of Rooms",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "bedrooms",
+      "label": "Bedrooms",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "bathrooms",
+      "label": "Bathrooms",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "parking_spaces",
+      "label": "Parking Spaces",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "column_break_3",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "gps_coordinates",
+      "label": "GPS Coordinates",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "property_photo",
+      "label": "Property Photograph",
+      "fieldtype": "Attach Image"
+    },
+    {
+      "fieldname": "floor_plan",
+      "label": "Floor Plan",
+      "fieldtype": "Attach"
+    },
+    {
+      "fieldname": "section_break_val",
+      "label": "Ownership & Valuation",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "current_owner",
+      "label": "Current Owner",
+      "fieldtype": "Dynamic Link",
+      "options": "owner_type"
+    },
+    {
+      "fieldname": "owner_type",
+      "label": "Owner Type",
+      "fieldtype": "Select",
+      "options": "Landlord\nProperty Buyer\nCustomer"
+    },
+    {
+      "fieldname": "current_valuation",
+      "label": "Current Valuation (NGN)",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "last_valuation_date",
+      "label": "Last Valuation Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "section_break_records",
+      "label": "Documents, Valuation & History",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "documents",
+      "label": "Documents",
+      "fieldtype": "Table",
+      "options": "Property Document"
+    },
+    {
+      "fieldname": "valuations",
+      "label": "Valuation History",
+      "fieldtype": "Table",
+      "options": "Property Valuation"
+    },
+    {
+      "fieldname": "ownership_log",
+      "label": "Ownership History",
+      "fieldtype": "Table",
+      "options": "Property Ownership Log"
+    },
+    {
+      "fieldname": "occupancy_log",
+      "label": "Occupancy History",
+      "fieldtype": "Table",
+      "options": "Property Occupancy Log"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "autoname": "field:property_id",
+  "image_field": "property_photo",
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

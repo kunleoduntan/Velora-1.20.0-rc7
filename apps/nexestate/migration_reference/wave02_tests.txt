@@ -1,0 +1,13 @@
+test_amount (test_portfolio.TestPortfolio.test_amount) ... ok
+test_handover (test_portfolio.TestPortfolio.test_handover) ... ok
+test_hierarchy (test_portfolio.TestPortfolio.test_hierarchy) ... ok
+test_periods (test_portfolio.TestPortfolio.test_periods) ... ok
+test_progress (test_portfolio.TestPortfolio.test_progress) ... ok
+test_summary (test_portfolio.TestPortfolio.test_summary) ... ok
+test_title (test_portfolio.TestPortfolio.test_title) ... ok
+test_valuation (test_portfolio.TestPortfolio.test_valuation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

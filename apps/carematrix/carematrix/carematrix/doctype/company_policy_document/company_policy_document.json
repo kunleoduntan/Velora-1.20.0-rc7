@@ -1,0 +1,596 @@
+{
+ "name": "Company Policy Document",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "policy_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Policy Details"
+  },
+  {
+   "fieldname": "policy_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "policy_code",
+   "fieldtype": "Data",
+   "label": "Policy Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "policy_title",
+   "fieldtype": "Data",
+   "label": "Policy Title",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "policy_category",
+   "fieldtype": "Select",
+   "label": "Policy Category",
+   "options": [
+    "Clinical Policy",
+    "Administrative Policy",
+    "HR Policy",
+    "Safety Policy",
+    "Quality Policy",
+    "Compliance Policy",
+    "IT Policy",
+    "Financial Policy",
+    "Operational Policy"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "policy_type",
+   "fieldtype": "Select",
+   "label": "Policy Type",
+   "options": [
+    "Mandatory",
+    "Guideline",
+    "Procedure",
+    "Protocol",
+    "Standard"
+   ]
+  },
+  {
+   "fieldname": "policy_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Under Review",
+    "Approved",
+    "Active",
+    "Under Revision",
+    "Archived",
+    "Obsolete"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "scope_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scope"
+  },
+  {
+   "fieldname": "scope_section",
+   "fieldtype": "Section Break",
+   "label": "Policy Scope"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "applicable_to",
+   "fieldtype": "Select",
+   "label": "Applicable To",
+   "options": [
+    "All Staff",
+    "Clinical Staff",
+    "Non-Clinical Staff",
+    "Specific Department",
+    "Specific Role"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "scope_description",
+   "fieldtype": "Text",
+   "label": "Scope Description"
+  },
+  {
+   "fieldname": "exclusions",
+   "fieldtype": "Text",
+   "label": "Exclusions"
+  },
+  {
+   "fieldname": "content_tab",
+   "fieldtype": "Tab Break",
+   "label": "Content"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "Policy Content"
+  },
+  {
+   "fieldname": "policy_objective",
+   "fieldtype": "Text",
+   "label": "Policy Objective",
+   "required": true
+  },
+  {
+   "fieldname": "policy_statement",
+   "fieldtype": "Text",
+   "label": "Policy Statement",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "policy_content",
+   "fieldtype": "Text",
+   "label": "Policy Content",
+   "required": true
+  },
+  {
+   "fieldname": "procedures",
+   "fieldtype": "Text",
+   "label": "Procedures"
+  },
+  {
+   "fieldname": "responsibilities_tab",
+   "fieldtype": "Tab Break",
+   "label": "Responsibilities"
+  },
+  {
+   "fieldname": "responsibilities_section",
+   "fieldtype": "Section Break",
+   "label": "Roles & Responsibilities"
+  },
+  {
+   "fieldname": "responsible_person",
+   "fieldtype": "Data",
+   "label": "Responsible Person"
+  },
+  {
+   "fieldname": "responsible_department",
+   "fieldtype": "Link",
+   "label": "Responsible Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "accountability",
+   "fieldtype": "Text",
+   "label": "Accountability"
+  },
+  {
+   "fieldname": "roles_and_responsibilities",
+   "fieldtype": "Text",
+   "label": "Roles and Responsibilities"
+  },
+  {
+   "fieldname": "references_tab",
+   "fieldtype": "Tab Break",
+   "label": "References"
+  },
+  {
+   "fieldname": "references_section",
+   "fieldtype": "Section Break",
+   "label": "Policy References"
+  },
+  {
+   "fieldname": "regulatory_references",
+   "fieldtype": "Text",
+   "label": "Regulatory References"
+  },
+  {
+   "fieldname": "internal_references",
+   "fieldtype": "Text",
+   "label": "Internal References"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "external_references",
+   "fieldtype": "Text",
+   "label": "External References"
+  },
+  {
+   "fieldname": "related_policies",
+   "fieldtype": "Text",
+   "label": "Related Policies"
+  },
+  {
+   "fieldname": "version_tab",
+   "fieldtype": "Tab Break",
+   "label": "Version"
+  },
+  {
+   "fieldname": "version_section",
+   "fieldtype": "Section Break",
+   "label": "Version Control"
+  },
+  {
+   "fieldname": "version_number",
+   "fieldtype": "Data",
+   "label": "Version Number",
+   "required": true
+  },
+  {
+   "fieldname": "version_date",
+   "fieldtype": "Date",
+   "label": "Version Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_version",
+   "fieldtype": "Data",
+   "label": "Previous Version"
+  },
+  {
+   "fieldname": "revision_history",
+   "fieldtype": "Text",
+   "label": "Revision History"
+  },
+  {
+   "fieldname": "dates_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dates"
+  },
+  {
+   "fieldname": "dates_section",
+   "fieldtype": "Section Break",
+   "label": "Important Dates"
+  },
+  {
+   "fieldname": "effective_date",
+   "fieldtype": "Date",
+   "label": "Effective Date",
+   "required": true
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Date",
+   "label": "Last Review Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_review_date",
+   "fieldtype": "Date",
+   "label": "Next Review Date"
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiry Date"
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Approval Details"
+  },
+  {
+   "fieldname": "drafted_by",
+   "fieldtype": "Data",
+   "label": "Drafted By"
+  },
+  {
+   "fieldname": "draft_date",
+   "fieldtype": "Date",
+   "label": "Draft Date"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Data",
+   "label": "Reviewed By"
+  },
+  {
+   "fieldname": "review_date_approval",
+   "fieldtype": "Date",
+   "label": "Review Date"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "approval_status",
+   "fieldtype": "Select",
+   "label": "Approval Status",
+   "options": [
+    "Pending",
+    "Approved",
+    "Rejected"
+   ]
+  },
+  {
+   "fieldname": "distribution_tab",
+   "fieldtype": "Tab Break",
+   "label": "Distribution"
+  },
+  {
+   "fieldname": "distribution_section",
+   "fieldtype": "Section Break",
+   "label": "Policy Distribution"
+  },
+  {
+   "fieldname": "distribution_list",
+   "fieldtype": "Text",
+   "label": "Distribution List"
+  },
+  {
+   "fieldname": "communication_method",
+   "fieldtype": "Select",
+   "label": "Communication Method",
+   "options": [
+    "Email",
+    "Intranet",
+    "Print",
+    "Training Session",
+    "All Staff Meeting"
+   ]
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "distribution_date",
+   "fieldtype": "Date",
+   "label": "Distribution Date"
+  },
+  {
+   "fieldname": "acknowledgment_required",
+   "fieldtype": "Check",
+   "label": "Acknowledgment Required",
+   "default": 0
+  },
+  {
+   "fieldname": "training_tab",
+   "fieldtype": "Tab Break",
+   "label": "Training"
+  },
+  {
+   "fieldname": "training_section",
+   "fieldtype": "Section Break",
+   "label": "Training Requirements"
+  },
+  {
+   "fieldname": "training_required",
+   "fieldtype": "Check",
+   "label": "Training Required",
+   "default": 0
+  },
+  {
+   "fieldname": "training_completion_required",
+   "fieldtype": "Check",
+   "label": "Training Completion Required",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "training_module",
+   "fieldtype": "Data",
+   "label": "Training Module"
+  },
+  {
+   "fieldname": "compliance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Compliance"
+  },
+  {
+   "fieldname": "compliance_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance Monitoring"
+  },
+  {
+   "fieldname": "compliance_monitoring",
+   "fieldtype": "Text",
+   "label": "Compliance Monitoring"
+  },
+  {
+   "fieldname": "audit_frequency",
+   "fieldtype": "Select",
+   "label": "Audit Frequency",
+   "options": [
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "non_compliance_action",
+   "fieldtype": "Text",
+   "label": "Non-Compliance Action"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "policy_attachment",
+   "fieldtype": "Data",
+   "label": "Policy Document Attachment"
+  },
+  {
+   "fieldname": "supporting_documents",
+   "fieldtype": "Text",
+   "label": "Supporting Documents"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "policy_notes",
+   "fieldtype": "Text",
+   "label": "Policy Notes"
+  }
+ ],
+ "autoname": "field:policy_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Analytics & Administration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Analytics & Administration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

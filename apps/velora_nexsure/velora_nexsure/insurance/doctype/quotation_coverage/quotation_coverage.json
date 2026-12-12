@@ -1,0 +1,30 @@
+{
+  "name": "Quotation Coverage",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "coverage_name",
+      "label": "Coverage Name",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "sum_insured",
+      "label": "Sum Insured",
+      "fieldtype": "Currency",
+      "required": true
+    },
+    {
+      "fieldname": "base_premium",
+      "label": "Base Premium",
+      "fieldtype": "Currency",
+      "required": false,
+      "read_only": true
+    }
+  ],
+  "permissions": []
+}

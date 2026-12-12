@@ -1,0 +1,251 @@
+{
+ "name": "Terminal Loading Operation",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Operational loading execution and measured volume reconciliation only; commercial dispatch, sales, stock and transport purchasing remain external/ERP-owned.",
+ "fields": [
+  {
+   "fieldname": "operation_code",
+   "label": "Operation Code",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Operational Facility",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "loading_bay",
+   "label": "Loading Bay",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Terminal Loading Bay",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "operation_date",
+   "label": "Operation Date",
+   "fieldtype": "Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "start_time",
+   "label": "Start Time",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "end_time",
+   "label": "End Time",
+   "fieldtype": "Data",
+   "required": false
+  },
+  {
+   "fieldname": "operation_status",
+   "label": "Operation Status",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Planned\nIn Progress\nCompleted\nAborted\nException",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "meter_point",
+   "label": "Meter Point",
+   "fieldtype": "Link",
+   "required": false,
+   "options": "Operational Meter Point"
+  },
+  {
+   "fieldname": "start_meter_reading",
+   "label": "Start Meter Reading",
+   "fieldtype": "Float",
+   "required": false
+  },
+  {
+   "fieldname": "end_meter_reading",
+   "label": "End Meter Reading",
+   "fieldtype": "Float",
+   "required": false
+  },
+  {
+   "fieldname": "measured_volume",
+   "label": "Measured Volume",
+   "fieldtype": "Float",
+   "required": false,
+   "in_list_view": true,
+   "read_only": true
+  },
+  {
+   "fieldname": "volume_unit",
+   "label": "Volume Unit",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true,
+   "fetch_from": "meter_point.measurement_unit"
+  },
+  {
+   "fieldname": "transport_reference",
+   "label": "Transport / Vessel / Vehicle Reference",
+   "fieldtype": "Data",
+   "required": false
+  },
+  {
+   "fieldname": "driver_or_operator_reference",
+   "label": "Driver / Operator Reference",
+   "fieldtype": "Data",
+   "required": false
+  },
+  {
+   "fieldname": "erp_product_reference",
+   "label": "ERP Product Reference",
+   "fieldtype": "Data",
+   "required": false
+  },
+  {
+   "fieldname": "measurement_method",
+   "label": "Measurement Method",
+   "fieldtype": "Select",
+   "required": false,
+   "options": "Metered\nTank Measurement\nMass Measurement\nOther"
+  },
+  {
+   "fieldname": "discrepancy_flag",
+   "label": "Discrepancy Flag",
+   "fieldtype": "Check",
+   "required": false,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": 0
+  },
+  {
+   "fieldname": "discrepancy_reason",
+   "label": "Discrepancy Reason",
+   "fieldtype": "Text",
+   "required": false
+  },
+  {
+   "fieldname": "operational_notes",
+   "label": "Operational Notes",
+   "fieldtype": "Text",
+   "required": false
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Depot Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "submit": true
+  },
+  {
+   "role": "Terminal Operator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "submit": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Terminal & Depot Terminal Depot User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Terminal & Depot Terminal Depot Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Terminal & Depot Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Terminal & Depot Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:TLO-.YYYY.-.#####",
+ "title_field": "operation_code"
+}

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "nexestate"
+version = "0.1.0a8"
+requires-python = ">=3.10"
+dependencies = ["velora"]
+[project.optional-dependencies]
+erp = ["velora_erp"]
+[tool.setuptools.packages.find]
+include = ["nexestate*"]
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.md", "print_formats/*.html", "chart_packs/*.json", "fixtures/*.json"]

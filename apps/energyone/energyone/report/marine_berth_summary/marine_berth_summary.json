@@ -1,0 +1,18 @@
+{
+  "name": "Marine Terminal Berth Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Marine Terminal Berth",
+  "description": "Marine Terminal Berth Summary operational report.",
+  "group_by": [
+    "operational_facility",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "loading_rate",
+      "label": "Nominal Loading Rate"
+    }
+  ]
+}

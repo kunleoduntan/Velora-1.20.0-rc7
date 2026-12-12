@@ -1,0 +1,44 @@
+{
+ "name": "NexEstate Lease Expiry Calendar",
+ "module": "NexEstate",
+ "type": "summary",
+ "ref_doctype": "Lease Agreement",
+ "roles": [
+  "System Manager",
+  "NexEstate Viewer",
+  "NexEstate Administrator"
+ ],
+ "description": "Leases ending each month: plan renewals early.",
+ "group_by": [
+  "lease_end_date"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "rent_amount",
+   "label": "Rent at risk"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "lease_end_date",
+ "date_bucket": "month",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "lease_end_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "lease_end_date",
+   "op": "<="
+  }
+ ]
+}

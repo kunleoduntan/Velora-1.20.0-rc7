@@ -1,0 +1,17 @@
+{
+  "name": "Operational Schedule Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Plan Item",
+  "description": "Scheduled operational activities by type and status.",
+  "group_by": [
+    "activity_type",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

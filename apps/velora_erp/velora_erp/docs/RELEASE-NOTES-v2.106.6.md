@@ -1,0 +1,9 @@
+# Velora Framework v1.19.9 / ERP v2.106.6 — Calculation wave 3
+
+- Baseline: framework v1.19.8, ERP v2.106.5. Existing App Hub, report filters and exports unchanged. EnergyOne not changed.
+- Reusable local lease preview and draft-only server preview button with stale-response suppression.
+- Native ERP route `/api/erp/calculation-preview/{kind}` with five explicitly allowlisted operations: employee loan, fixed-rate financing, basic salary structure, financial-book depreciation, and landed cost. No document persistence, approval, or posting in this service. Read permission and permission-aware source lookups required.
+- Lease periodic PV and row amortisation, Sales/Purchase Return entered totals. Server remains authoritative. Server-dependent previews are explicit buttons, not instant client estimates.
+- Employee loan and financing schedule results populate draft schedules, depreciation and landed cost populate draft calculation values, basic salary displays scenario totals. Save still executes existing controllers. Changes to inputs after a completed preview require a fresh preview or save; no promise of continuous server recalculation.
+- Limitations: floating rates, tax and management depreciation books, component assets, salary formula/attendance/input/recovery and tax rules remain on the full server process. Lease modification and termination not enhanced. No claim of complete ERP-wide computation coverage. No HTTP/browser end-to-end or PostgreSQL tests; actual SQLite registry and financing test plus unit tests. Full React build and typecheck not run; previous offline npm dependency blocker remains. Rebuild Desk before packaging production distribution.
+- Validation: 36 Python tests passed (focused preview, payroll, asset, landed cost and invoices/returns). 26 Node scenarios passed. No new migration required. The 78 reports and hub layouts were not changed or requalified.

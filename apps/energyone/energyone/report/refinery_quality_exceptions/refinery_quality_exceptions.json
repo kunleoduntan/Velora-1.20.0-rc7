@@ -1,0 +1,17 @@
+{
+  "name": "Refinery Quality Exceptions",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Refinery Product Quality Measurement",
+  "description": "Refinery Quality Exceptions operational report.",
+  "group_by": [
+    "result",
+    "product_stream"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Measurement Count"
+    }
+  ]
+}

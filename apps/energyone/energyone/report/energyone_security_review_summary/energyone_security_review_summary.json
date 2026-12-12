@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "EnergyOne Security Review Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Security Review",
+  "description": "Batch 35 security review summary",
+  "type": "summary",
+  "group_by": [
+    "environment",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

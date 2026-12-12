@@ -1,0 +1,17 @@
+{
+  "name": "Well Profile Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Well Operational Profile",
+  "description": "Well Profile Summary upstream operational report.",
+  "group_by": [
+    "operational_facility",
+    "well_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Wells"
+    }
+  ]
+}

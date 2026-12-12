@@ -1,0 +1,79 @@
+{
+ "name": "PMS Folio Charge",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "required": true,
+   "options": "Hospitality Property",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reservation",
+   "fieldtype": "Link",
+   "label": "Reservation",
+   "required": true,
+   "options": "Reservation",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "charge_date",
+   "fieldtype": "Date",
+   "label": "Charge Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "source_type",
+   "fieldtype": "Data",
+   "label": "Source Type",
+   "required": true
+  },
+  {
+   "fieldname": "source_reference",
+   "fieldtype": "Data",
+   "label": "Source Reference",
+   "required": true
+  },
+  {
+   "fieldname": "source_key",
+   "fieldtype": "Data",
+   "label": "Source Key",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description",
+   "required": true
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Data",
+   "label": "Currency",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": false,
+ "hide_from_menu": true,
+ "autoname": "series:PMS-FC-.#####"
+}

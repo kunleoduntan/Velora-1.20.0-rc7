@@ -1,0 +1,166 @@
+{
+ "name": "Government",
+ "module": "GovernmentOne",
+ "autoname": "field:government_code",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "government_name",
+   "fieldtype": "Data",
+   "label": "Government Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "government_code",
+   "fieldtype": "Data",
+   "label": "Government Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "tier",
+   "fieldtype": "Select",
+   "label": "Tier",
+   "options": [
+    "Federal",
+    "State",
+    "Local Government",
+    "Agency or Standalone MDA"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "cb_g1",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Data",
+   "label": "Country",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": 1
+  },
+  {
+   "fieldname": "sb_acct",
+   "fieldtype": "Section Break",
+   "label": "Accounting and Fiscal Year"
+  },
+  {
+   "fieldname": "current_fiscal_year",
+   "fieldtype": "Link",
+   "label": "Current Fiscal Year",
+   "options": "Financial Year"
+  },
+  {
+   "fieldname": "cb_g2",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "parent_government_name",
+   "fieldtype": "Data",
+   "label": "Parent Government Name"
+  },
+  {
+   "fieldname": "government_id",
+   "fieldtype": "Data",
+   "label": "Registration / Government ID"
+  },
+  {
+   "fieldname": "sb_brand",
+   "fieldtype": "Section Break",
+   "label": "Branding"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "institutional_profile",
+   "fieldtype": "Select",
+   "label": "Institutional Profile",
+   "options": [
+    "Executive",
+    "Legislature",
+    "Judiciary",
+    "Independent Agency",
+    "Local Government"
+   ],
+   "required": true,
+   "default": "Executive"
+  },
+  {
+   "fieldname": "max_remittance_deduction_percent",
+   "label": "Maximum Remittance Deduction %",
+   "fieldtype": "Float",
+   "default": 0,
+   "description": "0 = no percentage cap. Native receipt must always reconcile gross less deductions to positive net cash."
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "create": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "GovernmentOne Institutional Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Institutional Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

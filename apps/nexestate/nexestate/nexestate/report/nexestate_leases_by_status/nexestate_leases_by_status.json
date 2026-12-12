@@ -1,0 +1,31 @@
+{
+ "name": "NexEstate Leases by Status",
+ "module": "NexEstate",
+ "type": "summary",
+ "ref_doctype": "Lease Agreement",
+ "roles": [
+  "System Manager",
+  "NexEstate Viewer",
+  "NexEstate Administrator"
+ ],
+ "description": "Lease portfolio by status with rent and collections.",
+ "group_by": [
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "rent_amount",
+   "label": "Annual rent"
+  },
+  {
+   "fn": "sum",
+   "field": "total_collected",
+   "label": "Collected"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

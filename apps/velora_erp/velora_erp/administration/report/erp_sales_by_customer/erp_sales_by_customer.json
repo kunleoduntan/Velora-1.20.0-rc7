@@ -1,0 +1,48 @@
+{
+ "name": "ERP Sales by Customer",
+ "module": "Finance",
+ "type": "summary",
+ "ref_doctype": "Sales Invoice",
+ "roles": [
+  "System Manager",
+  "Accounting Documents Viewer",
+  "Accounting Documents Administrator"
+ ],
+ "description": "Invoiced sales per customer.",
+ "group_by": [
+  "customer_name"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "base_grand_total",
+   "label": "Sales"
+  },
+  {
+   "fn": "sum",
+   "field": "amount_settled",
+   "label": "Settled"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "invoice_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "invoice_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "invoice_date",
+   "op": "<="
+  }
+ ]
+}

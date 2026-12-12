@@ -1,0 +1,126 @@
+{
+  "name": "Facility Booking",
+  "module": "NexEstate",
+  "autoname": "series:NEX-FACILITY_BOOKING.#####",
+  "istable": false,
+  "is_submittable": true,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "BOOK-.YYYY.-",
+      "default": "BOOK-.YYYY.-"
+    },
+    {
+      "fieldname": "booking_type",
+      "fieldtype": "Link",
+      "label": "Booking Type",
+      "options": "Facility Booking Type",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "facility",
+      "fieldtype": "Link",
+      "label": "Facility",
+      "options": "NexEstate Facility",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "booked_by_type",
+      "fieldtype": "Select",
+      "label": "Booked By Type",
+      "options": "Tenant\nLandlord\nProperty Buyer",
+      "required": true
+    },
+    {
+      "fieldname": "booked_by",
+      "fieldtype": "Data",
+      "label": "Booked By",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Schedule"
+    },
+    {
+      "fieldname": "booking_date",
+      "fieldtype": "Date",
+      "label": "Booking Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "start_time",
+      "fieldtype": "Data",
+      "label": "Start Time",
+      "required": true
+    },
+    {
+      "fieldname": "end_time",
+      "fieldtype": "Data",
+      "label": "End Time",
+      "required": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Pending Approval\nConfirmed\nCancelled\nCompleted",
+      "read_only": true,
+      "in_list_view": true,
+      "default": "Pending Approval"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break",
+      "label": "Payment"
+    },
+    {
+      "fieldname": "rate_charged",
+      "fieldtype": "Currency",
+      "label": "Rate Charged (NGN)",
+      "read_only": true
+    },
+    {
+      "fieldname": "deposit_paid",
+      "fieldtype": "Currency",
+      "label": "Deposit Paid (NGN)"
+    },
+    {
+      "fieldname": "total_amount",
+      "fieldtype": "Currency",
+      "label": "Total Amount (NGN)",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "cancellation_reason",
+      "fieldtype": "Text",
+      "label": "Cancellation Reason"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+ "name": "Cardiac Rehabilitation Session",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "session_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Session Details"
+  },
+  {
+   "fieldname": "session_section",
+   "fieldtype": "Section Break",
+   "label": "Session Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "session_date",
+   "fieldtype": "Date",
+   "label": "Session Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "session_number",
+   "fieldtype": "Int",
+   "label": "Session Number",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "total_sessions_planned",
+   "fieldtype": "Int",
+   "label": "Total Sessions Planned"
+  },
+  {
+   "fieldname": "session_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "Completed",
+    "Cancelled",
+    "No Show"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "phase",
+   "fieldtype": "Select",
+   "label": "Rehab Phase",
+   "options": [
+    "Phase I (Inpatient)",
+    "Phase II (Outpatient Supervised)",
+    "Phase III (Maintenance)"
+   ]
+  },
+  {
+   "fieldname": "cardiac_history_tab",
+   "fieldtype": "Tab Break",
+   "label": "Cardiac History"
+  },
+  {
+   "fieldname": "history_section",
+   "fieldtype": "Section Break",
+   "label": "Cardiac History"
+  },
+  {
+   "fieldname": "cardiac_diagnosis",
+   "fieldtype": "Data",
+   "label": "Cardiac Diagnosis",
+   "required": true
+  },
+  {
+   "fieldname": "cardiac_event",
+   "fieldtype": "Select",
+   "label": "Cardiac Event",
+   "options": [
+    "Myocardial Infarction",
+    "Coronary Artery Bypass Graft",
+    "Percutaneous Coronary Intervention",
+    "Heart Failure",
+    "Valvular Surgery",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "event_date",
+   "fieldtype": "Date",
+   "label": "Event Date"
+  },
+  {
+   "fieldname": "cardiac_procedures",
+   "fieldtype": "Text",
+   "label": "Cardiac Procedures"
+  },
+  {
+   "fieldname": "risk_factors",
+   "fieldtype": "Text",
+   "label": "Cardiac Risk Factors"
+  },
+  {
+   "fieldname": "pre_session_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pre-Session"
+  },
+  {
+   "fieldname": "pre_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Session Assessment"
+  },
+  {
+   "fieldname": "pre_weight",
+   "fieldtype": "Float",
+   "label": "Pre-Session Weight (kg)"
+  },
+  {
+   "fieldname": "pre_bp",
+   "fieldtype": "Data",
+   "label": "Pre-Session BP (mmHg)",
+   "required": true
+  },
+  {
+   "fieldname": "pre_pulse",
+   "fieldtype": "Int",
+   "label": "Pre-Session Pulse (bpm)",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pre_spo2",
+   "fieldtype": "Int",
+   "label": "Pre-Session SpO2 (%)"
+  },
+  {
+   "fieldname": "pre_symptoms",
+   "fieldtype": "Text",
+   "label": "Pre-Session Symptoms"
+  },
+  {
+   "fieldname": "medications_taken",
+   "fieldtype": "Text",
+   "label": "Medications Taken"
+  },
+  {
+   "fieldname": "exercise_tab",
+   "fieldtype": "Tab Break",
+   "label": "Exercise"
+  },
+  {
+   "fieldname": "exercise_section",
+   "fieldtype": "Section Break",
+   "label": "Exercise Protocol"
+  },
+  {
+   "fieldname": "exercise_prescription",
+   "fieldtype": "Text",
+   "label": "Exercise Prescription",
+   "required": true
+  },
+  {
+   "fieldname": "warm_up_duration",
+   "fieldtype": "Int",
+   "label": "Warm-up Duration (minutes)"
+  },
+  {
+   "fieldname": "aerobic_exercise_duration",
+   "fieldtype": "Int",
+   "label": "Aerobic Exercise Duration (minutes)"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cool_down_duration",
+   "fieldtype": "Int",
+   "label": "Cool-down Duration (minutes)"
+  },
+  {
+   "fieldname": "resistance_training",
+   "fieldtype": "Text",
+   "label": "Resistance Training"
+  },
+  {
+   "fieldname": "flexibility_exercises",
+   "fieldtype": "Text",
+   "label": "Flexibility Exercises"
+  },
+  {
+   "fieldname": "monitoring_tab",
+   "fieldtype": "Tab Break",
+   "label": "Monitoring"
+  },
+  {
+   "fieldname": "monitoring_section",
+   "fieldtype": "Section Break",
+   "label": "Exercise Monitoring"
+  },
+  {
+   "fieldname": "peak_heart_rate",
+   "fieldtype": "Int",
+   "label": "Peak Heart Rate (bpm)"
+  },
+  {
+   "fieldname": "peak_bp",
+   "fieldtype": "Data",
+   "label": "Peak BP (mmHg)"
+  },
+  {
+   "fieldname": "target_heart_rate",
+   "fieldtype": "Data",
+   "label": "Target Heart Rate Range"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "peak_exertion_level",
+   "fieldtype": "Select",
+   "label": "Peak Exertion Level (Borg Scale)",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
+   ]
+  },
+  {
+   "fieldname": "ecg_monitoring",
+   "fieldtype": "Check",
+   "label": "ECG Monitoring",
+   "default": 0
+  },
+  {
+   "fieldname": "symptoms_during_exercise",
+   "fieldtype": "Text",
+   "label": "Symptoms During Exercise"
+  },
+  {
+   "fieldname": "post_session_tab",
+   "fieldtype": "Tab Break",
+   "label": "Post-Session"
+  },
+  {
+   "fieldname": "post_section",
+   "fieldtype": "Section Break",
+   "label": "Post-Session Assessment"
+  },
+  {
+   "fieldname": "post_bp",
+   "fieldtype": "Data",
+   "label": "Post-Session BP (mmHg)",
+   "required": true
+  },
+  {
+   "fieldname": "post_pulse",
+   "fieldtype": "Int",
+   "label": "Post-Session Pulse (bpm)",
+   "required": true
+  },
+  {
+   "fieldname": "post_spo2",
+   "fieldtype": "Int",
+   "label": "Post-Session SpO2 (%)"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recovery_heart_rate",
+   "fieldtype": "Int",
+   "label": "Recovery Heart Rate (1 min)"
+  },
+  {
+   "fieldname": "post_symptoms",
+   "fieldtype": "Text",
+   "label": "Post-Session Symptoms"
+  },
+  {
+   "fieldname": "patient_tolerance",
+   "fieldtype": "Select",
+   "label": "Patient Tolerance",
+   "options": [
+    "Excellent",
+    "Good",
+    "Fair",
+    "Poor"
+   ]
+  },
+  {
+   "fieldname": "education_tab",
+   "fieldtype": "Tab Break",
+   "label": "Education"
+  },
+  {
+   "fieldname": "education_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Education"
+  },
+  {
+   "fieldname": "education_topics",
+   "fieldtype": "Text",
+   "label": "Education Topics Covered"
+  },
+  {
+   "fieldname": "nutritional_counseling",
+   "fieldtype": "Text",
+   "label": "Nutritional Counseling"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lifestyle_modifications",
+   "fieldtype": "Text",
+   "label": "Lifestyle Modifications"
+  },
+  {
+   "fieldname": "stress_management",
+   "fieldtype": "Text",
+   "label": "Stress Management"
+  },
+  {
+   "fieldname": "progress_tab",
+   "fieldtype": "Tab Break",
+   "label": "Progress"
+  },
+  {
+   "fieldname": "progress_section",
+   "fieldtype": "Section Break",
+   "label": "Session Progress"
+  },
+  {
+   "fieldname": "functional_capacity",
+   "fieldtype": "Text",
+   "label": "Functional Capacity"
+  },
+  {
+   "fieldname": "mets_achieved",
+   "fieldtype": "Float",
+   "label": "METs Achieved"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "progress_notes",
+   "fieldtype": "Text",
+   "label": "Progress Notes"
+  },
+  {
+   "fieldname": "complications",
+   "fieldtype": "Text",
+   "label": "Complications"
+  },
+  {
+   "fieldname": "staff_tab",
+   "fieldtype": "Tab Break",
+   "label": "Staff"
+  },
+  {
+   "fieldname": "staff_section",
+   "fieldtype": "Section Break",
+   "label": "Staff Information"
+  },
+  {
+   "fieldname": "cardiac_rehab_specialist",
+   "fieldtype": "Link",
+   "label": "Cardiac Rehab Specialist",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "supervising_cardiologist",
+   "fieldtype": "Link",
+   "label": "Supervising Cardiologist",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Session Notes"
+  },
+  {
+   "fieldname": "session_notes",
+   "fieldtype": "Text",
+   "label": "Session Notes"
+  },
+  {
+   "fieldname": "next_session_date",
+   "fieldtype": "Date",
+   "label": "Next Scheduled Session"
+  }
+ ],
+ "autoname": "series:CARDIO-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

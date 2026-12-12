@@ -1,0 +1,19 @@
+{
+  "name": "IFRS 17 Measurement Scenario Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "IFRS 17 Initial Measurement",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "currency"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Scenarios",
+      "alias": "scenario_count"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "nexsure": {
+  "split": {
+   "Policy administration and premium advances": [
+    [
+     "Premium schedules and advances",
+     [
+      "premium",
+      "refund"
+     ]
+    ],
+    [
+     "Policy contracts",
+     [
+      "policy",
+      "underwriting review",
+      "coinsurance"
+     ]
+    ]
+   ],
+   "Claims preparation": [
+    [
+     "Claim reserves",
+     [
+      "reserve"
+     ]
+    ],
+    [
+     "Settlement and recovery",
+     [
+      "settlement",
+      "disburs",
+      "admission",
+      "admitted",
+      "recovery"
+     ]
+    ],
+    [
+     "Notification and assessment",
+     [
+      "loss",
+      "assessment"
+     ]
+    ]
+   ]
+  },
+  "rest": "More records",
+  "order": [
+   "Insurance configuration",
+   "Underwriting preparation",
+   "Policy contracts",
+   "Premium schedules and advances",
+   "Notification and assessment",
+   "Claim reserves",
+   "Settlement and recovery",
+   "Reinsurance preparation",
+   "Life assurance preparation",
+   "Actuarial and measurement preparation",
+   "Financial and regulatory preparation",
+   "Distribution and operational monitoring"
+  ]
+ }
+}

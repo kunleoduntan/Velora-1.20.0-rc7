@@ -1,0 +1,2 @@
+PASS: 263 Python/JSON/JS/HTML application assets match the built wheel byte-for-byte.
+velora_nexsure-1.0.0a7-py3-none-any.whl

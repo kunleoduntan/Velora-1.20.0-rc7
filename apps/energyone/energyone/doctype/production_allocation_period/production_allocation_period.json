@@ -1,0 +1,128 @@
+{
+ "name": "Production Allocation Period",
+ "module": "EnergyOne",
+ "description": "Operational production allocation period and reconciliation control.",
+ "track_changes": true,
+ "autoname": "series:PAP-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "period_title",
+   "label": "Period Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "period_start",
+   "label": "Period Start",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "period_end",
+   "label": "Period End",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "allocation_basis",
+   "label": "Allocation Basis",
+   "fieldtype": "Select",
+   "options": "Metered\nWell Test\nEngineering Estimate\nPro Rata\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nAllocated\nReconciled\nApproved\nReopened",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "total_measured_oil",
+   "label": "Total Measured Oil",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "total_allocated_oil",
+   "label": "Total Allocated Oil",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "oil_variance",
+   "label": "Oil Variance",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "total_measured_gas",
+   "label": "Total Measured Gas",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "total_allocated_gas",
+   "label": "Total Allocated Gas",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "gas_variance",
+   "label": "Gas Variance",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "reconciliation_notes",
+   "label": "Reconciliation Notes",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "prepared_by",
+   "label": "Prepared By",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "label": "Reviewed By",
+   "fieldtype": "Link",
+   "options": "Employee"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Production Allocation User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Production Allocation Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

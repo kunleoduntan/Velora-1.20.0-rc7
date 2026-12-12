@@ -1,0 +1,29 @@
+{
+  "name": "PMS Recipe Ingredient",
+  "module": "PMSOne",
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "erp_item",
+      "fieldtype": "Data",
+      "label": "Erp Item",
+      "required": true
+    },
+    {
+      "fieldname": "stock_uom",
+      "fieldtype": "Data",
+      "label": "Stock Uom",
+      "read_only": true
+    },
+    {
+      "fieldname": "quantity_per_serving",
+      "fieldtype": "Float",
+      "label": "Quantity Per Serving",
+      "required": true
+    }
+  ],
+  "permissions": [],
+  "istable": true,
+  "is_submittable": false,
+  "hide_from_menu": true
+}

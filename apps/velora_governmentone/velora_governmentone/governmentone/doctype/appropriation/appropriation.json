@@ -1,0 +1,156 @@
+{
+ "name": "Appropriation",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "label": "General",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "title",
+   "label": "Title",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "options": "Financial Year",
+   "required": true
+  },
+  {
+   "fieldname": "cb_a1",
+   "label": " ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "appropriation_type",
+   "label": "Appropriation Type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "options": [
+    "Original",
+    "Supplementary"
+   ],
+   "required": true,
+   "default": "Original"
+  },
+  {
+   "fieldname": "approval_date",
+   "label": "Approval Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "approved_by",
+   "label": "Approved By",
+   "fieldtype": "Data",
+   "description": "The approving authority, e.g. the legislature."
+  },
+  {
+   "fieldname": "approval_reference",
+   "label": "Approval Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "sb_b",
+   "label": "MDA Budgets Appropriated",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "budgets",
+   "label": "Budgets",
+   "fieldtype": "Table",
+   "options": "Appropriation Budget",
+   "required": true
+  },
+  {
+   "fieldname": "sb_t",
+   "label": "Totals",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_amount",
+   "label": "Total Amount",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb_a2",
+   "label": " ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "expiry_date",
+   "label": "Expiry Date",
+   "fieldtype": "Date",
+   "description": "Optional lapse date for the authority."
+  },
+  {
+   "fieldname": "sb_n",
+   "label": "Notes",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "autoname": "series:GOV-A-.########",
+ "track_changes": true,
+ "is_submittable": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

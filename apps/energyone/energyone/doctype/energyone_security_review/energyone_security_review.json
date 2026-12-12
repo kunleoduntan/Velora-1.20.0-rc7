@@ -1,0 +1,113 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Security Review",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Security review checklist and findings for EnergyOne deployment",
+ "fields": [
+  {
+   "fieldname": "review_code",
+   "label": "Review Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "review_date",
+   "label": "Review Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "environment",
+   "label": "Environment",
+   "fieldtype": "Select",
+   "options": "Development\nTesting\nStaging\nProduction"
+  },
+  {
+   "fieldname": "reviewer_reference",
+   "label": "Reviewer Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "scope_json",
+   "label": "Scope JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "findings_json",
+   "label": "Findings JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "risk_rating",
+   "label": "Risk Rating",
+   "fieldtype": "Select",
+   "options": "Low\nModerate\nHigh\nCritical"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nIn Review\nApproved\nRequires Remediation"
+  },
+  {
+   "fieldname": "remediation_reference",
+   "label": "Remediation Reference",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,908 @@
+{
+ "name": "Healthcare Insurance Company",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "insurance_company_name",
+   "fieldtype": "Data",
+   "label": "Insurance Company Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "company_code",
+   "fieldtype": "Data",
+   "label": "Company Code",
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "company_type",
+   "fieldtype": "Select",
+   "label": "Company Type",
+   "options": [
+    "Private Insurance",
+    "Government Insurance",
+    "Medicare",
+    "Medicaid",
+    "Managed Care Organization",
+    "HMO",
+    "PPO",
+    "EPO",
+    "POS",
+    "Third Party Administrator",
+    "Self-Funded"
+   ],
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "parent_company",
+   "fieldtype": "Link",
+   "label": "Parent Company",
+   "options": "Healthcare Insurance Company"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "contact_tab",
+   "fieldtype": "Tab Break",
+   "label": "Contact Information"
+  },
+  {
+   "fieldname": "contact_section",
+   "fieldtype": "Section Break",
+   "label": "Primary Contact"
+  },
+  {
+   "fieldname": "contact_person",
+   "fieldtype": "Data",
+   "label": "Contact Person"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "Mobile"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "label": "Website"
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "address_section",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "address_line_2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State/Province"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Data",
+   "label": "Country"
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "claims_tab",
+   "fieldtype": "Tab Break",
+   "label": "Claims"
+  },
+  {
+   "fieldname": "claims_contact_section",
+   "fieldtype": "Section Break",
+   "label": "Claims Contact"
+  },
+  {
+   "fieldname": "claims_department_contact",
+   "fieldtype": "Data",
+   "label": "Claims Department Contact"
+  },
+  {
+   "fieldname": "claims_phone",
+   "fieldtype": "Data",
+   "label": "Claims Phone"
+  },
+  {
+   "fieldname": "claims_email",
+   "fieldtype": "Data",
+   "label": "Claims Email"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "claims_fax",
+   "fieldtype": "Data",
+   "label": "Claims Fax"
+  },
+  {
+   "fieldname": "claims_address",
+   "fieldtype": "Text",
+   "label": "Claims Mailing Address"
+  },
+  {
+   "fieldname": "section_break_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "claims_submission_section",
+   "fieldtype": "Section Break",
+   "label": "Claims Submission"
+  },
+  {
+   "fieldname": "submission_method",
+   "fieldtype": "Select",
+   "label": "Submission Method",
+   "options": [
+    "Electronic (EDI)",
+    "Paper",
+    "Online Portal",
+    "Multiple Methods"
+   ]
+  },
+  {
+   "fieldname": "electronic_payer_id",
+   "fieldtype": "Data",
+   "label": "Electronic Payer ID"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "claims_portal_url",
+   "fieldtype": "Data",
+   "label": "Claims Portal URL"
+  },
+  {
+   "fieldname": "claims_portal_username",
+   "fieldtype": "Data",
+   "label": "Portal Username"
+  },
+  {
+   "fieldname": "section_break_10",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "authorization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Authorization"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Authorization"
+  },
+  {
+   "fieldname": "authorization_required",
+   "fieldtype": "Check",
+   "label": "Authorization Required",
+   "default": 0
+  },
+  {
+   "fieldname": "authorization_phone",
+   "fieldtype": "Data",
+   "label": "Authorization Phone",
+   "depends_on": "eval:doc.authorization_required==1"
+  },
+  {
+   "fieldname": "authorization_fax",
+   "fieldtype": "Data",
+   "label": "Authorization Fax",
+   "depends_on": "eval:doc.authorization_required==1"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "authorization_email",
+   "fieldtype": "Data",
+   "label": "Authorization Email",
+   "depends_on": "eval:doc.authorization_required==1"
+  },
+  {
+   "fieldname": "authorization_portal_url",
+   "fieldtype": "Data",
+   "label": "Authorization Portal URL",
+   "depends_on": "eval:doc.authorization_required==1"
+  },
+  {
+   "fieldname": "average_authorization_time",
+   "fieldtype": "Int",
+   "label": "Average Authorization Time (Hours)",
+   "depends_on": "eval:doc.authorization_required==1"
+  },
+  {
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "network_tab",
+   "fieldtype": "Tab Break",
+   "label": "Network"
+  },
+  {
+   "fieldname": "network_section",
+   "fieldtype": "Section Break",
+   "label": "Network Details"
+  },
+  {
+   "fieldname": "network_type",
+   "fieldtype": "Select",
+   "label": "Network Type",
+   "options": [
+    "HMO",
+    "PPO",
+    "EPO",
+    "POS",
+    "Indemnity",
+    "Point of Service"
+   ]
+  },
+  {
+   "fieldname": "network_id",
+   "fieldtype": "Data",
+   "label": "Network ID"
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "in_network_coverage",
+   "fieldtype": "Float",
+   "label": "In-Network Coverage %"
+  },
+  {
+   "fieldname": "out_of_network_coverage",
+   "fieldtype": "Float",
+   "label": "Out-of-Network Coverage %"
+  },
+  {
+   "fieldname": "section_break_14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "coverage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Coverage"
+  },
+  {
+   "fieldname": "coverage_section",
+   "fieldtype": "Section Break",
+   "label": "Coverage Types"
+  },
+  {
+   "fieldname": "coverage_types",
+   "fieldtype": "Table",
+   "label": "Coverage Types",
+   "options": "Healthcare Insurance Company Coverage"
+  },
+  {
+   "fieldname": "section_break_15",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "payment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Payment"
+  },
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Terms"
+  },
+  {
+   "fieldname": "payment_terms",
+   "fieldtype": "Select",
+   "label": "Payment Terms",
+   "options": [
+    "Net 30",
+    "Net 45",
+    "Net 60",
+    "Net 90",
+    "Upon Receipt"
+   ]
+  },
+  {
+   "fieldname": "average_payment_time",
+   "fieldtype": "Int",
+   "label": "Average Payment Time (Days)"
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_method",
+   "fieldtype": "Select",
+   "label": "Payment Method",
+   "options": [
+    "EFT/ACH",
+    "Check",
+    "Virtual Card",
+    "Multiple Methods"
+   ]
+  },
+  {
+   "fieldname": "electronic_remittance",
+   "fieldtype": "Check",
+   "label": "Electronic Remittance Advice (ERA)",
+   "default": 0
+  },
+  {
+   "fieldname": "era_enrollment_id",
+   "fieldtype": "Data",
+   "label": "ERA Enrollment ID",
+   "depends_on": "eval:doc.electronic_remittance==1"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "financial_tab",
+   "fieldtype": "Tab Break",
+   "label": "Financial"
+  },
+  {
+   "fieldname": "financial_section",
+   "fieldtype": "Section Break",
+   "label": "Financial Information"
+  },
+  {
+   "fieldname": "credit_limit",
+   "fieldtype": "Currency",
+   "label": "Credit Limit"
+  },
+  {
+   "fieldname": "current_outstanding",
+   "fieldtype": "Currency",
+   "label": "Current Outstanding",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "annual_revenue",
+   "fieldtype": "Currency",
+   "label": "Annual Revenue from this Payer",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_19",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "contract_tab",
+   "fieldtype": "Tab Break",
+   "label": "Contract"
+  },
+  {
+   "fieldname": "contract_section",
+   "fieldtype": "Section Break",
+   "label": "Contract Details"
+  },
+  {
+   "fieldname": "contract_number",
+   "fieldtype": "Data",
+   "label": "Contract Number"
+  },
+  {
+   "fieldname": "contract_start_date",
+   "fieldtype": "Date",
+   "label": "Contract Start Date"
+  },
+  {
+   "fieldname": "contract_end_date",
+   "fieldtype": "Date",
+   "label": "Contract End Date"
+  },
+  {
+   "fieldname": "column_break_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contract_status",
+   "fieldtype": "Select",
+   "label": "Contract Status",
+   "options": [
+    "Active",
+    "Pending",
+    "Expired",
+    "Under Negotiation",
+    "Terminated"
+   ]
+  },
+  {
+   "fieldname": "auto_renewal",
+   "fieldtype": "Check",
+   "label": "Auto Renewal",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_21",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "fee_schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Fee Schedule"
+  },
+  {
+   "fieldname": "fee_schedule_type",
+   "fieldtype": "Select",
+   "label": "Fee Schedule Type",
+   "options": [
+    "Custom Fee Schedule",
+    "Medicare",
+    "Medicaid",
+    "Usual & Customary",
+    "Percent of Charges"
+   ]
+  },
+  {
+   "fieldname": "fee_schedule_file",
+   "fieldtype": "Data",
+   "label": "Fee Schedule File"
+  },
+  {
+   "fieldname": "section_break_22",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "preferences_tab",
+   "fieldtype": "Tab Break",
+   "label": "Preferences"
+  },
+  {
+   "fieldname": "preferences_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Preferences"
+  },
+  {
+   "fieldname": "accepts_assignment",
+   "fieldtype": "Check",
+   "label": "Accepts Assignment",
+   "default": 1
+  },
+  {
+   "fieldname": "timely_filing_limit",
+   "fieldtype": "Int",
+   "label": "Timely Filing Limit (Days)"
+  },
+  {
+   "fieldname": "column_break_23",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "requires_referral",
+   "fieldtype": "Check",
+   "label": "Requires Referral",
+   "default": 0
+  },
+  {
+   "fieldname": "requires_pre_certification",
+   "fieldtype": "Check",
+   "label": "Requires Pre-Certification",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_24",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "coordination_section",
+   "fieldtype": "Section Break",
+   "label": "Coordination of Benefits"
+  },
+  {
+   "fieldname": "coordination_of_benefits",
+   "fieldtype": "Check",
+   "label": "Coordination of Benefits (COB)",
+   "default": 0
+  },
+  {
+   "fieldname": "medicare_secondary_payer",
+   "fieldtype": "Check",
+   "label": "Medicare Secondary Payer (MSP)",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "claim_filing_indicator",
+   "fieldtype": "Select",
+   "label": "Claim Filing Indicator",
+   "options": [
+    "11 - Other Non-Federal Programs",
+    "12 - Preferred Provider Organization (PPO)",
+    "13 - Point of Service (POS)",
+    "14 - Exclusive Provider Organization (EPO)",
+    "15 - Indemnity Insurance",
+    "16 - Health Maintenance Organization (HMO) Medicare Risk",
+    "17 - Dental Maintenance Organization",
+    "AM - Automobile Medical",
+    "BL - Blue Cross/Blue Shield",
+    "CH - CHAMPUS",
+    "CI - Commercial Insurance Co.",
+    "DS - Disability",
+    "FI - Federal Employees Program",
+    "HM - Health Maintenance Organization",
+    "LM - Liability Medical",
+    "MA - Medicare Part A",
+    "MB - Medicare Part B",
+    "MC - Medicaid",
+    "OF - Other Federal Program",
+    "TV - Title V",
+    "VA - Veterans Affairs Plan",
+    "WC - Workers Compensation Health Claim",
+    "ZZ - Mutually Defined"
+   ]
+  },
+  {
+   "fieldname": "section_break_26",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Company Notes"
+  },
+  {
+   "fieldname": "company_notes",
+   "fieldtype": "Text",
+   "label": "Company Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "section_break_27",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "coverage_performance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Coverage Defaults & Performance"
+  },
+  {
+   "fieldname": "accreditation_number",
+   "fieldtype": "Data",
+   "label": "Accreditation Number"
+  },
+  {
+   "fieldname": "discount_percentage",
+   "fieldtype": "Float",
+   "label": "Negotiated Discount %"
+  },
+  {
+   "fieldname": "default_coverage_percentage",
+   "fieldtype": "Float",
+   "label": "Default Coverage %",
+   "description": "Used as the default when a policy does not specify coverage"
+  },
+  {
+   "fieldname": "default_copay_percentage",
+   "fieldtype": "Float",
+   "label": "Default Co-pay %",
+   "read_only": true
+  },
+  {
+   "fieldname": "perf_cb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "approval_rate",
+   "fieldtype": "Float",
+   "label": "Approval Rate %",
+   "read_only": true
+  },
+  {
+   "fieldname": "average_turnaround_days",
+   "fieldtype": "Float",
+   "label": "Avg Turnaround (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "active_policies",
+   "fieldtype": "Int",
+   "label": "Active Policies",
+   "read_only": true
+  },
+  {
+   "fieldname": "perf_sb",
+   "fieldtype": "Section Break",
+   "label": "Claims Performance"
+  },
+  {
+   "fieldname": "total_claims_submitted",
+   "fieldtype": "Int",
+   "label": "Claims Submitted",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_claims_approved",
+   "fieldtype": "Int",
+   "label": "Claims Approved",
+   "read_only": true
+  },
+  {
+   "fieldname": "perf_cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_amount_claimed",
+   "fieldtype": "Currency",
+   "label": "Total Claimed",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_amount_approved",
+   "fieldtype": "Currency",
+   "label": "Total Approved",
+   "read_only": true
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Data",
+   "label": "Billing Customer",
+   "read_only": true,
+   "description": "Optional ERP reference: Customer. Validate in the active backend."
+  },
+  {
+   "fieldname": "hospital_hmo_terms_section",
+   "fieldtype": "Section Break",
+   "label": "Hospital-side HMO Terms"
+  },
+  {
+   "fieldname": "accreditation_status",
+   "fieldtype": "Select",
+   "label": "Our Accreditation",
+   "options": [
+    "Accredited",
+    "Pending",
+    "Suspended",
+    "Not Accredited"
+   ]
+  },
+  {
+   "fieldname": "provider_code",
+   "fieldtype": "Data",
+   "label": "Our Provider Code with this HMO"
+  },
+  {
+   "fieldname": "verification_required",
+   "fieldtype": "Check",
+   "label": "Verify the Enrollee at Every Visit",
+   "default": 1
+  },
+  {
+   "fieldname": "emergency_notification_hours",
+   "fieldtype": "Int",
+   "label": "Emergency Notification Within (hours)",
+   "default": 48
+  },
+  {
+   "fieldname": "authorization_validity_days",
+   "fieldtype": "Int",
+   "label": "Approvals Are Valid For (days)",
+   "default": 30
+  },
+  {
+   "fieldname": "claim_batch_cycle",
+   "fieldtype": "Select",
+   "label": "Claim Batches",
+   "options": [
+    "Monthly",
+    "Fortnightly",
+    "Weekly"
+   ],
+   "default": "Monthly"
+  },
+  {
+   "fieldname": "formulary_enforced",
+   "fieldtype": "Check",
+   "label": "Enforce the Drug Formulary"
+  },
+  {
+   "fieldname": "pays_capitation",
+   "fieldtype": "Check",
+   "label": "Pays Capitation for Primary Care"
+  },
+  {
+   "fieldname": "capitation_rate",
+   "fieldtype": "Currency",
+   "label": "Capitation per Enrolled Life per Month",
+   "depends_on": "pays_capitation"
+  },
+  {
+   "fieldname": "capitated_categories",
+   "fieldtype": "Table",
+   "label": "Services Covered by Capitation",
+   "options": "HMO Capitated Category",
+   "depends_on": "pays_capitation"
+  }
+ ],
+ "autoname": "field:insurance_company_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Accounts User",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Insurance & HMO Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Insurance & HMO Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Insurance & HMO Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Insurance & HMO Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "insurance_company_name"
+}

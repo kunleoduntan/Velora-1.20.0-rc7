@@ -1,0 +1,45 @@
+{
+  "name": "Clinical Pathway Phase Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "phase_number",
+      "fieldtype": "Int",
+      "label": "Phase Number",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "phase_name",
+      "fieldtype": "Data",
+      "label": "Phase Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "phase_description",
+      "fieldtype": "Text",
+      "label": "Phase Description",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "duration",
+      "fieldtype": "Data",
+      "label": "Duration",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "activities",
+      "fieldtype": "Text",
+      "label": "Activities"
+    },
+    {
+      "fieldname": "responsible_role",
+      "fieldtype": "Data",
+      "label": "Responsible Role"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

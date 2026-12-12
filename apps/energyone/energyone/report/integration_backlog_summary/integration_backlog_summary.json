@@ -1,0 +1,23 @@
+{
+  "name": "Integration Backlog Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "ERP Integration Health Snapshot",
+  "description": "Integration Backlog Summary monitoring summary.",
+  "group_by": [
+    "integration_name",
+    "integration_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "pending_count",
+      "label": "Pending Events"
+    },
+    {
+      "fn": "sum",
+      "field": "failed_count",
+      "label": "Failed Events"
+    }
+  ]
+}

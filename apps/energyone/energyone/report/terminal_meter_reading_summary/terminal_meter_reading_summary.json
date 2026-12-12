@@ -1,0 +1,23 @@
+{
+  "name": "Terminal Meter Reading Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Terminal Meter Reading",
+  "description": "Operational meter readings and measured volume by facility and meter point",
+  "group_by": [
+    "operational_facility",
+    "meter_point"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Reading Records"
+    },
+    {
+      "fn": "sum",
+      "field": "net_volume",
+      "label": "Measured Volume"
+    }
+  ],
+  "filters": []
+}

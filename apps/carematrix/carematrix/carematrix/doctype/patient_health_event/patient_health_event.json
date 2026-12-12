@@ -1,0 +1,305 @@
+{
+ "name": "Patient Health Event",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "event_datetime",
+   "fieldtype": "Datetime",
+   "label": "When",
+   "required": true,
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "event_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": [
+    "Visit",
+    "Diagnosis",
+    "Recommendation",
+    "Prescription",
+    "Dispensing",
+    "Lab Result",
+    "Imaging Report",
+    "Procedure",
+    "Surgery",
+    "Admission",
+    "Discharge",
+    "Emergency",
+    "Immunization",
+    "Referral",
+    "Care Plan",
+    "Certificate",
+    "Consent",
+    "Growth",
+    "Authorization",
+    "Other"
+   ],
+   "required": true,
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_standard_filter": true,
+   "default": "Active"
+  },
+  {
+   "fieldname": "sensitivity",
+   "fieldtype": "Select",
+   "label": "Sensitivity",
+   "options": [
+    "Normal",
+    "Sensitive"
+   ],
+   "read_only": true,
+   "in_standard_filter": true,
+   "default": "Normal"
+  },
+  {
+   "fieldname": "sensitive_category",
+   "fieldtype": "Data",
+   "label": "Sensitive Category",
+   "read_only": true
+  },
+  {
+   "fieldname": "sec_what",
+   "fieldtype": "Section Break",
+   "label": "What happened"
+  },
+  {
+   "fieldname": "title",
+   "fieldtype": "Data",
+   "label": "Title",
+   "required": true,
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Text",
+   "label": "Summary",
+   "read_only": true
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Text",
+   "label": "Structured Details (JSON)",
+   "read_only": true,
+   "hidden": true
+  },
+  {
+   "fieldname": "sec_who",
+   "fieldtype": "Section Break",
+   "label": "Who and where"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "read_only": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Visit",
+   "options": "Patient Encounter",
+   "read_only": true
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission",
+   "read_only": true
+  },
+  {
+   "fieldname": "sec_src",
+   "fieldtype": "Section Break",
+   "label": "Source"
+  },
+  {
+   "fieldname": "source_doctype",
+   "fieldtype": "Data",
+   "label": "Source Type",
+   "read_only": true
+  },
+  {
+   "fieldname": "source_name",
+   "fieldtype": "Data",
+   "label": "Source",
+   "read_only": true
+  },
+  {
+   "fieldname": "event_key",
+   "fieldtype": "Data",
+   "label": "Key",
+   "required": true,
+   "unique": true,
+   "read_only": true,
+   "hidden": true
+  },
+  {
+   "fieldname": "access_tag",
+   "fieldtype": "Data",
+   "label": "Access Tag",
+   "hidden": true,
+   "read_only": true
+  }
+ ],
+ "autoname": "hash",
+ "track_changes": true,
+ "title_field": "title",
+ "sort_field": "modified",
+ "description": "The patient's health ledger: one immutable entry for every signed clinical fact. Written by the system; never edited. A cancelled source stays visible as Cancelled.",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

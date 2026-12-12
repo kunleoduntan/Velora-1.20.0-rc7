@@ -1,0 +1,17 @@
+{
+  "name": "Offline Sync Batch Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Offline Sync Batch Summary",
+  "description": "Batch 45\u201347 operational summary for Offline Sync Batch Summary.",
+  "group_by": [
+    "batch_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "field": "batch_status",
+      "label": "Record Count"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+ "name": "HSE Hazard Register",
+ "module": "EnergyOne",
+ "description": "HSE Hazard Register operational HSE record; no ERP accounting or inventory transaction.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "hazard_code",
+   "fieldtype": "Data",
+   "label": "Hazard Code",
+   "required": true
+  },
+  {
+   "fieldname": "hazard_category",
+   "fieldtype": "Select",
+   "label": "Hazard Category",
+   "required": true,
+   "options": "Chemical\nPhysical\nBiological\nErgonomic\nProcess Safety\nEnvironmental\nSecurity\nOther"
+  },
+  {
+   "fieldname": "hazard_description",
+   "fieldtype": "Text",
+   "label": "Hazard Description",
+   "required": true
+  },
+  {
+   "fieldname": "location_detail",
+   "fieldtype": "Data",
+   "label": "Location Detail"
+  },
+  {
+   "fieldname": "inherent_risk",
+   "fieldtype": "Select",
+   "label": "Inherent Risk",
+   "required": true,
+   "options": "Low\nMedium\nHigh\nCritical"
+  },
+  {
+   "fieldname": "controls",
+   "fieldtype": "Text",
+   "label": "Existing Controls"
+  },
+  {
+   "fieldname": "additional_controls",
+   "fieldtype": "Text",
+   "label": "Additional Controls"
+  },
+  {
+   "fieldname": "owner_reference",
+   "fieldtype": "Data",
+   "label": "Hazard Owner Reference"
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Date",
+   "label": "Review Date"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nUnder Review\nControlled\nClosed",
+   "default": "Active",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "residual_risk",
+   "fieldtype": "Select",
+   "label": "Residual Risk",
+   "options": "Low\nMedium\nHigh\nCritical"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "HSE Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Health, Safety & Environment Safety Permits User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Health, Safety & Environment Safety Permits Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Health, Safety & Environment Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:HSE-.YYYY.-.#####"
+}

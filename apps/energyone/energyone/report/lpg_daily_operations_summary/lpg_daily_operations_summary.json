@@ -1,0 +1,28 @@
+{
+  "name": "LPG Daily Operations Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "LPG Daily Operations Report",
+  "description": "LPG Daily Operations Report operational summary.",
+  "group_by": [
+    "lpg_plant",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "feed_volume",
+      "label": "Feed Volume"
+    },
+    {
+      "fn": "sum",
+      "field": "lpg_produced_volume",
+      "label": "LPG Produced"
+    },
+    {
+      "fn": "sum",
+      "field": "flared_volume",
+      "label": "Flared Volume"
+    }
+  ]
+}

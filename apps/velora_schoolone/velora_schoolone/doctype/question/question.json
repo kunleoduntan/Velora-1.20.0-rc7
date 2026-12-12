@@ -1,0 +1,113 @@
+{
+ "name": "Question",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "question_bank",
+   "fieldtype": "Link",
+   "options": "Question Bank",
+   "label": "Question Bank",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "question_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "Multiple Choice\nTrue/False\nShort Answer",
+   "default": "Multiple Choice",
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "marks",
+   "fieldtype": "Float",
+   "label": "Default Marks",
+   "default": 1.0
+  },
+  {
+   "fieldname": "section_break_question",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "question_text",
+   "fieldtype": "Text",
+   "label": "Question Text",
+   "required": true
+  },
+  {
+   "fieldname": "options",
+   "fieldtype": "Table",
+   "options": "Question Option",
+   "label": "Options",
+   "depends_on": "eval:doc.question_type=='Multiple Choice'"
+  },
+  {
+   "fieldname": "explanation",
+   "fieldtype": "Text",
+   "label": "Explanation",
+   "description": "Shown to the student after they answer, right or wrong."
+  },
+  {
+   "fieldname": "correct_answer",
+   "fieldtype": "Text",
+   "label": "Correct Answer",
+   "required": false
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Digital Learning User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Digital Learning Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-QUESTION.#####"
+}

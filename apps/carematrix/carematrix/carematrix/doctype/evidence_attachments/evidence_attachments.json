@@ -1,0 +1,96 @@
+{
+  "name": "Evidence Attachments",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "document_name",
+      "fieldtype": "Data",
+      "label": "Document Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "document_type",
+      "fieldtype": "Select",
+      "label": "Document Type",
+      "options": [
+        "Incident Report",
+        "Medical Record",
+        "Medication Administration Record",
+        "MAR Scan",
+        "Prescription",
+        "Lab Result",
+        "Imaging Report",
+        "Witness Statement",
+        "Investigation Report",
+        "Root Cause Analysis",
+        "Meeting Minutes",
+        "Communication Log",
+        "Regulatory Notification",
+        "Photo/Video",
+        "Equipment Log",
+        "Training Record",
+        "Policy Document",
+        "Correspondence",
+        "Email",
+        "Fax",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "attachment",
+      "fieldtype": "Data",
+      "label": "Attachment",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "uploaded_date",
+      "fieldtype": "Date",
+      "label": "Uploaded Date",
+      "read_only": true,
+      "default": "Today"
+    },
+    {
+      "fieldname": "uploaded_by",
+      "fieldtype": "Data",
+      "label": "Uploaded By",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_5",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "reference_requirement",
+      "fieldtype": "Data",
+      "label": "Reference / Requirement ID"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date"
+    },
+    {
+      "fieldname": "is_confidential",
+      "fieldtype": "Check",
+      "label": "Is Confidential",
+      "default": 0
+    },
+    {
+      "fieldname": "tags",
+      "fieldtype": "Data",
+      "label": "Tags (comma separated)"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

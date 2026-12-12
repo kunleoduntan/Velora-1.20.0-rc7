@@ -1,0 +1,22 @@
+{
+  "name": "Lab Panel Component",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "component_test",
+      "fieldtype": "Link",
+      "label": "Test in Panel",
+      "options": "Lab Test Master",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

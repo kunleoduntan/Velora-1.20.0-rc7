@@ -1,0 +1,70 @@
+{
+  "name": "Admission Medication Chart",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication",
+      "fieldtype": "Link",
+      "label": "Medication",
+      "options": "Healthcare Medication",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "medication_name",
+      "fieldtype": "Data",
+      "label": "Medication Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dosage",
+      "fieldtype": "Data",
+      "label": "Dosage",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Link",
+      "label": "Route",
+      "options": "Route of Administration"
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Data",
+      "label": "Frequency",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "start_date",
+      "fieldtype": "Datetime",
+      "label": "Start Date"
+    },
+    {
+      "fieldname": "end_date",
+      "fieldtype": "Datetime",
+      "label": "End Date"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Active",
+        "Completed",
+        "Discontinued",
+        "On Hold"
+      ]
+    },
+    {
+      "fieldname": "prescribing_doctor",
+      "fieldtype": "Link",
+      "label": "Prescribing Doctor",
+      "options": "Healthcare Practitioner"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

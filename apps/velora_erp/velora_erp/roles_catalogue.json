@@ -1,0 +1,254 @@
+[
+ {
+  "name": "Accounting Documents Receipts Payments User",
+  "description": "Can work with receipts & payments in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Receipts Payments Manager",
+  "description": "Can manage and approve receipts & payments in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Sales Receivables User",
+  "description": "Can work with sales & receivables in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Sales Receivables Manager",
+  "description": "Can manage and approve sales & receivables in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Purchasing Payables User",
+  "description": "Can work with purchasing & payables in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Purchasing Payables Manager",
+  "description": "Can manage and approve purchasing & payables in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Inventory User",
+  "description": "Can work with inventory in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Inventory Manager",
+  "description": "Can manage and approve inventory in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Fixed Assets User",
+  "description": "Can work with fixed assets in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Fixed Assets Manager",
+  "description": "Can manage and approve fixed assets in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Payroll Employees User",
+  "description": "Can work with payroll & employees in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Payroll Employees Manager",
+  "description": "Can manage and approve payroll & employees in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Treasury Investments User",
+  "description": "Can work with treasury & investments in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Treasury Investments Manager",
+  "description": "Can manage and approve treasury & investments in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Ledger Other Postings User",
+  "description": "Can work with ledger & other postings in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Ledger Other Postings Manager",
+  "description": "Can manage and approve ledger & other postings in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Financial Control Reconciliation User",
+  "description": "Can work with financial control & reconciliation in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Financial Control Reconciliation Manager",
+  "description": "Can manage and approve financial control & reconciliation in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Viewer",
+  "description": "Read-only access to everything in Accounting Documents"
+ },
+ {
+  "name": "Accounting Documents Administrator",
+  "description": "Full access to everything in Accounting Documents"
+ },
+ {
+  "name": "Stores Management Receipts Movement User",
+  "description": "Can work with receipts & movement in Stores Management"
+ },
+ {
+  "name": "Stores Management Receipts Movement Manager",
+  "description": "Can manage and approve receipts & movement in Stores Management"
+ },
+ {
+  "name": "Stores Management Counts Control User",
+  "description": "Can work with counts & control in Stores Management"
+ },
+ {
+  "name": "Stores Management Counts Control Manager",
+  "description": "Can manage and approve counts & control in Stores Management"
+ },
+ {
+  "name": "Stores Management Inventory Masters User",
+  "description": "Can work with inventory masters in Stores Management"
+ },
+ {
+  "name": "Stores Management Inventory Masters Manager",
+  "description": "Can manage and approve inventory masters in Stores Management"
+ },
+ {
+  "name": "Stores Management Viewer",
+  "description": "Read-only access to everything in Stores Management"
+ },
+ {
+  "name": "Stores Management Administrator",
+  "description": "Full access to everything in Stores Management"
+ },
+ {
+  "name": "Procurement Requisitions Sourcing User",
+  "description": "Can work with requisitions & sourcing in Procurement"
+ },
+ {
+  "name": "Procurement Requisitions Sourcing Manager",
+  "description": "Can manage and approve requisitions & sourcing in Procurement"
+ },
+ {
+  "name": "Procurement Orders Receipts User",
+  "description": "Can work with orders & receipts in Procurement"
+ },
+ {
+  "name": "Procurement Orders Receipts Manager",
+  "description": "Can manage and approve orders & receipts in Procurement"
+ },
+ {
+  "name": "Procurement Suppliers Setup User",
+  "description": "Can work with suppliers & setup in Procurement"
+ },
+ {
+  "name": "Procurement Suppliers Setup Manager",
+  "description": "Can manage and approve suppliers & setup in Procurement"
+ },
+ {
+  "name": "Procurement Viewer",
+  "description": "Read-only access to everything in Procurement"
+ },
+ {
+  "name": "Procurement Administrator",
+  "description": "Full access to everything in Procurement"
+ },
+ {
+  "name": "Accountant",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Accounts Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Accounts User",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Auditor",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Department Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Employee",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Employee Finance Officer",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Engagement Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Finance Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Finance Officer",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Fixed Asset Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "General Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "HR Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "HR Officer",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "HR User",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Interviewer",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Inventory Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Investment Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Payroll Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Payroll Officer",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Procurement Officer",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Quality Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Sales Manager",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Sales User",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Storekeeper",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Support Agent",
+  "description": "Role used by velora_erp permissions"
+ },
+ {
+  "name": "Support Manager",
+  "description": "Role used by velora_erp permissions"
+ }
+]

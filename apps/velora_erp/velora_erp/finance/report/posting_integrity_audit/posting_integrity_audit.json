@@ -1,0 +1,18 @@
+{
+  "name": "Posting Integrity Audit",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Financial Posting Batch",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Read-only comparison of active posting envelopes, lines, ledger rows and source existence.",
+  "filters": [
+    {
+      "fieldname": "exceptions_only",
+      "label": "Exceptions Only",
+      "fieldtype": "Check",
+      "default": 1
+    }
+  ]
+}

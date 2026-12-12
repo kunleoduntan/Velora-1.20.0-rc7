@@ -1,0 +1,270 @@
+{
+ "name": "Operational Facility",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Sector-neutral Oil & Gas facility master and operational hierarchy.",
+ "fields": [
+  {
+   "fieldname": "facility_code",
+   "label": "Facility Code",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "facility_name",
+   "label": "Facility Name",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "facility_type",
+   "label": "Facility Type",
+   "fieldtype": "Link",
+   "options": "Facility Type",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "sector",
+   "label": "Sector",
+   "fieldtype": "Link",
+   "options": "Oil & Gas Sector",
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "fetch_from": "facility_type.sector"
+  },
+  {
+   "fieldname": "region",
+   "label": "Region",
+   "fieldtype": "Link",
+   "options": "Region",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "parent_facility",
+   "label": "Parent Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "status",
+   "label": "Operational Status",
+   "fieldtype": "Select",
+   "options": "Active\nUnder Construction\nCommissioning\nOperational\nStandby\nShutdown\nSuspended\nClosed\nDecommissioned",
+   "default": "Active",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "address_line",
+   "label": "Address",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "city",
+   "label": "City",
+   "fieldtype": "Data",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "country_code",
+   "label": "Country Code",
+   "fieldtype": "Data",
+   "description": "ISO 3166-1 alpha-2; uses framework/ERP master when available through integration."
+  },
+  {
+   "fieldname": "latitude",
+   "label": "Latitude",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "longitude",
+   "label": "Longitude",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "operating_start_date",
+   "label": "Operating Start Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "operating_end_date",
+   "label": "Operating End Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "erp_asset_reference",
+   "label": "ERP Asset Reference",
+   "fieldtype": "Data",
+   "description": "Optional reference to Velora ERP Fixed Asset. Stored as an integration reference so EnergyOne remains standalone."
+  },
+  {
+   "fieldname": "disabled",
+   "label": "Disabled",
+   "fieldtype": "Check",
+   "default": 0,
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "import_": true,
+   "email": true,
+   "share": true,
+   "import": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "import_": true,
+   "email": true,
+   "share": true,
+   "import": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Station Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Depot Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "LPG Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Fleet Dispatcher",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "HSE Officer",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Compliance Officer",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Maintenance Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Administration & Configuration Facility Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Facility Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "field:facility_code",
+ "title_field": "facility_name"
+}

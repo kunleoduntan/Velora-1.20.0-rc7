@@ -1,0 +1,124 @@
+{
+  "name": "Instrument Set Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "instrument_name",
+      "fieldtype": "Data",
+      "label": "Instrument Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "instrument_code",
+      "fieldtype": "Data",
+      "label": "Instrument Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "item_code",
+      "fieldtype": "Data",
+      "label": "Item Code",
+      "description": "Optional ERP reference: Inventory Item. Validate in the active backend."
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Int",
+      "label": "Quantity",
+      "required": true,
+      "in_list_view": true,
+      "default": 1
+    },
+    {
+      "fieldname": "unit_weight",
+      "fieldtype": "Float",
+      "label": "Unit Weight (grams)"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "manufacturer",
+      "fieldtype": "Data",
+      "label": "Manufacturer"
+    },
+    {
+      "fieldname": "model",
+      "fieldtype": "Data",
+      "label": "Model/Catalog Number"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "material",
+      "fieldtype": "Select",
+      "label": "Material",
+      "options": [
+        "Stainless Steel",
+        "Titanium",
+        "Chrome Plated",
+        "Plastic/Polymer",
+        "Silicone",
+        "Rubber",
+        "Other"
+      ]
+    },
+    {
+      "fieldname": "size",
+      "fieldtype": "Data",
+      "label": "Size/Dimensions"
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "condition_status",
+      "fieldtype": "Select",
+      "label": "Condition",
+      "options": [
+        "New",
+        "Good",
+        "Fair",
+        "Poor",
+        "Needs Repair",
+        "Needs Replacement"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "last_inspection_date",
+      "fieldtype": "Date",
+      "label": "Last Inspection Date"
+    },
+    {
+      "fieldname": "column_break_5",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "replacement_due",
+      "fieldtype": "Check",
+      "label": "Replacement Due",
+      "default": 0
+    },
+    {
+      "fieldname": "section_break_6",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

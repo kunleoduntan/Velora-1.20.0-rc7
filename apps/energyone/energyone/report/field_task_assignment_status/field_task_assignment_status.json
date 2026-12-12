@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Field Task Assignment Status",
+  "module": "EnergyOne",
+  "ref_doctype": "Field Task Assignment",
+  "description": "Batch 36 task assignment status",
+  "type": "summary",
+  "group_by": [
+    "status",
+    "priority"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

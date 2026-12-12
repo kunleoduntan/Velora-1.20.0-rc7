@@ -1,0 +1,181 @@
+{
+ "name": "Policy Contract",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "autoname": "series:NS-CON-.#####",
+ "fields": [
+  {
+   "fieldname": "underwriting_case",
+   "label": "Underwriting Case",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Case"
+  },
+  {
+   "fieldname": "underwriting_review",
+   "label": "Underwriting Review",
+   "fieldtype": "Link",
+   "options": "Underwriting Review",
+   "required": false
+  },
+  {
+   "fieldname": "renewal_request",
+   "label": "Renewal Request",
+   "fieldtype": "Link",
+   "options": "Policy Amendment"
+  },
+  {
+   "fieldname": "renewed_from",
+   "label": "Renewed From",
+   "fieldtype": "Link",
+   "options": "Policy Contract",
+   "read_only": true
+  },
+  {
+   "fieldname": "renewal_identity_evidence",
+   "label": "Renewal Identity and Risk Evidence",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "proposed_inception",
+   "label": "Proposed Inception",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "proposed_expiry",
+   "label": "Proposed Expiry",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "policyholder_name",
+   "label": "Policyholder Name",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "quotation",
+   "label": "Quotation",
+   "fieldtype": "Link",
+   "required": false,
+   "read_only": true,
+   "options": "Underwriting Quotation"
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "quoted_premium",
+   "label": "Quoted Premium",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "contract_coverages",
+   "label": "Contract Coverages",
+   "fieldtype": "Table",
+   "required": false,
+   "options": "Policy Coverage"
+  },
+  {
+   "fieldname": "calculation_basis",
+   "label": "Calculation Basis",
+   "fieldtype": "Text",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "coverage_status",
+   "label": "Coverage Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "review_readiness",
+   "label": "Review Readiness",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "binding_evidence",
+   "label": "Binding Evidence",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "workflow_state",
+   "label": "Workflow State",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "bound_on",
+   "label": "Bound On",
+   "fieldtype": "Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "bound_receipt",
+   "label": "Bound Receipt",
+   "fieldtype": "Data",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Policy Contracts User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Policy Contracts Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

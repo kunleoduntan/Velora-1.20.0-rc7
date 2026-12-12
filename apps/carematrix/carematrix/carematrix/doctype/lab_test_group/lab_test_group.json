@@ -1,0 +1,407 @@
+{
+ "name": "Lab Test Group",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "test_group_name",
+   "fieldtype": "Data",
+   "label": "Test Group Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_group_code",
+   "fieldtype": "Data",
+   "label": "Test Group Code",
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "parent_group",
+   "fieldtype": "Link",
+   "label": "Parent Group",
+   "options": "Lab Test Group"
+  },
+  {
+   "fieldname": "lab_department",
+   "fieldtype": "Link",
+   "label": "Lab Department",
+   "options": "Lab Department",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "group_details_section",
+   "fieldtype": "Section Break",
+   "label": "Group Details"
+  },
+  {
+   "fieldname": "group_description",
+   "fieldtype": "Text",
+   "label": "Group Description"
+  },
+  {
+   "fieldname": "clinical_indication",
+   "fieldtype": "Text",
+   "label": "Clinical Indication"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sample_type",
+   "fieldtype": "Select",
+   "label": "Primary Sample Type",
+   "options": [
+    "Blood",
+    "Serum",
+    "Plasma",
+    "Urine",
+    "Stool",
+    "Cerebral Spinal Fluid",
+    "Saliva",
+    "Swab",
+    "Tissue",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "sample_volume",
+   "fieldtype": "Data",
+   "label": "Minimum Sample Volume"
+  },
+  {
+   "fieldname": "container_type",
+   "fieldtype": "Select",
+   "label": "Container Type",
+   "options": [
+    "Red Top",
+    "Lavender Top (EDTA)",
+    "Light Blue Top (Citrate)",
+    "Green Top (Heparin)",
+    "Gray Top (Fluoride)",
+    "Yellow Top (SST)",
+    "Sterile Container",
+    "Multiple",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "tests_tab",
+   "fieldtype": "Tab Break",
+   "label": "Included Tests"
+  },
+  {
+   "fieldname": "tests_section",
+   "fieldtype": "Section Break",
+   "label": "Tests in This Group"
+  },
+  {
+   "fieldname": "included_tests",
+   "fieldtype": "Table",
+   "label": "Included Tests",
+   "options": "Lab Test Group Item"
+  },
+  {
+   "fieldname": "section_break_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pricing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pricing"
+  },
+  {
+   "fieldname": "pricing_section",
+   "fieldtype": "Section Break",
+   "label": "Group Pricing"
+  },
+  {
+   "fieldname": "group_price",
+   "fieldtype": "Currency",
+   "label": "Group Price",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "discount_percentage",
+   "fieldtype": "Float",
+   "label": "Discount %"
+  },
+  {
+   "fieldname": "final_price",
+   "fieldtype": "Currency",
+   "label": "Final Price",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "individual_tests_total",
+   "fieldtype": "Currency",
+   "label": "Individual Tests Total",
+   "read_only": true
+  },
+  {
+   "fieldname": "savings_amount",
+   "fieldtype": "Currency",
+   "label": "Patient Savings",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "timing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Timing"
+  },
+  {
+   "fieldname": "timing_section",
+   "fieldtype": "Section Break",
+   "label": "Turnaround Time"
+  },
+  {
+   "fieldname": "turnaround_time",
+   "fieldtype": "Int",
+   "label": "Turnaround Time (Hours)"
+  },
+  {
+   "fieldname": "urgent_turnaround_time",
+   "fieldtype": "Int",
+   "label": "Urgent Turnaround Time (Hours)"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fasting_required",
+   "fieldtype": "Check",
+   "label": "Fasting Required",
+   "default": 0
+  },
+  {
+   "fieldname": "fasting_hours",
+   "fieldtype": "Int",
+   "label": "Fasting Hours Required",
+   "depends_on": "eval:doc.fasting_required==1"
+  },
+  {
+   "fieldname": "section_break_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "instructions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Instructions"
+  },
+  {
+   "fieldname": "patient_prep_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Preparation"
+  },
+  {
+   "fieldname": "patient_preparation",
+   "fieldtype": "Text",
+   "label": "Patient Preparation Instructions"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "collection_instructions",
+   "fieldtype": "Text",
+   "label": "Sample Collection Instructions"
+  },
+  {
+   "fieldname": "handling_instructions",
+   "fieldtype": "Text",
+   "label": "Sample Handling Instructions"
+  },
+  {
+   "fieldname": "section_break_11",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "clinical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "clinical_significance",
+   "fieldtype": "Text",
+   "label": "Clinical Significance"
+  },
+  {
+   "fieldname": "common_indications",
+   "fieldtype": "Text",
+   "label": "Common Clinical Indications"
+  },
+  {
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Internal Notes"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text",
+   "label": "Internal Notes"
+  },
+  {
+   "fieldname": "section_break_13",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "field:test_group_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

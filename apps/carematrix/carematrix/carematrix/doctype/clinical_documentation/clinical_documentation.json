@@ -1,0 +1,586 @@
+{
+ "name": "Clinical Documentation",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "documentation_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documentation Details"
+  },
+  {
+   "fieldname": "documentation_section",
+   "fieldtype": "Section Break",
+   "label": "Documentation Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "documentation_date",
+   "fieldtype": "Date",
+   "label": "Documentation Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "documentation_type",
+   "fieldtype": "Select",
+   "label": "Documentation Type",
+   "options": [
+    "Progress Note",
+    "History & Physical",
+    "Operative Note",
+    "Discharge Summary",
+    "Consultation Note",
+    "Procedure Note",
+    "Nursing Note",
+    "SOAP Note",
+    "Addendum"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "documentation_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Pending Review",
+    "Signed",
+    "Amended",
+    "Final"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Routine",
+    "Urgent",
+    "Stat"
+   ]
+  },
+  {
+   "fieldname": "clinical_context_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Context"
+  },
+  {
+   "fieldname": "context_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Context"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "procedure",
+   "fieldtype": "Link",
+   "label": "Procedure",
+   "options": "Medical Procedure"
+  },
+  {
+   "fieldname": "practitioner_tab",
+   "fieldtype": "Tab Break",
+   "label": "Practitioner"
+  },
+  {
+   "fieldname": "practitioner_section",
+   "fieldtype": "Section Break",
+   "label": "Practitioner Information"
+  },
+  {
+   "fieldname": "documented_by",
+   "fieldtype": "Link",
+   "label": "Documented By",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "practitioner_role",
+   "fieldtype": "Data",
+   "label": "Practitioner Role"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "content_tab",
+   "fieldtype": "Tab Break",
+   "label": "Content"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "Documentation Content"
+  },
+  {
+   "fieldname": "documentation_title",
+   "fieldtype": "Data",
+   "label": "Documentation Title",
+   "required": true
+  },
+  {
+   "fieldname": "documentation_content",
+   "fieldtype": "Text",
+   "label": "Documentation Content",
+   "required": true
+  },
+  {
+   "fieldname": "clinical_findings",
+   "fieldtype": "Text",
+   "label": "Clinical Findings"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assessment",
+   "fieldtype": "Text",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "plan",
+   "fieldtype": "Text",
+   "label": "Plan"
+  },
+  {
+   "fieldname": "sections_tab",
+   "fieldtype": "Tab Break",
+   "label": "SOAP"
+  },
+  {
+   "fieldname": "sections_section",
+   "fieldtype": "Section Break",
+   "label": "SOAP Documentation"
+  },
+  {
+   "fieldname": "subjective",
+   "fieldtype": "Text",
+   "label": "Subjective"
+  },
+  {
+   "fieldname": "objective",
+   "fieldtype": "Text",
+   "label": "Objective"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "medical_decision_making",
+   "fieldtype": "Text",
+   "label": "Medical Decision Making"
+  },
+  {
+   "fieldname": "follow_up_instructions",
+   "fieldtype": "Text",
+   "label": "Follow-up Instructions"
+  },
+  {
+   "fieldname": "attachments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "attachments_section",
+   "fieldtype": "Section Break",
+   "label": "Attached Documents"
+  },
+  {
+   "fieldname": "has_attachments",
+   "fieldtype": "Check",
+   "label": "Has Attachments",
+   "default": 0
+  },
+  {
+   "fieldname": "attachment_list",
+   "fieldtype": "Text",
+   "label": "Attachment List"
+  },
+  {
+   "fieldname": "review_tab",
+   "fieldtype": "Tab Break",
+   "label": "Review"
+  },
+  {
+   "fieldname": "review_section",
+   "fieldtype": "Section Break",
+   "label": "Documentation Review"
+  },
+  {
+   "fieldname": "requires_review",
+   "fieldtype": "Check",
+   "label": "Requires Review",
+   "default": 0
+  },
+  {
+   "fieldname": "reviewed",
+   "fieldtype": "Check",
+   "label": "Reviewed",
+   "default": 0
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Data",
+   "label": "Reviewed By"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Date",
+   "label": "Review Date"
+  },
+  {
+   "fieldname": "review_notes",
+   "fieldtype": "Text",
+   "label": "Review Notes"
+  },
+  {
+   "fieldname": "signature_tab",
+   "fieldtype": "Tab Break",
+   "label": "Signature"
+  },
+  {
+   "fieldname": "signature_section",
+   "fieldtype": "Section Break",
+   "label": "Signature Details"
+  },
+  {
+   "fieldname": "signed",
+   "fieldtype": "Check",
+   "label": "Signed",
+   "default": 0
+  },
+  {
+   "fieldname": "signed_by",
+   "fieldtype": "Data",
+   "label": "Signed By"
+  },
+  {
+   "fieldname": "signature_date",
+   "fieldtype": "Datetime",
+   "label": "Signature Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signature_method",
+   "fieldtype": "Select",
+   "label": "Signature Method",
+   "options": [
+    "Electronic",
+    "Digital",
+    "Handwritten"
+   ]
+  },
+  {
+   "fieldname": "electronic_signature",
+   "fieldtype": "Data",
+   "label": "Electronic Signature"
+  },
+  {
+   "fieldname": "amendments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Amendments"
+  },
+  {
+   "fieldname": "amendments_section",
+   "fieldtype": "Section Break",
+   "label": "Documentation Amendments"
+  },
+  {
+   "fieldname": "amended",
+   "fieldtype": "Check",
+   "label": "Amended",
+   "default": 0
+  },
+  {
+   "fieldname": "amendment_date",
+   "fieldtype": "Datetime",
+   "label": "Amendment Date"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amended_by",
+   "fieldtype": "Data",
+   "label": "Amended By"
+  },
+  {
+   "fieldname": "amendment_reason",
+   "fieldtype": "Text",
+   "label": "Amendment Reason"
+  },
+  {
+   "fieldname": "addendum",
+   "fieldtype": "Text",
+   "label": "Addendum"
+  },
+  {
+   "fieldname": "compliance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Compliance"
+  },
+  {
+   "fieldname": "compliance_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance Checks"
+  },
+  {
+   "fieldname": "hipaa_compliant",
+   "fieldtype": "Check",
+   "label": "HIPAA Compliant",
+   "default": 0
+  },
+  {
+   "fieldname": "meets_documentation_standards",
+   "fieldtype": "Check",
+   "label": "Meets Documentation Standards",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "billing_compliant",
+   "fieldtype": "Check",
+   "label": "Billing Compliant",
+   "default": 0
+  },
+  {
+   "fieldname": "quality_metrics_met",
+   "fieldtype": "Check",
+   "label": "Quality Metrics Met",
+   "default": 0
+  },
+  {
+   "fieldname": "access_tab",
+   "fieldtype": "Tab Break",
+   "label": "Access"
+  },
+  {
+   "fieldname": "access_section",
+   "fieldtype": "Section Break",
+   "label": "Access Control"
+  },
+  {
+   "fieldname": "confidentiality_level",
+   "fieldtype": "Select",
+   "label": "Confidentiality Level",
+   "options": [
+    "Normal",
+    "Restricted",
+    "Highly Restricted"
+   ]
+  },
+  {
+   "fieldname": "access_restrictions",
+   "fieldtype": "Text",
+   "label": "Access Restrictions"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_accessed",
+   "fieldtype": "Datetime",
+   "label": "Last Accessed",
+   "read_only": true
+  },
+  {
+   "fieldname": "access_log",
+   "fieldtype": "Text",
+   "label": "Access Log",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "documentation_notes",
+   "fieldtype": "Text",
+   "label": "Documentation Notes"
+  }
+ ],
+ "autoname": "series:DOC-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

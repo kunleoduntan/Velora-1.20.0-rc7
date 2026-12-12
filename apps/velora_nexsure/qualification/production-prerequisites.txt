@@ -1,0 +1,4 @@
+[BLOCKED] Python dependency missing: psycopg
+[BLOCKED] npm registry ping failed; verify DNS/network or use a complete offline cache.
+[BLOCKED] Set VELORA_ERP_TEST_PG_URL and VELORA_ALLOW_DISPOSABLE_DB_TESTS=YES for a dedicated disposable QA database.
+[BLOCKED] Chromium executable not found; install Playwright Chromium or set CHROMIUM_PATH.

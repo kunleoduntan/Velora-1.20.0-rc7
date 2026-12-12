@@ -1,0 +1,33 @@
+{
+  "name": "CareMatrix Emergency Activity",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "Emergency Visit",
+  "roles": [
+    "Billing Officer",
+    "Consultant",
+    "Doctor",
+    "Hospital Administrator",
+    "Internal Auditor",
+    "Medical Director",
+    "Medical Records Officer",
+    "Midwife",
+    "Nurse",
+    "Quality Assurance Officer",
+    "Receptionist",
+    "System Manager"
+  ],
+  "description": "Current permission-visible operational records grouped by triage_category. Not a statutory or historical balance report.",
+  "filters": [
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

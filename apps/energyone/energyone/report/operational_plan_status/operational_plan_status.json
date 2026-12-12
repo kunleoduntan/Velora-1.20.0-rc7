@@ -1,0 +1,17 @@
+{
+  "name": "Operational Plan Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Plan",
+  "description": "Operational plans by type and status.",
+  "group_by": [
+    "plan_type",
+    "plan_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

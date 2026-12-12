@@ -1,0 +1,47 @@
+{
+  "name": "Product Version Coverage",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "coverage_name",
+      "label": "Coverage Name",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "is_mandatory",
+      "label": "Is Mandatory",
+      "fieldtype": "Check",
+      "required": false
+    },
+    {
+      "fieldname": "base_premium_rate",
+      "label": "Base Premium Rate",
+      "fieldtype": "Currency",
+      "required": true
+    },
+    {
+      "fieldname": "deductible",
+      "label": "Deductible",
+      "fieldtype": "Currency",
+      "required": true
+    },
+    {
+      "fieldname": "exclusions",
+      "label": "Exclusions",
+      "fieldtype": "Text",
+      "required": false
+    },
+    {
+      "fieldname": "maximum_sum_insured",
+      "label": "Maximum Sum Insured",
+      "fieldtype": "Currency",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

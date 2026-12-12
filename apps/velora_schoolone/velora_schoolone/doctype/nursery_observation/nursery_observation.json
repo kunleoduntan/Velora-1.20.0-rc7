@@ -1,0 +1,104 @@
+{
+ "name": "Nursery Observation",
+ "module": "SchoolOne",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:SCH-NURSERY-OBSERVATION.#####",
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "enrollment",
+   "fieldtype": "Link",
+   "label": "Enrollment",
+   "required": true,
+   "options": "Student Enrollment"
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "label": "Academic Term",
+   "required": true,
+   "options": "Academic Term"
+  },
+  {
+   "fieldname": "observation_date",
+   "fieldtype": "Date",
+   "label": "Observation Date",
+   "required": true
+  },
+  {
+   "fieldname": "teacher",
+   "fieldtype": "Link",
+   "label": "Teacher",
+   "required": true,
+   "options": "Teacher"
+  },
+  {
+   "fieldname": "development_area",
+   "fieldtype": "Data",
+   "label": "Development Area",
+   "required": true
+  },
+  {
+   "fieldname": "observation",
+   "fieldtype": "Text",
+   "label": "Observation",
+   "required": true
+  },
+  {
+   "fieldname": "next_steps",
+   "fieldtype": "Text",
+   "label": "Next Steps",
+   "required": false
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Enrollment Nursery User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Enrollment Nursery Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

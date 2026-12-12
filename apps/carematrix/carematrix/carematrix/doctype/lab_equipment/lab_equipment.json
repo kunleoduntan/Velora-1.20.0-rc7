@@ -1,0 +1,599 @@
+{
+ "name": "Lab Equipment",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "equipment_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Equipment Details"
+  },
+  {
+   "fieldname": "equipment_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "equipment_code",
+   "fieldtype": "Data",
+   "label": "Equipment Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_name",
+   "fieldtype": "Data",
+   "label": "Equipment Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_type",
+   "fieldtype": "Select",
+   "label": "Equipment Type",
+   "options": [
+    "Analyzer",
+    "Microscope",
+    "Centrifuge",
+    "Incubator",
+    "Spectrometer",
+    "Chromatograph",
+    "PCR Machine",
+    "Cell Counter",
+    "Biochemistry Analyzer",
+    "Immunoassay Analyzer",
+    "Coagulation Analyzer",
+    "Microbiology Analyzer",
+    "Other"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Data",
+   "label": "Manufacturer"
+  },
+  {
+   "fieldname": "model_number",
+   "fieldtype": "Data",
+   "label": "Model Number"
+  },
+  {
+   "fieldname": "serial_number",
+   "fieldtype": "Data",
+   "label": "Serial Number"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "specifications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Specifications"
+  },
+  {
+   "fieldname": "specifications_section",
+   "fieldtype": "Section Break",
+   "label": "Technical Specifications"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "technical_specifications",
+   "fieldtype": "Text",
+   "label": "Technical Specifications"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "test_types_supported",
+   "fieldtype": "Text",
+   "label": "Test Types Supported"
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Data",
+   "label": "Capacity/Throughput"
+  },
+  {
+   "fieldname": "location_tab",
+   "fieldtype": "Tab Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Equipment Location"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "laboratory_section",
+   "fieldtype": "Data",
+   "label": "Laboratory Section"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "physical_location",
+   "fieldtype": "Data",
+   "label": "Physical Location"
+  },
+  {
+   "fieldname": "asset_number",
+   "fieldtype": "Data",
+   "label": "Asset Number"
+  },
+  {
+   "fieldname": "maintenance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Maintenance"
+  },
+  {
+   "fieldname": "maintenance_section",
+   "fieldtype": "Section Break",
+   "label": "Maintenance Schedule"
+  },
+  {
+   "fieldname": "last_maintenance_date",
+   "fieldtype": "Date",
+   "label": "Last Maintenance Date"
+  },
+  {
+   "fieldname": "next_maintenance_date",
+   "fieldtype": "Date",
+   "label": "Next Maintenance Date"
+  },
+  {
+   "fieldname": "maintenance_frequency",
+   "fieldtype": "Select",
+   "label": "Maintenance Frequency",
+   "options": [
+    "Weekly",
+    "Monthly",
+    "Quarterly",
+    "Bi-annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "maintenance_contract",
+   "fieldtype": "Check",
+   "label": "Maintenance Contract",
+   "default": 0
+  },
+  {
+   "fieldname": "service_provider",
+   "fieldtype": "Data",
+   "label": "Service Provider"
+  },
+  {
+   "fieldname": "calibration_tab",
+   "fieldtype": "Tab Break",
+   "label": "Calibration"
+  },
+  {
+   "fieldname": "calibration_section",
+   "fieldtype": "Section Break",
+   "label": "Calibration Schedule"
+  },
+  {
+   "fieldname": "last_calibration_date",
+   "fieldtype": "Date",
+   "label": "Last Calibration Date"
+  },
+  {
+   "fieldname": "next_calibration_date",
+   "fieldtype": "Date",
+   "label": "Next Calibration Date"
+  },
+  {
+   "fieldname": "calibration_frequency",
+   "fieldtype": "Select",
+   "label": "Calibration Frequency",
+   "options": [
+    "Daily",
+    "Weekly",
+    "Monthly",
+    "Quarterly",
+    "Bi-annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "calibration_status",
+   "fieldtype": "Select",
+   "label": "Calibration Status",
+   "options": [
+    "Calibrated",
+    "Due",
+    "Overdue"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "calibrated_by",
+   "fieldtype": "Data",
+   "label": "Calibrated By"
+  },
+  {
+   "fieldname": "quality_control_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality Control"
+  },
+  {
+   "fieldname": "qc_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Control"
+  },
+  {
+   "fieldname": "qc_required",
+   "fieldtype": "Check",
+   "label": "QC Required",
+   "default": 0
+  },
+  {
+   "fieldname": "qc_frequency",
+   "fieldtype": "Select",
+   "label": "QC Frequency",
+   "options": [
+    "Every Use",
+    "Daily",
+    "Weekly",
+    "Monthly"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_qc_date",
+   "fieldtype": "Date",
+   "label": "Last QC Date"
+  },
+  {
+   "fieldname": "qc_status",
+   "fieldtype": "Select",
+   "label": "QC Status",
+   "options": [
+    "Passed",
+    "Failed",
+    "Pending"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "status_tab",
+   "fieldtype": "Tab Break",
+   "label": "Status"
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Equipment Status"
+  },
+  {
+   "fieldname": "equipment_status",
+   "fieldtype": "Select",
+   "label": "Equipment Status",
+   "options": [
+    "Active",
+    "Inactive",
+    "Under Maintenance",
+    "Out of Service",
+    "Retired"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_status",
+   "fieldtype": "Select",
+   "label": "Operational Status",
+   "options": [
+    "Operational",
+    "Non-Operational",
+    "Partially Operational"
+   ]
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "out_of_service_reason",
+   "fieldtype": "Text",
+   "label": "Out of Service Reason"
+  },
+  {
+   "fieldname": "expected_service_date",
+   "fieldtype": "Date",
+   "label": "Expected Service Date"
+  },
+  {
+   "fieldname": "purchase_tab",
+   "fieldtype": "Tab Break",
+   "label": "Purchase Details"
+  },
+  {
+   "fieldname": "purchase_section",
+   "fieldtype": "Section Break",
+   "label": "Purchase Information"
+  },
+  {
+   "fieldname": "purchase_date",
+   "fieldtype": "Date",
+   "label": "Purchase Date"
+  },
+  {
+   "fieldname": "purchase_cost",
+   "fieldtype": "Currency",
+   "label": "Purchase Cost"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "warranty_expiry",
+   "fieldtype": "Date",
+   "label": "Warranty Expiry"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Data",
+   "label": "Supplier",
+   "description": "Optional ERP reference: Supplier. Validate in the active backend."
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "service_history",
+   "fieldtype": "Text",
+   "label": "Service History"
+  },
+  {
+   "fieldname": "life_value_section",
+   "fieldtype": "Section Break",
+   "label": "Life & Value"
+  },
+  {
+   "fieldname": "useful_life_years",
+   "fieldtype": "Int",
+   "label": "Useful Life (years)",
+   "default": 8
+  },
+  {
+   "fieldname": "salvage_value",
+   "fieldtype": "Currency",
+   "label": "Salvage Value"
+  },
+  {
+   "fieldname": "age_days",
+   "fieldtype": "Int",
+   "label": "Age (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "age_years",
+   "fieldtype": "Float",
+   "label": "Age (years)",
+   "read_only": true
+  },
+  {
+   "fieldname": "accumulated_depreciation",
+   "fieldtype": "Currency",
+   "label": "Accumulated Depreciation",
+   "read_only": true
+  },
+  {
+   "fieldname": "current_book_value",
+   "fieldtype": "Currency",
+   "label": "Book Value",
+   "read_only": true
+  },
+  {
+   "fieldname": "warranty_status",
+   "fieldtype": "Select",
+   "label": "Warranty",
+   "options": [
+    "Active",
+    "Expiring Soon",
+    "Expired"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "due_dates_section",
+   "fieldtype": "Section Break",
+   "label": "Due Dates"
+  },
+  {
+   "fieldname": "days_to_calibration",
+   "fieldtype": "Int",
+   "label": "Days to Calibration",
+   "read_only": true
+  },
+  {
+   "fieldname": "days_to_maintenance",
+   "fieldtype": "Int",
+   "label": "Days to Service",
+   "read_only": true
+  },
+  {
+   "fieldname": "days_to_warranty_expiry",
+   "fieldtype": "Int",
+   "label": "Days to Warranty Expiry",
+   "read_only": true
+  },
+  {
+   "fieldname": "calibration_overdue",
+   "fieldtype": "Check",
+   "label": "Calibration Overdue",
+   "read_only": true
+  },
+  {
+   "fieldname": "maintenance_overdue",
+   "fieldtype": "Check",
+   "label": "Service Overdue",
+   "read_only": true
+  },
+  {
+   "fieldname": "calibration_certificate",
+   "fieldtype": "Data",
+   "label": "Latest Calibration Certificate"
+  },
+  {
+   "fieldname": "equipment_id",
+   "fieldtype": "Data",
+   "label": "Equipment ID",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:equipment_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

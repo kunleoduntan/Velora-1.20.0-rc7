@@ -1,0 +1,23 @@
+{
+  "name": "Transport Stop",
+  "module": "SchoolOne",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "stop_name",
+      "fieldtype": "Data",
+      "label": "Stop Name",
+      "required": true
+    },
+    {
+      "fieldname": "sequence",
+      "fieldtype": "Int",
+      "label": "Sequence",
+      "required": true,
+      "default": 0
+    }
+  ],
+  "permissions": []
+}

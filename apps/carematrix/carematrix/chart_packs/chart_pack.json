@@ -1,0 +1,311 @@
+{
+ "id": "carematrix",
+ "title": "CareMatrix - Hospitals and Clinics",
+ "description": "Patient revenue by service line, HMO receivables, pharmacy stock and clinical cost accounts.",
+ "accounts": [
+  {
+   "code": "71401",
+   "name": "Patient revenue",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71402",
+   "name": "Consultation fees",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71403",
+   "name": "Inpatient and ward charges",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71404",
+   "name": "Laboratory income",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71405",
+   "name": "Radiology and imaging income",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71406",
+   "name": "Pharmacy sales",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71407",
+   "name": "Theatre and procedures",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71408",
+   "name": "Maternity services",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71409",
+   "name": "Dental services",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71410",
+   "name": "Emergency and ambulance",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71411",
+   "name": "Other patient services",
+   "parent": "71401",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "21401",
+   "name": "Patient receivables",
+   "parent": "2200",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 1
+  },
+  {
+   "code": "21402",
+   "name": "Self-pay patient receivables",
+   "parent": "21401",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21403",
+   "name": "HMO receivables",
+   "parent": "21401",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21404",
+   "name": "Corporate client receivables",
+   "parent": "21401",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21405",
+   "name": "Insurance claims receivable",
+   "parent": "21401",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21406",
+   "name": "Clinical inventory",
+   "parent": "2100",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 1
+  },
+  {
+   "code": "21407",
+   "name": "Pharmacy stock",
+   "parent": "21406",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "21408",
+   "name": "Medical consumables",
+   "parent": "21406",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "21409",
+   "name": "Laboratory reagents",
+   "parent": "21406",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "21410",
+   "name": "Medical gases",
+   "parent": "21406",
+   "group": "INVENTORIES",
+   "type": "INVENTORY",
+   "is_group": 0
+  },
+  {
+   "code": "41401",
+   "name": "Patient and HMO liabilities",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 1
+  },
+  {
+   "code": "41402",
+   "name": "Patient deposits",
+   "parent": "41401",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41403",
+   "name": "HMO capitation received in advance",
+   "parent": "41401",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41404",
+   "name": "Doctors' fees payable",
+   "parent": "41401",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41405",
+   "name": "Referral fees payable",
+   "parent": "41401",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "81401",
+   "name": "Cost of services",
+   "parent": "7500",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 1
+  },
+  {
+   "code": "81402",
+   "name": "Drugs and consumables used",
+   "parent": "81401",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81403",
+   "name": "Laboratory reagents used",
+   "parent": "81401",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81404",
+   "name": "Imaging consumables",
+   "parent": "81401",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81405",
+   "name": "Locum and visiting doctors",
+   "parent": "81401",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81406",
+   "name": "Clinical operating costs",
+   "parent": "8000",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 1
+  },
+  {
+   "code": "81407",
+   "name": "Medical equipment maintenance",
+   "parent": "81406",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81408",
+   "name": "Clinical waste disposal",
+   "parent": "81406",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81409",
+   "name": "Patient catering",
+   "parent": "81406",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81410",
+   "name": "Medical indemnity insurance",
+   "parent": "81406",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81411",
+   "name": "Bad debts - patients",
+   "parent": "81406",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81412",
+   "name": "HMO claim rejections",
+   "parent": "81406",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  }
+ ]
+}

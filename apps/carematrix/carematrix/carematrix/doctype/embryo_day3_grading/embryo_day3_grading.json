@@ -1,0 +1,111 @@
+{
+  "name": "Embryo Day3 Grading",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "embryo_id",
+      "fieldtype": "Data",
+      "label": "Embryo ID",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "cell_count",
+      "fieldtype": "Int",
+      "label": "Cell Count",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "fragmentation",
+      "fieldtype": "Select",
+      "label": "Fragmentation",
+      "options": [
+        "<10% (Grade 1)",
+        "10-25% (Grade 2)",
+        "26-50% (Grade 3)",
+        ">50% (Grade 4)"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "symmetry",
+      "fieldtype": "Select",
+      "label": "Cell Symmetry",
+      "options": [
+        "Symmetrical",
+        "Slightly Irregular",
+        "Irregular"
+      ]
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "grade",
+      "fieldtype": "Select",
+      "label": "Overall Grade",
+      "options": [
+        "Grade A (Excellent)",
+        "Grade B (Good)",
+        "Grade C (Fair)",
+        "Grade D (Poor)"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quality_score",
+      "fieldtype": "Select",
+      "label": "Quality Score",
+      "options": [
+        "1 (Best)",
+        "2",
+        "3",
+        "4 (Poor)"
+      ]
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "suitable_for_transfer",
+      "fieldtype": "Check",
+      "label": "Suitable for Transfer",
+      "default": 0
+    },
+    {
+      "fieldname": "suitable_for_freezing",
+      "fieldtype": "Check",
+      "label": "Suitable for Freezing",
+      "default": 0
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "action_taken",
+      "fieldtype": "Select",
+      "label": "Action Taken",
+      "options": [
+        "Continue Culture",
+        "Transferred",
+        "Frozen",
+        "Discarded"
+      ]
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

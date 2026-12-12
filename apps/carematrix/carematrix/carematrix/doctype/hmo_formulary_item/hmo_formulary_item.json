@@ -1,0 +1,40 @@
+{
+  "name": "HMO Formulary Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication",
+      "fieldtype": "Link",
+      "label": "Medication",
+      "options": "Healthcare Medication",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Covered",
+        "Needs Authorization",
+        "Excluded"
+      ],
+      "required": true,
+      "in_list_view": true,
+      "default": "Covered"
+    },
+    {
+      "fieldname": "max_quantity",
+      "fieldtype": "Int",
+      "label": "Max Quantity per Fill"
+    },
+    {
+      "fieldname": "note",
+      "fieldtype": "Data",
+      "label": "Note"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

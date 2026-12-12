@@ -1,0 +1,750 @@
+{
+ "name": "Medical Consultation",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "consultation_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consultation Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consultation_date",
+   "fieldtype": "Date",
+   "label": "Consultation Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "consultation_time",
+   "fieldtype": "Data",
+   "label": "Consultation Time",
+   "required": true
+  },
+  {
+   "fieldname": "consultation_type",
+   "fieldtype": "Select",
+   "label": "Consultation Type",
+   "options": [
+    "New Consultation",
+    "Follow-up",
+    "Second Opinion",
+    "Emergency",
+    "Telehealth"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "consultation_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "In Progress"
+  },
+  {
+   "fieldname": "practitioner_section",
+   "fieldtype": "Section Break",
+   "label": "Practitioner Information"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter",
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "appointment",
+   "fieldtype": "Link",
+   "label": "Appointment",
+   "options": "Patient Appointment"
+  },
+  {
+   "fieldname": "chief_complaint_tab",
+   "fieldtype": "Tab Break",
+   "label": "Chief Complaint"
+  },
+  {
+   "fieldname": "complaint_section",
+   "fieldtype": "Section Break",
+   "label": "Chief Complaint & HPI"
+  },
+  {
+   "fieldname": "chief_complaint",
+   "fieldtype": "Text",
+   "label": "Chief Complaint"
+  },
+  {
+   "fieldname": "history_of_present_illness",
+   "fieldtype": "Text",
+   "label": "History of Present Illness (HPI)"
+  },
+  {
+   "fieldname": "symptoms_section",
+   "fieldtype": "Section Break",
+   "label": "Symptoms"
+  },
+  {
+   "fieldname": "symptoms",
+   "fieldtype": "Table",
+   "label": "Symptoms",
+   "options": "Consultation Symptom"
+  },
+  {
+   "fieldname": "history_tab",
+   "fieldtype": "Tab Break",
+   "label": "History"
+  },
+  {
+   "fieldname": "medical_history_section",
+   "fieldtype": "Section Break",
+   "label": "Past Medical & Surgical History"
+  },
+  {
+   "fieldname": "past_medical_history",
+   "fieldtype": "Text",
+   "label": "Past Medical History"
+  },
+  {
+   "fieldname": "past_surgical_history",
+   "fieldtype": "Text",
+   "label": "Past Surgical History"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "family_history_summary",
+   "fieldtype": "Text",
+   "label": "Family History"
+  },
+  {
+   "fieldname": "social_history_summary",
+   "fieldtype": "Text",
+   "label": "Social History"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Current Medications"
+  },
+  {
+   "fieldname": "current_medications",
+   "fieldtype": "Table",
+   "label": "Current Medications",
+   "options": "Patient Medication Item"
+  },
+  {
+   "fieldname": "allergies_section",
+   "fieldtype": "Section Break",
+   "label": "Allergies"
+  },
+  {
+   "fieldname": "allergies",
+   "fieldtype": "Table",
+   "label": "Allergies",
+   "options": "Patient Allergy Item"
+  },
+  {
+   "fieldname": "review_of_systems_tab",
+   "fieldtype": "Tab Break",
+   "label": "Review of Systems"
+  },
+  {
+   "fieldname": "ros_section",
+   "fieldtype": "Section Break",
+   "label": "System Review"
+  },
+  {
+   "fieldname": "constitutional",
+   "fieldtype": "Text",
+   "label": "Constitutional (Fever, Weight Loss, Fatigue)"
+  },
+  {
+   "fieldname": "cardiovascular",
+   "fieldtype": "Text",
+   "label": "Cardiovascular (Chest Pain, Palpitations)"
+  },
+  {
+   "fieldname": "respiratory",
+   "fieldtype": "Text",
+   "label": "Respiratory (Cough, Dyspnea, Wheezing)"
+  },
+  {
+   "fieldname": "gastrointestinal",
+   "fieldtype": "Text",
+   "label": "Gastrointestinal (Nausea, Vomiting, Diarrhea)"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "genitourinary",
+   "fieldtype": "Text",
+   "label": "Genitourinary (Dysuria, Hematuria)"
+  },
+  {
+   "fieldname": "musculoskeletal",
+   "fieldtype": "Text",
+   "label": "Musculoskeletal (Joint Pain, Stiffness)"
+  },
+  {
+   "fieldname": "neurological",
+   "fieldtype": "Text",
+   "label": "Neurological (Headache, Dizziness, Weakness)"
+  },
+  {
+   "fieldname": "psychiatric",
+   "fieldtype": "Text",
+   "label": "Psychiatric (Mood, Anxiety, Sleep)"
+  },
+  {
+   "fieldname": "examination_tab",
+   "fieldtype": "Tab Break",
+   "label": "Examination"
+  },
+  {
+   "fieldname": "vital_signs_section",
+   "fieldtype": "Section Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "vital_signs",
+   "fieldtype": "Table",
+   "label": "Vital Signs",
+   "options": "Consultation Vital Signs"
+  },
+  {
+   "fieldname": "general_examination_section",
+   "fieldtype": "Section Break",
+   "label": "General Examination"
+  },
+  {
+   "fieldname": "general_examination",
+   "fieldtype": "Text",
+   "label": "General Examination Findings"
+  },
+  {
+   "fieldname": "systemic_examination_section",
+   "fieldtype": "Section Break",
+   "label": "Systemic Examination"
+  },
+  {
+   "fieldname": "systemic_examination",
+   "fieldtype": "Text",
+   "label": "Systemic Examination Findings"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "diagnosis_section",
+   "fieldtype": "Section Break",
+   "label": "Diagnosis"
+  },
+  {
+   "fieldname": "diagnoses",
+   "fieldtype": "Table",
+   "label": "Diagnoses",
+   "options": "Consultation Diagnosis"
+  },
+  {
+   "fieldname": "differential_diagnoses",
+   "fieldtype": "Text",
+   "label": "Differential Diagnoses"
+  },
+  {
+   "fieldname": "clinical_impression_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Impression"
+  },
+  {
+   "fieldname": "clinical_impression",
+   "fieldtype": "Text",
+   "label": "Clinical Impression"
+  },
+  {
+   "fieldname": "severity_assessment",
+   "fieldtype": "Select",
+   "label": "Severity Assessment",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical"
+   ]
+  },
+  {
+   "fieldname": "plan_tab",
+   "fieldtype": "Tab Break",
+   "label": "Plan"
+  },
+  {
+   "fieldname": "treatment_plan_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Plan"
+  },
+  {
+   "fieldname": "treatment_plan",
+   "fieldtype": "Text",
+   "label": "Treatment Plan"
+  },
+  {
+   "fieldname": "prescriptions_section",
+   "fieldtype": "Section Break",
+   "label": "Prescriptions"
+  },
+  {
+   "fieldname": "prescriptions",
+   "fieldtype": "Table",
+   "label": "Medications Prescribed",
+   "options": "Consultation Prescription Item"
+  },
+  {
+   "fieldname": "investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Investigations"
+  },
+  {
+   "fieldname": "lab_tests",
+   "fieldtype": "Table",
+   "label": "Lab Tests Ordered",
+   "options": "Consultation Lab Test Item"
+  },
+  {
+   "fieldname": "radiology_tests",
+   "fieldtype": "Table",
+   "label": "Radiology Tests Ordered",
+   "options": "Consultation Radiology Item"
+  },
+  {
+   "fieldname": "procedures_section",
+   "fieldtype": "Section Break",
+   "label": "Procedures"
+  },
+  {
+   "fieldname": "procedures",
+   "fieldtype": "Table",
+   "label": "Procedures Planned/Performed",
+   "options": "Consultation Procedure Item"
+  },
+  {
+   "fieldname": "referrals_tab",
+   "fieldtype": "Tab Break",
+   "label": "Referrals & Follow-up"
+  },
+  {
+   "fieldname": "referral_section",
+   "fieldtype": "Section Break",
+   "label": "Referrals"
+  },
+  {
+   "fieldname": "referrals",
+   "fieldtype": "Table",
+   "label": "Referrals",
+   "options": "Consultation Referral"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "follow_up_instructions",
+   "fieldtype": "Text",
+   "label": "Follow-up Instructions"
+  },
+  {
+   "fieldname": "patient_education_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Education"
+  },
+  {
+   "fieldname": "education_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Instructions"
+  },
+  {
+   "fieldname": "patient_instructions",
+   "fieldtype": "Text",
+   "label": "Patient Instructions"
+  },
+  {
+   "fieldname": "lifestyle_modifications",
+   "fieldtype": "Text",
+   "label": "Lifestyle Modifications"
+  },
+  {
+   "fieldname": "warning_signs",
+   "fieldtype": "Text",
+   "label": "Warning Signs to Watch For"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "consultation_notes_section",
+   "fieldtype": "Section Break",
+   "label": "Consultation Notes"
+  },
+  {
+   "fieldname": "consultation_notes",
+   "fieldtype": "Text",
+   "label": "Consultation Notes"
+  },
+  {
+   "fieldname": "private_notes",
+   "fieldtype": "Text",
+   "label": "Private Notes (Not Shared)"
+  },
+  {
+   "fieldname": "visit_details_section",
+   "fieldtype": "Section Break",
+   "label": "Visit Details"
+  },
+  {
+   "fieldname": "patient_blood_group",
+   "fieldtype": "Data",
+   "label": "Blood Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Data",
+   "label": "Start"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Data",
+   "label": "End"
+  },
+  {
+   "fieldname": "duration_minutes",
+   "fieldtype": "Float",
+   "label": "Duration (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "diagnosis_summary",
+   "fieldtype": "Data",
+   "label": "Diagnoses",
+   "read_only": true
+  },
+  {
+   "fieldname": "bmi",
+   "fieldtype": "Float",
+   "label": "BMI",
+   "read_only": true
+  },
+  {
+   "fieldname": "has_critical_vitals",
+   "fieldtype": "Check",
+   "label": "Critical Vital Signs",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_alerts",
+   "fieldtype": "Text",
+   "label": "Critical Vitals",
+   "read_only": true
+  },
+  {
+   "fieldname": "referral_required",
+   "fieldtype": "Check",
+   "label": "Referral Made",
+   "read_only": true
+  },
+  {
+   "fieldname": "fee_section",
+   "fieldtype": "Section Break",
+   "label": "Fee & Billing"
+  },
+  {
+   "fieldname": "consultation_fee",
+   "fieldtype": "Currency",
+   "label": "Consultation Fee"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total",
+   "read_only": true
+  },
+  {
+   "fieldname": "tax_percent",
+   "fieldtype": "Float",
+   "label": "Tax %"
+  },
+  {
+   "fieldname": "tax_amount",
+   "fieldtype": "Currency",
+   "label": "Tax",
+   "read_only": true
+  },
+  {
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "label": "Discount"
+  },
+  {
+   "fieldname": "net_amount",
+   "fieldtype": "Currency",
+   "label": "Net Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "template_section",
+   "fieldtype": "Section Break",
+   "label": "Template"
+  },
+  {
+   "fieldname": "consultation_template",
+   "fieldtype": "Link",
+   "label": "Template Used",
+   "options": "Doctor Consultation Template"
+  },
+  {
+   "fieldname": "confidentiality_section",
+   "fieldtype": "Section Break",
+   "label": "Confidentiality"
+  },
+  {
+   "fieldname": "is_confidential",
+   "fieldtype": "Check",
+   "label": "Confidential",
+   "description": "Hide this visit from the health folio unless sensitive access is requested with a reason"
+  }
+ ],
+ "autoname": "series:CONS-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Clinical & Outpatient Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

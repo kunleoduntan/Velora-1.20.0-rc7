@@ -1,0 +1,597 @@
+{
+ "name": "Quality Audit",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "audit_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Audit Details"
+  },
+  {
+   "fieldname": "audit_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Information"
+  },
+  {
+   "fieldname": "audit_title",
+   "fieldtype": "Data",
+   "label": "Audit Title",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "audit_date",
+   "fieldtype": "Date",
+   "label": "Audit Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "audit_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Planned",
+    "In Progress",
+    "Completed",
+    "Report Pending",
+    "Closed"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "audit_type",
+   "fieldtype": "Select",
+   "label": "Audit Type",
+   "options": [
+    "Internal Audit",
+    "External Audit",
+    "Regulatory Audit",
+    "Surveillance Audit",
+    "Certification Audit"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "audit_category",
+   "fieldtype": "Select",
+   "label": "Audit Category",
+   "options": [
+    "Clinical Quality",
+    "Patient Safety",
+    "Infection Control",
+    "Medication Safety",
+    "Documentation",
+    "Facility Management",
+    "Compliance",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "audit_frequency",
+   "fieldtype": "Select",
+   "label": "Audit Frequency",
+   "options": [
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually",
+    "Ad-hoc"
+   ]
+  },
+  {
+   "fieldname": "scope_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scope"
+  },
+  {
+   "fieldname": "scope_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Scope"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "audit_scope",
+   "fieldtype": "Text",
+   "label": "Audit Scope",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "areas_audited",
+   "fieldtype": "Text",
+   "label": "Areas Audited"
+  },
+  {
+   "fieldname": "exclusions",
+   "fieldtype": "Text",
+   "label": "Exclusions"
+  },
+  {
+   "fieldname": "team_tab",
+   "fieldtype": "Tab Break",
+   "label": "Team"
+  },
+  {
+   "fieldname": "team_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Team"
+  },
+  {
+   "fieldname": "lead_auditor",
+   "fieldtype": "Data",
+   "label": "Lead Auditor",
+   "required": true
+  },
+  {
+   "fieldname": "audit_team",
+   "fieldtype": "Text",
+   "label": "Audit Team Members"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "auditee_department",
+   "fieldtype": "Link",
+   "label": "Auditee Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "auditee_contact",
+   "fieldtype": "Data",
+   "label": "Auditee Contact"
+  },
+  {
+   "fieldname": "schedule_tab",
+   "fieldtype": "Tab Break",
+   "label": "Schedule"
+  },
+  {
+   "fieldname": "schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Schedule"
+  },
+  {
+   "fieldname": "scheduled_start_date",
+   "fieldtype": "Date",
+   "label": "Scheduled Start Date"
+  },
+  {
+   "fieldname": "scheduled_end_date",
+   "fieldtype": "Date",
+   "label": "Scheduled End Date"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_start_date",
+   "fieldtype": "Date",
+   "label": "Actual Start Date"
+  },
+  {
+   "fieldname": "actual_end_date",
+   "fieldtype": "Date",
+   "label": "Actual End Date"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "label": "Duration (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "standards_tab",
+   "fieldtype": "Tab Break",
+   "label": "Standards"
+  },
+  {
+   "fieldname": "standards_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Standards"
+  },
+  {
+   "fieldname": "audit_standard",
+   "fieldtype": "Select",
+   "label": "Audit Standard",
+   "options": [
+    "ISO 9001",
+    "ISO 15189",
+    "JCI Standards",
+    "NABH Standards",
+    "CAP Standards",
+    "CLIA",
+    "HIPAA",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "compliance_requirements",
+   "fieldtype": "Text",
+   "label": "Compliance Requirements"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "regulatory_requirements",
+   "fieldtype": "Text",
+   "label": "Regulatory Requirements"
+  },
+  {
+   "fieldname": "checklist_tab",
+   "fieldtype": "Tab Break",
+   "label": "Checklist"
+  },
+  {
+   "fieldname": "checklist_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Checklist"
+  },
+  {
+   "fieldname": "audit_checklist_items",
+   "fieldtype": "Table",
+   "label": "Checklist Items",
+   "options": "Quality Audit Checklist Item"
+  },
+  {
+   "fieldname": "findings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Findings"
+  },
+  {
+   "fieldname": "findings_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Findings Summary"
+  },
+  {
+   "fieldname": "total_findings",
+   "fieldtype": "Int",
+   "label": "Total Findings",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_findings",
+   "fieldtype": "Int",
+   "label": "Critical Findings"
+  },
+  {
+   "fieldname": "major_findings",
+   "fieldtype": "Int",
+   "label": "Major Findings"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "minor_findings",
+   "fieldtype": "Int",
+   "label": "Minor Findings"
+  },
+  {
+   "fieldname": "observations",
+   "fieldtype": "Int",
+   "label": "Observations"
+  },
+  {
+   "fieldname": "findings_details",
+   "fieldtype": "Text",
+   "label": "Findings Details"
+  },
+  {
+   "fieldname": "compliance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Compliance"
+  },
+  {
+   "fieldname": "compliance_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance Assessment"
+  },
+  {
+   "fieldname": "compliance_score",
+   "fieldtype": "Float",
+   "label": "Compliance Score"
+  },
+  {
+   "fieldname": "compliance_percentage",
+   "fieldtype": "Float",
+   "label": "Compliance Percentage"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "overall_compliance",
+   "fieldtype": "Select",
+   "label": "Overall Compliance",
+   "options": [
+    "Fully Compliant",
+    "Substantially Compliant",
+    "Partially Compliant",
+    "Non-Compliant"
+   ]
+  },
+  {
+   "fieldname": "non_conformances_tab",
+   "fieldtype": "Tab Break",
+   "label": "Non-Conformances"
+  },
+  {
+   "fieldname": "non_conformances_section",
+   "fieldtype": "Section Break",
+   "label": "Non-Conformances"
+  },
+  {
+   "fieldname": "non_conformances",
+   "fieldtype": "Text",
+   "label": "Non-Conformances"
+  },
+  {
+   "fieldname": "corrective_actions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "actions_section",
+   "fieldtype": "Section Break",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "corrective_action_required",
+   "fieldtype": "Check",
+   "label": "Corrective Action Required",
+   "default": 0
+  },
+  {
+   "fieldname": "corrective_action_plan",
+   "fieldtype": "Text",
+   "label": "Corrective Action Plan"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_owner",
+   "fieldtype": "Data",
+   "label": "Action Owner"
+  },
+  {
+   "fieldname": "action_due_date",
+   "fieldtype": "Date",
+   "label": "Action Due Date"
+  },
+  {
+   "fieldname": "action_status",
+   "fieldtype": "Select",
+   "label": "Action Status",
+   "options": [
+    "Pending",
+    "In Progress",
+    "Completed",
+    "Overdue"
+   ]
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Audit"
+  },
+  {
+   "fieldname": "follow_up_audit_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Audit Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_audit_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Audit Date"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "follow_up_completed",
+   "fieldtype": "Check",
+   "label": "Follow-up Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_findings",
+   "fieldtype": "Text",
+   "label": "Follow-up Findings"
+  },
+  {
+   "fieldname": "report_tab",
+   "fieldtype": "Tab Break",
+   "label": "Report"
+  },
+  {
+   "fieldname": "report_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Report"
+  },
+  {
+   "fieldname": "audit_report",
+   "fieldtype": "Text",
+   "label": "Audit Report"
+  },
+  {
+   "fieldname": "recommendations",
+   "fieldtype": "Text",
+   "label": "Recommendations"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "summary",
+   "fieldtype": "Text",
+   "label": "Executive Summary"
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Report Approval"
+  },
+  {
+   "fieldname": "report_approved",
+   "fieldtype": "Check",
+   "label": "Report Approved",
+   "default": 0
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "audit_notes",
+   "fieldtype": "Text",
+   "label": "Audit Notes"
+  }
+ ],
+ "autoname": "series:AUD-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

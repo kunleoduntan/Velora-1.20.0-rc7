@@ -1,0 +1,65 @@
+{
+  "name": "Healthcare Package Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "service_type",
+      "fieldtype": "Select",
+      "label": "Service Type",
+      "options": [
+        "Consultation",
+        "Lab Test",
+        "Radiology",
+        "Procedure",
+        "Medication",
+        "Therapy"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_item",
+      "fieldtype": "Data",
+      "label": "Service Item",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_heq9g",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Data",
+      "label": "Description",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Int",
+      "label": "Quantity",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_b68tw",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "rate",
+      "fieldtype": "Currency",
+      "label": "Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "read_only": true,
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,1 @@
+from pmsone.guest_commercial import event_commercial_register as execute

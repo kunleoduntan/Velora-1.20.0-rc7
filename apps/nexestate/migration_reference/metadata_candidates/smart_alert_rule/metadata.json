@@ -1,0 +1,135 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Smart Alert Rule",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "rule_name",
+      "label": "Rule Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "rule_type",
+      "label": "Rule Type",
+      "fieldtype": "Select",
+      "options": "Device Offline\nSensor Threshold\nWater Leak\nPower Outage\nGenerator Fault\nUnauthorized Entry",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "device_type",
+      "label": "Applies to Device Type",
+      "fieldtype": "Select",
+      "options": "\nSmart Meter\nCCTV\nSmart Lock\nSmart Gate\nWater Sensor\nFlood Sensor\nMotion Sensor\nGenerator Sensor\nOther"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Active\nInactive",
+      "default": "Active",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "Condition",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "offline_minutes_threshold",
+      "label": "Offline After (minutes)",
+      "fieldtype": "Int",
+      "default": 60,
+      "depends_on": "eval:doc.rule_type=='Device Offline'"
+    },
+    {
+      "fieldname": "comparison",
+      "label": "Comparison",
+      "fieldtype": "Select",
+      "options": "Greater Than\nLess Than",
+      "depends_on": "eval:doc.rule_type=='Sensor Threshold'"
+    },
+    {
+      "fieldname": "threshold_value",
+      "label": "Threshold Value",
+      "fieldtype": "Float",
+      "depends_on": "eval:doc.rule_type=='Sensor Threshold'"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "severity",
+      "label": "Severity",
+      "fieldtype": "Select",
+      "options": "Low\nMedium\nHigh\nCritical",
+      "default": "Medium",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "notify_role",
+      "label": "Notify Role",
+      "fieldtype": "Link",
+      "options": "Role",
+      "default": "Estate Manager"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "autoname": "field:rule_name",
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Facility Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

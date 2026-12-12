@@ -1,0 +1,168 @@
+{
+ "name": "Well Operational Profile",
+ "module": "EnergyOne",
+ "description": "Upstream operational well operational profile record. Not a commercial or accounting transaction.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility / Well Site",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "well_code",
+   "fieldtype": "Data",
+   "label": "Well Code",
+   "required": true
+  },
+  {
+   "fieldname": "well_name",
+   "fieldtype": "Data",
+   "label": "Well Name",
+   "required": true
+  },
+  {
+   "fieldname": "well_type",
+   "fieldtype": "Select",
+   "label": "Well Type",
+   "required": true,
+   "options": "Oil\nGas\nInjector\nWater\nOther"
+  },
+  {
+   "fieldname": "well_status",
+   "fieldtype": "Select",
+   "label": "Well Status",
+   "options": "Planned\nDrilling\nCompleted\nProducing\nShut-In\nSuspended\nAbandoned",
+   "default": "Planned",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "well_direction",
+   "fieldtype": "Select",
+   "label": "Well Direction",
+   "options": "Vertical\nDirectional\nHorizontal\nOther"
+  },
+  {
+   "fieldname": "spud_date",
+   "fieldtype": "Date",
+   "label": "Spud Date"
+  },
+  {
+   "fieldname": "completion_date",
+   "fieldtype": "Date",
+   "label": "Completion Date"
+  },
+  {
+   "fieldname": "first_production_date",
+   "fieldtype": "Date",
+   "label": "First Production Date"
+  },
+  {
+   "fieldname": "surface_location",
+   "fieldtype": "Data",
+   "label": "Surface Location / Coordinates"
+  },
+  {
+   "fieldname": "reservoir_reference",
+   "fieldtype": "Data",
+   "label": "Reservoir / Formation Reference"
+  },
+  {
+   "fieldname": "depth_reference",
+   "fieldtype": "Data",
+   "label": "Measured / True Vertical Depth Reference"
+  },
+  {
+   "fieldname": "wellhead_equipment_reference",
+   "fieldtype": "Data",
+   "label": "Wellhead Equipment Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Operational Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Upstream Operations Well Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Upstream Operations Well Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Upstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:WEL-.YYYY.-.#####"
+}

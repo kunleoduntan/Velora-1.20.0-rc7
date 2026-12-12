@@ -1,0 +1,53 @@
+{
+ "name": "Government Revenue by MDA",
+ "module": "GovernmentOne",
+ "type": "summary",
+ "ref_doctype": "Revenue Receipt",
+ "roles": [
+  "System Manager",
+  "GovernmentOne Viewer",
+  "GovernmentOne Administrator"
+ ],
+ "description": "Revenue collected per MDA.",
+ "group_by": [
+  "mda"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "gross_amount",
+   "label": "Gross"
+  },
+  {
+   "fn": "sum",
+   "field": "deductions_total",
+   "label": "Deductions"
+  },
+  {
+   "fn": "sum",
+   "field": "net_amount",
+   "label": "Net"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "posting_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "posting_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "posting_date",
+   "op": "<="
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Well Production Exceptions",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Well Production Daily Report",
+  "description": "Well Production Exceptions upstream operational report.",
+  "group_by": [
+    "well",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Reports"
+    }
+  ]
+}

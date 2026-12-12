@@ -1,0 +1,139 @@
+{
+ "name": "Underwriting Product",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-PROD-.#####",
+ "fields": [
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Product Details",
+   "required": false
+  },
+  {
+   "fieldname": "product_name",
+   "label": "Product Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "product_code",
+   "label": "Product Code",
+   "fieldtype": "Data",
+   "unique": 1,
+   "required": true
+  },
+  {
+   "fieldname": "product_type",
+   "label": "Product Type",
+   "fieldtype": "Select",
+   "options": "Motor\nFire\nMarine\nGeneral Accident\nBonds\nEngineering\nMicroinsurance\nParametric\nEmbedded\nOther\nLife\nGroup Life\nAnnuity\nReinsurance",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break",
+   "required": false
+  },
+  {
+   "fieldname": "class_of_business",
+   "label": "Class of Business",
+   "fieldtype": "Data",
+   "description": "Matches the class_of_business used by Actuarial Assumption (Phase 5)",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": true,
+   "description": "Three-letter currency code; no automatic conversion."
+  },
+  {
+   "fieldname": "is_active",
+   "label": "Activated (not available in foundation)",
+   "fieldtype": "Check",
+   "default": 0,
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_3",
+   "fieldtype": "Section Break",
+   "label": "Coverage",
+   "required": false
+  },
+  {
+   "fieldname": "coverages",
+   "label": "Coverages",
+   "fieldtype": "Table",
+   "options": "Product Coverage",
+   "required": true
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break",
+   "label": "Rating",
+   "required": false
+  },
+  {
+   "fieldname": "rating_table",
+   "label": "Rating Table",
+   "fieldtype": "Link",
+   "options": "Premium Rating Table",
+   "required": false
+  },
+  {
+   "fieldname": "section_break_5",
+   "fieldtype": "Section Break",
+   "label": "Underwriting Defaults",
+   "required": false
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Insurance Configuration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Insurance Configuration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

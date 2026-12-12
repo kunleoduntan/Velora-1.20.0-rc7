@@ -1,0 +1,49 @@
+{
+ "name": "ERP Sales by Month",
+ "module": "Finance",
+ "type": "summary",
+ "ref_doctype": "Sales Invoice",
+ "roles": [
+  "System Manager",
+  "Accounting Documents Viewer",
+  "Accounting Documents Administrator"
+ ],
+ "description": "Monthly sales.",
+ "group_by": [
+  "invoice_date"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "base_grand_total",
+   "label": "Sales"
+  },
+  {
+   "fn": "sum",
+   "field": "base_tax_amount",
+   "label": "Tax"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "invoice_date",
+ "date_bucket": "month",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "invoice_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "invoice_date",
+   "op": "<="
+  }
+ ]
+}

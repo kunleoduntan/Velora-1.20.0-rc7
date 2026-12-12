@@ -1,0 +1,99 @@
+{
+ "name": "Student Enrollment",
+ "module": "SchoolOne",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:SCH-STUDENT-ENROLLMENT.#####",
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student",
+   "required": true,
+   "options": "Student"
+  },
+  {
+   "fieldname": "school_class",
+   "fieldtype": "Link",
+   "label": "School Class",
+   "required": true,
+   "options": "Class"
+  },
+  {
+   "fieldname": "class_section",
+   "fieldtype": "Link",
+   "label": "Class Section",
+   "required": false,
+   "options": "Class Section"
+  },
+  {
+   "fieldname": "academic_session",
+   "fieldtype": "Link",
+   "label": "Academic Session",
+   "required": false,
+   "options": "Academic Session"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "required": true
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date",
+   "required": false
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Enrollment Nursery User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Enrollment Nursery Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "name": "Refinery Daily Operations Report",
+ "module": "EnergyOne",
+ "description": "Daily operational refinery throughput, downtime and yield report. No inventory or accounting posting.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "refinery_process_unit",
+   "fieldtype": "Link",
+   "label": "Refinery Process Unit",
+   "options": "Refinery Process Unit",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": "Day\nNight\nA\nB\nC\nD\nOther"
+  },
+  {
+   "fieldname": "operating_hours",
+   "fieldtype": "Float",
+   "label": "Operating Hours",
+   "precision": 2,
+   "required": true
+  },
+  {
+   "fieldname": "downtime_hours",
+   "fieldtype": "Float",
+   "label": "Downtime Hours",
+   "precision": 2,
+   "required": true
+  },
+  {
+   "fieldname": "downtime_reason",
+   "fieldtype": "Text",
+   "label": "Downtime Reason"
+  },
+  {
+   "fieldname": "feed_volume",
+   "fieldtype": "Float",
+   "label": "Feed Volume",
+   "precision": 3,
+   "required": true
+  },
+  {
+   "fieldname": "feed_unit",
+   "fieldtype": "Select",
+   "label": "Feed Unit",
+   "options": "m3\nbbl\ntonnes\nMT",
+   "required": true
+  },
+  {
+   "fieldname": "processed_volume",
+   "fieldtype": "Float",
+   "label": "Processed Volume",
+   "precision": 3,
+   "required": true
+  },
+  {
+   "fieldname": "processed_unit",
+   "fieldtype": "Select",
+   "label": "Processed Unit",
+   "options": "m3\nbbl\ntonnes\nMT",
+   "required": true
+  },
+  {
+   "fieldname": "flare_volume",
+   "fieldtype": "Float",
+   "label": "Flare Volume",
+   "precision": 3
+  },
+  {
+   "fieldname": "flare_unit",
+   "fieldtype": "Select",
+   "label": "Flare Unit",
+   "options": "m3\nbbl\ntonnes\nMT"
+  },
+  {
+   "fieldname": "product_yields",
+   "fieldtype": "Table",
+   "label": "Product Yields",
+   "options": "Refinery Product Yield Row"
+  },
+  {
+   "fieldname": "operational_status",
+   "fieldtype": "Select",
+   "label": "Report Status",
+   "options": "Normal\nReduced Rate\nShutdown\nException",
+   "default": "Normal",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Operational Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Downstream & Refining Refining User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Downstream & Refining Refining Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Downstream & Refining Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Downstream & Refining Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:RDO-.YYYY.-.#####"
+}

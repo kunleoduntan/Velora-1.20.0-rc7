@@ -1,0 +1,41 @@
+{
+  "name": "Prescription Dosage Schedule",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "time_of_day",
+      "fieldtype": "Select",
+      "label": "Time of Day",
+      "options": [
+        "Morning",
+        "Afternoon",
+        "Evening",
+        "Bedtime",
+        "As Needed"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dose",
+      "fieldtype": "Data",
+      "label": "Dose",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "administration_time",
+      "fieldtype": "Data",
+      "label": "Specific Time",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "instructions",
+      "fieldtype": "Text",
+      "label": "Instructions"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

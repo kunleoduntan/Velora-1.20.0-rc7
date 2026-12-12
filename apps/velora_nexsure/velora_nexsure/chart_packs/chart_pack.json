@@ -1,0 +1,191 @@
+{
+ "id": "velora_nexsure",
+ "title": "NexSure - Insurance Companies",
+ "description": "Premium income, premium advances, claims liabilities and reserves, reinsurance and underwriting costs for an insurer. Underwriting Accounting Settings can map these to its accounting roles.",
+ "accounts": [
+  {
+   "code": "72501",
+   "name": "Insurance revenue",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "72502",
+   "name": "Gross premium income",
+   "parent": "72501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "72503",
+   "name": "Reinsurance commission income",
+   "parent": "72501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "72504",
+   "name": "Policy fees income",
+   "parent": "72501",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "22501",
+   "name": "Insurance receivables",
+   "parent": "2200",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 1
+  },
+  {
+   "code": "22502",
+   "name": "Premium receivable",
+   "parent": "22501",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "22503",
+   "name": "Reinsurance recoverable",
+   "parent": "22501",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "22504",
+   "name": "Coinsurance receivable",
+   "parent": "22501",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "42501",
+   "name": "Premium and claims liabilities",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "ACCRUAL",
+   "is_group": 1
+  },
+  {
+   "code": "42502",
+   "name": "Premium advances received",
+   "parent": "42501",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "ACCRUAL",
+   "is_group": 0
+  },
+  {
+   "code": "42503",
+   "name": "Return premium payable",
+   "parent": "42501",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "ACCRUAL",
+   "is_group": 0
+  },
+  {
+   "code": "42504",
+   "name": "Claims liability",
+   "parent": "42501",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "ACCRUAL",
+   "is_group": 0
+  },
+  {
+   "code": "42505",
+   "name": "Insurance reserves",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PROVISION",
+   "is_group": 1
+  },
+  {
+   "code": "42506",
+   "name": "Unearned premium reserve",
+   "parent": "42505",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PROVISION",
+   "is_group": 0
+  },
+  {
+   "code": "42507",
+   "name": "Outstanding claims reserve",
+   "parent": "42505",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PROVISION",
+   "is_group": 0
+  },
+  {
+   "code": "42508",
+   "name": "IBNR reserve",
+   "parent": "42505",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PROVISION",
+   "is_group": 0
+  },
+  {
+   "code": "82501",
+   "name": "Insurance claims and costs",
+   "parent": "7500",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 1
+  },
+  {
+   "code": "82502",
+   "name": "Claims expense",
+   "parent": "82501",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "82503",
+   "name": "Reinsurance premium ceded",
+   "parent": "82501",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "82504",
+   "name": "Commission expense",
+   "parent": "82501",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "82505",
+   "name": "Underwriting expenses",
+   "parent": "8000",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 1
+  },
+  {
+   "code": "82506",
+   "name": "Underwriting and policy administration costs",
+   "parent": "82505",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "82507",
+   "name": "Regulatory levies (NAICOM)",
+   "parent": "82505",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  }
+ ]
+}

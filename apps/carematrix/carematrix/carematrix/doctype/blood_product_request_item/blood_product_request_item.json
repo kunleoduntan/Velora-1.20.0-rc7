@@ -1,0 +1,71 @@
+{
+  "name": "Blood Product Request Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "product_type",
+      "fieldtype": "Select",
+      "label": "Product Type",
+      "options": [
+        "Whole Blood",
+        "Packed Red Blood Cells",
+        "Platelet Concentrate",
+        "Fresh Frozen Plasma",
+        "Cryoprecipitate",
+        "Granulocytes",
+        "Plasma"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "blood_group",
+      "fieldtype": "Select",
+      "label": "Blood Group",
+      "options": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "AB+",
+        "AB-",
+        "O+",
+        "O-"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "units_requested",
+      "fieldtype": "Int",
+      "label": "Units Requested",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "units_issued",
+      "fieldtype": "Int",
+      "label": "Units Issued",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "urgency",
+      "fieldtype": "Select",
+      "label": "Urgency",
+      "options": [
+        "Routine",
+        "Urgent",
+        "Emergency"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "special_requirements",
+      "fieldtype": "Data",
+      "label": "Special Requirements"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

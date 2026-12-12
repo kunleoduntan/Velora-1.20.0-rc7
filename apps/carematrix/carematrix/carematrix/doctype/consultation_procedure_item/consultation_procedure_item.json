@@ -1,0 +1,69 @@
+{
+  "name": "Consultation Procedure Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "procedure",
+      "fieldtype": "Link",
+      "label": "Procedure",
+      "options": "Medical Procedure",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "procedure_name",
+      "fieldtype": "Data",
+      "label": "Procedure Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "procedure_code",
+      "fieldtype": "Data",
+      "label": "CPT Code",
+      "read_only": true
+    },
+    {
+      "fieldname": "body_site",
+      "fieldtype": "Link",
+      "label": "Body Site",
+      "options": "Body Part"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Planned",
+        "In Progress",
+        "Completed",
+        "Cancelled"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "scheduled_date",
+      "fieldtype": "Date",
+      "label": "Scheduled Date"
+    },
+    {
+      "fieldname": "performed_date",
+      "fieldtype": "Date",
+      "label": "Performed Date"
+    },
+    {
+      "fieldname": "performed_by",
+      "fieldtype": "Link",
+      "label": "Performed By",
+      "options": "Healthcare Practitioner"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

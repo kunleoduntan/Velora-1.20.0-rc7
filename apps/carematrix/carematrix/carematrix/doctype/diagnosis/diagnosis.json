@@ -1,0 +1,503 @@
+{
+ "name": "Diagnosis",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "diagnosis_code",
+   "fieldtype": "Data",
+   "label": "Diagnosis Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "diagnosis_name",
+   "fieldtype": "Data",
+   "label": "Diagnosis Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "icd_version",
+   "fieldtype": "Select",
+   "label": "ICD Version",
+   "options": [
+    "ICD-10",
+    "ICD-11",
+    "ICD-9"
+   ]
+  },
+  {
+   "fieldname": "parent_diagnosis",
+   "fieldtype": "Link",
+   "label": "Parent Diagnosis",
+   "options": "Diagnosis"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "short_description",
+   "fieldtype": "Text",
+   "label": "Short Description"
+  },
+  {
+   "fieldname": "full_description",
+   "fieldtype": "Text",
+   "label": "Full Description"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "synonyms",
+   "fieldtype": "Text",
+   "label": "Synonyms / Alternative Names"
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "classification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "classification_section",
+   "fieldtype": "Section Break",
+   "label": "Disease Classification"
+  },
+  {
+   "fieldname": "diagnosis_category",
+   "fieldtype": "Select",
+   "label": "Diagnosis Category",
+   "options": [
+    "Infectious Disease",
+    "Neoplasm",
+    "Endocrine Disorder",
+    "Metabolic Disorder",
+    "Mental Disorder",
+    "Neurological Disorder",
+    "Cardiovascular Disease",
+    "Respiratory Disease",
+    "Digestive Disease",
+    "Musculoskeletal Disorder",
+    "Genitourinary Disease",
+    "Skin Disease",
+    "Congenital Anomaly",
+    "Injury",
+    "Poisoning",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "body_system",
+   "fieldtype": "Select",
+   "label": "Body System",
+   "options": [
+    "Cardiovascular",
+    "Respiratory",
+    "Digestive",
+    "Nervous",
+    "Endocrine",
+    "Musculoskeletal",
+    "Integumentary",
+    "Urinary",
+    "Reproductive",
+    "Immune",
+    "Lymphatic",
+    "Multi-System"
+   ]
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Primary Specialty",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "severity_level",
+   "fieldtype": "Select",
+   "label": "Severity Level",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Critical",
+    "Life-threatening"
+   ]
+  },
+  {
+   "fieldname": "chronicity",
+   "fieldtype": "Select",
+   "label": "Chronicity",
+   "options": [
+    "Acute",
+    "Subacute",
+    "Chronic",
+    "Recurrent"
+   ]
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "clinical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "clinical_presentation",
+   "fieldtype": "Text",
+   "label": "Clinical Presentation"
+  },
+  {
+   "fieldname": "common_symptoms",
+   "fieldtype": "Text",
+   "label": "Common Symptoms"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "risk_factors",
+   "fieldtype": "Text",
+   "label": "Risk Factors"
+  },
+  {
+   "fieldname": "complications",
+   "fieldtype": "Text",
+   "label": "Potential Complications"
+  },
+  {
+   "fieldname": "section_break_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "coding_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medical Coding"
+  },
+  {
+   "fieldname": "icd_coding_section",
+   "fieldtype": "Section Break",
+   "label": "ICD Codes"
+  },
+  {
+   "fieldname": "icd_10_code",
+   "fieldtype": "Data",
+   "label": "ICD-10 Code"
+  },
+  {
+   "fieldname": "icd_11_code",
+   "fieldtype": "Data",
+   "label": "ICD-11 Code"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "snomed_code",
+   "fieldtype": "Data",
+   "label": "SNOMED CT Code"
+  },
+  {
+   "fieldname": "other_coding_systems",
+   "fieldtype": "Text",
+   "label": "Other Coding Systems"
+  },
+  {
+   "fieldname": "section_break_10",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "treatment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment"
+  },
+  {
+   "fieldname": "treatment_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Guidelines"
+  },
+  {
+   "fieldname": "standard_treatment",
+   "fieldtype": "Text",
+   "label": "Standard Treatment Protocol"
+  },
+  {
+   "fieldname": "recommended_tests",
+   "fieldtype": "Text",
+   "label": "Recommended Diagnostic Tests"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "specialist_referral_required",
+   "fieldtype": "Check",
+   "label": "Specialist Referral Required",
+   "default": 0
+  },
+  {
+   "fieldname": "recommended_specialist",
+   "fieldtype": "Link",
+   "label": "Recommended Specialist",
+   "options": "Medical Department",
+   "depends_on": "eval:doc.specialist_referral_required==1"
+  },
+  {
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 1
+  },
+  {
+   "fieldname": "diagnosis_related_group",
+   "fieldtype": "Data",
+   "label": "DRG Code"
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "average_los",
+   "fieldtype": "Int",
+   "label": "Average Length of Stay (Days)"
+  },
+  {
+   "fieldname": "section_break_14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "reporting_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reporting"
+  },
+  {
+   "fieldname": "reporting_section",
+   "fieldtype": "Section Break",
+   "label": "Disease Reporting"
+  },
+  {
+   "fieldname": "reportable_disease",
+   "fieldtype": "Check",
+   "label": "Reportable Disease",
+   "default": 0
+  },
+  {
+   "fieldname": "reporting_authority",
+   "fieldtype": "Data",
+   "label": "Reporting Authority",
+   "depends_on": "eval:doc.reportable_disease==1"
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "notification_required",
+   "fieldtype": "Check",
+   "label": "Immediate Notification Required",
+   "default": 0,
+   "depends_on": "eval:doc.reportable_disease==1"
+  },
+  {
+   "fieldname": "notification_timeline",
+   "fieldtype": "Data",
+   "label": "Notification Timeline",
+   "depends_on": "eval:doc.reportable_disease==1"
+  },
+  {
+   "fieldname": "section_break_16",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "clinical_notes",
+   "fieldtype": "Text",
+   "label": "Clinical Notes"
+  },
+  {
+   "fieldname": "special_considerations",
+   "fieldtype": "Text",
+   "label": "Special Considerations"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "field:diagnosis_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,118 @@
+{
+  "name": "CareMatrix Stock Movement",
+  "module": "CareMatrix",
+  "autoname": "series:CM-MOV-.########",
+  "is_submittable": true,
+  "fields": [
+    {
+      "fieldname": "movement_type",
+      "label": "Movement Type",
+      "fieldtype": "Select",
+      "options": [
+        "Transfer",
+        "Supplier Return"
+      ],
+      "required": true
+    },
+    {
+      "fieldname": "source_batch",
+      "label": "Source Batch",
+      "fieldtype": "Link",
+      "options": "CareMatrix Stock Batch",
+      "required": true
+    },
+    {
+      "fieldname": "movement_date",
+      "label": "Movement Date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "quantity",
+      "label": "Quantity",
+      "fieldtype": "Float",
+      "required": true
+    },
+    {
+      "fieldname": "destination_warehouse",
+      "label": "Destination Warehouse",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "external_reference",
+      "label": "Transfer / Supplier Return Reference",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Text",
+      "required": true
+    },
+    {
+      "fieldname": "unit_cost",
+      "label": "Original Unit Cost",
+      "fieldtype": "Currency",
+      "read_only": true
+    },
+    {
+      "fieldname": "movement_value",
+      "label": "Movement Value",
+      "fieldtype": "Currency",
+      "read_only": true
+    },
+    {
+      "fieldname": "destination_batch",
+      "label": "Destination Batch",
+      "fieldtype": "Data",
+      "read_only": true,
+      "description": "System-generated trace reference; lifecycle controlled by source document."
+    },
+    {
+      "fieldname": "issue_reference",
+      "label": "Issue Reference",
+      "fieldtype": "Data",
+      "read_only": true
+    },
+    {
+      "fieldname": "approval_status",
+      "label": "Approval Status",
+      "fieldtype": "Select",
+      "options": [
+        "Draft",
+        "Pending Approval",
+        "Approved",
+        "Rejected"
+      ],
+      "default": "Draft",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "create": 1,
+      "write": 1,
+      "submit": 1,
+      "cancel": 1
+    },
+    {
+      "role": "Storekeeper",
+      "read": 1,
+      "create": 1,
+      "write": 1,
+      "submit": 1,
+      "cancel": 1
+    },
+    {
+      "role": "Pharmacist",
+      "read": 1,
+      "create": 1,
+      "write": 1,
+      "submit": 1,
+      "cancel": 1
+    }
+  ]
+}

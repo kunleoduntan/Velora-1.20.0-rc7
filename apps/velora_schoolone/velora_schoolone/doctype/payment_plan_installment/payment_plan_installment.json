@@ -1,0 +1,23 @@
+{
+  "name": "Payment Plan Installment",
+  "module": "SchoolOne",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "due_date",
+      "fieldtype": "Date",
+      "label": "Due Date",
+      "required": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "required": true,
+      "default": 0
+    }
+  ],
+  "permissions": []
+}

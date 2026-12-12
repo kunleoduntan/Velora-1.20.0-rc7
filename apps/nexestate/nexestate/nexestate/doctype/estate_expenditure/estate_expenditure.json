@@ -1,0 +1,80 @@
+{
+  "name": "Estate Expenditure",
+  "module": "NexEstate",
+  "autoname": "series:NEX-ESTATE_EXPENDITURE.#####",
+  "istable": false,
+  "is_submittable": true,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "estate",
+      "fieldtype": "Link",
+      "label": "Estate",
+      "options": "Estate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "category",
+      "fieldtype": "Link",
+      "label": "Category",
+      "options": "Service Charge Category",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "expense_date",
+      "fieldtype": "Date",
+      "label": "Expense Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount (NGN)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_charge_budget",
+      "fieldtype": "Link",
+      "label": "Against Budget",
+      "options": "Service Charge Budget"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "supplier",
+      "fieldtype": "Data",
+      "label": "Supplier"
+    },
+    {
+      "fieldname": "purchase_invoice",
+      "fieldtype": "Data",
+      "label": "Purchase Invoice",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Tenant Application",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "applicant_name",
+      "label": "Applicant Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "property",
+      "label": "Property Applied For",
+      "fieldtype": "Link",
+      "options": "Property",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "application_date",
+      "label": "Application Date",
+      "fieldtype": "Date",
+      "default": "Today",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Applied\nUnder Review\nApproved\nRejected",
+      "default": "Applied",
+      "in_list_view": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "tenant",
+      "label": "Tenant (created on approval)",
+      "fieldtype": "Link",
+      "options": "Tenant",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_contact",
+      "label": "Applicant Contact",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "mobile_number",
+      "label": "Mobile Number",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "email",
+      "label": "Email",
+      "fieldtype": "Data",
+      "options": "Email"
+    },
+    {
+      "fieldname": "national_id",
+      "label": "National ID / Passport No.",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "section_break_employment",
+      "label": "Employment",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "employer",
+      "label": "Employer",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "occupation",
+      "label": "Occupation",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "monthly_income",
+      "label": "Monthly Income (NGN)",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "section_break_assessment",
+      "label": "Assessment",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "credit_assessment_score",
+      "label": "Credit Assessment Score",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "background_verification_status",
+      "label": "Background Verification Status",
+      "fieldtype": "Select",
+      "options": "Pending\nCleared\nFlagged",
+      "default": "Pending"
+    },
+    {
+      "fieldname": "column_break_3",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "rejection_reason",
+      "label": "Rejection Reason",
+      "fieldtype": "Small Text",
+      "depends_on": "eval:doc.status=='Rejected'"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Property Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

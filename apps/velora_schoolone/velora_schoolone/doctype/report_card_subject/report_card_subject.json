@@ -1,0 +1,47 @@
+{
+  "name": "Report Card Subject",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "subject",
+      "fieldtype": "Link",
+      "options": "Subject",
+      "label": "Subject",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "assessment_result",
+      "fieldtype": "Link",
+      "options": "Assessment Result",
+      "label": "Assessment Result",
+      "read_only": 1,
+      "description": "Matched by student + subject + term when the Report Card is generated."
+    },
+    {
+      "fieldname": "score",
+      "fieldtype": "Float",
+      "label": "Score (%)",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "grade",
+      "fieldtype": "Data",
+      "label": "Grade",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "subject_teacher_comment",
+      "fieldtype": "Text",
+      "label": "Subject Teacher Comment"
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

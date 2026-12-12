@@ -1,0 +1,64 @@
+{
+  "name": "Patient Allergy Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "allergen",
+      "fieldtype": "Data",
+      "label": "Allergen",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "allergy_type",
+      "fieldtype": "Select",
+      "label": "Allergy Type",
+      "options": [
+        "Drug",
+        "Food",
+        "Environmental",
+        "Insect",
+        "Latex",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": [
+        "Mild",
+        "Moderate",
+        "Severe",
+        "Life-threatening"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reaction",
+      "fieldtype": "Text",
+      "label": "Reaction/Symptoms"
+    },
+    {
+      "fieldname": "onset_date",
+      "fieldtype": "Date",
+      "label": "Onset Date"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Active",
+        "Resolved",
+        "Inactive"
+      ]
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,174 @@
+[
+ {
+  "doctype": "MDA Type",
+  "key": "type_name",
+  "records": [
+   {
+    "type_name": "Ministry",
+    "type_code": "MIN",
+    "active": 1
+   },
+   {
+    "type_name": "Department",
+    "type_code": "DEPT",
+    "active": 1
+   },
+   {
+    "type_name": "Agency",
+    "type_code": "AGY",
+    "active": 1
+   },
+   {
+    "type_name": "Parastatal",
+    "type_code": "PAR",
+    "active": 1
+   },
+   {
+    "type_name": "Commission",
+    "type_code": "COM",
+    "active": 1
+   },
+   {
+    "type_name": "Board",
+    "type_code": "BRD",
+    "active": 1
+   },
+   {
+    "type_name": "Local Government",
+    "type_code": "LG",
+    "active": 1
+   },
+   {
+    "type_name": "Tertiary Institution",
+    "type_code": "TERT",
+    "active": 1
+   }
+  ]
+ },
+ {
+  "doctype": "Procurement Method",
+  "key": "method_name",
+  "records": [
+   {
+    "method_name": "Open Competitive Bidding",
+    "enabled": 1,
+    "competitive": 1,
+    "minimum_bids": 3
+   },
+   {
+    "method_name": "Selective Tendering",
+    "enabled": 1,
+    "competitive": 1,
+    "minimum_bids": 3
+   },
+   {
+    "method_name": "Request for Quotations",
+    "enabled": 1,
+    "competitive": 1,
+    "minimum_bids": 3
+   },
+   {
+    "method_name": "Direct Procurement",
+    "enabled": 1,
+    "competitive": 0,
+    "minimum_bids": 1
+   },
+   {
+    "method_name": "Emergency Procurement",
+    "enabled": 1,
+    "competitive": 0,
+    "minimum_bids": 1
+   },
+   {
+    "method_name": "Framework Agreement",
+    "enabled": 1,
+    "competitive": 1,
+    "minimum_bids": 3
+   }
+  ]
+ },
+ {
+  "doctype": "Funding Source",
+  "key": "source_code",
+  "records": [
+   {
+    "source_name": "Statutory Allocation",
+    "source_code": "STAT",
+    "funding_type": "Statutory Allocation",
+    "active": 1
+   },
+   {
+    "source_name": "Internally Generated Revenue",
+    "source_code": "IGR",
+    "funding_type": "Internally Generated Revenue",
+    "active": 1
+   },
+   {
+    "source_name": "Tax Revenue",
+    "source_code": "TAX",
+    "funding_type": "Tax Revenue",
+    "active": 1
+   },
+   {
+    "source_name": "Non-Tax Revenue",
+    "source_code": "NTX",
+    "funding_type": "Non-Tax Revenue",
+    "active": 1
+   },
+   {
+    "source_name": "Grants",
+    "source_code": "GRT",
+    "funding_type": "Grant",
+    "active": 1
+   },
+   {
+    "source_name": "Loans",
+    "source_code": "LOAN",
+    "funding_type": "Loan",
+    "active": 1
+   },
+   {
+    "source_name": "Donor Funding",
+    "source_code": "DON",
+    "funding_type": "Donor Funding",
+    "active": 1
+   }
+  ]
+ },
+ {
+  "doctype": "Fund",
+  "key": "fund_code",
+  "records": [
+   {
+    "fund_name": "Consolidated Revenue Fund",
+    "fund_code": "CRF",
+    "fund_type": "Consolidated Revenue Fund",
+    "active": 1
+   },
+   {
+    "fund_name": "Development Fund",
+    "fund_code": "DEV",
+    "fund_type": "Development Fund",
+    "active": 1
+   },
+   {
+    "fund_name": "Special Fund",
+    "fund_code": "SPF",
+    "fund_type": "Special Fund",
+    "active": 1
+   },
+   {
+    "fund_name": "Donor Fund",
+    "fund_code": "DNF",
+    "fund_type": "Donor Fund",
+    "active": 1
+   },
+   {
+    "fund_name": "Trust Fund",
+    "fund_code": "TRF",
+    "fund_type": "Trust Fund",
+    "active": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "Project Portfolio Status",
+  "module": "Projects",
+  "type": "summary",
+  "ref_doctype": "Project",
+  "description": "Current authorised Project records grouped by status. Counts include draft records where applicable; cancelled submittable records excluded.",
+  "group_by": [
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

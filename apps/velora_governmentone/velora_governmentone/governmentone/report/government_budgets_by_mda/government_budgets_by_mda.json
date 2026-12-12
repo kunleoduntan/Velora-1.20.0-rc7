@@ -1,0 +1,26 @@
+{
+ "name": "Government Budgets by MDA",
+ "module": "GovernmentOne",
+ "type": "summary",
+ "ref_doctype": "MDA Budget",
+ "roles": [
+  "System Manager",
+  "GovernmentOne Viewer",
+  "GovernmentOne Administrator"
+ ],
+ "description": "Budget proposals per MDA.",
+ "group_by": [
+  "mda"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "total_amount",
+   "label": "Budget"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

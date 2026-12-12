@@ -1,0 +1,1128 @@
+{
+ "name": "Trauma Registry",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "registry_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Registry Details"
+  },
+  {
+   "fieldname": "registry_section",
+   "fieldtype": "Section Break",
+   "label": "Registry Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "trauma_date",
+   "fieldtype": "Date",
+   "label": "Trauma Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trauma_time",
+   "fieldtype": "Data",
+   "label": "Trauma Time"
+  },
+  {
+   "fieldname": "registry_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Completed",
+    "Under Review",
+    "Closed"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "trauma_type",
+   "fieldtype": "Select",
+   "label": "Trauma Type",
+   "options": [
+    "Blunt Trauma",
+    "Penetrating Trauma",
+    "Burn",
+    "Explosion",
+    "Crush Injury",
+    "Multiple Trauma"
+   ]
+  },
+  {
+   "fieldname": "incident_tab",
+   "fieldtype": "Tab Break",
+   "label": "Incident"
+  },
+  {
+   "fieldname": "incident_section",
+   "fieldtype": "Section Break",
+   "label": "Incident Details"
+  },
+  {
+   "fieldname": "incident_date",
+   "fieldtype": "Date",
+   "label": "Incident Date",
+   "required": true
+  },
+  {
+   "fieldname": "incident_time",
+   "fieldtype": "Data",
+   "label": "Incident Time"
+  },
+  {
+   "fieldname": "incident_location",
+   "fieldtype": "Data",
+   "label": "Incident Location"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mechanism_of_injury",
+   "fieldtype": "Select",
+   "label": "Mechanism of Injury",
+   "options": [
+    "Motor Vehicle Crash",
+    "Motorcycle Crash",
+    "Pedestrian Struck",
+    "Fall",
+    "Gunshot Wound",
+    "Stab Wound",
+    "Assault",
+    "Burn",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "injury_intent",
+   "fieldtype": "Select",
+   "label": "Injury Intent",
+   "options": [
+    "Unintentional",
+    "Intentional Self-Harm",
+    "Assault",
+    "Undetermined"
+   ]
+  },
+  {
+   "fieldname": "scene_time",
+   "fieldtype": "Data",
+   "label": "Time at Scene"
+  },
+  {
+   "fieldname": "transport_tab",
+   "fieldtype": "Tab Break",
+   "label": "Transport"
+  },
+  {
+   "fieldname": "transport_section",
+   "fieldtype": "Section Break",
+   "label": "Transport Information"
+  },
+  {
+   "fieldname": "mode_of_arrival",
+   "fieldtype": "Select",
+   "label": "Mode of Arrival",
+   "options": [
+    "Ground Ambulance",
+    "Air Ambulance",
+    "Police",
+    "Private Vehicle",
+    "Walk-in"
+   ]
+  },
+  {
+   "fieldname": "ems_provider",
+   "fieldtype": "Data",
+   "label": "EMS Provider"
+  },
+  {
+   "fieldname": "dispatch_time",
+   "fieldtype": "Data",
+   "label": "Dispatch Time"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "scene_arrival_time",
+   "fieldtype": "Data",
+   "label": "Scene Arrival Time"
+  },
+  {
+   "fieldname": "transport_time",
+   "fieldtype": "Data",
+   "label": "Transport Time"
+  },
+  {
+   "fieldname": "hospital_arrival_time",
+   "fieldtype": "Data",
+   "label": "Hospital Arrival Time"
+  },
+  {
+   "fieldname": "prehospital_tab",
+   "fieldtype": "Tab Break",
+   "label": "Prehospital"
+  },
+  {
+   "fieldname": "prehospital_section",
+   "fieldtype": "Section Break",
+   "label": "Prehospital Care"
+  },
+  {
+   "fieldname": "field_airway",
+   "fieldtype": "Select",
+   "label": "Field Airway",
+   "options": [
+    "None",
+    "Oral Airway",
+    "Nasal Airway",
+    "Endotracheal Tube",
+    "Cricothyrotomy"
+   ]
+  },
+  {
+   "fieldname": "field_iv_access",
+   "fieldtype": "Check",
+   "label": "Field IV Access",
+   "default": 0
+  },
+  {
+   "fieldname": "field_fluids_given",
+   "fieldtype": "Data",
+   "label": "Field Fluids Given (ml)"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "field_medications",
+   "fieldtype": "Text",
+   "label": "Field Medications"
+  },
+  {
+   "fieldname": "field_vital_signs",
+   "fieldtype": "Text",
+   "label": "Field Vital Signs"
+  },
+  {
+   "fieldname": "gcs_at_scene",
+   "fieldtype": "Int",
+   "label": "GCS at Scene"
+  },
+  {
+   "fieldname": "presentation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Presentation"
+  },
+  {
+   "fieldname": "presentation_section",
+   "fieldtype": "Section Break",
+   "label": "Initial Presentation"
+  },
+  {
+   "fieldname": "initial_bp",
+   "fieldtype": "Data",
+   "label": "Initial Blood Pressure"
+  },
+  {
+   "fieldname": "initial_pulse",
+   "fieldtype": "Int",
+   "label": "Initial Pulse"
+  },
+  {
+   "fieldname": "initial_respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Initial Respiratory Rate"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "initial_temperature",
+   "fieldtype": "Float",
+   "label": "Initial Temperature"
+  },
+  {
+   "fieldname": "initial_spo2",
+   "fieldtype": "Int",
+   "label": "Initial SpO2 (%)"
+  },
+  {
+   "fieldname": "initial_gcs",
+   "fieldtype": "Int",
+   "label": "Initial GCS",
+   "description": "Glasgow Coma Scale (3-15)"
+  },
+  {
+   "fieldname": "trauma_team_tab",
+   "fieldtype": "Tab Break",
+   "label": "Trauma Team"
+  },
+  {
+   "fieldname": "team_section",
+   "fieldtype": "Section Break",
+   "label": "Trauma Team"
+  },
+  {
+   "fieldname": "trauma_team_activated",
+   "fieldtype": "Check",
+   "label": "Trauma Team Activated",
+   "default": 0
+  },
+  {
+   "fieldname": "activation_time",
+   "fieldtype": "Data",
+   "label": "Activation Time"
+  },
+  {
+   "fieldname": "team_leader",
+   "fieldtype": "Link",
+   "label": "Team Leader",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trauma_surgeon",
+   "fieldtype": "Link",
+   "label": "Trauma Surgeon",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "emergency_physician",
+   "fieldtype": "Link",
+   "label": "Emergency Physician",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "anesthesiologist",
+   "fieldtype": "Link",
+   "label": "Anesthesiologist",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "injury_tab",
+   "fieldtype": "Tab Break",
+   "label": "Injury Severity"
+  },
+  {
+   "fieldname": "injury_section",
+   "fieldtype": "Section Break",
+   "label": "Injury Severity Scoring"
+  },
+  {
+   "fieldname": "primary_injury_region",
+   "fieldtype": "Select",
+   "label": "Primary Injury Region",
+   "options": [
+    "Head/Neck",
+    "Face",
+    "Chest",
+    "Abdomen",
+    "Extremities",
+    "Spine",
+    "Multiple Regions"
+   ]
+  },
+  {
+   "fieldname": "injury_severity_score",
+   "fieldtype": "Int",
+   "label": "Injury Severity Score (ISS)",
+   "read_only": true,
+   "description": "0-75"
+  },
+  {
+   "fieldname": "revised_trauma_score",
+   "fieldtype": "Float",
+   "label": "Revised Trauma Score (RTS)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "probability_of_survival",
+   "fieldtype": "Float",
+   "label": "Probability of Survival (%)",
+   "read_only": true
+  },
+  {
+   "fieldname": "injuries_sustained",
+   "fieldtype": "Text",
+   "label": "Injuries Sustained"
+  },
+  {
+   "fieldname": "anatomical_injuries_tab",
+   "fieldtype": "Tab Break",
+   "label": "Anatomical Injuries"
+  },
+  {
+   "fieldname": "head_section",
+   "fieldtype": "Section Break",
+   "label": "Head & Face"
+  },
+  {
+   "fieldname": "head_injury",
+   "fieldtype": "Text",
+   "label": "Head Injury"
+  },
+  {
+   "fieldname": "head_ais",
+   "fieldtype": "Int",
+   "label": "Head AIS",
+   "description": "Abbreviated Injury Scale 0-6"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "face_injury",
+   "fieldtype": "Text",
+   "label": "Face Injury"
+  },
+  {
+   "fieldname": "face_ais",
+   "fieldtype": "Int",
+   "label": "Face AIS"
+  },
+  {
+   "fieldname": "torso_section",
+   "fieldtype": "Section Break",
+   "label": "Torso"
+  },
+  {
+   "fieldname": "chest_injury",
+   "fieldtype": "Text",
+   "label": "Chest Injury"
+  },
+  {
+   "fieldname": "chest_ais",
+   "fieldtype": "Int",
+   "label": "Chest AIS"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "abdomen_injury",
+   "fieldtype": "Text",
+   "label": "Abdomen Injury"
+  },
+  {
+   "fieldname": "abdomen_ais",
+   "fieldtype": "Int",
+   "label": "Abdomen AIS"
+  },
+  {
+   "fieldname": "extremity_section",
+   "fieldtype": "Section Break",
+   "label": "Extremities & Spine"
+  },
+  {
+   "fieldname": "extremity_injury",
+   "fieldtype": "Text",
+   "label": "Extremity Injury"
+  },
+  {
+   "fieldname": "extremity_ais",
+   "fieldtype": "Int",
+   "label": "Extremity AIS"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "spine_injury",
+   "fieldtype": "Text",
+   "label": "Spine Injury"
+  },
+  {
+   "fieldname": "spine_ais",
+   "fieldtype": "Int",
+   "label": "Spine AIS"
+  },
+  {
+   "fieldname": "resuscitation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Resuscitation"
+  },
+  {
+   "fieldname": "resuscitation_section",
+   "fieldtype": "Section Break",
+   "label": "Resuscitation Efforts"
+  },
+  {
+   "fieldname": "airway_management",
+   "fieldtype": "Select",
+   "label": "Airway Management",
+   "options": [
+    "None",
+    "Oxygen Mask",
+    "Non-Rebreather",
+    "Intubation",
+    "Cricothyrotomy"
+   ]
+  },
+  {
+   "fieldname": "breathing_support",
+   "fieldtype": "Select",
+   "label": "Breathing Support",
+   "options": [
+    "Room Air",
+    "Supplemental Oxygen",
+    "Mechanical Ventilation"
+   ]
+  },
+  {
+   "fieldname": "circulation_support",
+   "fieldtype": "Text",
+   "label": "Circulation Support"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "blood_products_given",
+   "fieldtype": "Text",
+   "label": "Blood Products Given"
+  },
+  {
+   "fieldname": "crystalloid_volume",
+   "fieldtype": "Int",
+   "label": "Crystalloid Volume (ml)"
+  },
+  {
+   "fieldname": "vasopressors_used",
+   "fieldtype": "Text",
+   "label": "Vasopressors Used"
+  },
+  {
+   "fieldname": "interventions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interventions"
+  },
+  {
+   "fieldname": "interventions_section",
+   "fieldtype": "Section Break",
+   "label": "ED Interventions"
+  },
+  {
+   "fieldname": "chest_tube_placed",
+   "fieldtype": "Check",
+   "label": "Chest Tube Placed",
+   "default": 0
+  },
+  {
+   "fieldname": "intubation_performed",
+   "fieldtype": "Check",
+   "label": "Intubation Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "central_line_placed",
+   "fieldtype": "Check",
+   "label": "Central Line Placed",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "emergency_surgery",
+   "fieldtype": "Check",
+   "label": "Emergency Surgery Required",
+   "default": 0
+  },
+  {
+   "fieldname": "procedures_performed",
+   "fieldtype": "Text",
+   "label": "Procedures Performed"
+  },
+  {
+   "fieldname": "imaging_tab",
+   "fieldtype": "Tab Break",
+   "label": "Imaging"
+  },
+  {
+   "fieldname": "imaging_section",
+   "fieldtype": "Section Break",
+   "label": "Diagnostic Imaging"
+  },
+  {
+   "fieldname": "xray_performed",
+   "fieldtype": "Check",
+   "label": "X-Ray Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "ct_scan_performed",
+   "fieldtype": "Check",
+   "label": "CT Scan Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "fast_exam_performed",
+   "fieldtype": "Check",
+   "label": "FAST Exam Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fast_result",
+   "fieldtype": "Select",
+   "label": "FAST Result",
+   "options": [
+    "Positive",
+    "Negative",
+    "Indeterminate"
+   ]
+  },
+  {
+   "fieldname": "imaging_findings",
+   "fieldtype": "Text",
+   "label": "Imaging Findings"
+  },
+  {
+   "fieldname": "disposition_tab",
+   "fieldtype": "Tab Break",
+   "label": "Disposition"
+  },
+  {
+   "fieldname": "disposition_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Disposition"
+  },
+  {
+   "fieldname": "ed_disposition",
+   "fieldtype": "Select",
+   "label": "ED Disposition",
+   "options": [
+    "Admitted",
+    "Operating Room",
+    "ICU",
+    "Discharged",
+    "Transferred",
+    "DOA",
+    "Died in ED"
+   ]
+  },
+  {
+   "fieldname": "ed_length_of_stay",
+   "fieldtype": "Int",
+   "label": "ED Length of Stay (minutes)"
+  },
+  {
+   "fieldname": "column_break_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "admitted_to",
+   "fieldtype": "Link",
+   "label": "Admitted To",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "icu_admission",
+   "fieldtype": "Check",
+   "label": "ICU Admission",
+   "default": 0
+  },
+  {
+   "fieldname": "ot_admission",
+   "fieldtype": "Check",
+   "label": "Operating Room Admission",
+   "default": 0
+  },
+  {
+   "fieldname": "outcomes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Outcomes"
+  },
+  {
+   "fieldname": "outcomes_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Outcomes"
+  },
+  {
+   "fieldname": "hospital_length_of_stay",
+   "fieldtype": "Int",
+   "label": "Hospital Length of Stay (days)"
+  },
+  {
+   "fieldname": "icu_length_of_stay",
+   "fieldtype": "Int",
+   "label": "ICU Length of Stay (days)"
+  },
+  {
+   "fieldname": "ventilator_days",
+   "fieldtype": "Int",
+   "label": "Ventilator Days"
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "complications",
+   "fieldtype": "Text",
+   "label": "Complications"
+  },
+  {
+   "fieldname": "discharge_status",
+   "fieldtype": "Select",
+   "label": "Discharge Status",
+   "options": [
+    "Alive",
+    "Dead",
+    "DOA"
+   ]
+  },
+  {
+   "fieldname": "discharge_disposition",
+   "fieldtype": "Select",
+   "label": "Discharge Disposition",
+   "options": [
+    "Home",
+    "Rehab Facility",
+    "Skilled Nursing Facility",
+    "Other Hospital",
+    "Expired"
+   ]
+  },
+  {
+   "fieldname": "mortality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Mortality"
+  },
+  {
+   "fieldname": "mortality_section",
+   "fieldtype": "Section Break",
+   "label": "Mortality Data"
+  },
+  {
+   "fieldname": "patient_died",
+   "fieldtype": "Check",
+   "label": "Patient Died",
+   "default": 0
+  },
+  {
+   "fieldname": "time_of_death",
+   "fieldtype": "Datetime",
+   "label": "Time of Death"
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cause_of_death",
+   "fieldtype": "Text",
+   "label": "Cause of Death"
+  },
+  {
+   "fieldname": "autopsy_performed",
+   "fieldtype": "Check",
+   "label": "Autopsy Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "quality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality Review"
+  },
+  {
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Assurance"
+  },
+  {
+   "fieldname": "preventable_death",
+   "fieldtype": "Select",
+   "label": "Preventable Death",
+   "options": [
+    "Yes",
+    "No",
+    "Possibly",
+    "Not Applicable"
+   ]
+  },
+  {
+   "fieldname": "opportunities_for_improvement",
+   "fieldtype": "Text",
+   "label": "Opportunities for Improvement"
+  },
+  {
+   "fieldname": "column_break_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "peer_review_completed",
+   "fieldtype": "Check",
+   "label": "Peer Review Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "peer_review_date",
+   "fieldtype": "Date",
+   "label": "Peer Review Date"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Trauma Narrative"
+  },
+  {
+   "fieldname": "trauma_narrative",
+   "fieldtype": "Text",
+   "label": "Trauma Narrative"
+  },
+  {
+   "fieldname": "special_notes",
+   "fieldtype": "Text",
+   "label": "Special Notes"
+  },
+  {
+   "fieldname": "emergency_visit",
+   "fieldtype": "Link",
+   "label": "Emergency Visit",
+   "options": "Emergency Visit"
+  },
+  {
+   "fieldname": "trauma_times_section",
+   "fieldtype": "Section Break",
+   "label": "Times (calculated)"
+  },
+  {
+   "fieldname": "injury_datetime",
+   "fieldtype": "Datetime",
+   "label": "Injury",
+   "read_only": true
+  },
+  {
+   "fieldname": "ems_dispatch_datetime",
+   "fieldtype": "Datetime",
+   "label": "EMS Dispatched",
+   "read_only": true
+  },
+  {
+   "fieldname": "hospital_arrival_datetime",
+   "fieldtype": "Datetime",
+   "label": "Hospital Arrival",
+   "read_only": true
+  },
+  {
+   "fieldname": "trauma_team_activation_datetime",
+   "fieldtype": "Datetime",
+   "label": "Team Activated",
+   "read_only": true
+  },
+  {
+   "fieldname": "first_ct_datetime",
+   "fieldtype": "Datetime",
+   "label": "First CT"
+  },
+  {
+   "fieldname": "ot_admission_datetime",
+   "fieldtype": "Datetime",
+   "label": "Reached Theatre"
+  },
+  {
+   "fieldname": "prehospital_time_minutes",
+   "fieldtype": "Int",
+   "label": "Injury to Hospital (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "door_to_team_minutes",
+   "fieldtype": "Int",
+   "label": "Door to Team (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "door_to_ct_minutes",
+   "fieldtype": "Int",
+   "label": "Door to CT (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "door_to_ot_minutes",
+   "fieldtype": "Int",
+   "label": "Door to Theatre (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "injury_scoring_section",
+   "fieldtype": "Section Break",
+   "label": "Injury Scoring"
+  },
+  {
+   "fieldname": "spine_region",
+   "fieldtype": "Select",
+   "label": "Spine Injury Counts Toward",
+   "options": [
+    "Head/Neck",
+    "Chest",
+    "Abdomen",
+    "Extremity"
+   ],
+   "description": "The spine is scored under the region of the injury level"
+  },
+  {
+   "fieldname": "ais_external",
+   "fieldtype": "Int",
+   "label": "External / Skin AIS"
+  },
+  {
+   "fieldname": "trauma_activation_level",
+   "fieldtype": "Select",
+   "label": "Activation Level",
+   "options": [
+    "Level 1 (full)",
+    "Level 2 (partial)",
+    "Level 3 (consult)"
+   ]
+  },
+  {
+   "fieldname": "airway_intervention_needed",
+   "fieldtype": "Check",
+   "label": "Airway Intervention Needed"
+  },
+  {
+   "fieldname": "systolic_bp_on_arrival",
+   "fieldtype": "Int",
+   "label": "Systolic BP on Arrival",
+   "read_only": true
+  },
+  {
+   "fieldname": "rts_gcs_coded",
+   "fieldtype": "Int",
+   "label": "RTS: GCS Code",
+   "read_only": true
+  },
+  {
+   "fieldname": "rts_sbp_coded",
+   "fieldtype": "Int",
+   "label": "RTS: SBP Code",
+   "read_only": true
+  },
+  {
+   "fieldname": "rts_rr_coded",
+   "fieldtype": "Int",
+   "label": "RTS: RR Code",
+   "read_only": true
+  },
+  {
+   "fieldname": "iss_severity",
+   "fieldtype": "Data",
+   "label": "ISS Severity",
+   "read_only": true
+  },
+  {
+   "fieldname": "iss_mortality_estimate",
+   "fieldtype": "Data",
+   "label": "Estimated Mortality (TRISS)",
+   "read_only": true
+  },
+  {
+   "fieldname": "triss_interpretation",
+   "fieldtype": "Data",
+   "label": "TRISS Interpretation",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Int",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_blood_group",
+   "fieldtype": "Data",
+   "label": "Blood Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:TRAUMA-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Emergency & Trauma Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Emergency & Trauma Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Emergency & Trauma Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Emergency & Trauma Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

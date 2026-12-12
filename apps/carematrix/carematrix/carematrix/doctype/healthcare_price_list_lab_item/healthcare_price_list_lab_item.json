@@ -1,0 +1,53 @@
+{
+  "name": "Healthcare Price List Lab Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "lab_test",
+      "fieldtype": "Link",
+      "label": "Lab Test",
+      "options": "Lab Test Master",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "test_code",
+      "fieldtype": "Data",
+      "label": "Test Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "category",
+      "fieldtype": "Link",
+      "label": "Category",
+      "options": "Lab Test Category"
+    },
+    {
+      "fieldname": "standard_rate",
+      "fieldtype": "Currency",
+      "label": "Standard Rate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "discounted_rate",
+      "fieldtype": "Currency",
+      "label": "Discounted Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "urgent_rate",
+      "fieldtype": "Currency",
+      "label": "Urgent/STAT Rate"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

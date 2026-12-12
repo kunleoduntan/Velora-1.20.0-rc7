@@ -1,0 +1,46 @@
+{
+  "name": "Admission Checklist Item",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "item",
+      "fieldtype": "Data",
+      "label": "Item",
+      "in_list_view": 1,
+      "description": "e.g. Birth Certificate, Previous Report Card, Application Fee Payment",
+      "required": true
+    },
+    {
+      "fieldname": "category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": "Document\nPayment\nProcess",
+      "default": "Document",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "attachment",
+      "fieldtype": "Data",
+      "label": "Attachment"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Pending\nReceived\nVerified\nRejected\nNot Applicable",
+      "default": "Pending",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Text",
+      "label": "Remarks"
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

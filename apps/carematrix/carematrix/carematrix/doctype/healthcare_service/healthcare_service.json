@@ -1,0 +1,489 @@
+{
+ "name": "Healthcare Service",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "service_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Service Details"
+  },
+  {
+   "fieldname": "service_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "service_code",
+   "fieldtype": "Data",
+   "label": "Service Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "service_name",
+   "fieldtype": "Data",
+   "label": "Service Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "service_category",
+   "fieldtype": "Select",
+   "label": "Service Category",
+   "options": [
+    "Consultation",
+    "Procedure",
+    "Diagnostic",
+    "Therapeutic",
+    "Surgery",
+    "Laboratory",
+    "Radiology",
+    "Pharmacy",
+    "Accommodation",
+    "Nursing",
+    "Other"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_type",
+   "fieldtype": "Select",
+   "label": "Service Type",
+   "options": [
+    "Inpatient",
+    "Outpatient",
+    "Emergency",
+    "Both"
+   ]
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Service Description"
+  },
+  {
+   "fieldname": "service_description",
+   "fieldtype": "Text",
+   "label": "Service Description"
+  },
+  {
+   "fieldname": "inclusions",
+   "fieldtype": "Text",
+   "label": "Inclusions"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "exclusions",
+   "fieldtype": "Text",
+   "label": "Exclusions"
+  },
+  {
+   "fieldname": "special_requirements",
+   "fieldtype": "Text",
+   "label": "Special Requirements"
+  },
+  {
+   "fieldname": "pricing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pricing"
+  },
+  {
+   "fieldname": "pricing_section",
+   "fieldtype": "Section Break",
+   "label": "Pricing Information"
+  },
+  {
+   "fieldname": "standard_rate",
+   "fieldtype": "Currency",
+   "label": "Standard Rate",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "discount_applicable",
+   "fieldtype": "Check",
+   "label": "Discount Applicable",
+   "default": 0
+  },
+  {
+   "fieldname": "maximum_discount",
+   "fieldtype": "Float",
+   "label": "Maximum Discount (%)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "package_rate",
+   "fieldtype": "Currency",
+   "label": "Package Rate"
+  },
+  {
+   "fieldname": "emergency_surcharge",
+   "fieldtype": "Currency",
+   "label": "Emergency Surcharge"
+  },
+  {
+   "fieldname": "after_hours_surcharge",
+   "fieldtype": "Currency",
+   "label": "After Hours Surcharge"
+  },
+  {
+   "fieldname": "coding_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medical Coding"
+  },
+  {
+   "fieldname": "coding_section",
+   "fieldtype": "Section Break",
+   "label": "Medical Codes"
+  },
+  {
+   "fieldname": "cpt_code",
+   "fieldtype": "Data",
+   "label": "CPT Code"
+  },
+  {
+   "fieldname": "hcpcs_code",
+   "fieldtype": "Data",
+   "label": "HCPCS Code"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "icd_code",
+   "fieldtype": "Data",
+   "label": "ICD Code"
+  },
+  {
+   "fieldname": "drg_code",
+   "fieldtype": "Data",
+   "label": "DRG Code"
+  },
+  {
+   "fieldname": "insurance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Insurance"
+  },
+  {
+   "fieldname": "insurance_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance Information"
+  },
+  {
+   "fieldname": "insurance_billable",
+   "fieldtype": "Check",
+   "label": "Insurance Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "insurance_code",
+   "fieldtype": "Data",
+   "label": "Insurance Code"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "requires_preauthorization",
+   "fieldtype": "Check",
+   "label": "Requires Preauthorization",
+   "default": 0
+  },
+  {
+   "fieldname": "standard_coverage_percentage",
+   "fieldtype": "Float",
+   "label": "Standard Coverage Percentage"
+  },
+  {
+   "fieldname": "duration_tab",
+   "fieldtype": "Tab Break",
+   "label": "Duration"
+  },
+  {
+   "fieldname": "duration_section",
+   "fieldtype": "Section Break",
+   "label": "Service Duration"
+  },
+  {
+   "fieldname": "estimated_duration",
+   "fieldtype": "Int",
+   "label": "Estimated Duration (minutes)"
+  },
+  {
+   "fieldname": "consultation_duration",
+   "fieldtype": "Int",
+   "label": "Consultation Duration (minutes)"
+  },
+  {
+   "fieldname": "tax_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tax"
+  },
+  {
+   "fieldname": "tax_section",
+   "fieldtype": "Section Break",
+   "label": "Tax Information"
+  },
+  {
+   "fieldname": "taxable",
+   "fieldtype": "Check",
+   "label": "Taxable",
+   "default": 0
+  },
+  {
+   "fieldname": "tax_category",
+   "fieldtype": "Data",
+   "label": "Tax Category"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_rate",
+   "fieldtype": "Float",
+   "label": "Tax Rate (%)"
+  },
+  {
+   "fieldname": "consent_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consent"
+  },
+  {
+   "fieldname": "consent_section",
+   "fieldtype": "Section Break",
+   "label": "Consent Requirements"
+  },
+  {
+   "fieldname": "requires_consent",
+   "fieldtype": "Check",
+   "label": "Requires Consent",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_template",
+   "fieldtype": "Text",
+   "label": "Consent Template"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "service_notes",
+   "fieldtype": "Text",
+   "label": "Service Notes"
+  },
+  {
+   "fieldname": "pricing_analysis_section",
+   "fieldtype": "Section Break",
+   "label": "Pricing Analysis"
+  },
+  {
+   "fieldname": "cost_price",
+   "fieldtype": "Currency",
+   "label": "Cost Price"
+  },
+  {
+   "fieldname": "discount_percentage",
+   "fieldtype": "Float",
+   "label": "Discount %"
+  },
+  {
+   "fieldname": "discounted_rate",
+   "fieldtype": "Currency",
+   "label": "Discounted Rate",
+   "read_only": true
+  },
+  {
+   "fieldname": "gross_margin",
+   "fieldtype": "Currency",
+   "label": "Gross Margin",
+   "read_only": true
+  },
+  {
+   "fieldname": "margin_percentage",
+   "fieldtype": "Float",
+   "label": "Margin %",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_copay_amount",
+   "fieldtype": "Currency",
+   "label": "Patient Share at Standard Cover",
+   "read_only": true
+  },
+  {
+   "fieldname": "service_sub_category",
+   "fieldtype": "Data",
+   "label": "Sub-category"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:service_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Accounts User",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing & Revenue Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Billing & Revenue Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Billing & Revenue Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Billing & Revenue Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "service_name"
+}

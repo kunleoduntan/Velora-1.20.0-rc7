@@ -1,0 +1,116 @@
+{
+  "name": "Debt Collection Case",
+  "module": "NexEstate",
+  "autoname": "series:NEX-DEBT_COLLECTION_CA.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "DCC-.YYYY.-",
+      "default": "DCC-.YYYY.-"
+    },
+    {
+      "fieldname": "source_doctype",
+      "fieldtype": "Select",
+      "label": "Source Type",
+      "options": "Rent Invoice\nService Charge Invoice\nInstallment Schedule\nUtility Bill",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "source_name",
+      "fieldtype": "Data",
+      "label": "Source Document",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "debtor_type",
+      "fieldtype": "Select",
+      "label": "Debtor Type",
+      "options": "Tenant\nLandlord\nProperty Buyer",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "debtor",
+      "fieldtype": "Data",
+      "label": "Debtor",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "outstanding_amount",
+      "fieldtype": "Currency",
+      "label": "Outstanding Amount (NGN)",
+      "required": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Collection Workflow"
+    },
+    {
+      "fieldname": "stage",
+      "fieldtype": "Select",
+      "label": "Stage",
+      "options": "Reminder\nDemand Notice\nFinal Notice\nRestriction\nLegal Action",
+      "in_list_view": true,
+      "default": "Reminder"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Open\nResolved\nWritten Off",
+      "in_list_view": true,
+      "default": "Open"
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "opened_date",
+      "fieldtype": "Date",
+      "label": "Opened Date"
+    },
+    {
+      "fieldname": "last_action_date",
+      "fieldtype": "Date",
+      "label": "Last Action Date",
+      "read_only": true
+    },
+    {
+      "fieldname": "legal_case",
+      "fieldtype": "Link",
+      "label": "Legal Case",
+      "options": "Legal Case",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

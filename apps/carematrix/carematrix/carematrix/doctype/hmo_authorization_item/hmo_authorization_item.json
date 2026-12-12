@@ -1,0 +1,86 @@
+{
+  "name": "HMO Authorization Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "item_kind",
+      "fieldtype": "Select",
+      "label": "Kind",
+      "options": [
+        "Consultation",
+        "Laboratory",
+        "Radiology",
+        "Pharmacy",
+        "Procedure",
+        "Room",
+        "Package",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "item_key",
+      "fieldtype": "Data",
+      "label": "Catalogue Code",
+      "description": "The lab test, service, procedure or medicine code, so billing can match it"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Data",
+      "label": "Description",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Quantity Asked",
+      "in_list_view": true,
+      "default": 1.0
+    },
+    {
+      "fieldname": "estimated_cost",
+      "fieldtype": "Currency",
+      "label": "Estimated Cost",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "item_status",
+      "fieldtype": "Select",
+      "label": "Decision",
+      "options": [
+        "Pending",
+        "Approved",
+        "Denied"
+      ],
+      "in_list_view": true,
+      "default": "Pending"
+    },
+    {
+      "fieldname": "approved_quantity",
+      "fieldtype": "Float",
+      "label": "Quantity Approved"
+    },
+    {
+      "fieldname": "approved_amount",
+      "fieldtype": "Currency",
+      "label": "Amount Approved"
+    },
+    {
+      "fieldname": "used_quantity",
+      "fieldtype": "Float",
+      "label": "Used",
+      "read_only": true
+    },
+    {
+      "fieldname": "used_amount",
+      "fieldtype": "Currency",
+      "label": "Used Amount",
+      "read_only": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

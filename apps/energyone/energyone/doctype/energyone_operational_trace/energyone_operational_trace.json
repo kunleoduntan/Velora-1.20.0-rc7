@@ -1,0 +1,115 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Operational Trace",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Cross-module operation trace and correlation record.",
+ "fields": [
+  {
+   "fieldname": "trace_id",
+   "label": "Trace ID",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "correlation_id",
+   "label": "Correlation ID",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "trace_start",
+   "label": "Trace Start",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "trace_end",
+   "label": "Trace End",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "trace_status",
+   "label": "Trace Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Open\nCompleted\nFailed\nIncomplete"
+  },
+  {
+   "fieldname": "source_operation",
+   "label": "Source Operation",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "related_record_count",
+   "label": "Related Record Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "trace_summary",
+   "label": "Trace Summary",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "failure_detail",
+   "label": "Failure Detail",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "id": "velora_projectone",
+ "title": "ProjectOne - Projects and Contracts",
+ "description": "Contract revenue, work in progress, retention and project cost accounts.",
+ "accounts": [
+  {
+   "code": "71701",
+   "name": "Project revenue",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71702",
+   "name": "Contract revenue",
+   "parent": "71701",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71703",
+   "name": "Variation order revenue",
+   "parent": "71701",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71704",
+   "name": "Consulting and professional fees",
+   "parent": "71701",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71705",
+   "name": "Milestone billing",
+   "parent": "71701",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "21701",
+   "name": "Contract assets and retention",
+   "parent": "2200",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 1
+  },
+  {
+   "code": "21702",
+   "name": "Work in progress - contracts",
+   "parent": "21701",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21703",
+   "name": "Retention receivable",
+   "parent": "21701",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21704",
+   "name": "Unbilled revenue",
+   "parent": "21701",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21705",
+   "name": "Advance payments to subcontractors",
+   "parent": "21701",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41701",
+   "name": "Contract liabilities",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 1
+  },
+  {
+   "code": "41702",
+   "name": "Billings in excess of work done",
+   "parent": "41701",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41703",
+   "name": "Client advance payments",
+   "parent": "41701",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41704",
+   "name": "Retention payable",
+   "parent": "41701",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41705",
+   "name": "Subcontractors payable",
+   "parent": "41701",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "81701",
+   "name": "Project costs",
+   "parent": "7500",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 1
+  },
+  {
+   "code": "81702",
+   "name": "Project labour",
+   "parent": "81701",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81703",
+   "name": "Project materials",
+   "parent": "81701",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81704",
+   "name": "Project equipment hire",
+   "parent": "81701",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81705",
+   "name": "Subcontractor costs",
+   "parent": "81701",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81706",
+   "name": "Project travel",
+   "parent": "81701",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  },
+  {
+   "code": "81707",
+   "name": "Project overheads absorbed",
+   "parent": "81701",
+   "group": "COST OF SALES",
+   "type": "COST_OF_SALES",
+   "is_group": 0
+  }
+ ]
+}

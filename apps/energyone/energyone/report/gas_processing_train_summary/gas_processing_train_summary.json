@@ -1,0 +1,22 @@
+{
+  "name": "Gas Processing Train Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Gas Processing Train",
+  "description": "Gas Processing Train Summary midstream operational report.",
+  "group_by": [
+    "operational_facility",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Trains"
+    },
+    {
+      "fn": "sum",
+      "field": "capacity",
+      "label": "Capacity"
+    }
+  ]
+}

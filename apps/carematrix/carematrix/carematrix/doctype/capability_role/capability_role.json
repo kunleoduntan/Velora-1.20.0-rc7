@@ -1,0 +1,58 @@
+{
+  "name": "Capability Role",
+  "module": "CareMatrix",
+  "istable": true,
+  "fields": [
+    {
+      "fieldname": "capability",
+      "fieldtype": "Select",
+      "label": "Capability",
+      "required": true,
+      "in_list_view": true,
+      "options": [
+        "discount.approve",
+        "verification.override",
+        "deposit.waive",
+        "appointment.overbook",
+        "claims.approve",
+        "protocol.approve",
+        "pharmacy.dispense",
+        "lab.equipment",
+        "radiology.report",
+        "radiology.acknowledge",
+        "emergency.clinician",
+        "refill.review",
+        "certificate.statutory",
+        "folio.custodian",
+        "pacs.manage",
+        "lab.acknowledge",
+        "work.all",
+        "work.nursing",
+        "work.lab",
+        "work.theatre",
+        "work.reception",
+        "work.stores",
+        "notify.quality",
+        "notify.pharmacy",
+        "notify.executive",
+        "notify.regulatory",
+        "notify.hmo",
+        "notify.billing",
+        "folio.sensitive"
+      ]
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Data",
+      "label": "Role",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "note",
+      "fieldtype": "Data",
+      "label": "Note",
+      "in_list_view": true
+    }
+  ]
+}

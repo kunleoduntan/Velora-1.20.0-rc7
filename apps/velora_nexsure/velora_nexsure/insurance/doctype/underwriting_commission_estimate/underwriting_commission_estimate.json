@@ -1,0 +1,114 @@
+{
+ "name": "Underwriting Commission Estimate",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-CE-.#####",
+ "fields": [
+  {
+   "fieldname": "insurance_contract",
+   "label": "Policy Contract",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Policy Contract"
+  },
+  {
+   "fieldname": "distribution_partner",
+   "label": "Distribution Partner",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Distribution Partner"
+  },
+  {
+   "fieldname": "agreement_reference",
+   "label": "Agreement Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "calculation_date",
+   "label": "Calculation Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "commission_percent",
+   "label": "Commission Percent",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "premium_basis",
+   "label": "Premium Basis",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "estimated_commission",
+   "label": "Estimated Commission",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Distribution And Operational Monitoring User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Distribution And Operational Monitoring Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

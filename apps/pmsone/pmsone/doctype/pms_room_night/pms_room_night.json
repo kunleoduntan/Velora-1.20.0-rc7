@@ -1,0 +1,67 @@
+{
+ "name": "PMS Room Night",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "required": true,
+   "in_list_view": true,
+   "options": "Hospitality Property"
+  },
+  {
+   "fieldname": "room",
+   "fieldtype": "Link",
+   "label": "Room",
+   "required": true,
+   "in_list_view": true,
+   "options": "Room"
+  },
+  {
+   "fieldname": "stay_date",
+   "fieldtype": "Date",
+   "label": "Stay Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "slot_key",
+   "fieldtype": "Data",
+   "label": "Slot Key",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "reservation",
+   "fieldtype": "Link",
+   "label": "Reservation",
+   "options": "Reservation"
+  },
+  {
+   "fieldname": "room_block",
+   "fieldtype": "Link",
+   "label": "Room Block",
+   "options": "Room Block"
+  },
+  {
+   "fieldname": "nightly_rate",
+   "fieldtype": "Currency",
+   "label": "Nightly Rate",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": false,
+ "hide_from_menu": true,
+ "autoname": "hash"
+}

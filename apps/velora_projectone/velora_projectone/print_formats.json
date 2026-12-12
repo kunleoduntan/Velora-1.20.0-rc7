@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Project Charter - Branded",
+  "doctype": "Project Charter",
+  "file": "print_formats/project_charter.html",
+  "default": true
+ },
+ {
+  "name": "Project Budget - Branded",
+  "doctype": "Project Budget",
+  "file": "print_formats/project_budget.html",
+  "default": true
+ },
+ {
+  "name": "Project Change Request - Branded",
+  "doctype": "Project Change Request",
+  "file": "print_formats/project_change_request.html",
+  "default": true
+ },
+ {
+  "name": "Project Closure - Branded",
+  "doctype": "Project Closure",
+  "file": "print_formats/project_closure.html",
+  "default": true
+ },
+ {
+  "name": "Project Quality Inspection - Branded",
+  "doctype": "Project Quality Inspection",
+  "file": "print_formats/project_quality_inspection.html",
+  "default": true
+ },
+ {
+  "name": "Project Milestone - Branded",
+  "doctype": "Project Milestone",
+  "file": "print_formats/project_milestone.html",
+  "default": true
+ }
+]

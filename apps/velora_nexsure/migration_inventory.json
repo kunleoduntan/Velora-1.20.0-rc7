@@ -1,0 +1,2779 @@
+[
+  {
+    "name": "AI Assistance Log",
+    "child": false,
+    "source": "doctype/ai_assistance_log/ai_assistance_log.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "reviewed_by",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "AI Assistance Log"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "AI Settings",
+    "child": false,
+    "source": "doctype/ai_settings/ai_settings.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "ALM Portfolio",
+    "child": false,
+    "source": "doctype/alm_portfolio/alm_portfolio.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "ALM Portfolio"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "ALM Scenario",
+    "child": false,
+    "source": "doctype/alm_scenario/alm_scenario.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "alm_portfolio",
+        "target": "ALM Portfolio"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "ALM Scenario"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "AML Sanctions Screening",
+    "child": false,
+    "source": "doctype/aml_sanctions_screening/aml_sanctions_screening.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "amended_from",
+        "target": "AML Sanctions Screening"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Actuarial Assumption",
+    "child": false,
+    "source": "doctype/actuarial_assumption/actuarial_assumption.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Actuarial Settings",
+    "child": false,
+    "source": "doctype/actuarial_settings/actuarial_settings.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "discount_curve_default",
+        "target": "Discount Rate Curve"
+      },
+      {
+        "field": "default_currency",
+        "target": "Currency"
+      },
+      {
+        "field": "lrc_account",
+        "target": "Account"
+      },
+      {
+        "field": "lic_account",
+        "target": "Account"
+      },
+      {
+        "field": "risk_adjustment_account",
+        "target": "Account"
+      },
+      {
+        "field": "insurance_revenue_account",
+        "target": "Account"
+      },
+      {
+        "field": "insurance_service_expense_account",
+        "target": "Account"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Agency",
+    "child": false,
+    "source": "doctype/agency/agency.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "branches",
+        "target": "Agency Branch"
+      },
+      {
+        "field": "amended_from",
+        "target": "Agency"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Agency Branch",
+    "child": true,
+    "source": "doctype/agency_branch/agency_branch.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Agent",
+    "child": false,
+    "source": "doctype/agent/agent.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "agency",
+        "target": "Agency"
+      },
+      {
+        "field": "territory",
+        "target": "Territory"
+      },
+      {
+        "field": "kyc_review",
+        "target": "KYC Review"
+      },
+      {
+        "field": "aml_sanctions_screening",
+        "target": "AML Sanctions Screening"
+      },
+      {
+        "field": "default_commission_structure",
+        "target": "Commission Structure"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "supplier",
+        "target": "Supplier"
+      },
+      {
+        "field": "amended_from",
+        "target": "Agent"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Agent Commission",
+    "child": false,
+    "source": "doctype/agent_commission/agent_commission.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "agent",
+        "target": "Agent"
+      },
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "premium_billing",
+        "target": "Premium Billing"
+      },
+      {
+        "field": "commission_structure",
+        "target": "Commission Structure"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Agent Commission"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Agent Performance",
+    "child": false,
+    "source": "doctype/agent_performance/agent_performance.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "agent",
+        "target": "Agent"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Agent Performance"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Audit Engagement",
+    "child": false,
+    "source": "doctype/audit_engagement/audit_engagement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "audit_plan",
+        "target": "Audit Plan"
+      },
+      {
+        "field": "audit_universe_entity",
+        "target": "Audit Universe"
+      },
+      {
+        "field": "lead_auditor",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Audit Engagement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Audit Finding",
+    "child": false,
+    "source": "doctype/audit_finding/audit_finding.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "audit_engagement",
+        "target": "Audit Engagement"
+      },
+      {
+        "field": "responsible_person",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Audit Finding"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Audit Plan",
+    "child": false,
+    "source": "doctype/audit_plan/audit_plan.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "items",
+        "target": "Audit Plan Item"
+      },
+      {
+        "field": "amended_from",
+        "target": "Audit Plan"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Audit Plan Item",
+    "child": true,
+    "source": "doctype/audit_plan_item/audit_plan_item.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "audit_universe_entity",
+        "target": "Audit Universe"
+      },
+      {
+        "field": "assigned_auditor",
+        "target": "User"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Audit Universe",
+    "child": false,
+    "source": "doctype/audit_universe/audit_universe.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Board Resolution",
+    "child": false,
+    "source": "doctype/board_resolution/board_resolution.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "governance_committee",
+        "target": "Governance Committee"
+      },
+      {
+        "field": "amended_from",
+        "target": "Board Resolution"
+      }
+    ],
+    "existing_name_matches": [
+      "apps/velora_governance/velora_governance/governance/doctype/board_resolution/board_resolution.json"
+    ]
+  },
+  {
+    "name": "Bordereaux Line",
+    "child": true,
+    "source": "doctype/bordereaux_line/bordereaux_line.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "reinsurer",
+        "target": "Reinsurance Counterparty"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Broker Statement",
+    "child": false,
+    "source": "doctype/broker_statement/broker_statement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "distribution_partner",
+        "target": "Distribution Partner"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "lines",
+        "target": "Broker Statement Line"
+      },
+      {
+        "field": "journal_entry",
+        "target": "Journal Entry"
+      },
+      {
+        "field": "amended_from",
+        "target": "Broker Statement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Broker Statement Line",
+    "child": true,
+    "source": "doctype/broker_statement_line/broker_statement_line.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "brokerage",
+        "target": "Brokerage"
+      },
+      {
+        "field": "policy",
+        "target": "Policy"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Brokerage",
+    "child": false,
+    "source": "doctype/brokerage/brokerage.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "distribution_partner",
+        "target": "Distribution Partner"
+      },
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "premium_billing",
+        "target": "Premium Billing"
+      },
+      {
+        "field": "commission_structure",
+        "target": "Commission Structure"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Brokerage"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Campaign",
+    "child": false,
+    "source": "doctype/campaign/campaign.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Campaign"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Campaign Response",
+    "child": false,
+    "source": "doctype/campaign_response/campaign_response.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "campaign",
+        "target": "Campaign"
+      },
+      {
+        "field": "lead",
+        "target": "Lead"
+      },
+      {
+        "field": "customer",
+        "target": "Customer"
+      },
+      {
+        "field": "resulting_opportunity",
+        "target": "Opportunity"
+      },
+      {
+        "field": "amended_from",
+        "target": "Campaign Response"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Capital Adequacy Assessment",
+    "child": false,
+    "source": "doctype/capital_adequacy_assessment/capital_adequacy_assessment.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Capital Adequacy Assessment"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim",
+    "child": false,
+    "source": "doctype/claim/claim.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "policyholder",
+        "target": "Customer"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "branch",
+        "target": "Branch"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Assessment",
+    "child": false,
+    "source": "doctype/claim_assessment/claim_assessment.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "assessor",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim Assessment"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Authority",
+    "child": false,
+    "source": "doctype/claim_authority/claim_authority.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "authority_role",
+        "target": "Role"
+      },
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Investigation",
+    "child": false,
+    "source": "doctype/claim_investigation/claim_investigation.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "investigator",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim Investigation"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Litigation",
+    "child": false,
+    "source": "doctype/claim_litigation/claim_litigation.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim Litigation"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Payment",
+    "child": false,
+    "source": "doctype/claim_payment/claim_payment.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "claim_settlement",
+        "target": "Claim Settlement"
+      },
+      {
+        "field": "payment_entry",
+        "target": "Payment Entry"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim Payment"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Recovery",
+    "child": false,
+    "source": "doctype/claim_recovery/claim_recovery.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim Recovery"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Reserve",
+    "child": false,
+    "source": "doctype/claim_reserve/claim_reserve.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim Reserve"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Settlement",
+    "child": false,
+    "source": "doctype/claim_settlement/claim_settlement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "claim_assessment",
+        "target": "Claim Assessment"
+      },
+      {
+        "field": "approved_by",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim Settlement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Claim Surveyor Assignment",
+    "child": false,
+    "source": "doctype/claim_surveyor_assignment/claim_surveyor_assignment.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "amended_from",
+        "target": "Claim Surveyor Assignment"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Commission Statement",
+    "child": false,
+    "source": "doctype/commission_statement/commission_statement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "agent",
+        "target": "Agent"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "lines",
+        "target": "Commission Statement Line"
+      },
+      {
+        "field": "journal_entry",
+        "target": "Journal Entry"
+      },
+      {
+        "field": "amended_from",
+        "target": "Commission Statement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Commission Statement Line",
+    "child": true,
+    "source": "doctype/commission_statement_line/commission_statement_line.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "agent_commission",
+        "target": "Agent Commission"
+      },
+      {
+        "field": "policy",
+        "target": "Policy"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Commission Structure",
+    "child": false,
+    "source": "doctype/commission_structure/commission_structure.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Committee Member",
+    "child": true,
+    "source": "doctype/committee_member/committee_member.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "member",
+        "target": "User"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Complaint",
+    "child": false,
+    "source": "doctype/complaint/complaint.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "assigned_to",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Complaint"
+      }
+    ],
+    "existing_name_matches": [
+      "apps/nexestate/nexestate/nexestate/doctype/complaint/complaint.json"
+    ]
+  },
+  {
+    "name": "Compliance Calendar",
+    "child": false,
+    "source": "doctype/compliance_calendar/compliance_calendar.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "regulatory_obligation",
+        "target": "Regulatory Obligation"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "reference_filing",
+        "target": "Regulatory Filing"
+      },
+      {
+        "field": "amended_from",
+        "target": "Compliance Calendar"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Compliance Control",
+    "child": false,
+    "source": "doctype/compliance_control/compliance_control.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "related_obligation",
+        "target": "Regulatory Obligation"
+      },
+      {
+        "field": "control_owner",
+        "target": "User"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Compliance Exception",
+    "child": false,
+    "source": "doctype/compliance_exception/compliance_exception.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "related_control_test",
+        "target": "Control Test"
+      },
+      {
+        "field": "related_control",
+        "target": "Compliance Control"
+      },
+      {
+        "field": "amended_from",
+        "target": "Compliance Exception"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Compliance Remediation",
+    "child": false,
+    "source": "doctype/compliance_remediation/compliance_remediation.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "compliance_exception",
+        "target": "Compliance Exception"
+      },
+      {
+        "field": "responsible_person",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Compliance Remediation"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Contract Group Policy",
+    "child": true,
+    "source": "doctype/contract_group_policy/contract_group_policy.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Control Test",
+    "child": false,
+    "source": "doctype/control_test/control_test.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "compliance_control",
+        "target": "Compliance Control"
+      },
+      {
+        "field": "tested_by",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Control Test"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Customer 360 Profile",
+    "child": false,
+    "source": "doctype/customer_360_profile/customer_360_profile.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "customer",
+        "target": "Customer"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Customer Portal Profile",
+    "child": false,
+    "source": "doctype/customer_portal_profile/customer_portal_profile.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "portal_user",
+        "target": "User"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Customer Retention Case",
+    "child": false,
+    "source": "doctype/customer_retention_case/customer_retention_case.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "customer",
+        "target": "Customer"
+      },
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "assigned_to",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Customer Retention Case"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Customer Service Request",
+    "child": false,
+    "source": "doctype/customer_service_request/customer_service_request.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "customer",
+        "target": "Customer"
+      },
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "assigned_to",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Customer Service Request"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Digital Document Delivery",
+    "child": false,
+    "source": "doctype/digital_document_delivery/digital_document_delivery.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "amended_from",
+        "target": "Digital Document Delivery"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Digital Onboarding",
+    "child": false,
+    "source": "doctype/digital_onboarding/digital_onboarding.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "amended_from",
+        "target": "Digital Onboarding"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Digital Signature Request",
+    "child": false,
+    "source": "doctype/digital_signature_request/digital_signature_request.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "amended_from",
+        "target": "Digital Signature Request"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Discount Rate Curve",
+    "child": false,
+    "source": "doctype/discount_rate_curve/discount_rate_curve.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "points",
+        "target": "Discount Rate Point"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Discount Rate Point",
+    "child": true,
+    "source": "doctype/discount_rate_point/discount_rate_point.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Distribution Agreement",
+    "child": false,
+    "source": "doctype/distribution_agreement/distribution_agreement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "commission_structure",
+        "target": "Commission Structure"
+      },
+      {
+        "field": "territory",
+        "target": "Territory"
+      },
+      {
+        "field": "amended_from",
+        "target": "Distribution Agreement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Distribution Partner",
+    "child": false,
+    "source": "doctype/distribution_partner/distribution_partner.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "default_commission_structure",
+        "target": "Commission Structure"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "supplier",
+        "target": "Supplier"
+      },
+      {
+        "field": "amended_from",
+        "target": "Distribution Partner"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Facultative Placement",
+    "child": false,
+    "source": "doctype/facultative_placement/facultative_placement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "participations",
+        "target": "Treaty Participation"
+      },
+      {
+        "field": "amended_from",
+        "target": "Facultative Placement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Financial Reporting Group",
+    "child": false,
+    "source": "doctype/financial_reporting_group/financial_reporting_group.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "company",
+        "target": "Company"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Governance Committee",
+    "child": false,
+    "source": "doctype/governance_committee/governance_committee.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "chairperson",
+        "target": "User"
+      },
+      {
+        "field": "members",
+        "target": "Committee Member"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "IBNR Estimate",
+    "child": false,
+    "source": "doctype/ibnr_estimate/ibnr_estimate.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "IBNR Estimate"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "IFRS 17 Contract Group",
+    "child": false,
+    "source": "doctype/ifrs_17_contract_group/ifrs_17_contract_group.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "policies",
+        "target": "Contract Group Policy"
+      },
+      {
+        "field": "amended_from",
+        "target": "IFRS 17 Contract Group"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "IFRS 17 Disclosure",
+    "child": false,
+    "source": "doctype/ifrs_17_disclosure/ifrs_17_disclosure.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "IFRS 17 Disclosure"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "IFRS 17 Journal",
+    "child": false,
+    "source": "doctype/ifrs_17_journal/ifrs_17_journal.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "ifrs17_measurement",
+        "target": "IFRS 17 Measurement"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "lines",
+        "target": "IFRS 17 Journal Line"
+      },
+      {
+        "field": "journal_entry",
+        "target": "Journal Entry"
+      },
+      {
+        "field": "amended_from",
+        "target": "IFRS 17 Journal"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "IFRS 17 Journal Line",
+    "child": true,
+    "source": "doctype/ifrs_17_journal_line/ifrs_17_journal_line.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "account",
+        "target": "Account"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "IFRS 17 Measurement",
+    "child": false,
+    "source": "doctype/ifrs_17_measurement/ifrs_17_measurement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "ifrs17_contract_group",
+        "target": "IFRS 17 Contract Group"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "liability_for_remaining_coverage",
+        "target": "Liability for Remaining Coverage"
+      },
+      {
+        "field": "liability_for_incurred_claims",
+        "target": "Liability for Incurred Claims"
+      },
+      {
+        "field": "amended_from",
+        "target": "IFRS 17 Measurement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Installment Schedule",
+    "child": true,
+    "source": "doctype/installment_schedule/installment_schedule.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "premium_collection",
+        "target": "Premium Collection"
+      }
+    ],
+    "existing_name_matches": [
+      "apps/nexestate/nexestate/nexestate/doctype/installment_schedule/installment_schedule.json"
+    ]
+  },
+  {
+    "name": "Insurance Product",
+    "child": false,
+    "source": "doctype/insurance_product/insurance_product.json",
+    "status": "native configuration",
+    "native_name": "Underwriting Product",
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "coverages",
+        "target": "Product Coverage"
+      },
+      {
+        "field": "rating_table",
+        "target": "Rating Table"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Integration Configuration",
+    "child": false,
+    "source": "doctype/integration_configuration/integration_configuration.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "KYC Review",
+    "child": false,
+    "source": "doctype/kyc_review/kyc_review.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "amended_from",
+        "target": "KYC Review"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Lead",
+    "child": false,
+    "source": "doctype/lead/lead.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "insurance_product_interest",
+        "target": "Insurance Product"
+      },
+      {
+        "field": "territory",
+        "target": "Territory"
+      },
+      {
+        "field": "agent",
+        "target": "Agent"
+      },
+      {
+        "field": "campaign",
+        "target": "Campaign"
+      },
+      {
+        "field": "converted_customer",
+        "target": "Customer"
+      },
+      {
+        "field": "converted_opportunity",
+        "target": "Opportunity"
+      },
+      {
+        "field": "amended_from",
+        "target": "Lead"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Liability for Incurred Claims",
+    "child": false,
+    "source": "doctype/liability_for_incurred_claims/liability_for_incurred_claims.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "ifrs17_contract_group",
+        "target": "IFRS 17 Contract Group"
+      },
+      {
+        "field": "ibnr_estimate",
+        "target": "IBNR Estimate"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "discount_rate_curve",
+        "target": "Discount Rate Curve"
+      },
+      {
+        "field": "amended_from",
+        "target": "Liability for Incurred Claims"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Liability for Remaining Coverage",
+    "child": false,
+    "source": "doctype/liability_for_remaining_coverage/liability_for_remaining_coverage.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "ifrs17_contract_group",
+        "target": "IFRS 17 Contract Group"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Liability for Remaining Coverage"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "NexSure Settings",
+    "child": false,
+    "source": "doctype/nexsure_settings/nexsure_settings.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "default_company"
+    ],
+    "links": [
+      {
+        "field": "default_company",
+        "target": "Company"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Opportunity",
+    "child": false,
+    "source": "doctype/opportunity/opportunity.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "customer",
+        "target": "Customer"
+      },
+      {
+        "field": "lead",
+        "target": "Lead"
+      },
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "agent",
+        "target": "Agent"
+      },
+      {
+        "field": "campaign",
+        "target": "Campaign"
+      },
+      {
+        "field": "converted_policy",
+        "target": "Policy"
+      },
+      {
+        "field": "amended_from",
+        "target": "Opportunity"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Policy",
+    "child": false,
+    "source": "doctype/policy/policy.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "policyholder",
+        "target": "Customer"
+      },
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      },
+      {
+        "field": "underwriting_case",
+        "target": "Underwriting Case"
+      },
+      {
+        "field": "quotation",
+        "target": "Quotation"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "branch",
+        "target": "Branch"
+      },
+      {
+        "field": "agent",
+        "target": "Agent"
+      },
+      {
+        "field": "distribution_partner",
+        "target": "Distribution Partner"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "coverages",
+        "target": "Policy Coverage"
+      },
+      {
+        "field": "beneficiaries",
+        "target": "Policy Beneficiary"
+      },
+      {
+        "field": "clauses",
+        "target": "Policy Clause"
+      },
+      {
+        "field": "amended_from",
+        "target": "Policy"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Policy And Procedure Document",
+    "child": false,
+    "source": "doctype/policy_and_procedure_document/policy_and_procedure_document.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "amended_from",
+        "target": "Policy And Procedure Document"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Policy Beneficiary",
+    "child": true,
+    "source": "doctype/policy_beneficiary/policy_beneficiary.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Policy Clause",
+    "child": true,
+    "source": "doctype/policy_clause/policy_clause.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Policy Coverage",
+    "child": true,
+    "source": "doctype/policy_coverage/policy_coverage.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Policy Endorsement",
+    "child": false,
+    "source": "doctype/policy_endorsement/policy_endorsement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "amended_from",
+        "target": "Policy Endorsement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Policy Renewal",
+    "child": false,
+    "source": "doctype/policy_renewal/policy_renewal.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "new_policy",
+        "target": "Policy"
+      },
+      {
+        "field": "amended_from",
+        "target": "Policy Renewal"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Policy Status Change",
+    "child": false,
+    "source": "doctype/policy_status_change/policy_status_change.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "premium_refund",
+        "target": "Premium Refund"
+      },
+      {
+        "field": "amended_from",
+        "target": "Policy Status Change"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Premium Billing",
+    "child": false,
+    "source": "doctype/premium_billing/premium_billing.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "policyholder",
+        "target": "Customer"
+      },
+      {
+        "field": "reference_endorsement",
+        "target": "Policy Endorsement"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "branch",
+        "target": "Branch"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "sales_invoice",
+        "target": "Sales Invoice"
+      },
+      {
+        "field": "amended_from",
+        "target": "Premium Billing"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Premium Collection",
+    "child": false,
+    "source": "doctype/premium_collection/premium_collection.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "premium_billing",
+        "target": "Premium Billing"
+      },
+      {
+        "field": "installment_plan",
+        "target": "Premium Installment Plan"
+      },
+      {
+        "field": "payer",
+        "target": "Customer"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "bank_account",
+        "target": "Bank Account"
+      },
+      {
+        "field": "payment_entry",
+        "target": "Payment Entry"
+      },
+      {
+        "field": "amended_from",
+        "target": "Premium Collection"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Premium Installment Plan",
+    "child": false,
+    "source": "doctype/premium_installment_plan/premium_installment_plan.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "premium_billing",
+        "target": "Premium Billing"
+      },
+      {
+        "field": "installments",
+        "target": "Installment Schedule"
+      },
+      {
+        "field": "amended_from",
+        "target": "Premium Installment Plan"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Premium Refund",
+    "child": false,
+    "source": "doctype/premium_refund/premium_refund.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "reference_endorsement",
+        "target": "Policy Endorsement"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "payment_entry",
+        "target": "Payment Entry"
+      },
+      {
+        "field": "amended_from",
+        "target": "Premium Refund"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Premium Settings",
+    "child": false,
+    "source": "doctype/premium_settings/premium_settings.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "premium_income_account",
+        "target": "Account"
+      },
+      {
+        "field": "premium_receivable_account",
+        "target": "Account"
+      },
+      {
+        "field": "commission_expense_account",
+        "target": "Account"
+      },
+      {
+        "field": "commission_payable_account",
+        "target": "Account"
+      },
+      {
+        "field": "wht_payable_account",
+        "target": "Account"
+      },
+      {
+        "field": "brokerage_expense_account",
+        "target": "Account"
+      },
+      {
+        "field": "brokerage_payable_account",
+        "target": "Account"
+      },
+      {
+        "field": "default_currency",
+        "target": "Currency"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Product Coverage",
+    "child": true,
+    "source": "doctype/product_coverage/product_coverage.json",
+    "status": "native configuration",
+    "native_name": "Product Coverage",
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Product Underwriting Rule",
+    "child": false,
+    "source": "doctype/product_underwriting_rule/product_underwriting_rule.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Quotation",
+    "child": false,
+    "source": "doctype/quotation/quotation.json",
+    "status": "partial native preliminary implementation; legacy fields and operational lifecycle not fully migrated",
+    "native_name": "Underwriting Quotation",
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "customer",
+        "target": "Customer"
+      },
+      {
+        "field": "lead",
+        "target": "Lead"
+      },
+      {
+        "field": "opportunity",
+        "target": "Opportunity"
+      },
+      {
+        "field": "agent",
+        "target": "Agent"
+      },
+      {
+        "field": "distribution_partner",
+        "target": "Distribution Partner"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "covers",
+        "target": "Quotation Cover"
+      },
+      {
+        "field": "converted_policy",
+        "target": "Policy"
+      },
+      {
+        "field": "amended_from",
+        "target": "Quotation"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Quotation Cover",
+    "child": true,
+    "source": "doctype/quotation_cover/quotation_cover.json",
+    "status": "partial native preliminary implementation; legacy fields and operational lifecycle not fully migrated",
+    "native_name": "Quotation Coverage",
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Rating Factor",
+    "child": true,
+    "source": "doctype/rating_factor/rating_factor.json",
+    "status": "native configuration",
+    "native_name": "Premium Rating Factor",
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Rating Table",
+    "child": false,
+    "source": "doctype/rating_table/rating_table.json",
+    "status": "native configuration",
+    "native_name": "Premium Rating Table",
+    "company_fields": [],
+    "links": [
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      },
+      {
+        "field": "factors",
+        "target": "Rating Factor"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Regulatory Authority",
+    "child": false,
+    "source": "doctype/regulatory_authority/regulatory_authority.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "country",
+        "target": "Country"
+      }
+    ],
+    "existing_name_matches": [
+      "apps/velora_governance/velora_governance/governance/doctype/regulatory_authority/regulatory_authority.json"
+    ]
+  },
+  {
+    "name": "Regulatory Change",
+    "child": false,
+    "source": "doctype/regulatory_change/regulatory_change.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "regulatory_authority",
+        "target": "Regulatory Authority"
+      },
+      {
+        "field": "related_obligation",
+        "target": "Regulatory Obligation"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Regulatory Examination",
+    "child": false,
+    "source": "doctype/regulatory_examination/regulatory_examination.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "regulatory_authority",
+        "target": "Regulatory Authority"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "amended_from",
+        "target": "Regulatory Examination"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Regulatory Filing",
+    "child": false,
+    "source": "doctype/regulatory_filing/regulatory_filing.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "regulatory_obligation",
+        "target": "Regulatory Obligation"
+      },
+      {
+        "field": "compliance_calendar",
+        "target": "Compliance Calendar"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "lines",
+        "target": "Regulatory Return Line"
+      },
+      {
+        "field": "amended_from",
+        "target": "Regulatory Filing"
+      }
+    ],
+    "existing_name_matches": [
+      "apps/energyone/energyone/doctype/regulatory_filing/regulatory_filing.json"
+    ]
+  },
+  {
+    "name": "Regulatory Obligation",
+    "child": false,
+    "source": "doctype/regulatory_obligation/regulatory_obligation.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "regulatory_authority",
+        "target": "Regulatory Authority"
+      },
+      {
+        "field": "owner_role",
+        "target": "Role"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Regulatory Return Line",
+    "child": true,
+    "source": "doctype/regulatory_return_line/regulatory_return_line.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Bordereaux",
+    "child": false,
+    "source": "doctype/reinsurance_bordereaux/reinsurance_bordereaux.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "reinsurance_treaty",
+        "target": "Reinsurance Treaty"
+      },
+      {
+        "field": "reinsurer",
+        "target": "Reinsurance Counterparty"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "lines",
+        "target": "Bordereaux Line"
+      },
+      {
+        "field": "amended_from",
+        "target": "Reinsurance Bordereaux"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Cession",
+    "child": false,
+    "source": "doctype/reinsurance_cession/reinsurance_cession.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "reinsurance_treaty",
+        "target": "Reinsurance Treaty"
+      },
+      {
+        "field": "facultative_placement",
+        "target": "Facultative Placement"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Reinsurance Cession"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Counterparty",
+    "child": false,
+    "source": "doctype/reinsurance_counterparty/reinsurance_counterparty.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "country",
+        "target": "Country"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Program",
+    "child": false,
+    "source": "doctype/reinsurance_program/reinsurance_program.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Reinsurance Program"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Recovery",
+    "child": false,
+    "source": "doctype/reinsurance_recovery/reinsurance_recovery.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "reinsurance_treaty",
+        "target": "Reinsurance Treaty"
+      },
+      {
+        "field": "facultative_placement",
+        "target": "Facultative Placement"
+      },
+      {
+        "field": "reinsurer",
+        "target": "Reinsurance Counterparty"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "amended_from",
+        "target": "Reinsurance Recovery"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Settings",
+    "child": false,
+    "source": "doctype/reinsurance_settings/reinsurance_settings.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "ceded_premium_payable_account",
+        "target": "Account"
+      },
+      {
+        "field": "recovery_receivable_account",
+        "target": "Account"
+      },
+      {
+        "field": "reinsurance_commission_income_account",
+        "target": "Account"
+      },
+      {
+        "field": "default_currency",
+        "target": "Currency"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Statement",
+    "child": false,
+    "source": "doctype/reinsurance_statement/reinsurance_statement.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "reinsurer",
+        "target": "Reinsurance Counterparty"
+      },
+      {
+        "field": "reinsurance_treaty",
+        "target": "Reinsurance Treaty"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "lines",
+        "target": "Reinsurance Statement Line"
+      },
+      {
+        "field": "journal_entry",
+        "target": "Journal Entry"
+      },
+      {
+        "field": "amended_from",
+        "target": "Reinsurance Statement"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Statement Line",
+    "child": true,
+    "source": "doctype/reinsurance_statement_line/reinsurance_statement_line.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Reinsurance Treaty",
+    "child": false,
+    "source": "doctype/reinsurance_treaty/reinsurance_treaty.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [
+      "company"
+    ],
+    "links": [
+      {
+        "field": "reinsurance_program",
+        "target": "Reinsurance Program"
+      },
+      {
+        "field": "company",
+        "target": "Company"
+      },
+      {
+        "field": "currency",
+        "target": "Currency"
+      },
+      {
+        "field": "layers",
+        "target": "Treaty Layer"
+      },
+      {
+        "field": "participations",
+        "target": "Treaty Participation"
+      },
+      {
+        "field": "amended_from",
+        "target": "Reinsurance Treaty"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Risk Assessment",
+    "child": false,
+    "source": "doctype/risk_assessment/risk_assessment.json",
+    "status": "partial native preliminary implementation; legacy fields and operational lifecycle not fully migrated",
+    "native_name": "Underwriting Risk Assessment",
+    "company_fields": [],
+    "links": [
+      {
+        "field": "assessor",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Risk Assessment"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Security Incident",
+    "child": false,
+    "source": "doctype/security_incident/security_incident.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "assigned_to",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Security Incident"
+      }
+    ],
+    "existing_name_matches": [
+      "apps/velora_admin/velora_admin/administration/doctype/security_incident/security_incident.json"
+    ]
+  },
+  {
+    "name": "Survey",
+    "child": false,
+    "source": "doctype/survey/survey.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Survey Response",
+    "child": false,
+    "source": "doctype/survey_response/survey_response.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "survey",
+        "target": "Survey"
+      },
+      {
+        "field": "customer",
+        "target": "Customer"
+      },
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "claim",
+        "target": "Claim"
+      },
+      {
+        "field": "amended_from",
+        "target": "Survey Response"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Treaty Layer",
+    "child": true,
+    "source": "doctype/treaty_layer/treaty_layer.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Treaty Participation",
+    "child": true,
+    "source": "doctype/treaty_participation/treaty_participation.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "reinsurer",
+        "target": "Reinsurance Counterparty"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Underwriting Authority",
+    "child": false,
+    "source": "doctype/underwriting_authority/underwriting_authority.json",
+    "status": "partial native preliminary implementation; legacy fields and operational lifecycle not fully migrated",
+    "native_name": "Underwriting Authority",
+    "company_fields": [],
+    "links": [
+      {
+        "field": "authority_role",
+        "target": "Role"
+      },
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Underwriting Case",
+    "child": false,
+    "source": "doctype/underwriting_case/underwriting_case.json",
+    "status": "partial native preliminary implementation; legacy fields and operational lifecycle not fully migrated",
+    "native_name": "Underwriting Case",
+    "company_fields": [],
+    "links": [
+      {
+        "field": "quotation",
+        "target": "Quotation"
+      },
+      {
+        "field": "policy",
+        "target": "Policy"
+      },
+      {
+        "field": "insurance_product",
+        "target": "Insurance Product"
+      },
+      {
+        "field": "risk_assessment",
+        "target": "Risk Assessment"
+      },
+      {
+        "field": "referred_to",
+        "target": "User"
+      },
+      {
+        "field": "underwriter",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Underwriting Case"
+      }
+    ],
+    "existing_name_matches": []
+  },
+  {
+    "name": "Whistleblowing Case",
+    "child": false,
+    "source": "doctype/whistleblowing_case/whistleblowing_case.json",
+    "status": "not registered; migration pending",
+    "native_name": null,
+    "company_fields": [],
+    "links": [
+      {
+        "field": "assigned_investigator",
+        "target": "User"
+      },
+      {
+        "field": "amended_from",
+        "target": "Whistleblowing Case"
+      }
+    ],
+    "existing_name_matches": []
+  }
+]

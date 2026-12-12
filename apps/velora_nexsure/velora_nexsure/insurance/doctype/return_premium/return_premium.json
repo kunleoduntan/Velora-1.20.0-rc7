@@ -1,0 +1,458 @@
+{
+ "name": "Return Premium",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "autoname": "series:NS-RP-.#####",
+ "fields": [
+  {
+   "fieldname": "tab_request",
+   "label": "Cancellation Request",
+   "fieldtype": "Tab Break"
+  },
+  {
+   "fieldname": "section_policy",
+   "label": "Policy and termination",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "policy_contract",
+   "label": "Policy Contract",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Policy Contract",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "effective_date",
+   "label": "Termination Effective Date",
+   "fieldtype": "Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason for Cancellation",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "col_policy",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "insurer_name",
+   "label": "Insurer Name",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "policyholder",
+   "label": "Policyholder",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "inception_date",
+   "label": "Policy Inception",
+   "fieldtype": "Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "expiry_date",
+   "label": "Policy Expiry (inclusive)",
+   "fieldtype": "Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_approval",
+   "label": "Approval evidence",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cancellation_evidence",
+   "label": "Approved Cancellation Terms and Instruction",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "claims_review_evidence",
+   "label": "Claims Review Evidence",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Refund Instruction / Evidence Reference",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "workflow_state",
+   "label": "Workflow State",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "col_approval",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "direct_business_evidence",
+   "label": "Direct Business and Participation Review",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "tax_review_evidence",
+   "label": "Original Tax Review Evidence",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "accounting_evidence",
+   "label": "Source-specific Advance and Accounting Review",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "confirm_direct_untaxed_unapplied",
+   "label": "Confirm direct untaxed wholly unapplied advance, no other adjustments",
+   "fieldtype": "Check",
+   "required": true
+  },
+  {
+   "fieldname": "tab_calculation",
+   "label": "Premium Calculation",
+   "fieldtype": "Tab Break"
+  },
+  {
+   "fieldname": "section_days",
+   "label": "Coverage period and business source",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "business_source",
+   "label": "Business Source",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "refund_basis",
+   "label": "Contractual Refund Basis",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_days",
+   "label": "Total Coverage Days",
+   "fieldtype": "Int",
+   "read_only": true
+  },
+  {
+   "fieldname": "col_days",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "expired_days",
+   "label": "Expired Days",
+   "fieldtype": "Int",
+   "read_only": true
+  },
+  {
+   "fieldname": "unexpired_days",
+   "label": "Unexpired Days",
+   "fieldtype": "Int",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_calculation",
+   "label": "Gross-to-net calculation",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "original_gross",
+   "label": "Original Gross Premium",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "retained_commission",
+   "label": "Original Commission Retained",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "original_net",
+   "label": "Original Net Premium",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "gross_return",
+   "label": "Unexpired Gross Premium",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "net_return",
+   "label": "Unexpired Net Premium",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "col_calculation",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "return_amount",
+   "label": "Return Premium Excluding Tax",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "original_vat",
+   "label": "Original Premium VAT",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "vat_adjustment",
+   "label": "VAT Adjustment",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "refund_amount",
+   "label": "Total Refund",
+   "fieldtype": "Currency",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "section_loss",
+   "label": "Claims review",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "existing_loss_count",
+   "label": "Existing Loss Notifications Reviewed",
+   "fieldtype": "Int",
+   "read_only": true
+  },
+  {
+   "fieldname": "reviewed_loss_references",
+   "label": "Reviewed Loss References",
+   "fieldtype": "Text",
+   "read_only": true
+  },
+  {
+   "fieldname": "tab_settlement",
+   "label": "Settlement and Accounting",
+   "fieldtype": "Tab Break"
+  },
+  {
+   "fieldname": "section_sources",
+   "label": "Original financial sources",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "original_receipt",
+   "label": "Original ERP Receipt",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "original_collection",
+   "label": "Original Premium Advance",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "advance_account",
+   "label": "Premium Advance Account",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "bank_account",
+   "label": "Refund Bank Account",
+   "fieldtype": "Data",
+   "description": "Select an authorised active settlement bank before saving; default is optional. Approved source remains locked."
+  },
+  {
+   "fieldname": "col_sources",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "liability_account",
+   "label": "Return Premium Payable Account",
+   "fieldtype": "Data",
+   "description": "Existing ERP non-control liability account; distinct from original advance account",
+   "read_only": true
+  },
+  {
+   "fieldname": "beneficiary",
+   "label": "Refund Beneficiary",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_reference",
+   "label": "Refund Bank Reference",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "transaction_date",
+   "label": "Accounting Date",
+   "fieldtype": "Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_settlement",
+   "label": "Actual refund position",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "posting_batch",
+   "label": "Payable Posting Batch",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "erp_payment",
+   "label": "Native ERP Payment",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_status",
+   "label": "Settlement Status",
+   "fieldtype": "Data",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "col_settlement",
+   "label": "",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "paid_amount",
+   "label": "Posted Refund Paid",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "outstanding_amount",
+   "label": "Outstanding Refund",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurer_licence_reference",
+   "label": "Licence Reference",
+   "fieldtype": "Data",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "delete": true
+  },
+  {
+   "role": "Return Premium Centre Return Premium Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Return Premium Centre Return Premium Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Return Premium Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Return Premium Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Premium Notes Centre Premium Notes User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Premium Notes Centre Premium Notes Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Premium Notes Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Premium Notes Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

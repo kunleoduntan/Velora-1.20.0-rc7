@@ -1,0 +1,534 @@
+{
+ "name": "Medical Certificate",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "certificate_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Certificate Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "certificate_date",
+   "fieldtype": "Date",
+   "label": "Certificate Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "certificate_type",
+   "fieldtype": "Select",
+   "label": "Certificate Type",
+   "options": [
+    "Medical Fitness Certificate",
+    "Sick Leave Certificate",
+    "Fitness to Work Certificate",
+    "Fitness to Travel Certificate",
+    "Fitness for Sports Certificate",
+    "Death Certificate",
+    "Birth Certificate",
+    "Vaccination Certificate",
+    "Mental Fitness Certificate",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Issued",
+    "Cancelled",
+    "Expired"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "practitioner_section",
+   "fieldtype": "Section Break",
+   "label": "Practitioner Information"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "medical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medical Information"
+  },
+  {
+   "fieldname": "medical_section",
+   "fieldtype": "Section Break",
+   "label": "Medical Details"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "medical_condition",
+   "fieldtype": "Text",
+   "label": "Medical Condition Description"
+  },
+  {
+   "fieldname": "examination_findings",
+   "fieldtype": "Text",
+   "label": "Examination Findings"
+  },
+  {
+   "fieldname": "fitness_tab",
+   "fieldtype": "Tab Break",
+   "label": "Fitness Assessment"
+  },
+  {
+   "fieldname": "fitness_section",
+   "fieldtype": "Section Break",
+   "label": "Fitness Details"
+  },
+  {
+   "fieldname": "fitness_status",
+   "fieldtype": "Select",
+   "label": "Fitness Status",
+   "options": [
+    "Fit",
+    "Fit with Restrictions",
+    "Temporarily Unfit",
+    "Permanently Unfit",
+    "Not Assessed"
+   ]
+  },
+  {
+   "fieldname": "fitness_purpose",
+   "fieldtype": "Select",
+   "label": "Fitness Purpose",
+   "options": [
+    "Employment",
+    "Travel",
+    "Sports/Athletics",
+    "Driving",
+    "School/Education",
+    "Insurance",
+    "Legal",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fitness_duration",
+   "fieldtype": "Data",
+   "label": "Fitness Duration"
+  },
+  {
+   "fieldname": "fitness_restrictions",
+   "fieldtype": "Text",
+   "label": "Fitness Restrictions"
+  },
+  {
+   "fieldname": "sick_leave_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sick Leave"
+  },
+  {
+   "fieldname": "leave_section",
+   "fieldtype": "Section Break",
+   "label": "Sick Leave Details"
+  },
+  {
+   "fieldname": "sick_leave_required",
+   "fieldtype": "Check",
+   "label": "Sick Leave Required",
+   "default": 0
+  },
+  {
+   "fieldname": "leave_from_date",
+   "fieldtype": "Date",
+   "label": "Leave From Date",
+   "mandatory_depends_on": "sick_leave_required"
+  },
+  {
+   "fieldname": "leave_to_date",
+   "fieldtype": "Date",
+   "label": "Leave To Date",
+   "mandatory_depends_on": "sick_leave_required"
+  },
+  {
+   "fieldname": "total_days",
+   "fieldtype": "Int",
+   "label": "Total Days",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "leave_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Leave"
+  },
+  {
+   "fieldname": "bed_rest_required",
+   "fieldtype": "Check",
+   "label": "Bed Rest Required",
+   "default": 0
+  },
+  {
+   "fieldname": "hospitalization_required",
+   "fieldtype": "Check",
+   "label": "Hospitalization Required",
+   "default": 0
+  },
+  {
+   "fieldname": "restrictions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Restrictions & Accommodations"
+  },
+  {
+   "fieldname": "restrictions_section",
+   "fieldtype": "Section Break",
+   "label": "Work & Activity Restrictions"
+  },
+  {
+   "fieldname": "work_restrictions",
+   "fieldtype": "Text",
+   "label": "Work Restrictions"
+  },
+  {
+   "fieldname": "activity_restrictions",
+   "fieldtype": "Text",
+   "label": "Activity Restrictions"
+  },
+  {
+   "fieldname": "special_accommodations",
+   "fieldtype": "Text",
+   "label": "Special Accommodations Needed"
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Requirements"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "review_recommendations",
+   "fieldtype": "Text",
+   "label": "Review Recommendations"
+  },
+  {
+   "fieldname": "certificate_content_tab",
+   "fieldtype": "Tab Break",
+   "label": "Certificate Content"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "Certificate Text"
+  },
+  {
+   "fieldname": "certificate_text",
+   "fieldtype": "Text",
+   "label": "Certificate Text"
+  },
+  {
+   "fieldname": "additional_notes",
+   "fieldtype": "Text",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "validity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Validity & Verification"
+  },
+  {
+   "fieldname": "validity_section",
+   "fieldtype": "Section Break",
+   "label": "Certificate Validity"
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Date",
+   "label": "Valid From"
+  },
+  {
+   "fieldname": "valid_to",
+   "fieldtype": "Date",
+   "label": "Valid To"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "issued_to",
+   "fieldtype": "Data",
+   "label": "Issued To (Organization/Person)"
+  },
+  {
+   "fieldname": "certificate_number",
+   "fieldtype": "Data",
+   "label": "Certificate Number",
+   "read_only": true
+  },
+  {
+   "fieldname": "verification_code",
+   "fieldtype": "Data",
+   "label": "Verification Code",
+   "read_only": true
+  },
+  {
+   "fieldname": "issuer_disclosure_section",
+   "fieldtype": "Section Break",
+   "label": "Issuer & Disclosure"
+  },
+  {
+   "fieldname": "practitioner_registration",
+   "fieldtype": "Data",
+   "label": "Practitioner Registration No.",
+   "read_only": true
+  },
+  {
+   "fieldname": "practitioner_department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "read_only": true
+  },
+  {
+   "fieldname": "disclose_diagnosis",
+   "fieldtype": "Check",
+   "label": "Show the Diagnosis on the Certificate",
+   "description": "Off by default: employers and schools normally need the fitness decision, not the diagnosis. Tick only with the patient's consent."
+  },
+  {
+   "fieldname": "backdating_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Backdated Leave",
+   "depends_on": "eval:doc.sick_leave_required"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:CERT-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

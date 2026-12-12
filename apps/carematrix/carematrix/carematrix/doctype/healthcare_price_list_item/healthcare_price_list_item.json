@@ -1,0 +1,60 @@
+{
+  "name": "Healthcare Price List Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "healthcare_service",
+      "fieldtype": "Link",
+      "label": "Healthcare Service",
+      "options": "Healthcare Service",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_category",
+      "fieldtype": "Data",
+      "label": "Service Category",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "standard_rate",
+      "fieldtype": "Currency",
+      "label": "Standard Rate",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "discount_percentage",
+      "fieldtype": "Float",
+      "label": "Discount %",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rate",
+      "fieldtype": "Currency",
+      "label": "Rate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "variance_pct",
+      "fieldtype": "Float",
+      "label": "Variance %",
+      "read_only": true
+    },
+    {
+      "fieldname": "minimum_quantity",
+      "fieldtype": "Int",
+      "label": "Minimum Quantity"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

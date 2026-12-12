@@ -1,0 +1,47 @@
+{
+  "name": "Consultation Follow Up",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "follow_up_date",
+      "fieldtype": "Date",
+      "label": "Follow-up Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "follow_up_type",
+      "fieldtype": "Select",
+      "label": "Follow-up Type",
+      "options": [
+        "In-Person Visit",
+        "Phone Call",
+        "Video Consultation",
+        "Lab Review",
+        "Imaging Review"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "instructions",
+      "fieldtype": "Text",
+      "label": "Instructions",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Pending",
+        "Scheduled",
+        "Completed",
+        "Cancelled"
+      ]
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

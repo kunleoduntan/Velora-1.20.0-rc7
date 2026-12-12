@@ -1,0 +1,16 @@
+{
+  "name": "Admin Renewal Status",
+  "module": "Administration",
+  "type": "summary",
+  "ref_doctype": "Renewal Register",
+  "description": "Current authorised Renewal Register records grouped by status. Counts include draft records where applicable; cancelled submittable records excluded.",
+  "group_by": [
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

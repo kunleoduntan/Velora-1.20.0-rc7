@@ -1,0 +1,33 @@
+{
+  "name": "CareMatrix Appointment Activity",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "Patient Appointment",
+  "roles": [
+    "Billing Officer",
+    "Cashier",
+    "Consultant",
+    "Doctor",
+    "Hospital Administrator",
+    "Internal Auditor",
+    "Medical Director",
+    "Medical Records Officer",
+    "Midwife",
+    "Nurse",
+    "Receptionist",
+    "System Manager"
+  ],
+  "description": "Current permission-visible operational records grouped by status. Not a statutory or historical balance report.",
+  "filters": [
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

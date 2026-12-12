@@ -1,0 +1,38 @@
+{
+  "name": "Refinery Daily Operations Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Refinery Daily Operations Report",
+  "description": "Refinery Daily Operations Summary operational report.",
+  "group_by": [
+    "refinery_process_unit",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "feed_volume",
+      "label": "Feed Volume"
+    },
+    {
+      "fn": "sum",
+      "field": "processed_volume",
+      "label": "Processed Volume"
+    },
+    {
+      "fn": "sum",
+      "field": "flare_volume",
+      "label": "Flare Volume"
+    },
+    {
+      "fn": "sum",
+      "field": "operating_hours",
+      "label": "Operating Hours"
+    },
+    {
+      "fn": "sum",
+      "field": "downtime_hours",
+      "label": "Downtime Hours"
+    }
+  ]
+}

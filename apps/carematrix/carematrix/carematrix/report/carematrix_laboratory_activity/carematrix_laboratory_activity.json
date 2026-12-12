@@ -1,0 +1,30 @@
+{
+  "name": "CareMatrix Laboratory Activity",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "Lab Test Result",
+  "roles": [
+    "Consultant",
+    "Doctor",
+    "Hospital Administrator",
+    "Internal Auditor",
+    "Laboratory Scientist",
+    "Medical Director",
+    "Medical Records Officer",
+    "Nurse",
+    "System Manager"
+  ],
+  "description": "Current permission-visible operational records grouped by result_status. Not a statutory or historical balance report.",
+  "filters": [
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

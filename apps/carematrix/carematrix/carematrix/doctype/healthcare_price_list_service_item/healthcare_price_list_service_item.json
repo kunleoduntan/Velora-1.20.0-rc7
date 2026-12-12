@@ -1,0 +1,53 @@
+{
+  "name": "Healthcare Price List Service Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "service_name",
+      "fieldtype": "Data",
+      "label": "Service Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_code",
+      "fieldtype": "Data",
+      "label": "Service Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "practitioner",
+      "fieldtype": "Link",
+      "label": "Practitioner",
+      "options": "Healthcare Practitioner"
+    },
+    {
+      "fieldname": "specialty",
+      "fieldtype": "Link",
+      "label": "Specialty",
+      "options": "Medical Specialty"
+    },
+    {
+      "fieldname": "standard_rate",
+      "fieldtype": "Currency",
+      "label": "Standard Rate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "discounted_rate",
+      "fieldtype": "Currency",
+      "label": "Discounted Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

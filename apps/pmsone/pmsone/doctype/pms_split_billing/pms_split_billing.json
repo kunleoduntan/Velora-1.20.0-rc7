@@ -1,0 +1,219 @@
+{
+ "name": "PMS Split Billing",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "required": true,
+   "options": "Hospitality Property",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reservation",
+   "fieldtype": "Link",
+   "label": "Reservation",
+   "required": true,
+   "options": "Reservation",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "charge_reference",
+   "fieldtype": "Data",
+   "label": "Charge Reference",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "corporate_customer",
+   "fieldtype": "Data",
+   "label": "Corporate Customer",
+   "required": true
+  },
+  {
+   "fieldname": "guest_amount",
+   "fieldtype": "Currency",
+   "label": "Guest Amount",
+   "required": true
+  },
+  {
+   "fieldname": "authorization_reference",
+   "fieldtype": "Data",
+   "label": "Authorization Reference",
+   "required": true
+  },
+  {
+   "fieldname": "authorization_evidence",
+   "fieldtype": "Text",
+   "label": "Authorization Evidence",
+   "required": true
+  },
+  {
+   "fieldname": "erp_revenue_account",
+   "fieldtype": "Data",
+   "label": "Erp Revenue Account",
+   "required": true
+  },
+  {
+   "fieldname": "invoice_date",
+   "fieldtype": "Date",
+   "label": "Invoice Date",
+   "required": true
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "label": "Due Date",
+   "required": true
+  },
+  {
+   "fieldname": "tax_review_reason",
+   "fieldtype": "Text",
+   "label": "Tax Review Reason",
+   "required": true
+  },
+  {
+   "fieldname": "erp_guest_customer",
+   "fieldtype": "Data",
+   "label": "Erp Guest Customer",
+   "read_only": true
+  },
+  {
+   "fieldname": "corporate_amount",
+   "fieldtype": "Currency",
+   "label": "Corporate Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Data",
+   "label": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "tax_treatment",
+   "fieldtype": "Select",
+   "label": "Tax Treatment",
+   "options": [
+    "Reviewed No Tax",
+    "ERP Tax Rule"
+   ],
+   "default": "Reviewed No Tax"
+  },
+  {
+   "fieldname": "tax_code",
+   "fieldtype": "Data",
+   "label": "ERP Tax Code"
+  },
+  {
+   "fieldname": "tax_account",
+   "fieldtype": "Data",
+   "label": "Tax Account",
+   "read_only": true
+  },
+  {
+   "fieldname": "tax_rate",
+   "fieldtype": "Float",
+   "label": "Tax Rate",
+   "read_only": true
+  },
+  {
+   "fieldname": "guest_tax",
+   "fieldtype": "Currency",
+   "label": "Guest Tax",
+   "read_only": true
+  },
+  {
+   "fieldname": "corporate_tax",
+   "fieldtype": "Currency",
+   "label": "Corporate Tax",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "PMSOne Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true
+  },
+  {
+   "role": "PMSOne Front Desk",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Financial And Operational Closure User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Financial And Operational Closure Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": true,
+ "hide_from_menu": false,
+ "autoname": "series:PMS-SB-.#####"
+}

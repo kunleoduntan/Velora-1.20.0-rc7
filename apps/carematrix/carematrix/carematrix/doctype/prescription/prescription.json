@@ -1,0 +1,573 @@
+{
+ "name": "Prescription",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "prescription_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Prescription Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "prescription_date",
+   "fieldtype": "Date",
+   "label": "Prescription Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Prescribed",
+    "Dispensed",
+    "Partially Dispensed",
+    "Cancelled",
+    "Expired"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "practitioner_section",
+   "fieldtype": "Section Break",
+   "label": "Prescriber Information"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "medical_license_number",
+   "fieldtype": "Data",
+   "label": "Medical License Number",
+   "read_only": true
+  },
+  {
+   "fieldname": "prescription_validity_days",
+   "fieldtype": "Int",
+   "label": "Prescription Validity Days"
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiry Date"
+  },
+  {
+   "fieldname": "medications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medications"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Prescribed Medications"
+  },
+  {
+   "fieldname": "prescription_items",
+   "fieldtype": "Table",
+   "label": "Prescription Items",
+   "options": "Consultation Prescription Item",
+   "required": true
+  },
+  {
+   "fieldname": "diagnosis_tab",
+   "fieldtype": "Tab Break",
+   "label": "Diagnosis"
+  },
+  {
+   "fieldname": "diagnosis_section",
+   "fieldtype": "Section Break",
+   "label": "Diagnosis Information"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "clinical_notes",
+   "fieldtype": "Text",
+   "label": "Clinical Notes"
+  },
+  {
+   "fieldname": "instructions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Instructions"
+  },
+  {
+   "fieldname": "instructions_section",
+   "fieldtype": "Section Break",
+   "label": "Instructions"
+  },
+  {
+   "fieldname": "patient_instructions",
+   "fieldtype": "Text",
+   "label": "Patient Instructions"
+  },
+  {
+   "fieldname": "pharmacist_notes",
+   "fieldtype": "Text",
+   "label": "Pharmacist Notes"
+  },
+  {
+   "fieldname": "dispensing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dispensing"
+  },
+  {
+   "fieldname": "dispensing_section",
+   "fieldtype": "Section Break",
+   "label": "Dispensing Information"
+  },
+  {
+   "fieldname": "dispensing_status",
+   "fieldtype": "Select",
+   "label": "Dispensing Status",
+   "options": [
+    "Not Dispensed",
+    "Dispensed",
+    "Partially Dispensed"
+   ]
+  },
+  {
+   "fieldname": "dispensed_date",
+   "fieldtype": "Date",
+   "label": "Dispensed Date"
+  },
+  {
+   "fieldname": "dispensed_by",
+   "fieldtype": "Data",
+   "label": "Dispensed By"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pharmacy",
+   "fieldtype": "Data",
+   "label": "Pharmacy"
+  },
+  {
+   "fieldname": "dispensing_reference",
+   "fieldtype": "Link",
+   "label": "Dispensing Reference",
+   "options": "Pharmacy Dispensing"
+  },
+  {
+   "fieldname": "validity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Validity"
+  },
+  {
+   "fieldname": "validity_section",
+   "fieldtype": "Section Break",
+   "label": "Prescription Validity"
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Date",
+   "label": "Valid From"
+  },
+  {
+   "fieldname": "valid_until",
+   "fieldtype": "Date",
+   "label": "Valid Until"
+  },
+  {
+   "fieldname": "refills_allowed",
+   "fieldtype": "Int",
+   "label": "Refills Allowed"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "prescription_type",
+   "fieldtype": "Select",
+   "label": "Prescription Type",
+   "options": [
+    "Regular",
+    "Controlled Substance",
+    "Narcotic",
+    "Emergency",
+    "Refill"
+   ]
+  },
+  {
+   "fieldname": "emergency_prescription",
+   "fieldtype": "Check",
+   "label": "Emergency Prescription",
+   "default": 0
+  },
+  {
+   "fieldname": "verification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Verification"
+  },
+  {
+   "fieldname": "verification_section",
+   "fieldtype": "Section Break",
+   "label": "Prescription Verification"
+  },
+  {
+   "fieldname": "verified",
+   "fieldtype": "Check",
+   "label": "Verified",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "verified_by",
+   "fieldtype": "Data",
+   "label": "Verified By",
+   "read_only": true
+  },
+  {
+   "fieldname": "verification_date",
+   "fieldtype": "Datetime",
+   "label": "Verification Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Data",
+   "label": "Digital Signature"
+  },
+  {
+   "fieldname": "stamp",
+   "fieldtype": "Data",
+   "label": "Digital Stamp"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "additional_notes",
+   "fieldtype": "Text",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "prescriber_patient_section",
+   "fieldtype": "Section Break",
+   "label": "Prescriber & Patient"
+  },
+  {
+   "fieldname": "consultation",
+   "fieldtype": "Link",
+   "label": "Consultation",
+   "options": "Medical Consultation",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)",
+   "read_only": true
+  },
+  {
+   "fieldname": "prescriber_registration",
+   "fieldtype": "Data",
+   "label": "Prescriber Registration No.",
+   "read_only": true
+  },
+  {
+   "fieldname": "medication_count",
+   "fieldtype": "Int",
+   "label": "Medications",
+   "read_only": true
+  },
+  {
+   "fieldname": "contains_controlled_substance",
+   "fieldtype": "Check",
+   "label": "Contains Controlled Drug",
+   "read_only": true
+  },
+  {
+   "fieldname": "controlled_section",
+   "fieldtype": "Section Break",
+   "label": "Controlled Drugs"
+  },
+  {
+   "fieldname": "controlled_substance_justification",
+   "fieldtype": "Text",
+   "label": "Justification",
+   "depends_on": "contains_controlled_substance",
+   "mandatory_depends_on": "contains_controlled_substance"
+  },
+  {
+   "fieldname": "interaction_alert",
+   "fieldtype": "Text",
+   "label": "Interaction Alert",
+   "read_only": 1
+  },
+  {
+   "fieldname": "has_serious_interaction",
+   "fieldtype": "Check",
+   "label": "Serious Interaction",
+   "read_only": 1,
+   "hidden": 1
+  },
+  {
+   "fieldname": "allergy_override_section",
+   "fieldtype": "Section Break",
+   "label": "Allergy Override (prescriber)"
+  },
+  {
+   "fieldname": "allergy_override_reason",
+   "fieldtype": "Text",
+   "label": "Override Reason",
+   "description": "Only when the prescriber has weighed the recorded allergy and confirms the drug is safe"
+  },
+  {
+   "fieldname": "allergy_override_by",
+   "fieldtype": "Link",
+   "label": "Authorised By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "sent_section",
+   "fieldtype": "Section Break",
+   "label": "Sent to Pharmacy"
+  },
+  {
+   "fieldname": "sent_to_pharmacy_on",
+   "fieldtype": "Datetime",
+   "label": "Sent On",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:RX-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "write": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacy & Medication Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Pharmacy & Medication Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Pharmacy & Medication Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Pharmacy & Medication Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

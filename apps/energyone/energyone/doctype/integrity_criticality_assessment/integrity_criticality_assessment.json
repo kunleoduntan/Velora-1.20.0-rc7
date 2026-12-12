@@ -1,0 +1,104 @@
+{
+ "name": "Integrity Criticality Assessment",
+ "module": "EnergyOne",
+ "description": "Operational consequence and likelihood assessment.",
+ "track_changes": true,
+ "autoname": "series:ICA-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "assessment_title",
+   "label": "Assessment Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "integrity_profile",
+   "label": "Integrity Profile",
+   "fieldtype": "Link",
+   "options": "Operational Integrity Profile",
+   "required": true
+  },
+  {
+   "fieldname": "assessment_date",
+   "label": "Assessment Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "failure_consequence",
+   "label": "Failure Consequence",
+   "fieldtype": "Select",
+   "options": "Minor\nModerate\nMajor\nSevere\nCatastrophic",
+   "required": true
+  },
+  {
+   "fieldname": "failure_likelihood",
+   "label": "Failure Likelihood",
+   "fieldtype": "Select",
+   "options": "Rare\nUnlikely\nPossible\nLikely\nAlmost Certain",
+   "required": true
+  },
+  {
+   "fieldname": "risk_score",
+   "label": "Risk Score",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "risk_band",
+   "label": "Risk Band",
+   "fieldtype": "Select",
+   "options": "Low\nMedium\nHigh\nExtreme",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "assessment_basis",
+   "label": "Assessment Basis",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "mitigation_actions",
+   "label": "Mitigation Actions",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "assessor",
+   "label": "Assessor",
+   "fieldtype": "Link",
+   "options": "Employee"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

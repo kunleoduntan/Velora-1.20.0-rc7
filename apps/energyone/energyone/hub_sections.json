@@ -1,0 +1,69 @@
+{
+ "setup": {
+  "split": {
+   "Application setup": [
+    [
+     "Settings and policies",
+     [
+      "setting",
+      "policy"
+     ]
+    ],
+    [
+     "Audit and trace",
+     [
+      "audit",
+      "trace",
+      "change"
+     ]
+    ],
+    [
+     "Deployment and release",
+     [
+      "deployment",
+      "release",
+      "integration test",
+      "security review"
+     ]
+    ],
+    [
+     "Workbench and navigation",
+     [
+      "workbench",
+      "navigation",
+      "role workspace"
+     ]
+    ]
+   ],
+   "Application setup Reports": [
+    [
+     "Settings and audit reports",
+     [
+      "setting",
+      "audit",
+      "retention",
+      "change",
+      "trace"
+     ]
+    ],
+    [
+     "Deployment and release reports",
+     [
+      "deployment",
+      "release",
+      "integration",
+      "security"
+     ]
+    ],
+    [
+     "Workbench reports",
+     [
+      "workbench",
+      "navigation",
+      "role workspace"
+     ]
+    ]
+   ]
+  }
+ }
+}

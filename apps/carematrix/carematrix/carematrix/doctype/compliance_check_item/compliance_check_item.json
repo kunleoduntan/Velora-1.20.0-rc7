@@ -1,0 +1,68 @@
+{
+  "name": "Compliance Check Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "compliance_requirement",
+      "fieldtype": "Data",
+      "label": "Compliance Requirement",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "regulation_reference",
+      "fieldtype": "Data",
+      "label": "Regulation Reference",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "check_type",
+      "fieldtype": "Select",
+      "label": "Check Type",
+      "options": [
+        "Documentation Review",
+        "Physical Inspection",
+        "Interviews",
+        "Record Review",
+        "Process Observation"
+      ]
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Pending",
+        "Compliant",
+        "Non-Compliant",
+        "Partially Compliant",
+        "Not Applicable"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "evidence",
+      "fieldtype": "Text",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "reviewer",
+      "fieldtype": "Data",
+      "label": "Reviewed By"
+    },
+    {
+      "fieldname": "review_date",
+      "fieldtype": "Date",
+      "label": "Review Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Text",
+      "label": "Remarks"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

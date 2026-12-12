@@ -1,0 +1,21 @@
+{
+  "added": [
+    "ALPHA13-RELEASE-NOTES.md",
+    "velora_nexsure/insurance/doctype/premium_advance_collection/__init__.py",
+    "velora_nexsure/insurance/doctype/premium_advance_collection/premium_advance_collection.json",
+    "velora_nexsure/insurance/doctype/premium_advance_collection/premium_advance_collection.py",
+    "velora_nexsure/premium_collection.py"
+  ],
+  "changed": [
+    "NAME-CHECK-RESULTS.txt",
+    "README.md",
+    "TEST-RESULTS.txt",
+    "pyproject.toml",
+    "tests/test_foundation.py",
+    "velora_nexsure/hooks.py",
+    "velora_nexsure/insurance/doctype/policy_contract/policy_contract.json",
+    "velora_nexsure/insurance/report/policy_contract_preparation_summary/policy_contract_preparation_summary.json",
+    "velora_nexsure/policy.py"
+  ],
+  "removed": []
+}

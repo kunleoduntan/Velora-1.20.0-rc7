@@ -1,0 +1,92 @@
+{
+  "name": "Fertility Investigation",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "investigation_type",
+      "fieldtype": "Select",
+      "label": "Investigation Type",
+      "options": [
+        "Hormonal Test",
+        "Semen Analysis",
+        "Ultrasound",
+        "HSG",
+        "Laparoscopy",
+        "Hysteroscopy",
+        "Genetic Testing",
+        "Infectious Disease Screening",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "test_name",
+      "fieldtype": "Data",
+      "label": "Test Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "ordered_date",
+      "fieldtype": "Date",
+      "label": "Ordered Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "result_date",
+      "fieldtype": "Date",
+      "label": "Result Date"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "result",
+      "fieldtype": "Select",
+      "label": "Result",
+      "options": [
+        "Pending",
+        "Normal",
+        "Abnormal",
+        "Inconclusive"
+      ]
+    },
+    {
+      "fieldname": "result_value",
+      "fieldtype": "Data",
+      "label": "Result Value"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "normal_range",
+      "fieldtype": "Data",
+      "label": "Normal Range"
+    },
+    {
+      "fieldname": "interpretation",
+      "fieldtype": "Text",
+      "label": "Interpretation"
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

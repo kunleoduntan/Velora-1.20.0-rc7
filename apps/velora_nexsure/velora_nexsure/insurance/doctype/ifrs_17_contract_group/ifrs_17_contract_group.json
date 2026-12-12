@@ -1,0 +1,111 @@
+{
+ "name": "IFRS 17 Contract Group",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-MG-.#####",
+ "fields": [
+  {
+   "fieldname": "portfolio_reference",
+   "label": "Portfolio Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "group_reference",
+   "label": "Group Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "cohort_start",
+   "label": "Cohort Start",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "cohort_end",
+   "label": "Cohort End",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "measurement_model",
+   "label": "Measurement Model",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "GMM\nPAA\nVFA"
+  },
+  {
+   "fieldname": "profitability_category",
+   "label": "Profitability Category",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Onerous\nNo significant possibility of becoming onerous\nOther"
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Actuarial And Measurement Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Actuarial And Measurement Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

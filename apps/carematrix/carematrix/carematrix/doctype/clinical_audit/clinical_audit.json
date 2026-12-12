@@ -1,0 +1,382 @@
+{
+ "name": "Clinical Audit",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "audit_information_tab",
+   "fieldtype": "Tab Break",
+   "label": "Audit Information"
+  },
+  {
+   "fieldname": "audit_topic",
+   "fieldtype": "Data",
+   "label": "Audit Topic",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "audit_type",
+   "fieldtype": "Select",
+   "label": "Audit Type",
+   "options": [
+    "Clinical Process Audit",
+    "Documentation Audit",
+    "Compliance Audit",
+    "Medication Safety Audit",
+    "Infection Control Audit",
+    "Patient Safety Audit",
+    "Equipment Audit",
+    "Facility Audit",
+    "Mortality Review",
+    "Morbidity Review",
+    "Peer Review",
+    "Accreditation Readiness"
+   ],
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department",
+   "required": true,
+   "in_standard_filter": true,
+   "description": "Optional ERP reference: Department. Validate in the active backend."
+  },
+  {
+   "fieldname": "lead_auditor",
+   "fieldtype": "Data",
+   "label": "Lead Auditor",
+   "required": true
+  },
+  {
+   "fieldname": "audit_team",
+   "fieldtype": "Text",
+   "label": "Audit Team Members"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "audit_start_date",
+   "fieldtype": "Date",
+   "label": "Audit Start Date",
+   "required": true
+  },
+  {
+   "fieldname": "audit_end_date",
+   "fieldtype": "Date",
+   "label": "Audit End Date",
+   "required": true
+  },
+  {
+   "fieldname": "next_audit_date",
+   "fieldtype": "Date",
+   "label": "Next Audit Date"
+  },
+  {
+   "fieldname": "audit_status",
+   "fieldtype": "Select",
+   "label": "Audit Status",
+   "options": [
+    "Planned",
+    "In Progress",
+    "Completed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "default": "Planned"
+  },
+  {
+   "fieldname": "scope_section",
+   "fieldtype": "Section Break",
+   "label": "Audit Scope"
+  },
+  {
+   "fieldname": "audit_objective",
+   "fieldtype": "Text",
+   "label": "Audit Objective"
+  },
+  {
+   "fieldname": "audit_scope",
+   "fieldtype": "Text",
+   "label": "Audit Scope"
+  },
+  {
+   "fieldname": "sampling_methodology",
+   "fieldtype": "Select",
+   "label": "Sampling Methodology",
+   "options": [
+    "Random Sampling",
+    "Systematic Sampling",
+    "Stratified Sampling",
+    "Convenience Sampling",
+    "Purposive Sampling",
+    "Total Population"
+   ]
+  },
+  {
+   "fieldname": "sample_size",
+   "fieldtype": "Int",
+   "label": "Target Sample Size"
+  },
+  {
+   "fieldname": "records_reviewed",
+   "fieldtype": "Int",
+   "label": "Records Reviewed"
+  },
+  {
+   "fieldname": "sampling_rate",
+   "fieldtype": "Float",
+   "label": "Sampling Rate Achieved",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "inclusion_criteria",
+   "fieldtype": "Text",
+   "label": "Inclusion Criteria"
+  },
+  {
+   "fieldname": "exclusion_criteria",
+   "fieldtype": "Text",
+   "label": "Exclusion Criteria"
+  },
+  {
+   "fieldname": "criteria_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Criteria Assessment"
+  },
+  {
+   "fieldname": "audit_criteria",
+   "fieldtype": "Table",
+   "label": "Audit Criteria",
+   "options": "Audit Criteria Detail",
+   "required": true
+  },
+  {
+   "fieldname": "results_summary_section",
+   "fieldtype": "Section Break",
+   "label": "Results Summary"
+  },
+  {
+   "fieldname": "overall_compliance_percentage",
+   "fieldtype": "Float",
+   "label": "Overall Compliance Percentage",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_criteria",
+   "fieldtype": "Int",
+   "label": "Total Criteria",
+   "read_only": true
+  },
+  {
+   "fieldname": "criteria_met",
+   "fieldtype": "Int",
+   "label": "Criteria Met (≥80%)",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_gaps_count",
+   "fieldtype": "Int",
+   "label": "Critical Gaps Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "critical_findings",
+   "fieldtype": "Text",
+   "label": "Critical Findings",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_possible_score",
+   "fieldtype": "Float",
+   "label": "Total Possible Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_achieved_score",
+   "fieldtype": "Float",
+   "label": "Total Achieved Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "audit_grade",
+   "fieldtype": "Select",
+   "label": "Audit Grade",
+   "options": [
+    "A — Excellent",
+    "B — Good",
+    "C — Satisfactory",
+    "D — Unsatisfactory",
+    "F — Critical",
+    "Not Graded"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "audit_outcome",
+   "fieldtype": "Select",
+   "label": "Audit Outcome",
+   "options": [
+    "Passed",
+    "Passed with Recommendations",
+    "Requires Improvement",
+    "Failed — Improvement Plan Required",
+    "Failed — Immediate Action Required",
+    "Pending"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "recommendations_section",
+   "fieldtype": "Section Break",
+   "label": "Recommendations & Action Plan"
+  },
+  {
+   "fieldname": "recommendations",
+   "fieldtype": "Text",
+   "label": "Recommendations"
+  },
+  {
+   "fieldname": "action_plan",
+   "fieldtype": "Text",
+   "label": "Corrective Action Plan"
+  },
+  {
+   "fieldname": "responsible_officer",
+   "fieldtype": "Data",
+   "label": "Responsible Officer"
+  },
+  {
+   "fieldname": "target_completion_date",
+   "fieldtype": "Date",
+   "label": "Target Completion Date"
+  },
+  {
+   "fieldname": "dashboard_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard"
+  }
+ ],
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "autoname": "series:CA-.#####"
+}

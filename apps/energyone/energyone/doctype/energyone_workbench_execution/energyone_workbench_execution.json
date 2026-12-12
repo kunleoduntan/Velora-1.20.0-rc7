@@ -1,0 +1,120 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Workbench Execution",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Auditable workbench render and refresh execution record.",
+ "fields": [
+  {
+   "fieldname": "profile_reference",
+   "label": "Workbench Profile",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "EnergyOne Workbench Profile"
+  },
+  {
+   "fieldname": "execution_date",
+   "label": "Execution Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "execution_status",
+   "label": "Execution Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Queued\nRunning\nCompleted\nFailed\nCancelled"
+  },
+  {
+   "fieldname": "requested_by",
+   "label": "Requested By",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "start_time",
+   "label": "Start Time",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "end_time",
+   "label": "End Time",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "widget_count",
+   "label": "Widget Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "error_count",
+   "label": "Error Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "execution_summary",
+   "label": "Execution Summary",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "correlation_id",
+   "label": "Correlation ID",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

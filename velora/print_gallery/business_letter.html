@@ -1,0 +1,8 @@
+<style>
+.lt{font-family:{{ brand.font_stack|safe }};font-size:13px;line-height:1.55;color:#1f2933}
+.lt .ref{display:flex;justify-content:space-between;margin:18px 0}
+.lt h2{color:{{ brand.primary }};font-size:16px;margin:16px 0 8px}
+</style>
+<div class="lt"><div class="ref"><div><b>Ref:</b> {{ doc.name }}</div><div>{{ doc.posting_date or frappe.utils.get_today() }}</div></div>
+<p>{{ doc.customer_name or doc.party or "Dear Sir/Madam" }},</p><h2>{{ doc.subject or doc.title or doc.doctype }}</h2>
+<p>{{ doc.description or doc.remarks or "Write the body of the letter here." }}</p><p>Yours faithfully,</p><p style="margin-top:48px"><b>{{ brand.company_name }}</b></p></div>

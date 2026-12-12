@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "mode": "historical Desk diagnostic only",
+  "wheels": {
+    "carematrix-2.7.2-py3-none-any.whl": "503067f9ee965ad4e28d273fd503ff4d21a9d0df8919ed657c6656a7eb219872",
+    "energyone-0.88.10-py3-none-any.whl": "731d903700cf94963810de2a4d49471754b003b1804b9aa0b48d5bdbfa2650be",
+    "pmsone-1.0.0a16-py3-none-any.whl": "1fcdb37abf9598ff75bcf3bf6c010ab6f88d45c02034c2bae36133ac0abec211",
+    "velora-1.20.0rc7-py3-none-any.whl": "56fd8a0c242f7bf5bae74855344861325fce07f4eba91a288728930b94008126",
+    "velora_admin-1.9.4-py3-none-any.whl": "0c0d789a2b7e60496a95ce30f2331aa8762578759302f437a1290f93efa72b45",
+    "velora_erp-2.106.33-py3-none-any.whl": "c5e955a045b3b1682f8c6f9f606762a2132b95ab732a136f36a27f3ac6573b6c",
+    "velora_governance-11.12.2-py3-none-any.whl": "7b581a10e2590968bd8761e9d5f6c834b962f936c67b7983093bd622987e309d",
+    "velora_projectone-2.25.5-py3-none-any.whl": "72c7b7de28c79f69090eab4c45224e21f6940e5178ec98d5d2a10b038cfe97b7"
+  },
+  "limitations": "Local wheel build, metadata/script and Desk byte comparison, installed imports, clean framework SQLite quickstart and standalone PMSOne and combined installation of all seven applications; not all workflows, upgrade, browser or production qualification."
+}

@@ -1,0 +1,112 @@
+{
+ "name": "Annuity Estimate",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-ANNU-.#####",
+ "fields": [
+  {
+   "fieldname": "life_terms",
+   "label": "Life Terms",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Life Product Terms"
+  },
+  {
+   "fieldname": "valuation_date",
+   "label": "Valuation Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "annual_payment",
+   "label": "Annual Payment",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "payment_years",
+   "label": "Payment Years",
+   "fieldtype": "Int",
+   "required": true
+  },
+  {
+   "fieldname": "discount_rate_percent",
+   "label": "Discount Rate Percent",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "present_value",
+   "label": "Present Value",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Life Assurance Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Life Assurance Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

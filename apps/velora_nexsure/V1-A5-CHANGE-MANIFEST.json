@@ -1,0 +1,31 @@
+{
+  "added": [
+    "FEATURES.md",
+    "USER-MANUAL.md",
+    "V1-A5-RELEASE.md",
+    "qualification/a5-regression.txt",
+    "velora_nexsure/accounting_settings.py",
+    "velora_nexsure/insurance/doctype/underwriting_accounting_settings/__init__.py",
+    "velora_nexsure/insurance/doctype/underwriting_accounting_settings/underwriting_accounting_settings.json",
+    "velora_nexsure/insurance/doctype/underwriting_accounting_settings/underwriting_accounting_settings.py",
+    "velora_nexsure/insurance/report/accounting_mapping_readiness/__init__.py",
+    "velora_nexsure/insurance/report/accounting_mapping_readiness/accounting_mapping_readiness.json",
+    "velora_nexsure/insurance/report/accounting_mapping_readiness/accounting_mapping_readiness.py"
+  ],
+  "modified": [
+    "NAME-CHECK-RESULTS.txt",
+    "README.md",
+    "TEST-RESULTS.txt",
+    "pyproject.toml",
+    "tests/test_foundation.py",
+    "velora_nexsure/hooks.py",
+    "velora_nexsure/insurance/doctype/claim_admission/claim_admission.json",
+    "velora_nexsure/insurance/doctype/claim_disbursement/claim_disbursement.json",
+    "velora_nexsure/insurance/doctype/premium_advance_collection/premium_advance_collection.json",
+    "velora_nexsure/insurance/doctype/return_premium/return_premium.json",
+    "velora_nexsure/premium_collection.py",
+    "velora_nexsure/return_premium.py",
+    "velora_nexsure/transaction_closure.py"
+  ],
+  "removed": []
+}

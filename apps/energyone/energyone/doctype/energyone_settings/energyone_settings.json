@@ -1,0 +1,189 @@
+{
+ "name": "EnergyOne Settings",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "EnergyOne operational configuration and optional Velora ERP capability detection.",
+ "fields": [
+  {
+   "fieldname": "settings_key",
+   "fieldtype": "Data",
+   "label": "Settings Key",
+   "required": true,
+   "unique": true,
+   "default": "ENERGYONE",
+   "hidden": true
+  },
+  {
+   "fieldname": "default_country_code",
+   "fieldtype": "Data",
+   "label": "Default Country Code",
+   "description": "ISO 3166-1 alpha-2 code."
+  },
+  {
+   "fieldname": "default_uom",
+   "fieldtype": "Data",
+   "label": "Default UOM",
+   "description": "Default operational unit of measure code."
+  },
+  {
+   "fieldname": "volume_precision",
+   "fieldtype": "Int",
+   "label": "Volume Precision",
+   "default": 3
+  },
+  {
+   "fieldname": "erp_integration_detected",
+   "fieldtype": "Check",
+   "label": "Velora ERP Detected",
+   "default": 0,
+   "read_only": true
+  },
+  {
+   "fieldname": "erp_integration_status",
+   "fieldtype": "Select",
+   "label": "ERP Integration Status",
+   "options": [
+    "Standalone",
+    "Detected - Configuration Required",
+    "Configured",
+    "Active",
+    "Error"
+   ],
+   "default": "Standalone",
+   "read_only": true
+  },
+  {
+   "fieldname": "erp_capabilities_summary",
+   "fieldtype": "Text",
+   "label": "Detected ERP Capabilities",
+   "read_only": true
+  },
+  {
+   "fieldname": "erp_last_detection",
+   "fieldtype": "Datetime",
+   "label": "Last Detection",
+   "read_only": true
+  },
+  {
+   "fieldname": "enable_lpg",
+   "fieldtype": "Check",
+   "label": "Enable LPG",
+   "default": 1
+  },
+  {
+   "fieldname": "enable_fleet",
+   "fieldtype": "Check",
+   "label": "Enable Fleet",
+   "default": 1
+  },
+  {
+   "fieldname": "enable_hse",
+   "fieldtype": "Check",
+   "label": "Enable HSE",
+   "default": 1
+  },
+  {
+   "fieldname": "enable_maintenance",
+   "fieldtype": "Check",
+   "label": "Enable Maintenance",
+   "default": 1
+  },
+  {
+   "fieldname": "enable_telemetry",
+   "fieldtype": "Check",
+   "label": "Enable Telemetry",
+   "default": 0
+  },
+  {
+   "fieldname": "enable_ai",
+   "fieldtype": "Check",
+   "label": "Enable AI",
+   "default": 0
+  },
+  {
+   "fieldname": "ai_provider",
+   "fieldtype": "Select",
+   "label": "AI Provider",
+   "options": [
+    "OpenAI",
+    "Azure OpenAI",
+    "Other"
+   ],
+   "default": "OpenAI"
+  },
+  {
+   "fieldname": "ai_model",
+   "fieldtype": "Data",
+   "label": "AI Model"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "field:settings_key",
+ "title_field": "settings_key"
+}

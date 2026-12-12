@@ -1,0 +1,108 @@
+{
+ "doctype": "DocType",
+ "name": "Field Experience Profile",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Role and device aware mobile field experience configuration",
+ "fields": [
+  {
+   "fieldname": "profile_code",
+   "label": "Profile Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "profile_name",
+   "label": "Profile Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "field_domain",
+   "label": "Field Domain",
+   "fieldtype": "Select",
+   "options": "Production\nMaintenance\nInspection\nHSE\nIntegrity\nEnvironment\nTelemetry\nGeneral"
+  },
+  {
+   "fieldname": "form_schema_json",
+   "label": "Form Schema JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "offline_policy",
+   "label": "Offline Policy",
+   "fieldtype": "Select",
+   "options": "Online Only\nAllow Offline\nOffline First"
+  },
+  {
+   "fieldname": "required_capture_json",
+   "label": "Required Capture JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "sync_policy",
+   "label": "Sync Policy",
+   "fieldtype": "Select",
+   "options": "Manual\nOn Connection\nScheduled"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

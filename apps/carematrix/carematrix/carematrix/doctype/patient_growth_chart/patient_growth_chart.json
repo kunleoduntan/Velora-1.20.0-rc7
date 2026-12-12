@@ -1,0 +1,580 @@
+{
+ "name": "Patient Growth Chart",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "read_only": true
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "measurement_date",
+   "fieldtype": "Date",
+   "label": "Measurement Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "age_at_measurement",
+   "fieldtype": "Data",
+   "label": "Age at Measurement",
+   "read_only": true
+  },
+  {
+   "fieldname": "recorded_by",
+   "fieldtype": "Link",
+   "label": "Recorded By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "anthropometric_tab",
+   "fieldtype": "Tab Break",
+   "label": "Anthropometric Measurements"
+  },
+  {
+   "fieldname": "measurements_section",
+   "fieldtype": "Section Break",
+   "label": "Weight"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "weight_percentile",
+   "fieldtype": "Float",
+   "label": "Weight Percentile",
+   "read_only": true
+  },
+  {
+   "fieldname": "weight_z_score",
+   "fieldtype": "Float",
+   "label": "Weight Z-Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height/Length (cm)",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "height_percentile",
+   "fieldtype": "Float",
+   "label": "Height Percentile",
+   "read_only": true
+  },
+  {
+   "fieldname": "height_z_score",
+   "fieldtype": "Float",
+   "label": "Height Z-Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "head_circumference",
+   "fieldtype": "Float",
+   "label": "Head Circumference (cm)"
+  },
+  {
+   "fieldname": "head_circumference_percentile",
+   "fieldtype": "Float",
+   "label": "Head Circumference Percentile",
+   "read_only": true
+  },
+  {
+   "fieldname": "head_circumference_z_score",
+   "fieldtype": "Float",
+   "label": "Head Circumference Z-Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "body_composition_tab",
+   "fieldtype": "Tab Break",
+   "label": "Body Composition"
+  },
+  {
+   "fieldname": "composition_section",
+   "fieldtype": "Section Break",
+   "label": "BMI & Body Composition"
+  },
+  {
+   "fieldname": "bmi",
+   "fieldtype": "Float",
+   "label": "BMI",
+   "read_only": true
+  },
+  {
+   "fieldname": "bmi_percentile",
+   "fieldtype": "Float",
+   "label": "BMI Percentile",
+   "read_only": true
+  },
+  {
+   "fieldname": "bmi_z_score",
+   "fieldtype": "Float",
+   "label": "BMI Z-Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "body_fat_percentage",
+   "fieldtype": "Float",
+   "label": "Body Fat Percentage"
+  },
+  {
+   "fieldname": "muscle_mass",
+   "fieldtype": "Float",
+   "label": "Muscle Mass (kg)"
+  },
+  {
+   "fieldname": "growth_velocity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Growth Velocity"
+  },
+  {
+   "fieldname": "velocity_section",
+   "fieldtype": "Section Break",
+   "label": "Growth Velocity Assessment"
+  },
+  {
+   "fieldname": "weight_gain",
+   "fieldtype": "Float",
+   "label": "Weight Gain (kg)"
+  },
+  {
+   "fieldname": "weight_gain_period",
+   "fieldtype": "Select",
+   "label": "Weight Gain Period",
+   "options": [
+    "Per Week",
+    "Per Month",
+    "Per 3 Months",
+    "Per 6 Months",
+    "Per Year"
+   ]
+  },
+  {
+   "fieldname": "height_gain",
+   "fieldtype": "Float",
+   "label": "Height Gain (cm)"
+  },
+  {
+   "fieldname": "height_gain_period",
+   "fieldtype": "Select",
+   "label": "Height Gain Period",
+   "options": [
+    "Per Month",
+    "Per 3 Months",
+    "Per 6 Months",
+    "Per Year"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "growth_velocity_status",
+   "fieldtype": "Select",
+   "label": "Growth Velocity Status",
+   "options": [
+    "Normal",
+    "Accelerated",
+    "Decreased",
+    "Static"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "developmental_tab",
+   "fieldtype": "Tab Break",
+   "label": "Developmental Milestones"
+  },
+  {
+   "fieldname": "developmental_section",
+   "fieldtype": "Section Break",
+   "label": "Developmental Assessment"
+  },
+  {
+   "fieldname": "developmental_milestones",
+   "fieldtype": "Text",
+   "label": "Developmental Milestones"
+  },
+  {
+   "fieldname": "milestone_status",
+   "fieldtype": "Select",
+   "label": "Milestone Status",
+   "options": [
+    "Age Appropriate",
+    "Delayed",
+    "Advanced"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "concerns",
+   "fieldtype": "Text",
+   "label": "Developmental Concerns"
+  },
+  {
+   "fieldname": "interventions_needed",
+   "fieldtype": "Text",
+   "label": "Interventions Needed"
+  },
+  {
+   "fieldname": "nutritional_tab",
+   "fieldtype": "Tab Break",
+   "label": "Nutritional Status"
+  },
+  {
+   "fieldname": "nutritional_section",
+   "fieldtype": "Section Break",
+   "label": "Feeding & Nutrition"
+  },
+  {
+   "fieldname": "feeding_type",
+   "fieldtype": "Select",
+   "label": "Feeding Type",
+   "options": [
+    "Breastfeeding",
+    "Formula",
+    "Mixed",
+    "Solid Foods",
+    "Family Foods"
+   ]
+  },
+  {
+   "fieldname": "feeding_frequency",
+   "fieldtype": "Data",
+   "label": "Feeding Frequency"
+  },
+  {
+   "fieldname": "nutritional_supplements",
+   "fieldtype": "Text",
+   "label": "Nutritional Supplements"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dietary_concerns",
+   "fieldtype": "Text",
+   "label": "Dietary Concerns"
+  },
+  {
+   "fieldname": "nutritional_recommendations",
+   "fieldtype": "Text",
+   "label": "Nutritional Recommendations"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment & Follow-up"
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Growth Assessment"
+  },
+  {
+   "fieldname": "growth_pattern",
+   "fieldtype": "Select",
+   "label": "Growth Pattern",
+   "options": [
+    "Normal",
+    "Failing to Thrive",
+    "Overweight",
+    "Obese",
+    "Underweight",
+    "Stunted"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "growth_status",
+   "fieldtype": "Select",
+   "label": "Growth Status",
+   "options": [
+    "Appropriate for Age",
+    "Below Expected",
+    "Above Expected"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "clinical_notes",
+   "fieldtype": "Text",
+   "label": "Clinical Notes"
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "assessment_section_2",
+   "fieldtype": "Section Break",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age Now",
+   "read_only": true
+  },
+  {
+   "fieldname": "age_at_measurement_days",
+   "fieldtype": "Int",
+   "label": "Age (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "age_at_measurement_months",
+   "fieldtype": "Float",
+   "label": "Age (months)",
+   "read_only": true
+  },
+  {
+   "fieldname": "age_at_measurement_years",
+   "fieldtype": "Int",
+   "label": "Age (years)",
+   "read_only": true
+  },
+  {
+   "fieldname": "weight_status",
+   "fieldtype": "Data",
+   "label": "Weight",
+   "read_only": true
+  },
+  {
+   "fieldname": "height_status",
+   "fieldtype": "Data",
+   "label": "Length / Height",
+   "read_only": true
+  },
+  {
+   "fieldname": "bmi_status",
+   "fieldtype": "Data",
+   "label": "BMI",
+   "read_only": true
+  },
+  {
+   "fieldname": "head_status",
+   "fieldtype": "Data",
+   "label": "Head Size",
+   "read_only": true
+  },
+  {
+   "fieldname": "growth_flags",
+   "fieldtype": "Text",
+   "label": "Flags",
+   "read_only": true
+  },
+  {
+   "fieldname": "reference_note",
+   "fieldtype": "Text",
+   "label": "Reference Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:GC-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

@@ -1,0 +1,31 @@
+{
+  "baseline": "Velora-1.20.0-rc7-Manuals-and-Qualification-Source.zip",
+  "changes": [
+    {
+      "path": "apps/carematrix/tests/conftest.py",
+      "before_sha256": "c2bef8d7dc1a14d3212bcccefff3c48476313f203f08674504005a980d2087fc",
+      "after_sha256": "ef5c7550c387efad1a06d289029d959cbe34a36c5e15226b199d2da9edbe2eed"
+    },
+    {
+      "path": "apps/velora_erp/tests/test_cash_transactions.py",
+      "before_sha256": "b5de4df14c121434b9b08d4eb19e3a9035864729a46996219c639d0ed23c5b4f",
+      "after_sha256": "bcd59750c73d2a13e35a2ce413f8cd880312d4b6c2cc345a45b106acf5776572"
+    },
+    {
+      "path": "apps/velora_erp/tests/test_document_flow.py",
+      "before_sha256": "559f52ebb7ed86fe56a2367010a831cf61ae161f0675817b71480ef8c5c328aa",
+      "after_sha256": "fb5c82e6e4b6b61d70be7c29c3bfa93e17c9732dd86f0f0da66b28e13fd4f3d5"
+    },
+    {
+      "path": "tests/test_company_admin.py",
+      "before_sha256": "7c6243d52651d3ad7e50fb2bb608ed6ce0ba6f7a4d55e6e6a1dca3a32a9d46bd",
+      "after_sha256": "66ae2c7eb82c0a895895b8f9bac0388fc9dd339c1ffef76a4f599be4c2a6ee32"
+    },
+    {
+      "path": "velora/api/platform_admin.py",
+      "before_sha256": "f6cf09a038c47c7004a491d2ebeff0f48ccca2c3344c97f3155531600aa868ce",
+      "after_sha256": "9cfd622faa3eeda2392c05e540df8c0e0bebf9b3117326dd6edc0b1ba0c26a4f"
+    }
+  ],
+  "status": "source stabilisation; fresh React and release-specific PostgreSQL gate not completed"
+}

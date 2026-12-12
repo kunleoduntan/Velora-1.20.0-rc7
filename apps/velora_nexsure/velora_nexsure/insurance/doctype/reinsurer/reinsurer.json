@@ -1,0 +1,79 @@
+{
+ "name": "Reinsurer",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-REIN-.#####",
+ "fields": [
+  {
+   "fieldname": "reinsurer_name",
+   "label": "Reinsurer Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "registration_reference",
+   "label": "Registration Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "country",
+   "label": "Country",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Reinsurance Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Reinsurance Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

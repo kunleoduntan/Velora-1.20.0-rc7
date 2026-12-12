@@ -1,0 +1,1 @@
+from carematrix.standalone import FinancialEvent as CareMatrixFinancialEvent

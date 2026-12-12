@@ -1,0 +1,35 @@
+Executed regression tests
+.................................................................s...... [ 49%]
+........................................................................ [ 98%]
+..                                                                       [100%]
+145 passed, 1 skipped in 9.23s
+
+Static release preflight
+[PASS] FRAMEWORK_VERSION: 1.20.0rc7
+[PASS] ERP_VERSION: module=2.106.33; package=2.106.33
+[PASS] FRAMEWORK_DEPENDENCY: ['velora>=1.19.41,<=1.20.0rc7', 'velora-projectone>=2.25.2']
+[PASS] ERP_TEST_IMPORT_PATH: pytest pythonpath includes apps/velora_erp
+[PASS] DOCTYPE_JSON_PARSE: 440 JSON files scanned; 0 invalid
+[PASS] DOCTYPE_DIRECTORY_NAME: 0 DocType name/path mismatches
+[PASS] LEGACY_APPS_RETIRED: Legacy apps must not be in the deployable apps directory.
+[PASS] ACTIVE_APP_LEGACY_REFERENCES: No legacy package references in active app source.
+[PASS] FRONTEND_LOCKFILE: package-lock.json
+Summary: 0 error(s), 0 warning(s)
+
+Actual npm registry check
+npm notice PING https://registry.npmjs.org/
+npm error code EAI_AGAIN
+npm error syscall getaddrinfo
+npm error errno EAI_AGAIN
+npm error request to https://registry.npmjs.org/-/ping failed, reason: getaddrinfo EAI_AGAIN registry.npmjs.org
+npm error A complete log of this run can be found in: /home/oai/.npm/_logs/2026-12-05T07_15_25_976Z-debug-0.log
+
+Actual offline build (failed; no fresh assets)
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: /home/oai/.npm/_logs/2026-12-05T07_14_04_822Z-debug-0.log
+
+Actual prebuilt packaging rejection (expected)
+Packaging failed: No verified prebuilt Desk manifest; run scripts/build-desk.sh on a build host first
+
+Shell syntax: passed. All runtime, applications and existing frontend/Desk files match baseline. Synthetic asset fixtures used for positive prebuilt tests; no live deployment.

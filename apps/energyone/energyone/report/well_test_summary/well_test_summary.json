@@ -1,0 +1,22 @@
+{
+  "name": "Well Test Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Well Test Record",
+  "description": "Well Test Summary upstream operational report.",
+  "group_by": [
+    "well",
+    "test_result"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Tests"
+    },
+    {
+      "fn": "sum",
+      "field": "oil_volume",
+      "label": "Test Oil Volume"
+    }
+  ]
+}

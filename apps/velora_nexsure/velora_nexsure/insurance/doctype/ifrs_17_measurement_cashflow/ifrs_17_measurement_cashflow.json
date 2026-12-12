@@ -1,0 +1,29 @@
+{
+  "name": "IFRS 17 Measurement Cashflow",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "year",
+      "label": "Year",
+      "fieldtype": "Int",
+      "required": true
+    },
+    {
+      "fieldname": "expected_inflow",
+      "label": "Expected Inflow",
+      "fieldtype": "Currency",
+      "required": true
+    },
+    {
+      "fieldname": "expected_outflow",
+      "label": "Expected Outflow",
+      "fieldtype": "Currency",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

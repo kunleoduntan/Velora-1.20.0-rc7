@@ -1,0 +1,22 @@
+{
+  "name": "Refinery Throughput Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Refinery Daily Operations Report",
+  "description": "Operational refinery feed and processed throughput summary. Product yield rows are captured on daily reports but not aggregated in this summary.",
+  "group_by": [
+    "refinery_process_unit"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "feed_volume",
+      "label": "Feed Volume"
+    },
+    {
+      "fn": "sum",
+      "field": "processed_volume",
+      "label": "Processed Volume"
+    }
+  ]
+}

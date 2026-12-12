@@ -1,0 +1,128 @@
+{
+  "name": "Move In Checklist",
+  "module": "NexEstate",
+  "autoname": "series:NEX-MOVE_IN_CHECKLIST.#####",
+  "istable": false,
+  "is_submittable": true,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "tenant",
+      "fieldtype": "Link",
+      "label": "Tenant",
+      "options": "Tenant",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "lease",
+      "fieldtype": "Link",
+      "label": "Lease Agreement",
+      "options": "Lease Agreement"
+    },
+    {
+      "fieldname": "move_in_date",
+      "fieldtype": "Date",
+      "label": "Move-in Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Draft\nCompleted",
+      "read_only": true,
+      "in_list_view": true,
+      "default": "Draft"
+    },
+    {
+      "fieldname": "inspected_by",
+      "fieldtype": "Data",
+      "label": "Inspected By"
+    },
+    {
+      "fieldname": "section_break_meter",
+      "fieldtype": "Section Break",
+      "label": "Meter Readings at Handover"
+    },
+    {
+      "fieldname": "electricity_reading",
+      "fieldtype": "Float",
+      "label": "Electricity Reading"
+    },
+    {
+      "fieldname": "water_reading",
+      "fieldtype": "Float",
+      "label": "Water Reading"
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "key_handover",
+      "fieldtype": "Check",
+      "label": "Keys Handed Over"
+    },
+    {
+      "fieldname": "access_card_issued",
+      "fieldtype": "Check",
+      "label": "Access Card Issued"
+    },
+    {
+      "fieldname": "welcome_package_issued",
+      "fieldtype": "Check",
+      "label": "Welcome Package Issued"
+    },
+    {
+      "fieldname": "section_break_inventory",
+      "fieldtype": "Section Break",
+      "label": "Inventory Checklist"
+    },
+    {
+      "fieldname": "inventory_items",
+      "fieldtype": "Table",
+      "label": "Inventory Items",
+      "options": "Move In Inventory Item"
+    },
+    {
+      "fieldname": "section_break_notes",
+      "fieldtype": "Section Break",
+      "label": "Inspection"
+    },
+    {
+      "fieldname": "inspection_notes",
+      "fieldtype": "Text",
+      "label": "Inspection Notes"
+    },
+    {
+      "fieldname": "tenant_signature",
+      "fieldtype": "Text",
+      "label": "Tenant Signature"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

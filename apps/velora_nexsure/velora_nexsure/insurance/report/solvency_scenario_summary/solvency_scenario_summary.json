@@ -1,0 +1,19 @@
+{
+  "name": "Solvency Scenario Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Solvency Scenario",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "currency"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records",
+      "alias": "record_count"
+    }
+  ]
+}

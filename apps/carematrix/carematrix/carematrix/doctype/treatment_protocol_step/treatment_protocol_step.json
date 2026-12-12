@@ -1,0 +1,59 @@
+{
+  "name": "Treatment Protocol Step",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "step_number",
+      "fieldtype": "Int",
+      "label": "Step #",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "step_title",
+      "fieldtype": "Data",
+      "label": "Step Title",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "duration_days",
+      "fieldtype": "Int",
+      "label": "Duration (days)"
+    },
+    {
+      "fieldname": "responsible_role",
+      "fieldtype": "Data",
+      "label": "Responsible Role"
+    },
+    {
+      "fieldname": "is_mandatory",
+      "fieldtype": "Check",
+      "label": "Is Mandatory",
+      "default": 0
+    },
+    {
+      "fieldname": "step_type",
+      "fieldtype": "Select",
+      "label": "Step Type",
+      "options": [
+        "Assessment",
+        "Investigation",
+        "Medication",
+        "Procedure",
+        "Monitoring",
+        "Education",
+        "Referral",
+        "Review"
+      ]
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

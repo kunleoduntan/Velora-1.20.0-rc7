@@ -1,0 +1,749 @@
+{
+ "name": "Insurance Claim",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "claim_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Claim Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_id_number",
+   "fieldtype": "Data",
+   "label": "Patient ID Number"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "claim_date",
+   "fieldtype": "Date",
+   "label": "Claim Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "claim_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Submitted",
+    "Pending",
+    "Under Review",
+    "Approved",
+    "Partially Approved",
+    "Denied",
+    "Resubmitted",
+    "Paid"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "claim_type",
+   "fieldtype": "Select",
+   "label": "Claim Type",
+   "options": [
+    "Inpatient",
+    "Outpatient",
+    "Emergency",
+    "Pharmacy",
+    "Dental",
+    "Vision"
+   ]
+  },
+  {
+   "fieldname": "insurance_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance Information"
+  },
+  {
+   "fieldname": "insurance_company",
+   "fieldtype": "Link",
+   "label": "Insurance Company",
+   "options": "Healthcare Insurance Company",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "insurance_policy",
+   "fieldtype": "Data",
+   "label": "Insurance Policy Number",
+   "required": true,
+   "read_only": true
+  },
+  {
+   "fieldname": "policy_holder_name",
+   "fieldtype": "Data",
+   "label": "Policy Holder Name"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "policy_holder_relationship",
+   "fieldtype": "Select",
+   "label": "Policy Holder Relationship",
+   "options": [
+    "Self",
+    "Spouse",
+    "Child",
+    "Parent",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "group_number",
+   "fieldtype": "Data",
+   "label": "Group Number"
+  },
+  {
+   "fieldname": "authorization_number",
+   "fieldtype": "Data",
+   "label": "Authorization Number"
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Text",
+   "label": "Diagnosis"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "primary_diagnosis_code",
+   "fieldtype": "Data",
+   "label": "Primary Diagnosis Code (ICD)",
+   "required": true
+  },
+  {
+   "fieldname": "secondary_diagnosis_codes",
+   "fieldtype": "Text",
+   "label": "Secondary Diagnosis Codes"
+  },
+  {
+   "fieldname": "procedure_codes",
+   "fieldtype": "Text",
+   "label": "Procedure Codes (CPT)"
+  },
+  {
+   "fieldname": "services_tab",
+   "fieldtype": "Tab Break",
+   "label": "Services"
+  },
+  {
+   "fieldname": "services_section",
+   "fieldtype": "Section Break",
+   "label": "Claimed Services"
+  },
+  {
+   "fieldname": "claim_items",
+   "fieldtype": "Table",
+   "label": "Claim Items",
+   "options": "Insurance Claim Item",
+   "required": true
+  },
+  {
+   "fieldname": "amounts_section",
+   "fieldtype": "Section Break",
+   "label": "Claim Amounts"
+  },
+  {
+   "fieldname": "total_billed_amount",
+   "fieldtype": "Currency",
+   "label": "Total Billed Amount",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "total_approved_amount",
+   "fieldtype": "Currency",
+   "label": "Total Approved Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_denied_amount",
+   "fieldtype": "Currency",
+   "label": "Total Denied Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_responsibility",
+   "fieldtype": "Currency",
+   "label": "Patient Responsibility",
+   "read_only": true
+  },
+  {
+   "fieldname": "copay_amount",
+   "fieldtype": "Currency",
+   "label": "Copay Amount"
+  },
+  {
+   "fieldname": "deductible_amount",
+   "fieldtype": "Currency",
+   "label": "Deductible Amount"
+  },
+  {
+   "fieldname": "submission_tab",
+   "fieldtype": "Tab Break",
+   "label": "Submission"
+  },
+  {
+   "fieldname": "submission_section",
+   "fieldtype": "Section Break",
+   "label": "Submission Details"
+  },
+  {
+   "fieldname": "submitted_date",
+   "fieldtype": "Date",
+   "label": "Submitted Date"
+  },
+  {
+   "fieldname": "submitted_by",
+   "fieldtype": "Data",
+   "label": "Submitted By"
+  },
+  {
+   "fieldname": "submission_method",
+   "fieldtype": "Select",
+   "label": "Submission Method",
+   "options": [
+    "Electronic",
+    "Paper",
+    "Fax",
+    "Portal"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "claim_reference_number",
+   "fieldtype": "Data",
+   "label": "Claim Reference Number"
+  },
+  {
+   "fieldname": "batch_number",
+   "fieldtype": "Data",
+   "label": "Batch Number"
+  },
+  {
+   "fieldname": "processing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Processing"
+  },
+  {
+   "fieldname": "processing_section",
+   "fieldtype": "Section Break",
+   "label": "Processing Information"
+  },
+  {
+   "fieldname": "received_by_insurer",
+   "fieldtype": "Check",
+   "label": "Received by Insurer",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "acknowledgment_number",
+   "fieldtype": "Data",
+   "label": "Acknowledgment Number"
+  },
+  {
+   "fieldname": "processing_date",
+   "fieldtype": "Date",
+   "label": "Processing Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "adjudication_date",
+   "fieldtype": "Date",
+   "label": "Adjudication Date"
+  },
+  {
+   "fieldname": "remittance_advice_number",
+   "fieldtype": "Data",
+   "label": "Remittance Advice Number"
+  },
+  {
+   "fieldname": "payment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Payment"
+  },
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Information"
+  },
+  {
+   "fieldname": "payment_received",
+   "fieldtype": "Check",
+   "label": "Payment Received",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "payment_amount",
+   "fieldtype": "Currency",
+   "label": "Payment Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "label": "Payment Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_reference",
+   "fieldtype": "Data",
+   "label": "Payment Reference"
+  },
+  {
+   "fieldname": "deposit_date",
+   "fieldtype": "Date",
+   "label": "Deposit Date"
+  },
+  {
+   "fieldname": "denial_tab",
+   "fieldtype": "Tab Break",
+   "label": "Denial & Appeal"
+  },
+  {
+   "fieldname": "denial_section",
+   "fieldtype": "Section Break",
+   "label": "Denial Information"
+  },
+  {
+   "fieldname": "claim_denied",
+   "fieldtype": "Check",
+   "label": "Claim Denied",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "denial_reason",
+   "fieldtype": "Text",
+   "label": "Denial Reason"
+  },
+  {
+   "fieldname": "denial_code",
+   "fieldtype": "Data",
+   "label": "Denial Code"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "denial_date",
+   "fieldtype": "Date",
+   "label": "Denial Date"
+  },
+  {
+   "fieldname": "appeal_filed",
+   "fieldtype": "Check",
+   "label": "Appeal Filed",
+   "default": 0
+  },
+  {
+   "fieldname": "appeal_date",
+   "fieldtype": "Date",
+   "label": "Appeal Date"
+  },
+  {
+   "fieldname": "appeal_status",
+   "fieldtype": "Select",
+   "label": "Appeal Status",
+   "options": [
+    "Not Filed",
+    "Filed",
+    "Under Review",
+    "Approved",
+    "Denied"
+   ]
+  },
+  {
+   "fieldname": "resubmission_tab",
+   "fieldtype": "Tab Break",
+   "label": "Resubmission"
+  },
+  {
+   "fieldname": "resubmission_section",
+   "fieldtype": "Section Break",
+   "label": "Resubmission Details"
+  },
+  {
+   "fieldname": "resubmission_required",
+   "fieldtype": "Check",
+   "label": "Resubmission Required",
+   "default": 0
+  },
+  {
+   "fieldname": "resubmission_reason",
+   "fieldtype": "Text",
+   "label": "Resubmission Reason"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "resubmitted_date",
+   "fieldtype": "Date",
+   "label": "Resubmitted Date"
+  },
+  {
+   "fieldname": "resubmission_reference",
+   "fieldtype": "Data",
+   "label": "Resubmission Reference"
+  },
+  {
+   "fieldname": "documents_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documents"
+  },
+  {
+   "fieldname": "documents_section",
+   "fieldtype": "Section Break",
+   "label": "Supporting Documents"
+  },
+  {
+   "fieldname": "supporting_documents",
+   "fieldtype": "Text",
+   "label": "Supporting Documents"
+  },
+  {
+   "fieldname": "medical_records_attached",
+   "fieldtype": "Check",
+   "label": "Medical Records Attached",
+   "default": 0
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "claim_notes",
+   "fieldtype": "Text",
+   "label": "Claim Notes"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text",
+   "label": "Internal Notes"
+  },
+  {
+   "fieldname": "patient_invoice",
+   "fieldtype": "Link",
+   "label": "Patient Invoice",
+   "options": "Patient Invoice",
+   "read_only": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "settlement_section",
+   "fieldtype": "Section Break",
+   "label": "Settlement"
+  },
+  {
+   "fieldname": "insurer_sales_invoice",
+   "fieldtype": "Data",
+   "label": "Insurer Sales Invoice",
+   "read_only": true,
+   "description": "Optional ERP reference: Sales Invoice. Validate in the active backend."
+  },
+  {
+   "fieldname": "payment_entry",
+   "fieldtype": "Data",
+   "label": "Payment Entry",
+   "read_only": true,
+   "description": "Optional ERP reference: Receipt. Validate in the active backend."
+  },
+  {
+   "fieldname": "writeoff_amount",
+   "fieldtype": "Currency",
+   "label": "Written Off",
+   "read_only": true
+  },
+  {
+   "fieldname": "outstanding_amount",
+   "fieldtype": "Currency",
+   "label": "Still Owed by Insurer",
+   "read_only": true
+  },
+  {
+   "fieldname": "filing_deadline",
+   "fieldtype": "Date",
+   "label": "File By",
+   "read_only": true
+  },
+  {
+   "fieldname": "health_insurance_policy",
+   "fieldtype": "Link",
+   "label": "Policy",
+   "options": "Health Insurance Policy",
+   "read_only": true
+  },
+  {
+   "fieldname": "coverage_percentage",
+   "fieldtype": "Float",
+   "label": "Coverage %",
+   "read_only": true
+  },
+  {
+   "fieldname": "expected_coverage",
+   "fieldtype": "Currency",
+   "label": "Expected Cover",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_liability_after_approval",
+   "fieldtype": "Currency",
+   "label": "Patient Pays after Decision",
+   "read_only": true
+  },
+  {
+   "fieldname": "rejection_shortfall",
+   "fieldtype": "Currency",
+   "label": "Refused",
+   "read_only": true
+  },
+  {
+   "fieldname": "turnaround_days",
+   "fieldtype": "Int",
+   "label": "Days to Decision",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_company_name",
+   "fieldtype": "Data",
+   "label": "Insurer",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_notes",
+   "fieldtype": "Text",
+   "label": "Decision Notes",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "claim_batch",
+   "fieldtype": "Link",
+   "label": "Claim Batch",
+   "options": "HMO Claim Batch",
+   "read_only": true
+  },
+  {
+   "fieldname": "denial_reason_link",
+   "fieldtype": "Link",
+   "label": "Denial Category",
+   "options": "HMO Denial Reason",
+   "read_only": true
+  },
+  {
+   "fieldname": "late_filing_reason",
+   "fieldtype": "Text",
+   "label": "Why It Was Filed Late",
+   "read_only": true
+  },
+  {
+   "fieldname": "wht_amount",
+   "fieldtype": "Currency",
+   "label": "Withholding Tax Deducted",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_status",
+   "label": "Approval Status",
+   "fieldtype": "Select",
+   "options": [
+    "Draft",
+    "Pending Approval",
+    "Approved",
+    "Rejected"
+   ],
+   "default": "Draft",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:CLM-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Accounts User",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Insurance & HMO Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Insurance & HMO Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

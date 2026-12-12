@@ -1,0 +1,73 @@
+{
+  "name": "Prescription Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication_name",
+      "fieldtype": "Data",
+      "label": "Medication Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dosage",
+      "fieldtype": "Data",
+      "label": "Dosage",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dosage_form",
+      "fieldtype": "Link",
+      "label": "Dosage Form",
+      "options": "Dosage Form"
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Link",
+      "label": "Route",
+      "options": "Route of Administration",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Select",
+      "label": "Frequency",
+      "options": [
+        "Once Daily",
+        "Twice Daily",
+        "Three Times Daily",
+        "Four Times Daily",
+        "Every 4 hours",
+        "Every 6 hours",
+        "Every 8 hours",
+        "Every 12 hours",
+        "As Needed"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "duration",
+      "fieldtype": "Data",
+      "label": "Duration"
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Int",
+      "label": "Quantity"
+    },
+    {
+      "fieldname": "refills",
+      "fieldtype": "Int",
+      "label": "Refills Authorized"
+    },
+    {
+      "fieldname": "instructions",
+      "fieldtype": "Text",
+      "label": "Instructions"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

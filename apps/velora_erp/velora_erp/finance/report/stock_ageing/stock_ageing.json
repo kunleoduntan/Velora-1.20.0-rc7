@@ -1,0 +1,35 @@
+{
+  "name": "Stock Ageing",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Stock Ledger Record",
+  "roles": [
+    "System Manager",
+    "Finance Manager",
+    "Inventory Manager",
+    "Storekeeper",
+    "Auditor"
+  ],
+  "description": "As-of retained ledger quantities and value, estimated age bands using the newest-receipt assumption per batch/serial; not an immutable historical audit snapshot.",
+  "filters": [
+    {
+      "fieldname": "warehouse",
+      "label": "Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse",
+      "multiple": true
+    },
+    {
+      "fieldname": "item_code",
+      "label": "Item",
+      "fieldtype": "Link",
+      "options": "Inventory Item",
+      "multiple": true
+    },
+    {
+      "fieldname": "as_of",
+      "label": "As Of",
+      "fieldtype": "Date"
+    }
+  ]
+}

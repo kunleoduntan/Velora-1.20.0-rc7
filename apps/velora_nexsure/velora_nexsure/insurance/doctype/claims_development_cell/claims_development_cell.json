@@ -1,0 +1,29 @@
+{
+  "name": "Claims Development Cell",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "origin_year",
+      "label": "Origin Year",
+      "fieldtype": "Int",
+      "required": true
+    },
+    {
+      "fieldname": "development_year",
+      "label": "Development Year",
+      "fieldtype": "Int",
+      "required": true
+    },
+    {
+      "fieldname": "cumulative_paid",
+      "label": "Cumulative Paid",
+      "fieldtype": "Currency",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

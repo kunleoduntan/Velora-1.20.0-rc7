@@ -1,0 +1,198 @@
+{
+ "name": "Terminal Operational Log",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Shift-based terminal and depot operational event log. Records operational events only; it is not an inventory or commercial transaction.",
+ "fields": [
+  {
+   "fieldname": "log_code",
+   "label": "Log Code",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "log_date",
+   "label": "Log Date",
+   "fieldtype": "Date",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "shift_reference",
+   "label": "Shift Reference",
+   "fieldtype": "Data",
+   "description": "Reference to framework/operations shift record if configured."
+  },
+  {
+   "fieldname": "event_category",
+   "label": "Event Category",
+   "fieldtype": "Select",
+   "options": "Operations\nLoading\nUnloading\nInspection\nMaintenance\nSafety\nEquipment Failure\nShutdown\nEnvironmental\nOther",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "event_title",
+   "label": "Event Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "start_time",
+   "label": "Start Time",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "end_time",
+   "label": "End Time",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "operational_status",
+   "label": "Event Status",
+   "fieldtype": "Select",
+   "options": "Open\nIn Progress\nCompleted\nEscalated\nCancelled",
+   "default": "Open",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_reference",
+   "label": "Equipment Reference",
+   "fieldtype": "Data",
+   "description": "Operational equipment reference; equipment financial register is not duplicated."
+  },
+  {
+   "fieldname": "personnel_reference",
+   "label": "Personnel Reference",
+   "fieldtype": "Data",
+   "description": "Reference to ERP Employee or framework user/personnel record; EnergyOne does not create a duplicate employee master."
+  },
+  {
+   "fieldname": "event_description",
+   "label": "Event Description",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "action_taken",
+   "label": "Action Taken",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "label": "Follow-up Required",
+   "fieldtype": "Check",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_reference",
+   "label": "Follow-up Reference",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Depot Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Terminal & Depot Terminal Depot User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Terminal & Depot Terminal Depot Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Terminal & Depot Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Terminal & Depot Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "field:log_code",
+ "title_field": "event_title"
+}

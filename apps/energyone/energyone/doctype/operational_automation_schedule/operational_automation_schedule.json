@@ -1,0 +1,132 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Automation Schedule",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Configurable schedule for operational automation and recurring tasks",
+ "fields": [
+  {
+   "fieldname": "schedule_code",
+   "label": "Schedule Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "schedule_name",
+   "label": "Schedule Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "target_type",
+   "label": "Target Type",
+   "fieldtype": "Select",
+   "options": "Automation Rule\nKPI Calculation\nData Exchange\nReport Generation\nField Sync\nOther"
+  },
+  {
+   "fieldname": "target_reference",
+   "label": "Target Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "frequency",
+   "label": "Frequency",
+   "fieldtype": "Select",
+   "options": "Hourly\nDaily\nWeekly\nMonthly\nInterval\nCustom"
+  },
+  {
+   "fieldname": "interval_minutes",
+   "label": "Interval Minutes",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "schedule_expression",
+   "label": "Schedule Expression",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "timezone",
+   "label": "Timezone",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "start_at",
+   "label": "Start At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "end_at",
+   "label": "End At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "max_concurrent_runs",
+   "label": "Max Concurrent Runs",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "retry_policy_json",
+   "label": "Retry Policy JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Automation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Automation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+  "_PortalApp-DrtwZMMx.js": {
+    "file": "assets/PortalApp-DrtwZMMx.js",
+    "name": "PortalApp",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_react-Cs6DZD4Z.js"
+    ],
+    "dynamicImports": [
+      "src/portal/EmployeePages.tsx"
+    ]
+  },
+  "_centre-Ccr-FIsW.js": {
+    "file": "assets/centre-Ccr-FIsW.js",
+    "name": "centre",
+    "imports": [
+      "_react-Cs6DZD4Z.js"
+    ]
+  },
+  "_react-Cs6DZD4Z.js": {
+    "file": "assets/react-Cs6DZD4Z.js",
+    "name": "react"
+  },
+  "_react-dom-yki-vDcg.js": {
+    "file": "assets/react-dom-yki-vDcg.js",
+    "name": "react-dom",
+    "imports": [
+      "_react-Cs6DZD4Z.js"
+    ]
+  },
+  "_typescript-DFYBja5q.js": {
+    "file": "assets/typescript-DFYBja5q.js",
+    "name": "typescript",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-CE7dPKfh.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "_react-dom-yki-vDcg.js"
+    ],
+    "dynamicImports": [
+      "_typescript-DFYBja5q.js",
+      "_PortalApp-DrtwZMMx.js",
+      "src/components/FinancialControlCentre.tsx",
+      "src/components/MergeRecords.tsx",
+      "src/components/SystemHealth.tsx",
+      "src/components/TodoList.tsx",
+      "src/components/ControlsCheck.tsx",
+      "src/components/InvestmentPortfolio.tsx",
+      "src/components/SupportDesk.tsx",
+      "src/components/BroadcastCentre.tsx",
+      "src/components/ConsolidationCentre.tsx",
+      "src/components/GovernanceCentre.tsx",
+      "src/components/GlReview.tsx",
+      "src/components/ShortcutHub.tsx",
+      "src/components/PortalAccess.tsx",
+      "src/components/PeopleAccess.tsx",
+      "src/components/BudgetWorkbench.tsx",
+      "src/components/MigrationCentre.tsx",
+      "src/components/DeveloperStudio.tsx",
+      "src/components/AIStudio.tsx",
+      "src/components/LayoutDesigner.tsx",
+      "src/components/FinancialReportDesigner.tsx",
+      "src/components/FinancialReportingCentre.tsx",
+      "src/components/OperationalCentre.tsx",
+      "src/components/TaxCentre.tsx",
+      "src/components/TreasuryCentre.tsx",
+      "src/components/FinanceRequestsCentre.tsx",
+      "src/components/RecruitmentCentre.tsx",
+      "src/components/UpdateCentre.tsx",
+      "src/components/BankReconciliationCentre.tsx",
+      "src/components/WorkspaceDesigner.tsx",
+      "src/components/NotificationAutomationCentre.tsx",
+      "src/components/RuleStudio.tsx",
+      "src/components/LeaveManagementCentre.tsx",
+      "src/components/TrainingCentre.tsx",
+      "src/components/HRGovernanceCentre.tsx",
+      "src/components/RolePermissionManager.tsx"
+    ],
+    "css": [
+      "assets/index-DhGVPpwn.css"
+    ]
+  },
+  "src/components/AIStudio.tsx": {
+    "file": "assets/AIStudio-C4F2klZS.js",
+    "name": "AIStudio",
+    "src": "src/components/AIStudio.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/BankReconciliationCentre.tsx": {
+    "file": "assets/BankReconciliationCentre-DTMF932A.js",
+    "name": "BankReconciliationCentre",
+    "src": "src/components/BankReconciliationCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/BroadcastCentre.tsx": {
+    "file": "assets/BroadcastCentre-C6zMiSMv.js",
+    "name": "BroadcastCentre",
+    "src": "src/components/BroadcastCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_centre-Ccr-FIsW.js",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/BudgetWorkbench.tsx": {
+    "file": "assets/BudgetWorkbench-BL9FXicX.js",
+    "name": "BudgetWorkbench",
+    "src": "src/components/BudgetWorkbench.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/ConsolidationCentre.tsx": {
+    "file": "assets/ConsolidationCentre-yGFVtgy3.js",
+    "name": "ConsolidationCentre",
+    "src": "src/components/ConsolidationCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_centre-Ccr-FIsW.js",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/ControlsCheck.tsx": {
+    "file": "assets/ControlsCheck-BBsGLpzn.js",
+    "name": "ControlsCheck",
+    "src": "src/components/ControlsCheck.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/DeveloperStudio.tsx": {
+    "file": "assets/DeveloperStudio-DD6iqg9q.js",
+    "name": "DeveloperStudio",
+    "src": "src/components/DeveloperStudio.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/FinanceRequestsCentre.tsx": {
+    "file": "assets/FinanceRequestsCentre-Brhm91-R.js",
+    "name": "FinanceRequestsCentre",
+    "src": "src/components/FinanceRequestsCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/FinancialControlCentre.tsx": {
+    "file": "assets/FinancialControlCentre-CXMoeyej.js",
+    "name": "FinancialControlCentre",
+    "src": "src/components/FinancialControlCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/FinancialReportDesigner.tsx": {
+    "file": "assets/FinancialReportDesigner-9P5htgbJ.js",
+    "name": "FinancialReportDesigner",
+    "src": "src/components/FinancialReportDesigner.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/FinancialReportingCentre.tsx": {
+    "file": "assets/FinancialReportingCentre-DWupidVQ.js",
+    "name": "FinancialReportingCentre",
+    "src": "src/components/FinancialReportingCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/GlReview.tsx": {
+    "file": "assets/GlReview-Dx7DzO3W.js",
+    "name": "GlReview",
+    "src": "src/components/GlReview.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_centre-Ccr-FIsW.js",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/GovernanceCentre.tsx": {
+    "file": "assets/GovernanceCentre-Db2PwU5h.js",
+    "name": "GovernanceCentre",
+    "src": "src/components/GovernanceCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_centre-Ccr-FIsW.js",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/HRGovernanceCentre.tsx": {
+    "file": "assets/HRGovernanceCentre-SOCWZkwq.js",
+    "name": "HRGovernanceCentre",
+    "src": "src/components/HRGovernanceCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/InvestmentPortfolio.tsx": {
+    "file": "assets/InvestmentPortfolio-BDQnxCVa.js",
+    "name": "InvestmentPortfolio",
+    "src": "src/components/InvestmentPortfolio.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_centre-Ccr-FIsW.js",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/LayoutDesigner.tsx": {
+    "file": "assets/LayoutDesigner-Dmd1Hacd.js",
+    "name": "LayoutDesigner",
+    "src": "src/components/LayoutDesigner.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/LeaveManagementCentre.tsx": {
+    "file": "assets/LeaveManagementCentre-laiAlme6.js",
+    "name": "LeaveManagementCentre",
+    "src": "src/components/LeaveManagementCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/MergeRecords.tsx": {
+    "file": "assets/MergeRecords-D2EOx5tL.js",
+    "name": "MergeRecords",
+    "src": "src/components/MergeRecords.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/MigrationCentre.tsx": {
+    "file": "assets/MigrationCentre-Dod7bwAt.js",
+    "name": "MigrationCentre",
+    "src": "src/components/MigrationCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/NotificationAutomationCentre.tsx": {
+    "file": "assets/NotificationAutomationCentre-BimstBxL.js",
+    "name": "NotificationAutomationCentre",
+    "src": "src/components/NotificationAutomationCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/OperationalCentre.tsx": {
+    "file": "assets/OperationalCentre-IRx3jnpl.js",
+    "name": "OperationalCentre",
+    "src": "src/components/OperationalCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/PeopleAccess.tsx": {
+    "file": "assets/PeopleAccess-BhHTgAoY.js",
+    "name": "PeopleAccess",
+    "src": "src/components/PeopleAccess.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/PortalAccess.tsx": {
+    "file": "assets/PortalAccess-B5WAfrg3.js",
+    "name": "PortalAccess",
+    "src": "src/components/PortalAccess.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/RecruitmentCentre.tsx": {
+    "file": "assets/RecruitmentCentre-C_sT0Xpg.js",
+    "name": "RecruitmentCentre",
+    "src": "src/components/RecruitmentCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/RolePermissionManager.tsx": {
+    "file": "assets/RolePermissionManager-CpLMJsFB.js",
+    "name": "RolePermissionManager",
+    "src": "src/components/RolePermissionManager.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/RuleStudio.tsx": {
+    "file": "assets/RuleStudio-DKDT9JOU.js",
+    "name": "RuleStudio",
+    "src": "src/components/RuleStudio.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/ShortcutHub.tsx": {
+    "file": "assets/ShortcutHub-b9kFwmdU.js",
+    "name": "ShortcutHub",
+    "src": "src/components/ShortcutHub.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/SupportDesk.tsx": {
+    "file": "assets/SupportDesk-B89otr1p.js",
+    "name": "SupportDesk",
+    "src": "src/components/SupportDesk.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_centre-Ccr-FIsW.js",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/SystemHealth.tsx": {
+    "file": "assets/SystemHealth-bla8jK94.js",
+    "name": "SystemHealth",
+    "src": "src/components/SystemHealth.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/TaxCentre.tsx": {
+    "file": "assets/TaxCentre-hsOiEASo.js",
+    "name": "TaxCentre",
+    "src": "src/components/TaxCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/TodoList.tsx": {
+    "file": "assets/TodoList-W6OCTj0r.js",
+    "name": "TodoList",
+    "src": "src/components/TodoList.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/TrainingCentre.tsx": {
+    "file": "assets/TrainingCentre-Du2EbCkP.js",
+    "name": "TrainingCentre",
+    "src": "src/components/TrainingCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/TreasuryCentre.tsx": {
+    "file": "assets/TreasuryCentre-CTDmv9Lp.js",
+    "name": "TreasuryCentre",
+    "src": "src/components/TreasuryCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/UpdateCentre.tsx": {
+    "file": "assets/UpdateCentre-B2kbGyPq.js",
+    "name": "UpdateCentre",
+    "src": "src/components/UpdateCentre.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/components/WorkspaceDesigner.tsx": {
+    "file": "assets/WorkspaceDesigner-Cdek7JpM.js",
+    "name": "WorkspaceDesigner",
+    "src": "src/components/WorkspaceDesigner.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  },
+  "src/portal/EmployeePages.tsx": {
+    "file": "assets/EmployeePages-DKmPDNuR.js",
+    "name": "EmployeePages",
+    "src": "src/portal/EmployeePages.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_react-Cs6DZD4Z.js",
+      "_PortalApp-DrtwZMMx.js",
+      "index.html",
+      "_react-dom-yki-vDcg.js"
+    ]
+  }
+}

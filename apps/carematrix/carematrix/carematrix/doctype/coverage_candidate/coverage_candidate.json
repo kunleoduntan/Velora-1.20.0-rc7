@@ -1,0 +1,107 @@
+{
+  "name": "Coverage Candidate",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "employee",
+      "fieldtype": "Data",
+      "label": "Employee",
+      "required": true,
+      "in_list_view": true,
+      "description": "Optional ERP reference: Employee. Validate in the active backend."
+    },
+    {
+      "fieldname": "employee_name",
+      "fieldtype": "Data",
+      "label": "Employee Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "qualification_match",
+      "fieldtype": "Float",
+      "label": "Qualification Match %"
+    },
+    {
+      "fieldname": "availability_status",
+      "fieldtype": "Select",
+      "label": "Availability Status",
+      "options": [
+        "Available",
+        "Possibly Available",
+        "Not Available",
+        "Unknown"
+      ]
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notified",
+      "fieldtype": "Check",
+      "label": "Notified",
+      "default": 0
+    },
+    {
+      "fieldname": "notification_sent_time",
+      "fieldtype": "Datetime",
+      "label": "Notification Sent Time"
+    },
+    {
+      "fieldname": "section_break_3",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "response",
+      "fieldtype": "Select",
+      "label": "Response",
+      "options": [
+        "No Response",
+        "Accepted",
+        "Declined"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "response_datetime",
+      "fieldtype": "Datetime",
+      "label": "Response Date/Time"
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "reason_for_decline",
+      "fieldtype": "Text",
+      "label": "Reason for Decline",
+      "depends_on": "eval:doc.response=='Declined'"
+    },
+    {
+      "fieldname": "section_break_5",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "priority_ranking",
+      "fieldtype": "Int",
+      "label": "Priority Ranking"
+    },
+    {
+      "fieldname": "section_break_6",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

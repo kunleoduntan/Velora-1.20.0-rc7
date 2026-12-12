@@ -1,0 +1,36 @@
+{
+  "name": "Group Life Member",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "member_reference",
+      "label": "Member Reference",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "age",
+      "label": "Age",
+      "fieldtype": "Int",
+      "required": true
+    },
+    {
+      "fieldname": "death_benefit",
+      "label": "Death Benefit",
+      "fieldtype": "Currency",
+      "required": true
+    },
+    {
+      "fieldname": "estimated_annual_premium",
+      "label": "Estimated Annual Premium",
+      "fieldtype": "Currency",
+      "required": false,
+      "read_only": true
+    }
+  ],
+  "permissions": []
+}

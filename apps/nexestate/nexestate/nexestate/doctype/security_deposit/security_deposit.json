@@ -1,0 +1,171 @@
+{
+ "name": "Security Deposit",
+ "module": "NexEstate",
+ "autoname": "series:NEX-SECURITY_DEPOSIT.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "lease",
+   "fieldtype": "Link",
+   "label": "Lease Agreement",
+   "options": "Lease Agreement",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "tenant",
+   "fieldtype": "Link",
+   "label": "Tenant",
+   "options": "Tenant",
+   "read_only": true,
+   "in_list_view": true,
+   "required": true
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property",
+   "read_only": true,
+   "required": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Deposit Amount (NGN)",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "date_received",
+   "fieldtype": "Date",
+   "label": "Date Received",
+   "required": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Held\nPartially Refunded\nFully Refunded\nForfeited",
+   "in_list_view": true,
+   "default": "Held",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_refund",
+   "fieldtype": "Section Break",
+   "label": "Refund"
+  },
+  {
+   "fieldname": "refunded_amount",
+   "fieldtype": "Currency",
+   "label": "Refunded Amount",
+   "default": 0,
+   "read_only": true
+  },
+  {
+   "fieldname": "refund_date",
+   "fieldtype": "Date",
+   "label": "Refund Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "forfeiture_reason",
+   "fieldtype": "Text",
+   "label": "Forfeiture Reason",
+   "read_only": true
+  },
+  {
+   "fieldname": "erp_customer",
+   "fieldtype": "Data",
+   "label": "ERP Customer"
+  },
+  {
+   "fieldname": "bank_account",
+   "fieldtype": "Data",
+   "label": "ERP Bank Account"
+  },
+  {
+   "fieldname": "payment_method",
+   "fieldtype": "Select",
+   "label": "Payment Method",
+   "options": "Bank Transfer\nCash\nCheque\nCard\nMobile Money\nOther",
+   "default": "Bank Transfer"
+  },
+  {
+   "fieldname": "payment_reference",
+   "fieldtype": "Data",
+   "label": "Payment Reference"
+  },
+  {
+   "fieldname": "applied_amount",
+   "fieldtype": "Currency",
+   "label": "Applied to Rent",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "receipt",
+   "fieldtype": "Data",
+   "label": "ERP Receipt",
+   "read_only": true,
+   "hidden": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Landlord And Deposit Accounting User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Landlord And Deposit Accounting Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

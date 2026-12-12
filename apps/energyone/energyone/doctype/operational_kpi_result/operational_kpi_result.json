@@ -1,0 +1,128 @@
+{
+ "doctype": "DocType",
+ "name": "Operational KPI Result",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 31 Operational Performance & KPI Engine",
+ "fields": [
+  {
+   "fieldname": "kpi_definition",
+   "label": "KPI Definition",
+   "fieldtype": "Link",
+   "options": "Operational KPI Definition"
+  },
+  {
+   "fieldname": "period_start",
+   "label": "Period Start",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "period_end",
+   "label": "Period End",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "facility",
+   "label": "Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "actual_value",
+   "label": "Actual Value",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "target_value",
+   "label": "Target Value",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "variance",
+   "label": "Variance",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "variance_percent",
+   "label": "Variance Percent",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "performance_status",
+   "label": "Performance Status",
+   "fieldtype": "Select",
+   "options": "Not Evaluated\nOn Target\nWarning\nCritical"
+  },
+  {
+   "fieldname": "calculated_at",
+   "label": "Calculated At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "source_count",
+   "label": "Source Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "calculation_details",
+   "label": "Calculation Details",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

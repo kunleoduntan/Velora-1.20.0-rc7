@@ -1,0 +1,17 @@
+{
+  "name": "Applicable Department",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "department",
+      "fieldtype": "Data",
+      "label": "Department",
+      "required": true,
+      "in_list_view": true,
+      "description": "Optional ERP reference: Department. Validate in the active backend."
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

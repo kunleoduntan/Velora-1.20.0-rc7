@@ -1,0 +1,46 @@
+{
+  "name": "Consultation Clinical Note",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "section_title",
+      "fieldtype": "Select",
+      "label": "Section",
+      "options": [
+        "Chief Complaint",
+        "History of Present Illness",
+        "Review of Systems",
+        "Physical Examination",
+        "Assessment",
+        "Plan",
+        "Patient Education",
+        "Follow-up Instructions",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "content",
+      "fieldtype": "Text",
+      "label": "Content",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "note_type",
+      "fieldtype": "Select",
+      "label": "Note Type",
+      "options": [
+        "Progress Note",
+        "Consultation Note",
+        "SOAP Note",
+        "Admission Note",
+        "Discharge Note"
+      ]
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

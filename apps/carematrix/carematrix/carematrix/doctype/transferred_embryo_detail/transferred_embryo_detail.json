@@ -1,0 +1,139 @@
+{
+  "name": "Transferred Embryo Detail",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "embryo_id",
+      "fieldtype": "Data",
+      "label": "Embryo ID",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "embryo_stage",
+      "fieldtype": "Select",
+      "label": "Embryo Stage",
+      "options": [
+        "Day 2 (2-4 cell)",
+        "Day 3 (6-8 cell)",
+        "Day 5 Blastocyst",
+        "Day 6 Blastocyst"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "embryo_grade",
+      "fieldtype": "Data",
+      "label": "Embryo Grade (e.g., 5AA, Grade A)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quality_ranking",
+      "fieldtype": "Select",
+      "label": "Quality Ranking",
+      "options": [
+        "Top Quality",
+        "Good Quality",
+        "Fair Quality",
+        "Poor Quality"
+      ]
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break",
+      "label": "Day 3 Details"
+    },
+    {
+      "fieldname": "cell_count",
+      "fieldtype": "Int",
+      "label": "Cell Count",
+      "depends_on": "eval:doc.embryo_stage.includes('Day 2') || doc.embryo_stage.includes('Day 3')"
+    },
+    {
+      "fieldname": "expansion_stage",
+      "fieldtype": "Select",
+      "label": "Expansion Stage (for Blastocyst)",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "icm_grade",
+      "fieldtype": "Select",
+      "label": "ICM Grade",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "depends_on": "eval:doc.embryo_stage.includes('Blastocyst')"
+    },
+    {
+      "fieldname": "te_grade",
+      "fieldtype": "Select",
+      "label": "TE Grade",
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "depends_on": "eval:doc.embryo_stage.includes('Blastocyst')"
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break",
+      "label": "Transfer Details"
+    },
+    {
+      "fieldname": "assisted_hatching",
+      "fieldtype": "Check",
+      "label": "Assisted Hatching Performed",
+      "default": 0
+    },
+    {
+      "fieldname": "position_in_catheter",
+      "fieldtype": "Select",
+      "label": "Position in Catheter",
+      "options": [
+        "First",
+        "Second",
+        "Third"
+      ]
+    },
+    {
+      "fieldname": "column_break_5",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "transfer_order",
+      "fieldtype": "Int",
+      "label": "Transfer Order (1, 2, 3...)"
+    },
+    {
+      "fieldname": "section_break_6",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

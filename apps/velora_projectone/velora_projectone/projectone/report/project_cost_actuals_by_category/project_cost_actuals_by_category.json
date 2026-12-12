@@ -1,0 +1,43 @@
+{
+ "name": "Project Cost Actuals by Category",
+ "module": "Finance",
+ "type": "summary",
+ "ref_doctype": "Project Cost Actual",
+ "roles": [
+  "System Manager",
+  "ProjectOne Viewer",
+  "ProjectOne Administrator"
+ ],
+ "description": "Actual cost by cost category.",
+ "group_by": [
+  "cost_category"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "amount",
+   "label": "Cost"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "posting_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "posting_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "posting_date",
+   "op": "<="
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Rent Waiver",
+  "module": "NexEstate",
+  "autoname": "series:NEX-RENT_WAIVER.#####",
+  "istable": false,
+  "is_submittable": true,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "lease",
+      "fieldtype": "Link",
+      "label": "Lease Agreement",
+      "options": "Lease Agreement",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rent_invoice",
+      "fieldtype": "Link",
+      "label": "Rent Invoice",
+      "options": "Rent Invoice",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "waiver_amount",
+      "fieldtype": "Currency",
+      "label": "Waiver Amount (NGN)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Pending\nApproved\nRejected",
+      "read_only": true,
+      "in_list_view": true,
+      "default": "Pending"
+    },
+    {
+      "fieldname": "approved_by",
+      "fieldtype": "Data",
+      "label": "Approved By",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "reason",
+      "fieldtype": "Text",
+      "label": "Reason",
+      "required": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

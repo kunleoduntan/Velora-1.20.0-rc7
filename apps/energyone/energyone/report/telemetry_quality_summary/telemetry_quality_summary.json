@@ -1,0 +1,22 @@
+{
+  "name": "Telemetry Quality Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Telemetry Measurement Record",
+  "description": "Telemetry data quality and range exception summary by point.",
+  "group_by": [
+    "data_point",
+    "quality_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Measurements"
+    },
+    {
+      "fn": "sum",
+      "field": "measured_value",
+      "label": "Measured Value Sum"
+    }
+  ]
+}

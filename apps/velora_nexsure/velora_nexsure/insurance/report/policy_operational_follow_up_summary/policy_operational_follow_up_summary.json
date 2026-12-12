@@ -1,0 +1,20 @@
+{
+  "name": "Policy Operational Follow Up Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Policy Operational Follow Up",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "source_category",
+    "processing_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records",
+      "alias": "record_count"
+    }
+  ]
+}

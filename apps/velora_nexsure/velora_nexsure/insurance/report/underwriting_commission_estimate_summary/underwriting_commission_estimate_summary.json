@@ -1,0 +1,19 @@
+{
+  "name": "Underwriting Commission Estimate Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Underwriting Commission Estimate",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "currency"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records",
+      "alias": "record_count"
+    }
+  ]
+}

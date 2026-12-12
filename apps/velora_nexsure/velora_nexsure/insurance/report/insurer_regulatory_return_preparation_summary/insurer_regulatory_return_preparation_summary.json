@@ -1,0 +1,19 @@
+{
+  "name": "Insurer Regulatory Return Preparation Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Insurer Regulatory Return",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "regulator"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records",
+      "alias": "record_count"
+    }
+  ]
+}

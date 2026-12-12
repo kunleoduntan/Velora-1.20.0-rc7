@@ -1,0 +1,150 @@
+{
+ "name": "Programme",
+ "module": "GovernmentOne",
+ "autoname": "field:programme_code",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "programme_name",
+   "fieldtype": "Data",
+   "label": "Programme Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "programme_code",
+   "fieldtype": "Data",
+   "label": "Programme Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "programme_type",
+   "fieldtype": "Select",
+   "label": "Programme Type",
+   "options": [
+    "Sector",
+    "Programme",
+    "Sub-Programme",
+    "Activity"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "mda",
+   "fieldtype": "Link",
+   "label": "MDA",
+   "options": "MDA",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "cb_p1",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "parent_programme",
+   "fieldtype": "Link",
+   "label": "Parent Programme",
+   "options": "Programme"
+  },
+  {
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group"
+  },
+  {
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": 1
+  },
+  {
+   "fieldname": "functional_classification",
+   "fieldtype": "Link",
+   "label": "Functional Classification",
+   "options": "Classification"
+  },
+  {
+   "fieldname": "sb_detail",
+   "fieldtype": "Section Break",
+   "label": "Detail"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  },
+  {
+   "fieldname": "cb_p2",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "objective",
+   "fieldtype": "Text",
+   "label": "Objective"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "create": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "GovernmentOne Institutional Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Institutional Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

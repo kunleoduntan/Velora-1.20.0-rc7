@@ -1,0 +1,205 @@
+[
+ {
+  "id": "governance",
+  "title": "Governance",
+  "blurb": "Board, meetings, compliance, filings and sustainability reporting",
+  "icon": "grid",
+  "color": "#7c3aed",
+  "groups": [
+   {
+    "name": "Settings and set-up",
+    "doctypes": [
+     "GHG Inventory Setting",
+     "GWP Set",
+     "Governance Automation Configuration",
+     "Governance Automation Execution",
+     "Governance Exception Configuration",
+     "Governance Settings",
+     "Sustainability Settings",
+     "XBRL Export Setting",
+     "Governance Event Type"
+    ]
+   },
+   {
+    "name": "Meetings and resolutions",
+    "doctypes": [
+     "Board Meeting",
+     "Board Meeting Minutes",
+     "Board Resolution",
+     "Board Resolution Type",
+     "Governance Calendar Event",
+     "Governance Meeting Type",
+     "Meeting Decision Type"
+    ]
+   },
+   {
+    "name": "Board evaluation and succession",
+    "doctypes": [
+     "Board Evaluation",
+     "Board Evaluation Template",
+     "Board Succession Plan"
+    ]
+   },
+   {
+    "name": "Board and committees",
+    "doctypes": [
+     "Board",
+     "Board Action",
+     "Board Action Type",
+     "Board Agenda Category",
+     "Board Appointment",
+     "Board Appointment Type",
+     "Board Committee",
+     "Board Committee Charter",
+     "Board Committee Type",
+     "Board Member",
+     "Board Pack",
+     "Board Paper",
+     "Board Paper Type",
+     "Board Skills Matrix",
+     "Board Type"
+    ]
+   },
+   {
+    "name": "Directors and skills",
+    "doctypes": [
+     "Conflict of Interest Declaration",
+     "Director Classification",
+     "Director Independence Status",
+     "Director Training Record",
+     "Governance Skill",
+     "Governance Skill Category",
+     "Governance Skill Level",
+     "Related Party Interest"
+    ]
+   },
+   {
+    "name": "Policies and compliance",
+    "doctypes": [
+     "Code Compliance Assessment",
+     "Compliance Assessment",
+     "Disclosure Applicability",
+     "Governance Code",
+     "Governance Control",
+     "Governance Exception",
+     "Governance Exception Activity",
+     "Governance Obligation",
+     "Governance Policy",
+     "Governance Policy Type"
+    ]
+   },
+   {
+    "name": "Risk",
+    "doctypes": [
+     "Governance Risk"
+    ]
+   },
+   {
+    "name": "Regulatory and filings",
+    "doctypes": [
+     "Annual Return",
+     "Corporate Event",
+     "Corporate Event Type",
+     "Corporate Filing",
+     "Filing Requirement",
+     "Regulatory Authority",
+     "Regulatory Correspondence",
+     "Regulatory Requirement",
+     "Statutory Register",
+     "Statutory Register Type"
+    ]
+   },
+   {
+    "name": "Entities and shareholders",
+    "doctypes": [
+     "Governance Entity",
+     "Governance Entity Type",
+     "Share Class",
+     "Shareholder",
+     "Shareholder Register"
+    ]
+   },
+   {
+    "name": "Stakeholders",
+    "doctypes": [
+     "Stakeholder",
+     "Stakeholder Engagement",
+     "Stakeholder Type"
+    ]
+   },
+   {
+    "name": "Greenhouse gas and emissions",
+    "doctypes": [
+     "Climate Scenario Analysis",
+     "Emission Factor",
+     "Emission Source",
+     "Emission Source Category",
+     "GHG Calculation",
+     "Spend Emission Rule"
+    ]
+   },
+   {
+    "name": "SASB",
+    "doctypes": [
+     "SASB Adoption",
+     "SASB Industry",
+     "SASB Metric",
+     "SASB Metric Response"
+    ]
+   },
+   {
+    "name": "Sustainability reports",
+    "doctypes": [
+     "Sustainability Report",
+     "Sustainability Report Content Block",
+     "Sustainability Report Export Template",
+     "Sustainability Report Generation Log",
+     "Sustainability Report Publication",
+     "Sustainability Report Review",
+     "Sustainability Report Review Issue",
+     "Sustainability Report Revision",
+     "Sustainability Reporting Period",
+     "Sustainability Reporting Run"
+    ]
+   },
+   {
+    "name": "Sustainability data and assurance",
+    "doctypes": [
+     "Materiality Assessment",
+     "Sustainability Assurance",
+     "Sustainability Data Collection Task",
+     "Sustainability Data Point",
+     "Sustainability Data Quality",
+     "Sustainability Metric",
+     "Sustainability Metric Category",
+     "Sustainability Unit",
+     "Taxonomy Concept Map"
+    ]
+   },
+   {
+    "name": "Sustainability strategy",
+    "doctypes": [
+     "Sustainability Disclosure",
+     "Sustainability Disclosure Assessment",
+     "Sustainability Disclosure Type",
+     "Sustainability Framework",
+     "Sustainability Initiative",
+     "Sustainability Initiative Category",
+     "Sustainability Opportunity",
+     "Sustainability Opportunity Category",
+     "Sustainability Risk",
+     "Sustainability Risk Category",
+     "Sustainability Standard",
+     "Sustainability Target",
+     "Sustainability Topic"
+    ]
+   },
+   {
+    "name": "Activity feed",
+    "doctypes": [
+     "Activity Feed Run"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Trace Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Operational Trace",
+  "description": "Operational trace completion and failure summary.",
+  "type": "summary",
+  "group_by": [
+    "trace_status",
+    "source_operation"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+ "clinical": {
+  "split": {
+   "Setup & reference": [
+    [
+     "Templates",
+     [
+      "template"
+     ]
+    ],
+    [
+     "Care plans and pathways",
+     [
+      "protocol",
+      "pathway",
+      "care plan",
+      "care team",
+      "follow-up"
+     ]
+    ],
+    [
+     "Diagnosis and scoring",
+     [
+      "diagnosis",
+      "score",
+      "symptom",
+      "result",
+      "body part",
+      "procedure"
+     ]
+    ],
+    [
+     "Patient records",
+     [
+      "patient",
+      "documentation"
+     ]
+    ]
+   ]
+  }
+ },
+ "specialty": {
+  "split": {
+   "Daily operations": [
+    [
+     "Therapy sessions",
+     [
+      "therapy",
+      "rehabilitation"
+     ]
+    ],
+    [
+     "Dialysis and oncology",
+     [
+      "dialysis",
+      "chemotherapy"
+     ]
+    ],
+    [
+     "Fertility",
+     [
+      "fertility",
+      "embryology"
+     ]
+    ],
+    [
+     "Virtual and remote care",
+     [
+      "virtual",
+      "remote"
+     ]
+    ]
+   ]
+  }
+ }
+}

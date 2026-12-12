@@ -1,0 +1,207 @@
+{
+ "name": "Well Test Record",
+ "module": "EnergyOne",
+ "description": "Upstream operational well test record record. Not a commercial or accounting transaction.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "well",
+   "fieldtype": "Link",
+   "label": "Well",
+   "options": "Well Operational Profile",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_date",
+   "fieldtype": "Date",
+   "label": "Test Date",
+   "required": true
+  },
+  {
+   "fieldname": "test_start",
+   "fieldtype": "Data",
+   "label": "Test Start Date/Time"
+  },
+  {
+   "fieldname": "test_end",
+   "fieldtype": "Data",
+   "label": "Test End Date/Time"
+  },
+  {
+   "fieldname": "test_duration_hours",
+   "fieldtype": "Float",
+   "label": "Test Duration Hours",
+   "required": true,
+   "precision": 2
+  },
+  {
+   "fieldname": "test_method",
+   "fieldtype": "Select",
+   "label": "Test Method",
+   "required": true,
+   "options": "Separator Test\nMultiphase Meter\nProduction Test\nOther"
+  },
+  {
+   "fieldname": "oil_volume",
+   "fieldtype": "Float",
+   "label": "Test Oil Volume",
+   "required": true,
+   "precision": 3
+  },
+  {
+   "fieldname": "gas_volume",
+   "fieldtype": "Float",
+   "label": "Test Gas Volume",
+   "default": 0,
+   "precision": 3
+  },
+  {
+   "fieldname": "water_volume",
+   "fieldtype": "Float",
+   "label": "Test Water Volume",
+   "default": 0,
+   "precision": 3
+  },
+  {
+   "fieldname": "oil_volume_unit",
+   "fieldtype": "Select",
+   "label": "Oil Volume Unit",
+   "required": true,
+   "options": "m3\nbbl"
+  },
+  {
+   "fieldname": "gas_volume_unit",
+   "fieldtype": "Select",
+   "label": "Gas Volume Unit",
+   "required": true,
+   "options": "scf\nSm3"
+  },
+  {
+   "fieldname": "water_volume_unit",
+   "fieldtype": "Select",
+   "label": "Water Volume Unit",
+   "required": true,
+   "options": "m3\nbbl"
+  },
+  {
+   "fieldname": "oil_rate",
+   "fieldtype": "Float",
+   "label": "Oil Rate",
+   "precision": 3
+  },
+  {
+   "fieldname": "water_cut_percent",
+   "fieldtype": "Float",
+   "label": "Water Cut %",
+   "precision": 2
+  },
+  {
+   "fieldname": "pressure_reference",
+   "fieldtype": "Data",
+   "label": "Pressure Reference"
+  },
+  {
+   "fieldname": "temperature_reference",
+   "fieldtype": "Data",
+   "label": "Temperature Reference"
+  },
+  {
+   "fieldname": "test_result",
+   "fieldtype": "Select",
+   "label": "Test Result",
+   "options": "Valid\nInvalid\nException",
+   "default": "Valid",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "exception_reason",
+   "fieldtype": "Text",
+   "label": "Exception Reason"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Upstream Operations Well Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Upstream Operations Well Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Upstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:WEL-.YYYY.-.#####"
+}

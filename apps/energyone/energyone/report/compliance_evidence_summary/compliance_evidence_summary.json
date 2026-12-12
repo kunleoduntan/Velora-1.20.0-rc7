@@ -1,0 +1,17 @@
+{
+  "name": "Compliance Evidence Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Compliance Evidence Record",
+  "description": "Compliance Evidence Record operational summary.",
+  "group_by": [
+    "evidence_type",
+    "verified"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Evidence Records"
+    }
+  ]
+}

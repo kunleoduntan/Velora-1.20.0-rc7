@@ -1,0 +1,78 @@
+{
+  "name": "Nursing Task Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "task_description",
+      "fieldtype": "Data",
+      "label": "Task Description",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "task_type",
+      "fieldtype": "Select",
+      "label": "Task Type",
+      "options": [
+        "Vital Signs",
+        "Medication",
+        "Wound Care",
+        "Turning/Repositioning",
+        "Bath/Hygiene",
+        "Intake/Output",
+        "Assessment",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Select",
+      "label": "Frequency",
+      "options": [
+        "Once",
+        "Every 2 hours",
+        "Every 4 hours",
+        "Every 6 hours",
+        "Every 8 hours",
+        "Every 12 hours",
+        "Daily",
+        "BID",
+        "TID",
+        "QID",
+        "PRN"
+      ]
+    },
+    {
+      "fieldname": "scheduled_time",
+      "fieldtype": "Data",
+      "label": "Scheduled Time",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "completed",
+      "fieldtype": "Check",
+      "label": "Completed",
+      "in_list_view": true,
+      "default": 0
+    },
+    {
+      "fieldname": "completed_by",
+      "fieldtype": "Data",
+      "label": "Completed By"
+    },
+    {
+      "fieldname": "completion_time",
+      "fieldtype": "Datetime",
+      "label": "Completion Time"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

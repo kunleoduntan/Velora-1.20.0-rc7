@@ -1,0 +1,30 @@
+[
+ {
+  "name": "Auditor",
+  "description": "Role used by velora_projectone permissions"
+ },
+ {
+  "name": "Finance Manager",
+  "description": "Role used by velora_projectone permissions"
+ },
+ {
+  "name": "Project Finance Integration",
+  "description": "Role used by velora_projectone permissions"
+ },
+ {
+  "name": "Project Manager",
+  "description": "Role used by velora_projectone permissions"
+ },
+ {
+  "name": "Project User",
+  "description": "Role used by velora_projectone permissions"
+ },
+ {
+  "name": "ProjectOne Viewer",
+  "description": "Read-only access to everything in ProjectOne"
+ },
+ {
+  "name": "ProjectOne Administrator",
+  "description": "Full access to everything in ProjectOne"
+ }
+]

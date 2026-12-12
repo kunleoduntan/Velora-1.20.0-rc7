@@ -1,0 +1,710 @@
+{
+ "name": "Triage Assessment",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "assessment_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "emergency_visit",
+   "fieldtype": "Link",
+   "label": "Emergency Visit",
+   "options": "Emergency Visit",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "assessment_date",
+   "fieldtype": "Date",
+   "label": "Assessment Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "assessment_time",
+   "fieldtype": "Data",
+   "label": "Assessment Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "triaged_by",
+   "fieldtype": "Link",
+   "label": "Triaged By",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "triage_category_tab",
+   "fieldtype": "Tab Break",
+   "label": "Triage Category"
+  },
+  {
+   "fieldname": "category_section",
+   "fieldtype": "Section Break",
+   "label": "Triage Priority"
+  },
+  {
+   "fieldname": "triage_category",
+   "fieldtype": "Select",
+   "label": "Triage Category",
+   "options": [
+    "Resuscitation (Red)",
+    "Emergent (Orange)",
+    "Urgent (Yellow)",
+    "Less Urgent (Green)",
+    "Non-Urgent (Blue)"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "triage_color",
+   "fieldtype": "Select",
+   "label": "Triage Color",
+   "options": [
+    "Red",
+    "Orange",
+    "Yellow",
+    "Green",
+    "Blue"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "expected_wait_time",
+   "fieldtype": "Int",
+   "label": "Expected Wait Time (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reassessment_required",
+   "fieldtype": "Check",
+   "label": "Reassessment Required",
+   "default": 0
+  },
+  {
+   "fieldname": "reassessment_interval",
+   "fieldtype": "Int",
+   "label": "Reassessment Interval (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "chief_complaint_tab",
+   "fieldtype": "Tab Break",
+   "label": "Chief Complaint"
+  },
+  {
+   "fieldname": "complaint_section",
+   "fieldtype": "Section Break",
+   "label": "Presenting Complaint"
+  },
+  {
+   "fieldname": "chief_complaint",
+   "fieldtype": "Text",
+   "label": "Chief Complaint",
+   "required": true
+  },
+  {
+   "fieldname": "onset_time",
+   "fieldtype": "Datetime",
+   "label": "Onset Time"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "label": "Severity",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Life-Threatening"
+   ]
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Data",
+   "label": "Duration"
+  },
+  {
+   "fieldname": "vital_signs_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "vitals_section",
+   "fieldtype": "Section Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature (°C)",
+   "mandatory_depends_on": "eval:!(doc.triage_category||\"\").startsWith(\"Resuscitation\") && !doc.cardiac_arrest && !doc.respiratory_arrest"
+  },
+  {
+   "fieldname": "blood_pressure_systolic",
+   "fieldtype": "Int",
+   "label": "BP Systolic (mmHg)",
+   "mandatory_depends_on": "eval:!(doc.triage_category||\"\").startsWith(\"Resuscitation\") && !doc.cardiac_arrest && !doc.respiratory_arrest"
+  },
+  {
+   "fieldname": "blood_pressure_diastolic",
+   "fieldtype": "Int",
+   "label": "BP Diastolic (mmHg)",
+   "mandatory_depends_on": "eval:!(doc.triage_category||\"\").startsWith(\"Resuscitation\") && !doc.cardiac_arrest && !doc.respiratory_arrest"
+  },
+  {
+   "fieldname": "pulse",
+   "fieldtype": "Int",
+   "label": "Pulse (bpm)",
+   "mandatory_depends_on": "eval:!(doc.triage_category||\"\").startsWith(\"Resuscitation\") && !doc.cardiac_arrest && !doc.respiratory_arrest"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Respiratory Rate (/min)",
+   "mandatory_depends_on": "eval:!(doc.triage_category||\"\").startsWith(\"Resuscitation\") && !doc.cardiac_arrest && !doc.respiratory_arrest"
+  },
+  {
+   "fieldname": "spo2",
+   "fieldtype": "Int",
+   "label": "SpO2 (%)",
+   "mandatory_depends_on": "eval:!(doc.triage_category||\"\").startsWith(\"Resuscitation\") && !doc.cardiac_arrest && !doc.respiratory_arrest"
+  },
+  {
+   "fieldname": "pain_score",
+   "fieldtype": "Int",
+   "label": "Pain Score (0-10)"
+  },
+  {
+   "fieldname": "gcs_score",
+   "fieldtype": "Int",
+   "label": "GCS Score (3-15)"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "ABCDE Assessment"
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Primary Assessment"
+  },
+  {
+   "fieldname": "airway_status",
+   "fieldtype": "Select",
+   "label": "Airway Status",
+   "options": [
+    "Patent",
+    "Compromised",
+    "Obstructed"
+   ]
+  },
+  {
+   "fieldname": "breathing_status",
+   "fieldtype": "Select",
+   "label": "Breathing Status",
+   "options": [
+    "Normal",
+    "Labored",
+    "Respiratory Distress",
+    "Respiratory Failure"
+   ]
+  },
+  {
+   "fieldname": "circulation_status",
+   "fieldtype": "Select",
+   "label": "Circulation Status",
+   "options": [
+    "Stable",
+    "Tachycardia",
+    "Bradycardia",
+    "Hypotension",
+    "Shock"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "disability_assessment",
+   "fieldtype": "Text",
+   "label": "Disability Assessment"
+  },
+  {
+   "fieldname": "exposure_findings",
+   "fieldtype": "Text",
+   "label": "Exposure Findings"
+  },
+  {
+   "fieldname": "risk_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Risk Assessment"
+  },
+  {
+   "fieldname": "risk_section",
+   "fieldtype": "Section Break",
+   "label": "Risk Factors"
+  },
+  {
+   "fieldname": "fall_risk",
+   "fieldtype": "Select",
+   "label": "Fall Risk",
+   "options": [
+    "Low",
+    "Moderate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "infection_risk",
+   "fieldtype": "Select",
+   "label": "Infection Risk",
+   "options": [
+    "Low",
+    "Moderate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "suicide_risk",
+   "fieldtype": "Select",
+   "label": "Suicide Risk",
+   "options": [
+    "None",
+    "Low",
+    "Moderate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "violence_risk",
+   "fieldtype": "Select",
+   "label": "Violence Risk",
+   "options": [
+    "None",
+    "Low",
+    "Moderate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "isolation_required",
+   "fieldtype": "Check",
+   "label": "Isolation Required",
+   "default": 0
+  },
+  {
+   "fieldname": "interventions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interventions"
+  },
+  {
+   "fieldname": "interventions_section",
+   "fieldtype": "Section Break",
+   "label": "Immediate Interventions"
+  },
+  {
+   "fieldname": "immediate_interventions",
+   "fieldtype": "Text",
+   "label": "Immediate Interventions"
+  },
+  {
+   "fieldname": "oxygen_administered",
+   "fieldtype": "Check",
+   "label": "Oxygen Administered",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "iv_access_obtained",
+   "fieldtype": "Check",
+   "label": "IV Access Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "monitoring_initiated",
+   "fieldtype": "Check",
+   "label": "Monitoring Initiated",
+   "default": 0
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "triage_notes",
+   "fieldtype": "Text",
+   "label": "Triage Notes"
+  },
+  {
+   "fieldname": "special_considerations",
+   "fieldtype": "Text",
+   "label": "Special Considerations"
+  },
+  {
+   "fieldname": "red_flags_section",
+   "fieldtype": "Section Break",
+   "label": "Red Flags"
+  },
+  {
+   "fieldname": "cardiac_arrest",
+   "fieldtype": "Check",
+   "label": "Cardiac Arrest"
+  },
+  {
+   "fieldname": "respiratory_arrest",
+   "fieldtype": "Check",
+   "label": "Respiratory Arrest"
+  },
+  {
+   "fieldname": "chest_pain",
+   "fieldtype": "Check",
+   "label": "Chest Pain"
+  },
+  {
+   "fieldname": "stroke_symptoms",
+   "fieldtype": "Check",
+   "label": "Stroke Symptoms"
+  },
+  {
+   "fieldname": "altered_consciousness",
+   "fieldtype": "Check",
+   "label": "Altered Consciousness"
+  },
+  {
+   "fieldname": "severe_pain",
+   "fieldtype": "Check",
+   "label": "Severe Pain"
+  },
+  {
+   "fieldname": "moderate_bleeding",
+   "fieldtype": "Check",
+   "label": "Significant Bleeding"
+  },
+  {
+   "fieldname": "persistent_vomiting",
+   "fieldtype": "Check",
+   "label": "Persistent Vomiting"
+  },
+  {
+   "fieldname": "avpu_score",
+   "fieldtype": "Select",
+   "label": "Consciousness (AVPU)",
+   "options": [
+    "Alert",
+    "Voice",
+    "Pain",
+    "Unresponsive"
+   ],
+   "default": "Alert"
+  },
+  {
+   "fieldname": "on_oxygen",
+   "fieldtype": "Check",
+   "label": "On Supplemental Oxygen"
+  },
+  {
+   "fieldname": "suggestion_section",
+   "fieldtype": "Section Break",
+   "label": "Suggested Category (decision support)"
+  },
+  {
+   "fieldname": "suggested_triage",
+   "fieldtype": "Select",
+   "label": "Suggested Category",
+   "options": [
+    "Resuscitation (Red)",
+    "Emergent (Orange)",
+    "Urgent (Yellow)",
+    "Less Urgent (Green)",
+    "Non-Urgent (Blue)"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "suggestion_reasons",
+   "fieldtype": "Text",
+   "label": "Because",
+   "read_only": true
+  },
+  {
+   "fieldname": "triage_override_reason",
+   "fieldtype": "Text",
+   "label": "Reason for a Less Urgent Category than Suggested",
+   "description": "Required when the category chosen is less urgent than the suggestion"
+  },
+  {
+   "fieldname": "esi_level",
+   "fieldtype": "Int",
+   "label": "Level (1 = most urgent)",
+   "read_only": true
+  },
+  {
+   "fieldname": "news2_proxy_score",
+   "fieldtype": "Int",
+   "label": "NEWS2",
+   "read_only": true
+  },
+  {
+   "fieldname": "shock_index",
+   "fieldtype": "Float",
+   "label": "Shock Index",
+   "read_only": true
+  },
+  {
+   "fieldname": "shock_severity",
+   "fieldtype": "Data",
+   "label": "Shock Index Band",
+   "read_only": true
+  },
+  {
+   "fieldname": "is_pediatric",
+   "fieldtype": "Check",
+   "label": "Child (under 16)",
+   "read_only": true
+  },
+  {
+   "fieldname": "pews_score",
+   "fieldtype": "Int",
+   "label": "Paediatric Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "pews_risk",
+   "fieldtype": "Data",
+   "label": "Paediatric Risk",
+   "read_only": true
+  },
+  {
+   "fieldname": "timing_patient_section",
+   "fieldtype": "Section Break",
+   "label": "Timing & Patient"
+  },
+  {
+   "fieldname": "triage_start_time",
+   "fieldtype": "Datetime",
+   "label": "Triage Started"
+  },
+  {
+   "fieldname": "arrival_datetime",
+   "fieldtype": "Datetime",
+   "label": "Arrived",
+   "read_only": true
+  },
+  {
+   "fieldname": "triage_response_minutes",
+   "fieldtype": "Int",
+   "label": "Door to Triage (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "known_allergies",
+   "fieldtype": "Text",
+   "label": "Known Allergies",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:TRIAGE-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Emergency & Trauma Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Emergency & Trauma Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Emergency & Trauma Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Emergency & Trauma Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

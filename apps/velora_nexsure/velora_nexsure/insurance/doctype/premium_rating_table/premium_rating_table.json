@@ -1,0 +1,99 @@
+{
+ "name": "Premium Rating Table",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-RATE-.#####",
+ "fields": [
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break",
+   "label": "Table Details",
+   "required": false
+  },
+  {
+   "fieldname": "table_name",
+   "label": "Table Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "insurance_product",
+   "label": "Underwriting Product",
+   "fieldtype": "Link",
+   "options": "Underwriting Product",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break",
+   "required": false
+  },
+  {
+   "fieldname": "is_active",
+   "label": "Activated (not available in foundation)",
+   "fieldtype": "Check",
+   "default": 0,
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_8",
+   "fieldtype": "Section Break",
+   "label": "Factors",
+   "required": false
+  },
+  {
+   "fieldname": "factors",
+   "label": "Rating Factors",
+   "fieldtype": "Table",
+   "options": "Premium Rating Factor",
+   "required": false
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Insurance Configuration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Insurance Configuration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

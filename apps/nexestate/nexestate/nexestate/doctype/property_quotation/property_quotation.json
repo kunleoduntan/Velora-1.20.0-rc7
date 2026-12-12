@@ -1,0 +1,90 @@
+{
+  "name": "Property Quotation",
+  "module": "NexEstate",
+  "autoname": "series:NEX-PROPERTY_QUOTATION.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "QTN-.YYYY.-",
+      "default": "QTN-.YYYY.-"
+    },
+    {
+      "fieldname": "reservation",
+      "fieldtype": "Link",
+      "label": "Reservation",
+      "options": "Property Reservation"
+    },
+    {
+      "fieldname": "buyer",
+      "fieldtype": "Link",
+      "label": "Buyer",
+      "options": "Property Buyer",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "quotation_date",
+      "fieldtype": "Date",
+      "label": "Quotation Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "valid_until",
+      "fieldtype": "Date",
+      "label": "Valid Until"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Draft\nSent\nAccepted\nRejected\nExpired",
+      "in_list_view": true,
+      "default": "Draft"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Pricing"
+    },
+    {
+      "fieldname": "price",
+      "fieldtype": "Currency",
+      "label": "Quoted Price (NGN)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "payment_plan",
+      "fieldtype": "Link",
+      "label": "Estate Payment Plan",
+      "options": "Estate Payment Plan"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

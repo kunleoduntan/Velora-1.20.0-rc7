@@ -1,0 +1,598 @@
+{
+ "name": "Patient Survey",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "survey_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Survey Details"
+  },
+  {
+   "fieldname": "survey_section",
+   "fieldtype": "Section Break",
+   "label": "Survey Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "survey_date",
+   "fieldtype": "Date",
+   "label": "Survey Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "survey_type",
+   "fieldtype": "Select",
+   "label": "Survey Type",
+   "options": [
+    "Patient Satisfaction",
+    "Discharge Survey",
+    "Outpatient Experience",
+    "Inpatient Experience",
+    "Physician Rating",
+    "Post-Procedure Survey",
+    "Telehealth Experience"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "survey_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Pending",
+    "Sent",
+    "Partially Completed",
+    "Completed",
+    "Expired"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "distribution_method",
+   "fieldtype": "Select",
+   "label": "Distribution Method",
+   "options": [
+    "Email",
+    "SMS",
+    "Paper",
+    "Phone",
+    "Online Portal",
+    "In-Person"
+   ]
+  },
+  {
+   "fieldname": "survey_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Survey Info"
+  },
+  {
+   "fieldname": "survey_info_section",
+   "fieldtype": "Section Break",
+   "label": "Survey Details"
+  },
+  {
+   "fieldname": "survey_title",
+   "fieldtype": "Data",
+   "label": "Survey Title",
+   "required": true
+  },
+  {
+   "fieldname": "survey_description",
+   "fieldtype": "Text",
+   "label": "Survey Description"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "survey_category",
+   "fieldtype": "Select",
+   "label": "Survey Category",
+   "options": [
+    "Clinical Care",
+    "Facilities",
+    "Staff Interaction",
+    "Communication",
+    "Overall Experience"
+   ]
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Related Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Related Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "distribution_tab",
+   "fieldtype": "Tab Break",
+   "label": "Distribution"
+  },
+  {
+   "fieldname": "distribution_section",
+   "fieldtype": "Section Break",
+   "label": "Survey Distribution"
+  },
+  {
+   "fieldname": "sent_date",
+   "fieldtype": "Date",
+   "label": "Sent Date"
+  },
+  {
+   "fieldname": "sent_by",
+   "fieldtype": "Data",
+   "label": "Sent By"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "delivery_method",
+   "fieldtype": "Select",
+   "label": "Delivery Method",
+   "options": [
+    "Email",
+    "SMS",
+    "Paper",
+    "Phone",
+    "Portal"
+   ]
+  },
+  {
+   "fieldname": "reminder_sent",
+   "fieldtype": "Check",
+   "label": "Reminder Sent",
+   "default": 0
+  },
+  {
+   "fieldname": "response_tab",
+   "fieldtype": "Tab Break",
+   "label": "Response"
+  },
+  {
+   "fieldname": "response_section",
+   "fieldtype": "Section Break",
+   "label": "Response Details"
+  },
+  {
+   "fieldname": "response_received",
+   "fieldtype": "Check",
+   "label": "Response Received",
+   "default": 0
+  },
+  {
+   "fieldname": "response_date",
+   "fieldtype": "Date",
+   "label": "Response Date"
+  },
+  {
+   "fieldname": "response_time",
+   "fieldtype": "Data",
+   "label": "Response Time"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "completed",
+   "fieldtype": "Check",
+   "label": "Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "completion_date",
+   "fieldtype": "Date",
+   "label": "Completion Date"
+  },
+  {
+   "fieldname": "time_taken",
+   "fieldtype": "Int",
+   "label": "Time Taken (minutes)"
+  },
+  {
+   "fieldname": "questions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Questions"
+  },
+  {
+   "fieldname": "questions_section",
+   "fieldtype": "Section Break",
+   "label": "Survey Questions"
+  },
+  {
+   "fieldname": "survey_questions",
+   "fieldtype": "Table",
+   "label": "Survey Questions",
+   "options": "Patient Survey Question Item"
+  },
+  {
+   "fieldname": "satisfaction_tab",
+   "fieldtype": "Tab Break",
+   "label": "Satisfaction"
+  },
+  {
+   "fieldname": "satisfaction_section",
+   "fieldtype": "Section Break",
+   "label": "Overall Satisfaction"
+  },
+  {
+   "fieldname": "overall_satisfaction",
+   "fieldtype": "Select",
+   "label": "Overall Satisfaction",
+   "options": [
+    "Very Dissatisfied",
+    "Dissatisfied",
+    "Neutral",
+    "Satisfied",
+    "Very Satisfied"
+   ]
+  },
+  {
+   "fieldname": "satisfaction_score",
+   "fieldtype": "Int",
+   "label": "Satisfaction Score (1-10)"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "would_recommend",
+   "fieldtype": "Select",
+   "label": "Would Recommend",
+   "options": [
+    "Definitely Not",
+    "Probably Not",
+    "Unsure",
+    "Probably Yes",
+    "Definitely Yes"
+   ]
+  },
+  {
+   "fieldname": "net_promoter_score",
+   "fieldtype": "Int",
+   "label": "Net Promoter Score (0-10)"
+  },
+  {
+   "fieldname": "feedback_tab",
+   "fieldtype": "Tab Break",
+   "label": "Feedback"
+  },
+  {
+   "fieldname": "feedback_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Feedback"
+  },
+  {
+   "fieldname": "positive_feedback",
+   "fieldtype": "Text",
+   "label": "Positive Feedback"
+  },
+  {
+   "fieldname": "areas_for_improvement",
+   "fieldtype": "Text",
+   "label": "Areas for Improvement"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "complaints",
+   "fieldtype": "Text",
+   "label": "Complaints"
+  },
+  {
+   "fieldname": "suggestions",
+   "fieldtype": "Text",
+   "label": "Suggestions"
+  },
+  {
+   "fieldname": "areas_tab",
+   "fieldtype": "Tab Break",
+   "label": "Rating Areas"
+  },
+  {
+   "fieldname": "areas_section",
+   "fieldtype": "Section Break",
+   "label": "Specific Area Ratings"
+  },
+  {
+   "fieldname": "physician_rating",
+   "fieldtype": "Select",
+   "label": "Physician Rating",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "fieldname": "nursing_rating",
+   "fieldtype": "Select",
+   "label": "Nursing Rating",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "fieldname": "facility_rating",
+   "fieldtype": "Select",
+   "label": "Facility Rating",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "food_rating",
+   "fieldtype": "Select",
+   "label": "Food Rating",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "fieldname": "cleanliness_rating",
+   "fieldtype": "Select",
+   "label": "Cleanliness Rating",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "fieldname": "communication_rating",
+   "fieldtype": "Select",
+   "label": "Communication Rating",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Actions"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_assigned_to",
+   "fieldtype": "Data",
+   "label": "Follow-up Assigned To"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "follow_up_completed",
+   "fieldtype": "Check",
+   "label": "Follow-up Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_notes",
+   "fieldtype": "Text",
+   "label": "Follow-up Notes"
+  },
+  {
+   "fieldname": "analytics_tab",
+   "fieldtype": "Tab Break",
+   "label": "Analytics"
+  },
+  {
+   "fieldname": "analytics_section",
+   "fieldtype": "Section Break",
+   "label": "Survey Analytics"
+  },
+  {
+   "fieldname": "response_rate",
+   "fieldtype": "Float",
+   "label": "Response Rate (%)",
+   "read_only": true
+  },
+  {
+   "fieldname": "average_score",
+   "fieldtype": "Float",
+   "label": "Average Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "benchmark_comparison",
+   "fieldtype": "Text",
+   "label": "Benchmark Comparison"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Survey Notes"
+  },
+  {
+   "fieldname": "survey_notes",
+   "fieldtype": "Text",
+   "label": "Survey Notes"
+  }
+ ],
+ "autoname": "series:SURVEY-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

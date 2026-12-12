@@ -1,0 +1,17 @@
+{
+  "name": "Equipment Inspection Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Equipment Inspection",
+  "description": "Equipment Inspection Summary operational maintenance report.",
+  "group_by": [
+    "operational_facility",
+    "inspection_result"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Inspections"
+    }
+  ]
+}

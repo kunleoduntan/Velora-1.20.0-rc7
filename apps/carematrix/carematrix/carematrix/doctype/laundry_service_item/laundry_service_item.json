@@ -1,0 +1,65 @@
+{
+  "name": "Laundry Service Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "item_category",
+      "fieldtype": "Select",
+      "label": "Item Category",
+      "options": [
+        "Bed Linen",
+        "Patient Gowns",
+        "Surgical Drapes",
+        "Towels",
+        "Blankets",
+        "Curtains",
+        "Scrubs",
+        "Lab Coats",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "item_description",
+      "fieldtype": "Data",
+      "label": "Item Description",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Int",
+      "label": "Quantity",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "weight",
+      "fieldtype": "Float",
+      "label": "Weight (kg)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "condition",
+      "fieldtype": "Select",
+      "label": "Condition",
+      "options": [
+        "Clean",
+        "Soiled",
+        "Heavily Soiled",
+        "Bloodstained",
+        "Infectious",
+        "Damaged"
+      ]
+    },
+    {
+      "fieldname": "special_handling",
+      "fieldtype": "Check",
+      "label": "Special Handling Required",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

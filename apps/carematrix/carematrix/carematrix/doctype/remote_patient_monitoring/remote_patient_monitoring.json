@@ -1,0 +1,694 @@
+{
+ "name": "Remote Patient Monitoring",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "monitoring_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Monitoring Details"
+  },
+  {
+   "fieldname": "monitoring_section",
+   "fieldtype": "Section Break",
+   "label": "Monitoring Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "monitoring_date",
+   "fieldtype": "Date",
+   "label": "Monitoring Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "monitoring_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Enrolled",
+    "Active",
+    "Paused",
+    "Completed",
+    "Discontinued"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "monitoring_type",
+   "fieldtype": "Select",
+   "label": "Monitoring Type",
+   "options": [
+    "Chronic Disease Management",
+    "Post-Discharge Monitoring",
+    "Preventive Care",
+    "COVID-19 Monitoring",
+    "Cardiac Monitoring",
+    "Diabetes Management",
+    "Hypertension Management",
+    "Other"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "program",
+   "fieldtype": "Data",
+   "label": "Monitoring Program"
+  },
+  {
+   "fieldname": "enrollment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Enrollment"
+  },
+  {
+   "fieldname": "enrollment_section",
+   "fieldtype": "Section Break",
+   "label": "Program Enrollment"
+  },
+  {
+   "fieldname": "enrolled_by",
+   "fieldtype": "Link",
+   "label": "Enrolled By",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "enrollment_date",
+   "fieldtype": "Date",
+   "label": "Enrollment Date",
+   "required": true
+  },
+  {
+   "fieldname": "program_duration",
+   "fieldtype": "Int",
+   "label": "Program Duration (days)"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "label": "End Date"
+  },
+  {
+   "fieldname": "program_status",
+   "fieldtype": "Select",
+   "label": "Program Status",
+   "options": [
+    "Ongoing",
+    "Completed",
+    "Extended",
+    "Terminated"
+   ]
+  },
+  {
+   "fieldname": "condition_tab",
+   "fieldtype": "Tab Break",
+   "label": "Condition"
+  },
+  {
+   "fieldname": "condition_section",
+   "fieldtype": "Section Break",
+   "label": "Health Condition"
+  },
+  {
+   "fieldname": "primary_condition",
+   "fieldtype": "Data",
+   "label": "Primary Condition",
+   "required": true
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "condition_severity",
+   "fieldtype": "Select",
+   "label": "Condition Severity",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe"
+   ]
+  },
+  {
+   "fieldname": "monitoring_goals",
+   "fieldtype": "Text",
+   "label": "Monitoring Goals"
+  },
+  {
+   "fieldname": "devices_tab",
+   "fieldtype": "Tab Break",
+   "label": "Devices"
+  },
+  {
+   "fieldname": "devices_section",
+   "fieldtype": "Section Break",
+   "label": "Monitoring Devices"
+  },
+  {
+   "fieldname": "monitoring_devices",
+   "fieldtype": "Table",
+   "label": "Monitoring Devices",
+   "options": "Remote Monitoring Device Item"
+  },
+  {
+   "fieldname": "parameters_tab",
+   "fieldtype": "Tab Break",
+   "label": "Parameters"
+  },
+  {
+   "fieldname": "parameters_section",
+   "fieldtype": "Section Break",
+   "label": "Monitored Parameters"
+  },
+  {
+   "fieldname": "vital_signs_monitored",
+   "fieldtype": "Text",
+   "label": "Vital Signs Monitored"
+  },
+  {
+   "fieldname": "readings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Readings"
+  },
+  {
+   "fieldname": "readings_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Readings"
+  },
+  {
+   "fieldname": "monitoring_readings",
+   "fieldtype": "Table",
+   "label": "Monitoring Readings",
+   "options": "Remote Monitoring Reading Item"
+  },
+  {
+   "fieldname": "alerts_tab",
+   "fieldtype": "Tab Break",
+   "label": "Alerts"
+  },
+  {
+   "fieldname": "alerts_section",
+   "fieldtype": "Section Break",
+   "label": "Alert Settings"
+  },
+  {
+   "fieldname": "alert_enabled",
+   "fieldtype": "Check",
+   "label": "Alert Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "alert_threshold_settings",
+   "fieldtype": "Text",
+   "label": "Alert Threshold Settings"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "alerts_triggered",
+   "fieldtype": "Int",
+   "label": "Alerts Triggered",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_alert_date",
+   "fieldtype": "Datetime",
+   "label": "Last Alert Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "frequency_tab",
+   "fieldtype": "Tab Break",
+   "label": "Frequency"
+  },
+  {
+   "fieldname": "frequency_section",
+   "fieldtype": "Section Break",
+   "label": "Monitoring Frequency"
+  },
+  {
+   "fieldname": "monitoring_frequency",
+   "fieldtype": "Select",
+   "label": "Monitoring Frequency",
+   "options": [
+    "Continuous",
+    "Hourly",
+    "Daily",
+    "Twice Daily",
+    "Thrice Daily",
+    "Weekly",
+    "As Needed"
+   ]
+  },
+  {
+   "fieldname": "reading_frequency",
+   "fieldtype": "Data",
+   "label": "Reading Frequency"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "scheduled_check_ins",
+   "fieldtype": "Select",
+   "label": "Scheduled Check-ins",
+   "options": [
+    "Daily",
+    "Weekly",
+    "Bi-Weekly",
+    "Monthly"
+   ]
+  },
+  {
+   "fieldname": "next_check_in_date",
+   "fieldtype": "Date",
+   "label": "Next Check-in Date"
+  },
+  {
+   "fieldname": "compliance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Compliance"
+  },
+  {
+   "fieldname": "compliance_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Compliance"
+  },
+  {
+   "fieldname": "compliance_rate",
+   "fieldtype": "Float",
+   "label": "Compliance Rate (%)",
+   "read_only": true
+  },
+  {
+   "fieldname": "readings_expected",
+   "fieldtype": "Int",
+   "label": "Readings Expected",
+   "read_only": true
+  },
+  {
+   "fieldname": "readings_received",
+   "fieldtype": "Int",
+   "label": "Readings Received",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "missed_readings",
+   "fieldtype": "Int",
+   "label": "Missed Readings",
+   "read_only": true
+  },
+  {
+   "fieldname": "compliance_status",
+   "fieldtype": "Select",
+   "label": "Compliance Status",
+   "options": [
+    "Excellent",
+    "Good",
+    "Fair",
+    "Poor"
+   ]
+  },
+  {
+   "fieldname": "intervention_tab",
+   "fieldtype": "Tab Break",
+   "label": "Intervention"
+  },
+  {
+   "fieldname": "intervention_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Intervention"
+  },
+  {
+   "fieldname": "intervention_required",
+   "fieldtype": "Check",
+   "label": "Intervention Required",
+   "default": 0
+  },
+  {
+   "fieldname": "intervention_type",
+   "fieldtype": "Select",
+   "label": "Intervention Type",
+   "options": [
+    "Phone Call",
+    "Video Consultation",
+    "Medication Adjustment",
+    "In-Person Visit",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "intervention_date",
+   "fieldtype": "Date",
+   "label": "Intervention Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "intervention_by",
+   "fieldtype": "Link",
+   "label": "Intervention By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "intervention_notes",
+   "fieldtype": "Text",
+   "label": "Intervention Notes"
+  },
+  {
+   "fieldname": "clinical_review_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Review"
+  },
+  {
+   "fieldname": "review_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Review"
+  },
+  {
+   "fieldname": "last_review_date",
+   "fieldtype": "Date",
+   "label": "Last Review Date"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Link",
+   "label": "Reviewed By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_review_date",
+   "fieldtype": "Date",
+   "label": "Next Review Date"
+  },
+  {
+   "fieldname": "review_frequency",
+   "fieldtype": "Select",
+   "label": "Review Frequency",
+   "options": [
+    "Weekly",
+    "Bi-Weekly",
+    "Monthly",
+    "Quarterly"
+   ]
+  },
+  {
+   "fieldname": "review_notes",
+   "fieldtype": "Text",
+   "label": "Review Notes"
+  },
+  {
+   "fieldname": "outcomes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Outcomes"
+  },
+  {
+   "fieldname": "outcomes_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Outcomes"
+  },
+  {
+   "fieldname": "clinical_outcomes",
+   "fieldtype": "Text",
+   "label": "Clinical Outcomes"
+  },
+  {
+   "fieldname": "health_trends",
+   "fieldtype": "Text",
+   "label": "Health Trends"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "improvement_noted",
+   "fieldtype": "Check",
+   "label": "Improvement Noted",
+   "default": 0
+  },
+  {
+   "fieldname": "adverse_events",
+   "fieldtype": "Text",
+   "label": "Adverse Events"
+  },
+  {
+   "fieldname": "communication_tab",
+   "fieldtype": "Tab Break",
+   "label": "Communication"
+  },
+  {
+   "fieldname": "communication_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Communication"
+  },
+  {
+   "fieldname": "communication_method",
+   "fieldtype": "Select",
+   "label": "Communication Method",
+   "options": [
+    "Mobile App",
+    "Web Portal",
+    "Phone",
+    "SMS",
+    "Email"
+   ]
+  },
+  {
+   "fieldname": "last_communication_date",
+   "fieldtype": "Date",
+   "label": "Last Communication Date"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_engagement_level",
+   "fieldtype": "Select",
+   "label": "Patient Engagement Level",
+   "options": [
+    "High",
+    "Medium",
+    "Low"
+   ]
+  },
+  {
+   "fieldname": "caregiver_involvement",
+   "fieldtype": "Text",
+   "label": "Caregiver Involvement"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "billing_code",
+   "fieldtype": "Data",
+   "label": "Billing Code (CPT/HCPCS)"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "monthly_charge",
+   "fieldtype": "Currency",
+   "label": "Monthly Charge"
+  },
+  {
+   "fieldname": "invoiced",
+   "fieldtype": "Check",
+   "label": "Invoiced",
+   "default": 0
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Monitoring Notes"
+  },
+  {
+   "fieldname": "monitoring_notes",
+   "fieldtype": "Text",
+   "label": "Monitoring Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  }
+ ],
+ "autoname": "series:RPM-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

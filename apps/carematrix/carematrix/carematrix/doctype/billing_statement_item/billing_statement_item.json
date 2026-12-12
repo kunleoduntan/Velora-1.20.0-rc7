@@ -1,0 +1,64 @@
+{
+  "name": "Billing Statement Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "service_date",
+      "fieldtype": "Date",
+      "label": "Service Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_description",
+      "fieldtype": "Data",
+      "label": "Service Description",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "department",
+      "fieldtype": "Data",
+      "label": "Department"
+    },
+    {
+      "fieldname": "provider",
+      "fieldtype": "Data",
+      "label": "Provider"
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Quantity",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rate",
+      "fieldtype": "Currency",
+      "label": "Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "insurance_covered",
+      "fieldtype": "Currency",
+      "label": "Insurance Covered"
+    },
+    {
+      "fieldname": "patient_responsibility",
+      "fieldtype": "Currency",
+      "label": "Patient Responsibility",
+      "read_only": true,
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

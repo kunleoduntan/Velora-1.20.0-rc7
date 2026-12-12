@@ -1,0 +1,807 @@
+{
+ "name": "Pre Operative Assessment",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "assessment_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assessment_date",
+   "fieldtype": "Date",
+   "label": "Assessment Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "assessed_by",
+   "fieldtype": "Link",
+   "label": "Assessed By",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "surgery",
+   "fieldtype": "Link",
+   "label": "Surgery",
+   "options": "Surgery"
+  },
+  {
+   "fieldname": "ot_booking",
+   "fieldtype": "Link",
+   "label": "OT Booking",
+   "options": "OT Booking"
+  },
+  {
+   "fieldname": "medical_history_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medical History"
+  },
+  {
+   "fieldname": "history_section",
+   "fieldtype": "Section Break",
+   "label": "Patient History"
+  },
+  {
+   "fieldname": "past_medical_history",
+   "fieldtype": "Text",
+   "label": "Past Medical History"
+  },
+  {
+   "fieldname": "past_surgical_history",
+   "fieldtype": "Text",
+   "label": "Past Surgical History"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "current_medications",
+   "fieldtype": "Text",
+   "label": "Current Medications"
+  },
+  {
+   "fieldname": "allergies",
+   "fieldtype": "Text",
+   "label": "Allergies"
+  },
+  {
+   "fieldname": "family_history",
+   "fieldtype": "Text",
+   "label": "Family History"
+  },
+  {
+   "fieldname": "examination_tab",
+   "fieldtype": "Tab Break",
+   "label": "Examination"
+  },
+  {
+   "fieldname": "examination_section",
+   "fieldtype": "Section Break",
+   "label": "Physical Examination"
+  },
+  {
+   "fieldname": "general_examination",
+   "fieldtype": "Text",
+   "label": "General Examination"
+  },
+  {
+   "fieldname": "cardiovascular_examination",
+   "fieldtype": "Text",
+   "label": "Cardiovascular Examination"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "respiratory_examination",
+   "fieldtype": "Text",
+   "label": "Respiratory Examination"
+  },
+  {
+   "fieldname": "airway_assessment",
+   "fieldtype": "Text",
+   "label": "Airway Assessment"
+  },
+  {
+   "fieldname": "vital_signs_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "vitals_section",
+   "fieldtype": "Section Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature (°C)"
+  },
+  {
+   "fieldname": "blood_pressure",
+   "fieldtype": "Data",
+   "label": "Blood Pressure (mmHg)"
+  },
+  {
+   "fieldname": "pulse",
+   "fieldtype": "Int",
+   "label": "Pulse (bpm)"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Respiratory Rate (/min)"
+  },
+  {
+   "fieldname": "spo2",
+   "fieldtype": "Int",
+   "label": "SpO2 (%)"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)"
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height (cm)"
+  },
+  {
+   "fieldname": "investigations_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigations"
+  },
+  {
+   "fieldname": "investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Investigation Results"
+  },
+  {
+   "fieldname": "blood_tests",
+   "fieldtype": "Text",
+   "label": "Blood Tests"
+  },
+  {
+   "fieldname": "imaging_studies",
+   "fieldtype": "Text",
+   "label": "Imaging Studies"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ecg",
+   "fieldtype": "Text",
+   "label": "ECG"
+  },
+  {
+   "fieldname": "other_investigations",
+   "fieldtype": "Text",
+   "label": "Other Investigations"
+  },
+  {
+   "fieldname": "risk_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Risk Assessment"
+  },
+  {
+   "fieldname": "risk_section",
+   "fieldtype": "Section Break",
+   "label": "Surgical Risk Assessment"
+  },
+  {
+   "fieldname": "asa_classification",
+   "fieldtype": "Select",
+   "label": "ASA Classification",
+   "options": [
+    "ASA I",
+    "ASA II",
+    "ASA III",
+    "ASA IV",
+    "ASA V",
+    "ASA VI"
+   ]
+  },
+  {
+   "fieldname": "cardiac_risk",
+   "fieldtype": "Select",
+   "label": "Cardiac Risk",
+   "options": [
+    "Low",
+    "Intermediate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "respiratory_risk",
+   "fieldtype": "Select",
+   "label": "Respiratory Risk",
+   "options": [
+    "Low",
+    "Intermediate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bleeding_risk",
+   "fieldtype": "Select",
+   "label": "Bleeding Risk",
+   "options": [
+    "Low",
+    "Intermediate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "other_risks",
+   "fieldtype": "Text",
+   "label": "Other Risks"
+  },
+  {
+   "fieldname": "clearance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clearance"
+  },
+  {
+   "fieldname": "clearance_section",
+   "fieldtype": "Section Break",
+   "label": "Medical Clearance"
+  },
+  {
+   "fieldname": "medical_clearance",
+   "fieldtype": "Select",
+   "label": "Medical Clearance",
+   "options": [
+    "Cleared",
+    "Cleared with Conditions",
+    "Not Cleared"
+   ],
+   "description": "Auto-suggested from the ASA score and abnormal systems when left blank",
+   "mandatory_depends_on": "eval:doc.docstatus==1"
+  },
+  {
+   "fieldname": "clearance_conditions",
+   "fieldtype": "Text",
+   "label": "Clearance Conditions"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cleared_by",
+   "fieldtype": "Link",
+   "label": "Cleared By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "clearance_date",
+   "fieldtype": "Date",
+   "label": "Clearance Date"
+  },
+  {
+   "fieldname": "instructions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Instructions"
+  },
+  {
+   "fieldname": "instructions_section",
+   "fieldtype": "Section Break",
+   "label": "Preoperative Instructions"
+  },
+  {
+   "fieldname": "preop_instructions",
+   "fieldtype": "Text",
+   "label": "Preoperative Instructions"
+  },
+  {
+   "fieldname": "fasting_instructions",
+   "fieldtype": "Text",
+   "label": "Fasting Instructions"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "medication_instructions",
+   "fieldtype": "Text",
+   "label": "Medication Instructions"
+  },
+  {
+   "fieldname": "special_preparations",
+   "fieldtype": "Text",
+   "label": "Special Preparations"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "assessment_notes",
+   "fieldtype": "Text",
+   "label": "Assessment Notes"
+  },
+  {
+   "fieldname": "concerns",
+   "fieldtype": "Text",
+   "label": "Concerns & Issues"
+  },
+  {
+   "fieldname": "surgery_details_section",
+   "fieldtype": "Section Break",
+   "label": "Surgery Details"
+  },
+  {
+   "fieldname": "patient_blood_group",
+   "fieldtype": "Data",
+   "label": "Blood Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "surgeon",
+   "fieldtype": "Link",
+   "label": "Surgeon",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "surgery_date",
+   "fieldtype": "Date",
+   "label": "Surgery Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb_sd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "operation_theatre",
+   "fieldtype": "Link",
+   "label": "Operation Theatre",
+   "options": "Operation Theatre",
+   "read_only": true
+  },
+  {
+   "fieldname": "planned_surgery",
+   "fieldtype": "Data",
+   "label": "Planned Surgery",
+   "read_only": true
+  },
+  {
+   "fieldname": "planned_anesthesia",
+   "fieldtype": "Data",
+   "label": "Planned Anesthesia",
+   "read_only": true
+  },
+  {
+   "fieldname": "anthropometrics_section",
+   "fieldtype": "Section Break",
+   "label": "Anthropometrics & Extra Vitals"
+  },
+  {
+   "fieldname": "bmi",
+   "fieldtype": "Float",
+   "label": "BMI",
+   "read_only": true
+  },
+  {
+   "fieldname": "obesity_class",
+   "fieldtype": "Data",
+   "label": "Obesity Class",
+   "read_only": true
+  },
+  {
+   "fieldname": "bp_systolic",
+   "fieldtype": "Int",
+   "label": "BP Systolic"
+  },
+  {
+   "fieldname": "bp_diastolic",
+   "fieldtype": "Int",
+   "label": "BP Diastolic"
+  },
+  {
+   "fieldname": "blood_glucose",
+   "fieldtype": "Float",
+   "label": "Blood Glucose (mmol/L)"
+  },
+  {
+   "fieldname": "mallampati_score",
+   "fieldtype": "Select",
+   "label": "Mallampati Score",
+   "options": [
+    "I",
+    "II",
+    "III",
+    "IV"
+   ]
+  },
+  {
+   "fieldname": "comorbidities_section",
+   "fieldtype": "Section Break",
+   "label": "Comorbidities & Risk Factors"
+  },
+  {
+   "fieldname": "has_diabetes",
+   "fieldtype": "Check",
+   "label": "Diabetes"
+  },
+  {
+   "fieldname": "has_controlled_diabetes",
+   "fieldtype": "Check",
+   "label": "Diabetes (well controlled)"
+  },
+  {
+   "fieldname": "has_hypertension",
+   "fieldtype": "Check",
+   "label": "Hypertension"
+  },
+  {
+   "fieldname": "has_controlled_hypertension",
+   "fieldtype": "Check",
+   "label": "Hypertension (well controlled)"
+  },
+  {
+   "fieldname": "has_copd",
+   "fieldtype": "Check",
+   "label": "COPD / Chronic Lung Disease"
+  },
+  {
+   "fieldname": "has_heart_failure",
+   "fieldtype": "Check",
+   "label": "Heart Failure"
+  },
+  {
+   "fieldname": "cb_cm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "has_ckd",
+   "fieldtype": "Check",
+   "label": "Chronic Kidney Disease"
+  },
+  {
+   "fieldname": "has_liver_disease",
+   "fieldtype": "Check",
+   "label": "Liver Disease"
+  },
+  {
+   "fieldname": "is_obese",
+   "fieldtype": "Check",
+   "label": "Obese (BMI ≥ 30)",
+   "read_only": true
+  },
+  {
+   "fieldname": "is_smoker",
+   "fieldtype": "Check",
+   "label": "Current Smoker"
+  },
+  {
+   "fieldname": "has_life_threatening_condition",
+   "fieldtype": "Check",
+   "label": "Constant Threat to Life"
+  },
+  {
+   "fieldname": "has_moribund_condition",
+   "fieldtype": "Check",
+   "label": "Moribund"
+  },
+  {
+   "fieldname": "organ_failure",
+   "fieldtype": "Check",
+   "label": "Organ Failure"
+  },
+  {
+   "fieldname": "is_emergency",
+   "fieldtype": "Check",
+   "label": "Emergency Surgery"
+  },
+  {
+   "fieldname": "systems_review_section",
+   "fieldtype": "Section Break",
+   "label": "Systems Review"
+  },
+  {
+   "fieldname": "systems_review_completed",
+   "fieldtype": "Check",
+   "label": "Systems Review Completed",
+   "description": "Tick when every system has been examined; systems left unticked are then flagged abnormal"
+  },
+  {
+   "fieldname": "cardiovascular_normal",
+   "fieldtype": "Check",
+   "label": "Cardiovascular Normal"
+  },
+  {
+   "fieldname": "respiratory_normal",
+   "fieldtype": "Check",
+   "label": "Respiratory Normal"
+  },
+  {
+   "fieldname": "gi_normal",
+   "fieldtype": "Check",
+   "label": "GI / Abdomen Normal"
+  },
+  {
+   "fieldname": "renal_normal",
+   "fieldtype": "Check",
+   "label": "Renal Normal"
+  },
+  {
+   "fieldname": "cb_sr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hepatic_normal",
+   "fieldtype": "Check",
+   "label": "Hepatic Normal"
+  },
+  {
+   "fieldname": "neurological_normal",
+   "fieldtype": "Check",
+   "label": "Neurological Normal"
+  },
+  {
+   "fieldname": "haematological_normal",
+   "fieldtype": "Check",
+   "label": "Haematological Normal"
+  },
+  {
+   "fieldname": "musculoskeletal_normal",
+   "fieldtype": "Check",
+   "label": "Musculoskeletal Normal"
+  },
+  {
+   "fieldname": "systems_reviewed_count",
+   "fieldtype": "Int",
+   "label": "Systems Reviewed",
+   "read_only": true
+  },
+  {
+   "fieldname": "abnormal_systems",
+   "fieldtype": "Text",
+   "label": "Abnormal Systems",
+   "read_only": true
+  },
+  {
+   "fieldname": "risk_consent_section",
+   "fieldtype": "Section Break",
+   "label": "Risk Scoring & Consent"
+  },
+  {
+   "fieldname": "asa_physical_status",
+   "fieldtype": "Int",
+   "label": "Calculated ASA Score",
+   "read_only": true
+  },
+  {
+   "fieldname": "asa_class",
+   "fieldtype": "Data",
+   "label": "Calculated ASA Class",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb_rs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "informed_consent_obtained",
+   "fieldtype": "Check",
+   "label": "Informed Consent Obtained",
+   "description": "Required before the assessment can be submitted"
+  },
+  {
+   "fieldname": "npo_confirmed",
+   "fieldtype": "Check",
+   "label": "NPO / Fasting Confirmed"
+  },
+  {
+   "fieldname": "preop_instructions_given",
+   "fieldtype": "Check",
+   "label": "Pre-op Instructions Given"
+  },
+  {
+   "fieldname": "blood_arranged",
+   "fieldtype": "Check",
+   "label": "Blood Arranged"
+  },
+  {
+   "fieldname": "suggested_clearance_section",
+   "fieldtype": "Section Break",
+   "label": "Suggested Clearance"
+  },
+  {
+   "fieldname": "suggested_clearance",
+   "fieldtype": "Data",
+   "label": "System Suggestion (not a decision)",
+   "read_only": true,
+   "description": "Derived from ASA score and abnormal systems. The responsible clinician must still choose Medical Clearance."
+  }
+ ],
+ "autoname": "series:PREOP-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Theatre & Surgery Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre & Surgery Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Theatre & Surgery Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Theatre & Surgery Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

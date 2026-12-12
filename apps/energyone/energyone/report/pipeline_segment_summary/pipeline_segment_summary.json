@@ -1,0 +1,22 @@
+{
+  "name": "Pipeline Segment Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Pipeline Segment Operational Profile",
+  "description": "Pipeline Segment Summary midstream operational report.",
+  "group_by": [
+    "operational_facility",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Segments"
+    },
+    {
+      "fn": "sum",
+      "field": "length",
+      "label": "Total Length"
+    }
+  ]
+}

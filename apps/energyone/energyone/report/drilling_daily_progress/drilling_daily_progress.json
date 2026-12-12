@@ -1,0 +1,28 @@
+{
+  "name": "Drilling Daily Progress",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Drilling Daily Report",
+  "description": "Drilling Daily Progress upstream drilling operations report.",
+  "group_by": [
+    "well",
+    "report_date"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "meters_drilled",
+      "label": "Depth Progress"
+    },
+    {
+      "fn": "sum",
+      "field": "hours_operated",
+      "label": "Operating Hours"
+    },
+    {
+      "fn": "sum",
+      "field": "hours_down",
+      "label": "Downtime Hours"
+    }
+  ]
+}

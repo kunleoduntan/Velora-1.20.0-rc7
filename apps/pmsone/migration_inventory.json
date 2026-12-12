@@ -1,0 +1,1065 @@
+[
+  {
+    "legacy_doctype": "Butler Assignment",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "guest",
+      "reservation",
+      "butler",
+      "shift",
+      "start_at",
+      "end_at",
+      "status",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Channel Booking Log",
+    "child": false,
+    "native_target": "PMS External Booking Evidence",
+    "status": "partial operational redesign; not equivalent historical import",
+    "legacy_fields": [
+      "naming_series",
+      "channel",
+      "external_booking_id",
+      "status",
+      "column_break_main",
+      "reservation",
+      "received_on",
+      "payload_section",
+      "raw_payload",
+      "error_log"
+    ]
+  },
+  {
+    "legacy_doctype": "Check In",
+    "child": false,
+    "native_target": "Check In",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "reservation",
+      "guest",
+      "room",
+      "check_in_time",
+      "adults",
+      "children",
+      "id_type",
+      "id_number",
+      "deposit_amount",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Check Out",
+    "child": false,
+    "native_target": "Check Out",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "reservation",
+      "guest",
+      "room",
+      "check_out_time",
+      "folio",
+      "balance_settled",
+      "payment_entry",
+      "notes",
+      "settlement_account",
+      "payment_amount",
+      "payment_mode"
+    ]
+  },
+  {
+    "legacy_doctype": "Digital Arrival",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "reservation",
+      "guest",
+      "arrival_status",
+      "identity_verified",
+      "documents_verified",
+      "payment_verified",
+      "estimated_arrival",
+      "digital_signature",
+      "special_requests"
+    ]
+  },
+  {
+    "legacy_doctype": "Digital Departure",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "reservation",
+      "guest",
+      "departure_status",
+      "folio_reviewed",
+      "payment_verified",
+      "feedback_requested",
+      "departure_time",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Event Booking",
+    "child": false,
+    "native_target": "Event Booking",
+    "status": "redesigned subset; Native date/time and capacity controls; event pricing and task parity pending; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "event_name",
+      "event_type",
+      "status",
+      "column_break_main",
+      "company",
+      "branch",
+      "amended_from",
+      "schedule_section",
+      "venue",
+      "event_date",
+      "column_break_schedule",
+      "start_time",
+      "end_time",
+      "column_break_schedule2",
+      "setup_style",
+      "guest_count",
+      "client_section",
+      "customer",
+      "column_break_client",
+      "reservation",
+      "costing_section",
+      "catering_item",
+      "estimated_revenue",
+      "column_break_costing",
+      "actual_revenue",
+      "sales_order",
+      "sales_invoice",
+      "checklist_section",
+      "tasks",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Event Booking Task",
+    "child": true,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "task",
+      "is_done"
+    ]
+  },
+  {
+    "legacy_doctype": "Event Venue",
+    "child": false,
+    "native_target": "Event Venue",
+    "status": "redesigned subset; Native venue and capacity; facilities and pricing parity pending; field mapping and data import pending",
+    "legacy_fields": [
+      "venue_name",
+      "venue_type",
+      "is_active",
+      "company",
+      "branch",
+      "column_break_main",
+      "floor_location",
+      "rental_item",
+      "setup_section",
+      "outdoor",
+      "column_break_setup",
+      "requires_section",
+      "capacity_section",
+      "capacity_theater",
+      "capacity_banquet",
+      "column_break_capacity",
+      "capacity_classroom",
+      "capacity_cocktail",
+      "amenities_section",
+      "amenities"
+    ]
+  },
+  {
+    "legacy_doctype": "Folio",
+    "child": false,
+    "native_target": "PMS Folio Register / PMS Folio Charge Detail / PMS Guest Deposit / PMS Corporate Billing Instruction",
+    "status": "redesigned subset; Operational charges, pre-billing reversal, deposit evidence and corporate payer assignment; split folios and deposit allocation pending; field mapping and data import pending",
+    "legacy_fields": [
+      "reservation",
+      "guest",
+      "status",
+      "column_break_main",
+      "company",
+      "totals_section",
+      "total_charges",
+      "column_break_totals",
+      "total_paid",
+      "balance",
+      "charges_section",
+      "charges",
+      "checkout_section",
+      "checkout_account",
+      "checkout_payment_entry",
+      "checkout_journal_entry",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Folio Charge Log",
+    "child": true,
+    "native_target": "PMS Folio Charge",
+    "status": "redesigned subset; Immutable source charge redesign; field mapping and data import pending",
+    "legacy_fields": [
+      "posting_date",
+      "department",
+      "reference_doctype",
+      "reference_name",
+      "amount",
+      "settlement_method"
+    ]
+  },
+  {
+    "legacy_doctype": "Guest Feedback",
+    "child": false,
+    "native_target": "PMS Guest Feedback",
+    "status": "partial operational redesign; not equivalent historical import",
+    "legacy_fields": [
+      "guest",
+      "reservation",
+      "rating",
+      "nps_score",
+      "cleanliness",
+      "service",
+      "food",
+      "comments",
+      "source"
+    ]
+  },
+  {
+    "legacy_doctype": "Guest Identity Verification",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "guest",
+      "reservation",
+      "id_type",
+      "id_number",
+      "verification_status",
+      "verified_by",
+      "verified_at",
+      "verification_notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Guest Journey",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "guest",
+      "guest_profile",
+      "reservation",
+      "journey_stage",
+      "status",
+      "arrival_time",
+      "departure_time",
+      "assigned_butler",
+      "next_action",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Guest Preference",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "guest_profile",
+      "preference_type",
+      "preference",
+      "priority",
+      "source",
+      "is_active"
+    ]
+  },
+  {
+    "legacy_doctype": "Guest Profile",
+    "child": false,
+    "native_target": "Guest Profile",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "customer",
+      "profile_status",
+      "vip_level",
+      "preferred_name",
+      "preferred_room_type",
+      "preferred_floor",
+      "bed_preference",
+      "smoking_preference",
+      "dietary_profile",
+      "allergy_notes",
+      "communication_preference",
+      "birthday",
+      "anniversary",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Guest Request",
+    "child": false,
+    "native_target": "PMS Guest Request",
+    "status": "redesigned subset; Native request queue and resolution; SLA automation pending; field mapping and data import pending",
+    "legacy_fields": [
+      "guest",
+      "reservation",
+      "room",
+      "request_type",
+      "priority",
+      "status",
+      "description",
+      "assigned_to",
+      "requested_at",
+      "completed_at",
+      "sla_minutes"
+    ]
+  },
+  {
+    "legacy_doctype": "Guest Transport",
+    "child": false,
+    "native_target": "PMS Service Appointment / PMS Service Resource",
+    "status": "redesigned subset; Transport scheduling subset; dispatch and fulfilment pending; field mapping and data import pending",
+    "legacy_fields": [
+      "guest",
+      "reservation",
+      "service_type",
+      "vehicle",
+      "driver",
+      "pickup_at",
+      "pickup_location",
+      "dropoff_location",
+      "status",
+      "charge",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Hotel Alert",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "naming_series",
+      "alert_type",
+      "severity",
+      "status",
+      "title",
+      "description",
+      "reference_doctype",
+      "reference_name",
+      "assigned_to",
+      "resolved_on"
+    ]
+  },
+  {
+    "legacy_doctype": "Hotel Alert Rule",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "rule_name",
+      "event_type",
+      "threshold",
+      "severity",
+      "recipient_role",
+      "is_active",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Hotel Business Date",
+    "child": false,
+    "native_target": "Hotel Business Date",
+    "status": "redesigned subset; Native property-specific day closure; field mapping and data import pending",
+    "legacy_fields": [
+      "business_date",
+      "company",
+      "status",
+      "opened_at",
+      "closed_at",
+      "opened_by",
+      "closed_by",
+      "night_audit"
+    ]
+  },
+  {
+    "legacy_doctype": "Housekeeping Task",
+    "child": false,
+    "native_target": "Housekeeping Task",
+    "status": "redesigned subset; Native completed cleaning task; scheduling pending; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "room",
+      "task_type",
+      "status",
+      "column_break_main",
+      "assigned_to",
+      "reservation",
+      "timing_section",
+      "started_on",
+      "completed_on",
+      "column_break_timing",
+      "inspected_by",
+      "inspected_on",
+      "notes",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Laundry Order",
+    "child": false,
+    "native_target": "PMS Service Order",
+    "status": "redesigned subset; Room-charged service subset only; item processing and linen inventory pending; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "status",
+      "company",
+      "branch",
+      "column_break_main",
+      "received_at",
+      "guest_section",
+      "reservation",
+      "walk_in_name",
+      "items_section",
+      "items",
+      "total_amount",
+      "billing_section",
+      "sales_invoice"
+    ]
+  },
+  {
+    "legacy_doctype": "Laundry Order Item",
+    "child": true,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "description",
+      "service_type",
+      "qty",
+      "rate",
+      "amount"
+    ]
+  },
+  {
+    "legacy_doctype": "Linen Transaction",
+    "child": false,
+    "native_target": "PMS Linen Dispatch / PMS Linen Return",
+    "status": "partial operational redesign; not equivalent historical import",
+    "legacy_fields": [
+      "naming_series",
+      "transaction_type",
+      "transaction_date",
+      "item",
+      "qty",
+      "source_warehouse",
+      "target_warehouse",
+      "room",
+      "notes",
+      "stock_entry"
+    ]
+  },
+  {
+    "legacy_doctype": "Maintenance Request",
+    "child": false,
+    "native_target": "PMS Room Maintenance",
+    "status": "redesigned subset; Scheduled room-block subset; asset maintenance parity pending; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "request_type",
+      "priority",
+      "status",
+      "room",
+      "asset",
+      "requested_by",
+      "assigned_to",
+      "requested_at",
+      "description",
+      "completed_at",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Maintenance Work Order",
+    "child": false,
+    "native_target": "PMS Room Maintenance / PMS Maintenance Completion",
+    "status": "redesigned subset; Scheduled room block and future-night release; ERP asset work order integration pending; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "maintenance_request",
+      "asset",
+      "room",
+      "work_type",
+      "status",
+      "technician",
+      "scheduled_start",
+      "completed_at",
+      "estimated_cost",
+      "actual_cost",
+      "notes",
+      "asset_repair"
+    ]
+  },
+  {
+    "legacy_doctype": "Night Audit",
+    "child": false,
+    "native_target": "Night Audit",
+    "status": "redesigned subset; Native operational day closure and source charges; no automatic GL posting; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "business_date",
+      "company",
+      "column_break_main",
+      "status",
+      "amended_from",
+      "kpi_section",
+      "rooms_available",
+      "rooms_occupied",
+      "column_break_kpi",
+      "occupancy_pct",
+      "adr",
+      "revpar",
+      "column_break_kpi2",
+      "room_revenue_posted",
+      "charges_section",
+      "room_charges",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Night Audit Room Charge",
+    "child": true,
+    "native_target": "PMS Folio Charge",
+    "status": "redesigned subset; Nightly rate snapshot source charge; field mapping and data import pending",
+    "legacy_fields": [
+      "reservation",
+      "room",
+      "sales_invoice",
+      "amount"
+    ]
+  },
+  {
+    "legacy_doctype": "OTA Channel",
+    "child": false,
+    "native_target": "PMS Channel Mapping",
+    "status": "redesigned subset; External room and rate mapping only; live connectivity pending; field mapping and data import pending",
+    "legacy_fields": [
+      "channel_name",
+      "channel_type",
+      "is_active",
+      "column_break_main",
+      "default_room_type",
+      "default_market_segment",
+      "webhook_section",
+      "webhook_secret",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Operation Section",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "section_name",
+      "required_role",
+      "is_active",
+      "column_break_main",
+      "icon",
+      "color",
+      "combining_section",
+      "combinable_with",
+      "default_activities_section",
+      "default_activities",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Operation Section Activity",
+    "child": true,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "activity",
+      "sequence"
+    ]
+  },
+  {
+    "legacy_doctype": "Operation Section Combination",
+    "child": true,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "section"
+    ]
+  },
+  {
+    "legacy_doctype": "PMS Transaction Log",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "event_type",
+      "reference_doctype",
+      "reference_name",
+      "status",
+      "event_time",
+      "user",
+      "details"
+    ]
+  },
+  {
+    "legacy_doctype": "PMSOne Settings",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "automation_section",
+      "auto_open_shifts",
+      "auto_assign_from_roster",
+      "column_break_auto",
+      "escalate_unstarted_sections",
+      "escalation_grace_minutes",
+      "escalation_role"
+    ]
+  },
+  {
+    "legacy_doctype": "Rate Plan",
+    "child": false,
+    "native_target": "Rate Plan",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "rate_plan_name",
+      "room_type",
+      "is_active",
+      "column_break_main",
+      "meal_plan",
+      "base_rate",
+      "stay_rules_section",
+      "min_stay",
+      "max_stay",
+      "column_break_rules",
+      "closed_to_arrival",
+      "closed_to_departure",
+      "policy_section",
+      "cancellation_policy",
+      "seasons_section",
+      "seasons",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Rate Plan Season",
+    "child": true,
+    "native_target": "Rate Plan Season",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "label",
+      "from_date",
+      "to_date",
+      "rate"
+    ]
+  },
+  {
+    "legacy_doctype": "Rate Restriction",
+    "child": false,
+    "native_target": "Rate Restriction",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "rate_plan",
+      "from_date",
+      "to_date",
+      "min_stay",
+      "max_stay",
+      "closed_to_arrival",
+      "closed_to_departure",
+      "stop_sell",
+      "reason"
+    ]
+  },
+  {
+    "legacy_doctype": "Reservation",
+    "child": false,
+    "native_target": "Reservation / PMS Stay Extension / PMS Group Reservation",
+    "status": "redesigned subset; Native assigned-room booking, atomic group confirmation and stay extension; category allotment and complete lifecycle pending; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "guest",
+      "status",
+      "column_break_main",
+      "company",
+      "amended_from",
+      "stay_section",
+      "arrival_date",
+      "departure_date",
+      "column_break_stay",
+      "adults",
+      "children",
+      "booking_section",
+      "source",
+      "market_segment",
+      "column_break_booking",
+      "travel_agent",
+      "corporate_customer",
+      "rooms_section",
+      "reservation_rooms",
+      "total_amount",
+      "links_section",
+      "folio",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Reservation Room",
+    "child": true,
+    "native_target": "Reservation Room",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "room_type",
+      "rate_plan",
+      "room",
+      "rate",
+      "nights",
+      "amount"
+    ]
+  },
+  {
+    "legacy_doctype": "Restaurant Order",
+    "child": false,
+    "native_target": "Restaurant Order / PMS Kitchen Ticket / PMS Kitchen Consumption",
+    "status": "redesigned subset; Completed room-charged service and kitchen preparation/cost evidence; POS and KDS pending; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "table",
+      "status",
+      "column_break_main",
+      "guest_count",
+      "opened_at",
+      "guest_section",
+      "reservation",
+      "walk_in_guest_name",
+      "items_section",
+      "items",
+      "total_amount",
+      "settlement_section",
+      "pos_invoice",
+      "closed_at"
+    ]
+  },
+  {
+    "legacy_doctype": "Restaurant Order Item",
+    "child": true,
+    "native_target": "Restaurant Order Item / PMS Menu Recipe",
+    "status": "redesigned subset; Native priced lines and ingredient reconciliation; automatic stock issue pending; field mapping and data import pending",
+    "legacy_fields": [
+      "item_code",
+      "kitchen_station",
+      "qty",
+      "rate",
+      "amount",
+      "kot_status",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Restaurant Table",
+    "child": false,
+    "native_target": "Restaurant Table",
+    "status": "redesigned subset; Native table capacity and outlet; table reservations pending; field mapping and data import pending",
+    "legacy_fields": [
+      "table_number",
+      "outlet",
+      "column_break_main",
+      "section",
+      "seating_capacity",
+      "status_section",
+      "status",
+      "current_order",
+      "company",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Revenue Strategy",
+    "child": false,
+    "native_target": "PMS Booking Forecast / PMS Daily Revenue Analysis",
+    "status": "redesigned subset; Forward commitments and actual operational source charge analysis; dynamic yield policies pending; field mapping and data import pending",
+    "legacy_fields": [
+      "company",
+      "room_type",
+      "strategy_date",
+      "forecast_occupancy",
+      "target_adr",
+      "target_revpar",
+      "min_rate",
+      "max_rate",
+      "recommended_rate",
+      "strategy",
+      "confidence",
+      "reason"
+    ]
+  },
+  {
+    "legacy_doctype": "Room",
+    "child": false,
+    "native_target": "Room",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "room_number",
+      "room_type",
+      "column_break_rt",
+      "floor",
+      "building",
+      "status_section",
+      "room_status",
+      "housekeeping_status",
+      "column_break_status",
+      "current_reservation",
+      "out_of_order_reason",
+      "company",
+      "branch"
+    ]
+  },
+  {
+    "legacy_doctype": "Room Inspection",
+    "child": false,
+    "native_target": "Room Inspection",
+    "status": "redesigned subset; Native pass/fail of most recent same-day completed task; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "room",
+      "housekeeping_task",
+      "inspected_by",
+      "inspection_time",
+      "result",
+      "cleanliness",
+      "amenities",
+      "maintenance",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Room Move",
+    "child": false,
+    "native_target": "Room Move",
+    "status": "redesigned subset; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "reservation",
+      "guest",
+      "from_room",
+      "to_room",
+      "move_time",
+      "reason",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Room Readiness",
+    "child": false,
+    "native_target": "Room.housekeeping_status",
+    "status": "redesigned subset; Native cleaning and inspection-controlled status; field mapping and data import pending",
+    "legacy_fields": [
+      "room",
+      "readiness_status",
+      "reservation",
+      "vip_priority",
+      "housekeeping_verified",
+      "engineering_verified",
+      "amenities_verified",
+      "last_checked",
+      "checked_by",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Room Status Log",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "naming_series",
+      "room",
+      "status",
+      "source_doctype",
+      "source_name",
+      "changed_by",
+      "changed_at"
+    ]
+  },
+  {
+    "legacy_doctype": "Section Run",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "shift_operation",
+      "section",
+      "status",
+      "column_break_main",
+      "assigned_to",
+      "started_by",
+      "started_at",
+      "completed_by",
+      "completed_at",
+      "activities_section",
+      "activities",
+      "notes",
+      "escalated"
+    ]
+  },
+  {
+    "legacy_doctype": "Section Run Activity",
+    "child": true,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "activity",
+      "is_done",
+      "done_by",
+      "done_at"
+    ]
+  },
+  {
+    "legacy_doctype": "Security Incident",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "naming_series",
+      "incident_type",
+      "severity",
+      "status",
+      "incident_time",
+      "location",
+      "guest",
+      "reported_by",
+      "assigned_to",
+      "description",
+      "action_taken",
+      "closed_at"
+    ]
+  },
+  {
+    "legacy_doctype": "Service Catalog",
+    "child": false,
+    "native_target": "PMS Service Rate",
+    "status": "redesigned subset; Native service price catalogue; legacy fields and mappings pending; field mapping and data import pending",
+    "legacy_fields": [
+      "service_name",
+      "service_category",
+      "default_sla_minutes",
+      "service_charge",
+      "department",
+      "is_active",
+      "description"
+    ]
+  },
+  {
+    "legacy_doctype": "Service Recovery",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "guest",
+      "reservation",
+      "issue",
+      "recovery_type",
+      "amount",
+      "status",
+      "approved_by",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Service Task",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "guest",
+      "reservation",
+      "room",
+      "service",
+      "priority",
+      "status",
+      "requested_at",
+      "due_at",
+      "assigned_to",
+      "completed_at",
+      "source",
+      "description",
+      "resolution"
+    ]
+  },
+  {
+    "legacy_doctype": "Shift Operation",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "naming_series",
+      "business_date",
+      "shift",
+      "shift_start_time",
+      "shift_end_time",
+      "company",
+      "branch",
+      "column_break_main",
+      "status",
+      "opened_by",
+      "opened_at",
+      "closed_at"
+    ]
+  },
+  {
+    "legacy_doctype": "Spa Appointment",
+    "child": false,
+    "native_target": "PMS Service Appointment / PMS Service Resource",
+    "status": "redesigned subset; Resource scheduling subset; fulfilment and billing pending; field mapping and data import pending",
+    "legacy_fields": [
+      "naming_series",
+      "guest",
+      "reservation",
+      "treatment",
+      "therapist",
+      "appointment_date",
+      "appointment_time",
+      "duration_minutes",
+      "status",
+      "amount",
+      "notes"
+    ]
+  },
+  {
+    "legacy_doctype": "Table Reservation",
+    "child": false,
+    "native_target": null,
+    "status": "deferred; not installed",
+    "legacy_fields": [
+      "naming_series",
+      "restaurant_table",
+      "guest",
+      "reservation",
+      "guest_name",
+      "reservation_date",
+      "reservation_time",
+      "guests",
+      "status",
+      "special_request",
+      "duration_minutes"
+    ]
+  }
+]

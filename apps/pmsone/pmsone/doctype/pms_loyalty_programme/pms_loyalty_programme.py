@@ -1,0 +1,1 @@
+from pmsone.guest_commercial import PMSLoyaltyProgramme

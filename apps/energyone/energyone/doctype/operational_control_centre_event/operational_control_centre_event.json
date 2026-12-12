@@ -1,0 +1,125 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Control Centre Event",
+ "module": "EnergyOne",
+ "description": "Unified operational events for control centre triage.",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "event_datetime",
+   "label": "Event Date Time",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "event_type",
+   "label": "Event Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Production\nSafety\nIntegrity\nMaintenance\nTelemetry\nEnvironmental\nCompliance\nLogistics"
+  },
+  {
+   "fieldname": "severity",
+   "label": "Severity",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Low\nMedium\nHigh\nCritical"
+  },
+  {
+   "fieldname": "facility",
+   "label": "Facility",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "source_doctype",
+   "label": "Source DocType",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "source_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "event_description",
+   "label": "Event Description",
+   "fieldtype": "Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "response_owner",
+   "label": "Response Owner",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "response_status",
+   "label": "Response Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Open\nAcknowledged\nIn Progress\nResolved\nClosed"
+  },
+  {
+   "fieldname": "resolution_notes",
+   "label": "Resolution Notes",
+   "fieldtype": "Text",
+   "reqd": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Executive Command Centre Command Control User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Executive Command Centre Command Control Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Executive Command Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

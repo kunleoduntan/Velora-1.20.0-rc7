@@ -1,0 +1,31 @@
+<div style="font-family: Arial, sans-serif; font-size: 13px; color: #111;">
+  {%- set hospital = frappe.db.get_value("CareMatrix Settings", "CareMatrix Settings", "hospital_name") or "" -%}
+  <div style="border-bottom: 3px solid #0f766e; padding-bottom: 8px; margin-bottom: 14px;">
+    <div style="font-size: 20px; font-weight: 700; color: #0f766e;">{{ hospital }}</div>
+    <div style="font-size: 15px; letter-spacing: .08em; margin-top: 2px;">MEDICATION ORDER</div>
+  </div>
+  <table style="width:100%; margin-bottom: 12px;"><tr>
+    <td style="vertical-align: top; width: 55%;"><b>Patient:</b> {{ doc.patient_name }} ({{ doc.patient }})<br><b>Order date:</b> {{ formatdate(doc.order_date) }}<br><b>Prescriber:</b> {{ doc.prescriber }}</td>
+    <td style="vertical-align: top;"><b>Order no.:</b> {{ doc.name }}<br><b>Priority:</b> {{ doc.priority }}<br><b>Status:</b> {{ doc.order_status }}</td>
+  </tr></table>
+  {% if doc.allergy_alert or doc.interaction_alert or doc.duplicate_therapy_alert or doc.contraindication_alert %}
+  <div style="background:#fef2f2; border-left:4px solid #991b1b; padding:8px; margin-bottom:12px;"><b>Safety alerts at the time of ordering</b>
+    {% for a in [doc.allergy_alert, doc.interaction_alert, doc.duplicate_therapy_alert, doc.contraindication_alert] %}{% if a %}<div>{{ a|striptags }}</div>{% endif %}{% endfor %}</div>
+  {% endif %}
+  {% if doc.high_alert_medication %}<p style="background:#fffbeb; padding:6px; border-left:4px solid #b45309;"><b>High-alert medication:</b> independent double-check required{% if doc.double_checked_by %} (checked by {{ doc.double_checked_by }}){% endif %}.</p>{% endif %}
+  <table style="width:100%; border-collapse: collapse; margin-bottom: 12px;">
+    <thead><tr style="background:#0f766e; color:#fff;"><th style="padding:6px; text-align:left;">Medication</th><th style="padding:6px; text-align:left;">Dose</th><th style="padding:6px; text-align:left;">Route</th><th style="padding:6px; text-align:left;">Frequency</th><th style="padding:6px; text-align:left;">Duration</th><th style="padding:6px; text-align:left;">Qty</th></tr></thead>
+    <tbody><tr style="border-bottom:1px solid #ddd;">
+      <td style="padding:6px;"><b>{{ doc.medication_name }}</b>{% if doc.generic_name %}<br>{{ doc.generic_name }}{% endif %}{% if doc.strength %}<br>{{ doc.strength }} {{ doc.strength_unit or "" }}{% endif %}</td>
+      <td style="padding:6px;">{{ doc.dose or "" }} {{ doc.dose_unit or "" }}</td><td style="padding:6px;">{{ doc.route or "" }}</td><td style="padding:6px;">{{ doc.frequency or "" }}</td>
+      <td style="padding:6px;">{% if doc.duration %}{{ doc.duration }} {{ doc.duration_unit or "" }}{% endif %}{% if doc.start_date %}<br>{{ formatdate(doc.start_date) }}{% if doc.end_date %} to {{ formatdate(doc.end_date) }}{% endif %}{% endif %}</td>
+      <td style="padding:6px;">{{ doc.quantity_ordered or "" }}</td></tr></tbody>
+  </table>
+  {% if doc.instructions %}<p><b>Instructions:</b> {{ doc.instructions|striptags }}</p>{% endif %}
+  {% if doc.special_instructions %}<p><b>Special instructions:</b> {{ doc.special_instructions|striptags }}</p>{% endif %}
+  {% if doc.refills_authorized %}<p><b>Refills authorised:</b> {{ doc.refills_authorized }} ({{ doc.refills_remaining or 0 }} remaining)</p>{% endif %}
+  <div style="margin-top: 28px; display:flex; justify-content: space-between;">
+    <div style="border-top:1px solid #333; width:220px; padding-top:4px;">Prescriber</div>
+    <div style="border-top:1px solid #333; width:220px; padding-top:4px;">Verified by{% if doc.verified_by %}: {{ doc.verified_by }}{% endif %}</div>
+  </div>
+</div>

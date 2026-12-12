@@ -1,0 +1,17 @@
+{
+  "name": "Project Task Status",
+  "module": "Projects",
+  "type": "summary",
+  "ref_doctype": "Project Task",
+  "description": "Current authorised Project Task records grouped by priority, status. Counts include draft records where applicable; cancelled submittable records excluded.",
+  "group_by": [
+    "priority",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

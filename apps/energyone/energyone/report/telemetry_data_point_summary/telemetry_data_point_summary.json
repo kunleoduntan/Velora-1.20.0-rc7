@@ -1,0 +1,17 @@
+{
+  "name": "Telemetry Data Point Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Telemetry Data Point",
+  "description": "Telemetry Data Point operational summary.",
+  "group_by": [
+    "measurement_type",
+    "enabled"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Data Points"
+    }
+  ]
+}

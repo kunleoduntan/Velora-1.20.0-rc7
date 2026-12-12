@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Role Workspace Profile Status",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Role Workspace Profile",
+  "description": "Role workspace assignment status",
+  "type": "summary",
+  "group_by": [
+    "role_reference",
+    "active"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

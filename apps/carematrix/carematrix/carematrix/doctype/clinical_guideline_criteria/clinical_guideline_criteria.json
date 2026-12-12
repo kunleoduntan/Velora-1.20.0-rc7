@@ -1,0 +1,53 @@
+{
+  "name": "Clinical Guideline Criteria",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "criterion_type",
+      "fieldtype": "Select",
+      "label": "Criterion Type",
+      "options": [
+        "Inclusion",
+        "Exclusion",
+        "Decision Point"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "parameter",
+      "fieldtype": "Data",
+      "label": "Parameter",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "operator",
+      "fieldtype": "Select",
+      "label": "Operator",
+      "options": [
+        "=",
+        ">",
+        "<",
+        ">=",
+        "<=",
+        "Contains",
+        "Does Not Contain"
+      ]
+    },
+    {
+      "fieldname": "value",
+      "fieldtype": "Data",
+      "label": "Value",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "action",
+      "fieldtype": "Text",
+      "label": "Action/Recommendation"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

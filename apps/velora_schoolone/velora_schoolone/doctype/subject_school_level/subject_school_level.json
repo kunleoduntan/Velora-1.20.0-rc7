@@ -1,0 +1,20 @@
+{
+  "name": "Subject School Level",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "school_level",
+      "fieldtype": "Link",
+      "options": "School Level",
+      "label": "School Level",
+      "in_list_view": 1,
+      "required": true
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

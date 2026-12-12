@@ -1,0 +1,70 @@
+{
+  "name": "Care Plan Intervention Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "intervention_description",
+      "fieldtype": "Text",
+      "label": "Intervention Description",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "intervention_type",
+      "fieldtype": "Select",
+      "label": "Intervention Type",
+      "options": [
+        "Medication",
+        "Therapy",
+        "Monitoring",
+        "Education",
+        "Lifestyle Modification",
+        "Referral"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Data",
+      "label": "Frequency",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "responsible_party",
+      "fieldtype": "Data",
+      "label": "Responsible Party",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Scheduled",
+        "Ongoing",
+        "Completed",
+        "Discontinued"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "start_date",
+      "fieldtype": "Date",
+      "label": "Start"
+    },
+    {
+      "fieldname": "end_date",
+      "fieldtype": "Date",
+      "label": "End"
+    },
+    {
+      "fieldname": "responsible_practitioner",
+      "fieldtype": "Link",
+      "label": "Responsible",
+      "options": "Healthcare Practitioner"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

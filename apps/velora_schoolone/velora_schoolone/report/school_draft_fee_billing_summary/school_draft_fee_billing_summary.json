@@ -1,0 +1,52 @@
+{
+  "name": "School Draft Fee Billing Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "School Fee Bill",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "group_by": [
+    "academic_term"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Draft bills",
+      "where": [
+        [
+          "docstatus",
+          "=",
+          0
+        ]
+      ]
+    },
+    {
+      "fn": "sum",
+      "field": "total_amount",
+      "label": "Draft gross charges",
+      "where": [
+        [
+          "docstatus",
+          "=",
+          0
+        ]
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "academic_term",
+      "fieldtype": "Link",
+      "options": "Academic Term",
+      "required": false
+    }
+  ],
+  "description": "Draft gross charges only, not recognized revenue, receivables or collected cash."
+}

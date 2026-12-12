@@ -1,0 +1,443 @@
+{
+ "name": "Compliance Check",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "check_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Check Details"
+  },
+  {
+   "fieldname": "check_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance Check Information"
+  },
+  {
+   "fieldname": "check_title",
+   "fieldtype": "Data",
+   "label": "Check Title",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "check_date",
+   "fieldtype": "Date",
+   "label": "Check Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "check_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Pending Review",
+    "Approved"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "checked_by",
+   "fieldtype": "Data",
+   "label": "Checked By",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "check_type",
+   "fieldtype": "Select",
+   "label": "Check Type",
+   "options": [
+    "Regulatory Compliance",
+    "Policy Compliance",
+    "Procedural Compliance",
+    "Safety Compliance",
+    "Quality Compliance",
+    "Data Privacy Compliance"
+   ]
+  },
+  {
+   "fieldname": "check_frequency",
+   "fieldtype": "Select",
+   "label": "Check Frequency",
+   "options": [
+    "Daily",
+    "Weekly",
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually",
+    "Ad-hoc"
+   ]
+  },
+  {
+   "fieldname": "scope_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scope"
+  },
+  {
+   "fieldname": "scope_section",
+   "fieldtype": "Section Break",
+   "label": "Check Scope"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "area_checked",
+   "fieldtype": "Text",
+   "label": "Area Checked"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "compliance_area",
+   "fieldtype": "Select",
+   "label": "Compliance Area",
+   "options": [
+    "HIPAA",
+    "OSHA",
+    "CLIA",
+    "FDA",
+    "JCI Standards",
+    "NABH Standards",
+    "Infection Control",
+    "Medication Safety",
+    "Patient Safety",
+    "Documentation",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "regulatory_requirement",
+   "fieldtype": "Text",
+   "label": "Regulatory Requirement"
+  },
+  {
+   "fieldname": "checklist_tab",
+   "fieldtype": "Tab Break",
+   "label": "Checklist"
+  },
+  {
+   "fieldname": "checklist_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance Checklist"
+  },
+  {
+   "fieldname": "compliance_checklist_items",
+   "fieldtype": "Table",
+   "label": "Checklist Items",
+   "options": "Compliance Check Item",
+   "required": true
+  },
+  {
+   "fieldname": "results_tab",
+   "fieldtype": "Tab Break",
+   "label": "Results"
+  },
+  {
+   "fieldname": "results_section",
+   "fieldtype": "Section Break",
+   "label": "Check Results"
+  },
+  {
+   "fieldname": "total_items",
+   "fieldtype": "Int",
+   "label": "Total Items",
+   "read_only": true
+  },
+  {
+   "fieldname": "compliant_items",
+   "fieldtype": "Int",
+   "label": "Compliant Items",
+   "read_only": true
+  },
+  {
+   "fieldname": "non_compliant_items",
+   "fieldtype": "Int",
+   "label": "Non-Compliant Items",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "compliance_rate",
+   "fieldtype": "Float",
+   "label": "Compliance Rate",
+   "read_only": true
+  },
+  {
+   "fieldname": "overall_compliance_status",
+   "fieldtype": "Select",
+   "label": "Overall Compliance Status",
+   "options": [
+    "Compliant",
+    "Partially Compliant",
+    "Non-Compliant"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "findings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Findings"
+  },
+  {
+   "fieldname": "findings_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance Findings"
+  },
+  {
+   "fieldname": "compliance_findings",
+   "fieldtype": "Text",
+   "label": "Compliance Findings"
+  },
+  {
+   "fieldname": "non_compliance_findings",
+   "fieldtype": "Text",
+   "label": "Non-Compliance Findings"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "observations",
+   "fieldtype": "Text",
+   "label": "Observations"
+  },
+  {
+   "fieldname": "risks_identified",
+   "fieldtype": "Text",
+   "label": "Risks Identified"
+  },
+  {
+   "fieldname": "actions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Actions"
+  },
+  {
+   "fieldname": "actions_section",
+   "fieldtype": "Section Break",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "corrective_action_required",
+   "fieldtype": "Check",
+   "label": "Corrective Action Required",
+   "default": 0
+  },
+  {
+   "fieldname": "corrective_actions",
+   "fieldtype": "Text",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_owner",
+   "fieldtype": "Data",
+   "label": "Action Owner"
+  },
+  {
+   "fieldname": "action_due_date",
+   "fieldtype": "Date",
+   "label": "Action Due Date"
+  },
+  {
+   "fieldname": "action_completed",
+   "fieldtype": "Check",
+   "label": "Action Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Details"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "follow_up_completed",
+   "fieldtype": "Check",
+   "label": "Follow-up Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_notes",
+   "fieldtype": "Text",
+   "label": "Follow-up Notes"
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Approval Details"
+  },
+  {
+   "fieldname": "approved",
+   "fieldtype": "Check",
+   "label": "Approved",
+   "default": 0
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "check_notes",
+   "fieldtype": "Text",
+   "label": "Check Notes"
+  }
+ ],
+ "autoname": "series:COMP-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

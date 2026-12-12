@@ -1,0 +1,26 @@
+{
+  "name": "Poll Option",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "option_text",
+      "fieldtype": "Data",
+      "label": "Option",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "vote_count",
+      "fieldtype": "Int",
+      "label": "Votes (auto)",
+      "read_only": true,
+      "in_list_view": true
+    }
+  ],
+  "permissions": []
+}

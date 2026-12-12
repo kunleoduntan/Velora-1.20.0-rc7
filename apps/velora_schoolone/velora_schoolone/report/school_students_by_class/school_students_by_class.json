@@ -1,0 +1,32 @@
+{
+ "name": "School Students by Class",
+ "module": "SchoolOne",
+ "type": "summary",
+ "ref_doctype": "Student",
+ "roles": [
+  "System Manager",
+  "SchoolOne Viewer",
+  "SchoolOne Administrator"
+ ],
+ "description": "Head-count by class and gender.",
+ "group_by": [
+  "current_class",
+  "gender"
+ ],
+ "measures": [
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "filters": [
+  {
+   "fieldname": "school",
+   "label": "School",
+   "fieldtype": "Link",
+   "options": "School",
+   "field": "school",
+   "op": "="
+  }
+ ]
+}

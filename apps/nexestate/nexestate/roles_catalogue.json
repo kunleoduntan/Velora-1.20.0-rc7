@@ -1,0 +1,82 @@
+[
+ {
+  "name": "NexEstate Property Setup User",
+  "description": "Can work with property setup in NexEstate"
+ },
+ {
+  "name": "NexEstate Property Setup Manager",
+  "description": "Can manage and approve property setup in NexEstate"
+ },
+ {
+  "name": "NexEstate People And Reference Data User",
+  "description": "Can work with people and reference data in NexEstate"
+ },
+ {
+  "name": "NexEstate People And Reference Data Manager",
+  "description": "Can manage and approve people and reference data in NexEstate"
+ },
+ {
+  "name": "NexEstate Contracts And Billing Authorisations User",
+  "description": "Can work with contracts and billing authorisations in NexEstate"
+ },
+ {
+  "name": "NexEstate Contracts And Billing Authorisations Manager",
+  "description": "Can manage and approve contracts and billing authorisations in NexEstate"
+ },
+ {
+  "name": "NexEstate Property Sales Contracts User",
+  "description": "Can work with property sales contracts in NexEstate"
+ },
+ {
+  "name": "NexEstate Property Sales Contracts Manager",
+  "description": "Can manage and approve property sales contracts in NexEstate"
+ },
+ {
+  "name": "NexEstate Operational Registers User",
+  "description": "Can work with operational registers in NexEstate"
+ },
+ {
+  "name": "NexEstate Operational Registers Manager",
+  "description": "Can manage and approve operational registers in NexEstate"
+ },
+ {
+  "name": "NexEstate Utility Metering User",
+  "description": "Can work with utility metering in NexEstate"
+ },
+ {
+  "name": "NexEstate Utility Metering Manager",
+  "description": "Can manage and approve utility metering in NexEstate"
+ },
+ {
+  "name": "NexEstate Landlord And Deposit Accounting User",
+  "description": "Can work with landlord and deposit accounting in NexEstate"
+ },
+ {
+  "name": "NexEstate Landlord And Deposit Accounting Manager",
+  "description": "Can manage and approve landlord and deposit accounting in NexEstate"
+ },
+ {
+  "name": "NexEstate Service Charges User",
+  "description": "Can work with service charges in NexEstate"
+ },
+ {
+  "name": "NexEstate Service Charges Manager",
+  "description": "Can manage and approve service charges in NexEstate"
+ },
+ {
+  "name": "NexEstate Escalation Instalments And Handover User",
+  "description": "Can work with escalation, instalments and handover in NexEstate"
+ },
+ {
+  "name": "NexEstate Escalation Instalments And Handover Manager",
+  "description": "Can manage and approve escalation, instalments and handover in NexEstate"
+ },
+ {
+  "name": "NexEstate Viewer",
+  "description": "Read-only access to everything in NexEstate"
+ },
+ {
+  "name": "NexEstate Administrator",
+  "description": "Full access to everything in NexEstate"
+ }
+]

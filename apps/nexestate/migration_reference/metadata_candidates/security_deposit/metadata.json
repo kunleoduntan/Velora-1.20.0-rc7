@@ -1,0 +1,127 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Security Deposit",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "lease",
+      "label": "Lease Agreement",
+      "fieldtype": "Link",
+      "options": "Lease Agreement",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "tenant",
+      "label": "Tenant",
+      "fieldtype": "Link",
+      "options": "Tenant",
+      "read_only": 1,
+      "fetch_from": "lease.tenant",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "property",
+      "label": "Property",
+      "fieldtype": "Link",
+      "options": "Property",
+      "read_only": 1,
+      "fetch_from": "lease.property"
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "deposit_amount",
+      "label": "Deposit Amount (NGN)",
+      "fieldtype": "Currency",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "date_received",
+      "label": "Date Received",
+      "fieldtype": "Date",
+      "default": "Today"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Held\nPartially Refunded\nFully Refunded\nForfeited",
+      "default": "Held",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "section_break_refund",
+      "label": "Refund",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "refunded_amount",
+      "label": "Refunded Amount",
+      "fieldtype": "Currency",
+      "default": 0
+    },
+    {
+      "fieldname": "refund_date",
+      "label": "Refund Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "forfeiture_reason",
+      "label": "Forfeiture Reason",
+      "fieldtype": "Small Text",
+      "depends_on": "eval:doc.status=='Forfeited'"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Estate Accountant",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

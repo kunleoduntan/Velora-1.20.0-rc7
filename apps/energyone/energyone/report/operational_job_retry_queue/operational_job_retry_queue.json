@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Job Retry Queue",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Job Execution",
+  "description": "Batch 37 retry queue",
+  "type": "summary",
+  "group_by": [
+    "status",
+    "attempt"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

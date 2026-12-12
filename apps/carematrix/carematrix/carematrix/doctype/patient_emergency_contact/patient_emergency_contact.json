@@ -1,0 +1,59 @@
+{
+  "name": "Patient Emergency Contact",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "contact_name",
+      "fieldtype": "Data",
+      "label": "Contact Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "relationship",
+      "fieldtype": "Select",
+      "label": "Relationship",
+      "options": [
+        "Spouse",
+        "Parent",
+        "Child",
+        "Sibling",
+        "Friend",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "phone",
+      "fieldtype": "Data",
+      "label": "Phone",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "alternate_phone",
+      "fieldtype": "Data",
+      "label": "Alternate Phone"
+    },
+    {
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "label": "Email"
+    },
+    {
+      "fieldname": "address",
+      "fieldtype": "Text",
+      "label": "Address"
+    },
+    {
+      "fieldname": "is_primary",
+      "fieldtype": "Check",
+      "label": "Is Primary Contact",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

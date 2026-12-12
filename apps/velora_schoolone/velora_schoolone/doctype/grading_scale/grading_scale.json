@@ -1,0 +1,92 @@
+{
+ "name": "Grading Scale",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "istable": false,
+ "is_submittable": false,
+ "fields": [
+  {
+   "fieldname": "scale_name",
+   "fieldtype": "Data",
+   "label": "Scale Name",
+   "unique": 1,
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "options": "School",
+   "label": "School",
+   "in_standard_filter": 1,
+   "required": true
+  },
+  {
+   "fieldname": "column_break_scale",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "label": "Default Scale for School",
+   "default": 0,
+   "description": "Only one scale per school should be marked default; enforced in the controller."
+  },
+  {
+   "fieldname": "section_break_intervals",
+   "fieldtype": "Section Break",
+   "label": "Grade Intervals"
+  },
+  {
+   "fieldname": "intervals",
+   "fieldtype": "Table",
+   "options": "Grading Scale Interval",
+   "label": "Grade Intervals",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Assessment User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Assessment Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "sort_order": "desc",
+ "autoname": "series:SCH-GRADING-SCALE.#####"
+}

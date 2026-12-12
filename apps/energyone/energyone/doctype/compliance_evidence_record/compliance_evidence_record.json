@@ -1,0 +1,150 @@
+{
+ "name": "Compliance Evidence Record",
+ "module": "EnergyOne",
+ "description": "Evidence register for obligations, inspections and regulatory submissions.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "evidence_title",
+   "fieldtype": "Data",
+   "label": "Evidence Title",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "evidence_type",
+   "fieldtype": "Select",
+   "label": "Evidence Type",
+   "options": "Document\nCertificate\nPhoto Reference\nSystem Record\nCorrespondence\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "obligation",
+   "fieldtype": "Link",
+   "label": "Obligation",
+   "options": "Compliance Obligation"
+  },
+  {
+   "fieldname": "inspection",
+   "fieldtype": "Link",
+   "label": "Inspection",
+   "options": "Regulatory Inspection"
+  },
+  {
+   "fieldname": "filing",
+   "fieldtype": "Link",
+   "label": "Filing",
+   "options": "Regulatory Filing"
+  },
+  {
+   "fieldname": "evidence_reference",
+   "fieldtype": "Data",
+   "label": "Evidence Reference",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_date",
+   "fieldtype": "Date",
+   "label": "Evidence Date"
+  },
+  {
+   "fieldname": "verified",
+   "fieldtype": "Check",
+   "label": "Verified"
+  },
+  {
+   "fieldname": "verified_by_reference",
+   "fieldtype": "Data",
+   "label": "Verified By Reference"
+  },
+  {
+   "fieldname": "verification_date",
+   "fieldtype": "Date",
+   "label": "Verification Date"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Regulatory Compliance Compliance User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Regulatory Compliance Compliance Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Regulatory Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Regulatory Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:EVID-.YYYY.-.#####"
+}

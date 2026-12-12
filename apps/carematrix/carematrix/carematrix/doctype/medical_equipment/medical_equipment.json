@@ -1,0 +1,633 @@
+{
+ "name": "Medical Equipment",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "equipment_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Equipment Details"
+  },
+  {
+   "fieldname": "equipment_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "equipment_code",
+   "fieldtype": "Data",
+   "label": "Equipment Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_name",
+   "fieldtype": "Data",
+   "label": "Equipment Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_category",
+   "fieldtype": "Select",
+   "label": "Equipment Category",
+   "options": [
+    "Diagnostic Equipment",
+    "Surgical Equipment",
+    "Monitoring Equipment",
+    "Laboratory Equipment",
+    "Radiology Equipment",
+    "Anesthesia Equipment",
+    "Life Support Equipment",
+    "Rehabilitation Equipment",
+    "Dental Equipment",
+    "Other"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "erp_asset",
+   "fieldtype": "Data",
+   "label": "ERPNext Asset",
+   "description": "Optional ERP reference: Fixed Asset. Validate in the active backend."
+  },
+  {
+   "fieldname": "asset_category",
+   "fieldtype": "Data",
+   "label": "Asset Category",
+   "description": "Optional ERP reference: Fixed Asset Category. Validate in the active backend."
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "classification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "classification_section",
+   "fieldtype": "Section Break",
+   "label": "Equipment Classification"
+  },
+  {
+   "fieldname": "equipment_type",
+   "fieldtype": "Select",
+   "label": "Equipment Type",
+   "options": [
+    "Fixed",
+    "Portable",
+    "Mobile"
+   ]
+  },
+  {
+   "fieldname": "equipment_class",
+   "fieldtype": "Select",
+   "label": "Equipment Class",
+   "options": [
+    "Capital Equipment",
+    "Non-Capital Equipment"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Data",
+   "label": "Manufacturer"
+  },
+  {
+   "fieldname": "model_number",
+   "fieldtype": "Data",
+   "label": "Model Number"
+  },
+  {
+   "fieldname": "serial_number",
+   "fieldtype": "Data",
+   "label": "Serial Number",
+   "unique": true
+  },
+  {
+   "fieldname": "specifications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Specifications"
+  },
+  {
+   "fieldname": "specifications_section",
+   "fieldtype": "Section Break",
+   "label": "Technical Specifications"
+  },
+  {
+   "fieldname": "technical_specifications",
+   "fieldtype": "Text",
+   "label": "Technical Specifications"
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Data",
+   "label": "Capacity"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "power_requirements",
+   "fieldtype": "Data",
+   "label": "Power Requirements"
+  },
+  {
+   "fieldname": "dimensions",
+   "fieldtype": "Data",
+   "label": "Dimensions (L x W x H)"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)"
+  },
+  {
+   "fieldname": "location_tab",
+   "fieldtype": "Tab Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Equipment Location"
+  },
+  {
+   "fieldname": "current_location",
+   "fieldtype": "Data",
+   "label": "Current Location",
+   "description": "Optional ERP reference: Warehouse. Validate in the active backend."
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "room",
+   "fieldtype": "Data",
+   "label": "Room"
+  },
+  {
+   "fieldname": "portable",
+   "fieldtype": "Check",
+   "label": "Portable",
+   "default": 0
+  },
+  {
+   "fieldname": "purchase_tab",
+   "fieldtype": "Tab Break",
+   "label": "Purchase"
+  },
+  {
+   "fieldname": "purchase_section",
+   "fieldtype": "Section Break",
+   "label": "Purchase Information"
+  },
+  {
+   "fieldname": "purchase_date",
+   "fieldtype": "Date",
+   "label": "Purchase Date"
+  },
+  {
+   "fieldname": "purchase_cost",
+   "fieldtype": "Currency",
+   "label": "Purchase Cost"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Data",
+   "label": "Supplier",
+   "description": "Optional ERP reference: Supplier. Validate in the active backend."
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "warranty_start_date",
+   "fieldtype": "Date",
+   "label": "Warranty Start Date"
+  },
+  {
+   "fieldname": "warranty_end_date",
+   "fieldtype": "Date",
+   "label": "Warranty End Date"
+  },
+  {
+   "fieldname": "warranty_period",
+   "fieldtype": "Int",
+   "label": "Warranty Period (months)"
+  },
+  {
+   "fieldname": "maintenance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Maintenance"
+  },
+  {
+   "fieldname": "maintenance_section",
+   "fieldtype": "Section Break",
+   "label": "Maintenance Schedule"
+  },
+  {
+   "fieldname": "maintenance_required",
+   "fieldtype": "Check",
+   "label": "Maintenance Required",
+   "default": 0
+  },
+  {
+   "fieldname": "maintenance_frequency",
+   "fieldtype": "Select",
+   "label": "Maintenance Frequency",
+   "options": [
+    "Weekly",
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "last_maintenance_date",
+   "fieldtype": "Date",
+   "label": "Last Maintenance Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_maintenance_date",
+   "fieldtype": "Date",
+   "label": "Next Maintenance Date"
+  },
+  {
+   "fieldname": "maintenance_provider",
+   "fieldtype": "Data",
+   "label": "Maintenance Provider",
+   "description": "Optional ERP reference: Supplier. Validate in the active backend."
+  },
+  {
+   "fieldname": "amc_contract",
+   "fieldtype": "Data",
+   "label": "AMC Contract Number"
+  },
+  {
+   "fieldname": "calibration_tab",
+   "fieldtype": "Tab Break",
+   "label": "Calibration"
+  },
+  {
+   "fieldname": "calibration_section",
+   "fieldtype": "Section Break",
+   "label": "Calibration Schedule"
+  },
+  {
+   "fieldname": "calibration_required",
+   "fieldtype": "Check",
+   "label": "Calibration Required",
+   "default": 0
+  },
+  {
+   "fieldname": "calibration_frequency",
+   "fieldtype": "Select",
+   "label": "Calibration Frequency",
+   "options": [
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "last_calibration_date",
+   "fieldtype": "Date",
+   "label": "Last Calibration Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_calibration_date",
+   "fieldtype": "Date",
+   "label": "Next Calibration Date"
+  },
+  {
+   "fieldname": "calibration_certificate",
+   "fieldtype": "Data",
+   "label": "Calibration Certificate Number"
+  },
+  {
+   "fieldname": "usage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Usage"
+  },
+  {
+   "fieldname": "usage_section",
+   "fieldtype": "Section Break",
+   "label": "Usage Information"
+  },
+  {
+   "fieldname": "usage_hours",
+   "fieldtype": "Float",
+   "label": "Usage Hours"
+  },
+  {
+   "fieldname": "usage_cycles",
+   "fieldtype": "Int",
+   "label": "Usage Cycles"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "utilization_rate",
+   "fieldtype": "Float",
+   "label": "Utilization Rate (%)"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Assigned To",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "availability_status",
+   "fieldtype": "Select",
+   "label": "Availability Status",
+   "options": [
+    "Available",
+    "In Use",
+    "Under Maintenance",
+    "Out of Service",
+    "Decommissioned"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "regulatory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Regulatory"
+  },
+  {
+   "fieldname": "regulatory_section",
+   "fieldtype": "Section Break",
+   "label": "Regulatory Compliance"
+  },
+  {
+   "fieldname": "fda_approved",
+   "fieldtype": "Check",
+   "label": "FDA Approved",
+   "default": 0
+  },
+  {
+   "fieldname": "fda_registration_number",
+   "fieldtype": "Data",
+   "label": "FDA Registration Number"
+  },
+  {
+   "fieldname": "ce_marked",
+   "fieldtype": "Check",
+   "label": "CE Marked",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "iso_certified",
+   "fieldtype": "Check",
+   "label": "ISO Certified",
+   "default": 0
+  },
+  {
+   "fieldname": "medical_device_class",
+   "fieldtype": "Select",
+   "label": "Medical Device Class",
+   "options": [
+    "Class I",
+    "Class II",
+    "Class III"
+   ]
+  },
+  {
+   "fieldname": "safety_tab",
+   "fieldtype": "Tab Break",
+   "label": "Safety"
+  },
+  {
+   "fieldname": "safety_section",
+   "fieldtype": "Section Break",
+   "label": "Safety Information"
+  },
+  {
+   "fieldname": "safety_certified",
+   "fieldtype": "Check",
+   "label": "Safety Certified",
+   "default": 0
+  },
+  {
+   "fieldname": "electrical_safety_tested",
+   "fieldtype": "Check",
+   "label": "Electrical Safety Tested",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_safety_test_date",
+   "fieldtype": "Date",
+   "label": "Last Safety Test Date"
+  },
+  {
+   "fieldname": "safety_notes",
+   "fieldtype": "Text",
+   "label": "Safety Notes"
+  },
+  {
+   "fieldname": "depreciation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Depreciation"
+  },
+  {
+   "fieldname": "depreciation_section",
+   "fieldtype": "Section Break",
+   "label": "Depreciation Information"
+  },
+  {
+   "fieldname": "depreciation_method",
+   "fieldtype": "Select",
+   "label": "Depreciation Method",
+   "options": [
+    "Straight Line",
+    "Written Down Value",
+    "Manual"
+   ]
+  },
+  {
+   "fieldname": "depreciation_rate",
+   "fieldtype": "Float",
+   "label": "Depreciation Rate (%)"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "accumulated_depreciation",
+   "fieldtype": "Currency",
+   "label": "Accumulated Depreciation",
+   "read_only": true
+  },
+  {
+   "fieldname": "current_value",
+   "fieldtype": "Currency",
+   "label": "Current Value",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "equipment_notes",
+   "fieldtype": "Text",
+   "label": "Equipment Notes"
+  },
+  {
+   "fieldname": "operating_instructions",
+   "fieldtype": "Text",
+   "label": "Operating Instructions"
+  }
+ ],
+ "autoname": "field:equipment_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Biomedical Engineer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Storekeeper",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

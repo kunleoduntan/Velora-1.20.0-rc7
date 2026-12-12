@@ -1,0 +1,1 @@
+from velora_schoolone.self_service import SchoolPortalAccess

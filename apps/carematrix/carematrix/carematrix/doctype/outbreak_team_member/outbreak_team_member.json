@@ -1,0 +1,56 @@
+{
+  "name": "Outbreak Team Member",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "member_name",
+      "fieldtype": "Data",
+      "label": "Member Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Select",
+      "label": "Role",
+      "options": [
+        "Incident Commander",
+        "Infection Control Lead",
+        "Epidemiologist",
+        "Microbiologist",
+        "Clinical Lead",
+        "Nursing Lead",
+        "Communications Lead",
+        "Logistics Lead",
+        "Data Manager",
+        "Administrative Support"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "department",
+      "fieldtype": "Data",
+      "label": "Department",
+      "description": "Optional ERP reference: Department. Validate in the active backend."
+    },
+    {
+      "fieldname": "contact_number",
+      "fieldtype": "Data",
+      "label": "Contact Number"
+    },
+    {
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "label": "Email"
+    },
+    {
+      "fieldname": "responsibilities",
+      "fieldtype": "Text",
+      "label": "Responsibilities"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

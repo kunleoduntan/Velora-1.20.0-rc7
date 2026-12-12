@@ -1,0 +1,130 @@
+{
+ "name": "Reinsurance Agreement",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-RAGR-.#####",
+ "fields": [
+  {
+   "fieldname": "reinsurer",
+   "label": "Reinsurer",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Reinsurer"
+  },
+  {
+   "fieldname": "agreement_reference",
+   "label": "Agreement Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "insurance_class",
+   "label": "Class of Business",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Class of Business"
+  },
+  {
+   "fieldname": "agreement_type",
+   "label": "Agreement Type",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Quota Share\nFacultative Proportional\nPer Risk Excess of Loss"
+  },
+  {
+   "fieldname": "effective_from",
+   "label": "Effective From",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "effective_to",
+   "label": "Effective To",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "agreement_currency",
+   "label": "Agreement Currency",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "share_percent",
+   "label": "Share Percent",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "commission_percent",
+   "label": "Commission Percent",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "attachment",
+   "label": "Attachment",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "layer_limit",
+   "label": "Layer Limit",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Reinsurance Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Reinsurance Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

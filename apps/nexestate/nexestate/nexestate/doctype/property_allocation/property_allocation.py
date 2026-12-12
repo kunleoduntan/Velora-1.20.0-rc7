@@ -1,0 +1,1 @@
+from nexestate.handover import PropertyAllocation

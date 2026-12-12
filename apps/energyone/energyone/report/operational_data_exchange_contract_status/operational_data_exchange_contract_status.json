@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Data Exchange Contract Status",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Data Exchange Contract",
+  "description": "Batch 34 exchange contract status",
+  "type": "summary",
+  "group_by": [
+    "direction",
+    "enabled"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

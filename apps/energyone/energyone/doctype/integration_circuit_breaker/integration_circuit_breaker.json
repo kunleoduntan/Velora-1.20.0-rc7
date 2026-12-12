@@ -1,0 +1,131 @@
+{
+ "doctype": "DocType",
+ "name": "Integration Circuit Breaker",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Circuit breaker state and operational controls",
+ "fields": [
+  {
+   "fieldname": "integration_reference",
+   "label": "Integration Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "breaker_state",
+   "label": "Breaker State",
+   "fieldtype": "Select",
+   "options": "Closed\nOpen\nHalf Open",
+   "reqd": 1
+  },
+  {
+   "fieldname": "failure_threshold",
+   "label": "Failure Threshold",
+   "fieldtype": "Int",
+   "reqd": 1
+  },
+  {
+   "fieldname": "success_threshold",
+   "label": "Success Threshold",
+   "fieldtype": "Int",
+   "reqd": 1
+  },
+  {
+   "fieldname": "open_duration_seconds",
+   "label": "Open Duration Seconds",
+   "fieldtype": "Int",
+   "reqd": 1
+  },
+  {
+   "fieldname": "consecutive_failures",
+   "label": "Consecutive Failures",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "consecutive_successes",
+   "label": "Consecutive Successes",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "opened_at",
+   "label": "Opened At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "next_probe_at",
+   "label": "Next Probe At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "last_transition_at",
+   "label": "Last Transition At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "operator_override",
+   "label": "Operator Override",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "override_reason",
+   "label": "Override Reason",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Integration Monitoring User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Integration Monitoring Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

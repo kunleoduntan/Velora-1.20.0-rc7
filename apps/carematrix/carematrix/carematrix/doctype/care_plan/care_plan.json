@@ -1,0 +1,603 @@
+{
+ "name": "Care Plan",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "care_plan_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Care Plan Details"
+  },
+  {
+   "fieldname": "care_plan_section",
+   "fieldtype": "Section Break",
+   "label": "Care Plan Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "plan_date",
+   "fieldtype": "Date",
+   "label": "Plan Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "care_plan_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "On Hold",
+    "Completed",
+    "Discontinued",
+    "Revised"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Active"
+  },
+  {
+   "fieldname": "care_plan_type",
+   "fieldtype": "Select",
+   "label": "Care Plan Type",
+   "options": [
+    "Chronic Disease Management",
+    "Post-Discharge Care",
+    "Palliative Care",
+    "Rehabilitation",
+    "Preventive Care",
+    "Comprehensive Care"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Low",
+    "Medium",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Link",
+   "label": "Primary Diagnosis",
+   "options": "Clinical Diagnosis",
+   "required": true
+  },
+  {
+   "fieldname": "secondary_diagnoses",
+   "fieldtype": "Text",
+   "label": "Secondary Diagnoses"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "conditions_addressed",
+   "fieldtype": "Text",
+   "label": "Conditions Addressed"
+  },
+  {
+   "fieldname": "risk_factors",
+   "fieldtype": "Text",
+   "label": "Risk Factors"
+  },
+  {
+   "fieldname": "goals_tab",
+   "fieldtype": "Tab Break",
+   "label": "Goals"
+  },
+  {
+   "fieldname": "goals_section",
+   "fieldtype": "Section Break",
+   "label": "Care Goals"
+  },
+  {
+   "fieldname": "care_goals",
+   "fieldtype": "Table",
+   "label": "Care Goals",
+   "options": "Care Plan Goal Item",
+   "required": true
+  },
+  {
+   "fieldname": "interventions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interventions"
+  },
+  {
+   "fieldname": "interventions_section",
+   "fieldtype": "Section Break",
+   "label": "Care Interventions"
+  },
+  {
+   "fieldname": "care_interventions",
+   "fieldtype": "Table",
+   "label": "Care Interventions",
+   "options": "Care Plan Intervention Item",
+   "required": true
+  },
+  {
+   "fieldname": "team_tab",
+   "fieldtype": "Tab Break",
+   "label": "Care Team"
+  },
+  {
+   "fieldname": "team_section",
+   "fieldtype": "Section Break",
+   "label": "Care Team"
+  },
+  {
+   "fieldname": "care_coordinator",
+   "fieldtype": "Link",
+   "label": "Care Coordinator",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "primary_physician",
+   "fieldtype": "Link",
+   "label": "Primary Physician",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "care_team_members",
+   "fieldtype": "Text",
+   "label": "Care Team Members"
+  },
+  {
+   "fieldname": "timeline_tab",
+   "fieldtype": "Tab Break",
+   "label": "Timeline"
+  },
+  {
+   "fieldname": "timeline_section",
+   "fieldtype": "Section Break",
+   "label": "Care Plan Timeline"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "label": "Start Date",
+   "required": true
+  },
+  {
+   "fieldname": "target_end_date",
+   "fieldtype": "Date",
+   "label": "Target End Date"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "review_frequency",
+   "fieldtype": "Select",
+   "label": "Review Frequency",
+   "options": [
+    "Weekly",
+    "Bi-Weekly",
+    "Monthly",
+    "Quarterly",
+    "As Needed"
+   ]
+  },
+  {
+   "fieldname": "next_review_date",
+   "fieldtype": "Date",
+   "label": "Next Review Date"
+  },
+  {
+   "fieldname": "monitoring_tab",
+   "fieldtype": "Tab Break",
+   "label": "Monitoring"
+  },
+  {
+   "fieldname": "monitoring_section",
+   "fieldtype": "Section Break",
+   "label": "Monitoring Plan"
+  },
+  {
+   "fieldname": "monitoring_parameters",
+   "fieldtype": "Text",
+   "label": "Monitoring Parameters"
+  },
+  {
+   "fieldname": "outcome_measures",
+   "fieldtype": "Text",
+   "label": "Outcome Measures"
+  },
+  {
+   "fieldname": "evaluation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Evaluation"
+  },
+  {
+   "fieldname": "evaluation_section",
+   "fieldtype": "Section Break",
+   "label": "Plan Evaluation"
+  },
+  {
+   "fieldname": "last_evaluation_date",
+   "fieldtype": "Date",
+   "label": "Last Evaluation Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "evaluation_summary",
+   "fieldtype": "Text",
+   "label": "Evaluation Summary"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "goals_achieved",
+   "fieldtype": "Float",
+   "label": "Goals Achieved %",
+   "read_only": true
+  },
+  {
+   "fieldname": "progress_status",
+   "fieldtype": "Select",
+   "label": "Progress Status",
+   "options": [
+    "On Track",
+    "Behind Schedule",
+    "Ahead of Schedule",
+    "Not Progressing"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "barriers_tab",
+   "fieldtype": "Tab Break",
+   "label": "Barriers"
+  },
+  {
+   "fieldname": "barriers_section",
+   "fieldtype": "Section Break",
+   "label": "Barriers to Care"
+  },
+  {
+   "fieldname": "identified_barriers",
+   "fieldtype": "Text",
+   "label": "Identified Barriers"
+  },
+  {
+   "fieldname": "barrier_management_plan",
+   "fieldtype": "Text",
+   "label": "Barrier Management Plan"
+  },
+  {
+   "fieldname": "patient_engagement_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Engagement"
+  },
+  {
+   "fieldname": "engagement_section",
+   "fieldtype": "Section Break",
+   "label": "Patient & Family Engagement"
+  },
+  {
+   "fieldname": "patient_involvement",
+   "fieldtype": "Text",
+   "label": "Patient Involvement"
+  },
+  {
+   "fieldname": "family_involvement",
+   "fieldtype": "Text",
+   "label": "Family Involvement"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_preferences",
+   "fieldtype": "Text",
+   "label": "Patient Preferences"
+  },
+  {
+   "fieldname": "advance_directives",
+   "fieldtype": "Text",
+   "label": "Advance Directives"
+  },
+  {
+   "fieldname": "revision_tab",
+   "fieldtype": "Tab Break",
+   "label": "Revision"
+  },
+  {
+   "fieldname": "revision_section",
+   "fieldtype": "Section Break",
+   "label": "Plan Revision"
+  },
+  {
+   "fieldname": "revision_required",
+   "fieldtype": "Check",
+   "label": "Revision Required",
+   "default": 0
+  },
+  {
+   "fieldname": "last_revised_date",
+   "fieldtype": "Date",
+   "label": "Last Revised Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "revision_reason",
+   "fieldtype": "Text",
+   "label": "Revision Reason"
+  },
+  {
+   "fieldname": "revised_by",
+   "fieldtype": "Data",
+   "label": "Revised By"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Care Plan Notes"
+  },
+  {
+   "fieldname": "care_plan_notes",
+   "fieldtype": "Text",
+   "label": "Care Plan Notes"
+  },
+  {
+   "fieldname": "plan_section",
+   "fieldtype": "Section Break",
+   "label": "Plan"
+  },
+  {
+   "fieldname": "plan_title",
+   "fieldtype": "Data",
+   "label": "Plan Title",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "plan_duration_days",
+   "fieldtype": "Int",
+   "label": "Plan Length (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "average_progress",
+   "fieldtype": "Float",
+   "label": "Average Goal Progress %",
+   "read_only": true
+  },
+  {
+   "fieldname": "review_overdue",
+   "fieldtype": "Check",
+   "label": "Review Overdue",
+   "read_only": true
+  },
+  {
+   "fieldname": "monitoring_frequency",
+   "fieldtype": "Select",
+   "label": "Monitoring",
+   "options": [
+    "Continuous",
+    "Hourly",
+    "Every 4 hours",
+    "Daily",
+    "Weekly",
+    "Bi-weekly",
+    "Monthly"
+   ]
+  },
+  {
+   "fieldname": "safety_education_section",
+   "fieldtype": "Section Break",
+   "label": "Safety & Education"
+  },
+  {
+   "fieldname": "warning_signs",
+   "fieldtype": "Text",
+   "label": "Warning Signs (when to seek help)"
+  },
+  {
+   "fieldname": "emergency_protocols",
+   "fieldtype": "Text",
+   "label": "What to Do in an Emergency"
+  },
+  {
+   "fieldname": "education_topics",
+   "fieldtype": "Text",
+   "label": "Education Given"
+  },
+  {
+   "fieldname": "patient_understanding",
+   "fieldtype": "Select",
+   "label": "Patient's Understanding",
+   "options": [
+    "Excellent",
+    "Good",
+    "Fair",
+    "Poor"
+   ]
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:CP-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

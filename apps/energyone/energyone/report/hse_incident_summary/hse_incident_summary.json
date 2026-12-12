@@ -1,0 +1,17 @@
+{
+  "name": "HSE Incident Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "HSE Incident",
+  "description": "HSE Incident Summary operational report.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Incidents"
+    }
+  ]
+}

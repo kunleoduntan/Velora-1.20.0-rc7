@@ -1,0 +1,471 @@
+{
+ "name": "Healthcare Shift Schedule",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "schedule_name",
+   "fieldtype": "Data",
+   "label": "Schedule Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "facility",
+   "fieldtype": "Link",
+   "label": "Facility/Ward",
+   "options": "Healthcare Service Unit"
+  },
+  {
+   "fieldname": "shift_type",
+   "fieldtype": "Data",
+   "label": "Shift Type",
+   "required": true,
+   "in_list_view": true,
+   "description": "Shift name (HRMS Shift Type if you use HRMS)"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Schedule Details"
+  },
+  {
+   "fieldname": "date_section",
+   "fieldtype": "Section Break",
+   "label": "Date Range"
+  },
+  {
+   "fieldname": "date_from",
+   "fieldtype": "Date",
+   "label": "Date From",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "date_to",
+   "fieldtype": "Date",
+   "label": "Date To",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_recurring",
+   "fieldtype": "Check",
+   "label": "Is Recurring Schedule",
+   "default": 0
+  },
+  {
+   "fieldname": "recurrence_pattern",
+   "fieldtype": "Select",
+   "label": "Recurrence Pattern",
+   "options": [
+    "Daily",
+    "Weekly",
+    "Bi-Weekly",
+    "Monthly"
+   ],
+   "depends_on": "eval:doc.is_recurring==1"
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "coverage_section",
+   "fieldtype": "Section Break",
+   "label": "Required Coverage"
+  },
+  {
+   "fieldname": "required_doctors",
+   "fieldtype": "Int",
+   "label": "Required Doctors",
+   "default": 0
+  },
+  {
+   "fieldname": "required_nurses",
+   "fieldtype": "Int",
+   "label": "Required Nurses",
+   "default": 0
+  },
+  {
+   "fieldname": "required_technicians",
+   "fieldtype": "Int",
+   "label": "Required Technicians",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "required_support_staff",
+   "fieldtype": "Int",
+   "label": "Required Support Staff",
+   "default": 0
+  },
+  {
+   "fieldname": "minimum_total_staff",
+   "fieldtype": "Int",
+   "label": "Minimum Total Staff",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "staff_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assigned Staff"
+  },
+  {
+   "fieldname": "assigned_staff_section",
+   "fieldtype": "Section Break",
+   "label": "Staff Assignments"
+  },
+  {
+   "fieldname": "assigned_staff",
+   "fieldtype": "Table",
+   "label": "Assigned Staff",
+   "options": "Shift Schedule Staff"
+  },
+  {
+   "fieldname": "section_break_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "coverage_status_section",
+   "fieldtype": "Section Break",
+   "label": "Coverage Status"
+  },
+  {
+   "fieldname": "total_assigned_staff",
+   "fieldtype": "Int",
+   "label": "Total Assigned Staff",
+   "read_only": true
+  },
+  {
+   "fieldname": "doctors_assigned",
+   "fieldtype": "Int",
+   "label": "Doctors Assigned",
+   "read_only": true
+  },
+  {
+   "fieldname": "nurses_assigned",
+   "fieldtype": "Int",
+   "label": "Nurses Assigned",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "technicians_assigned",
+   "fieldtype": "Int",
+   "label": "Technicians Assigned",
+   "read_only": true
+  },
+  {
+   "fieldname": "support_staff_assigned",
+   "fieldtype": "Int",
+   "label": "Support Staff Assigned",
+   "read_only": true
+  },
+  {
+   "fieldname": "coverage_percentage",
+   "fieldtype": "Float",
+   "label": "Coverage %",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "status_flags_section",
+   "fieldtype": "Section Break",
+   "label": "Status Flags"
+  },
+  {
+   "fieldname": "is_fully_covered",
+   "fieldtype": "Check",
+   "label": "Fully Covered",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "is_understaffed",
+   "fieldtype": "Check",
+   "label": "Understaffed",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_overstaffed",
+   "fieldtype": "Check",
+   "label": "Overstaffed",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "requires_attention",
+   "fieldtype": "Check",
+   "label": "Requires Attention",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_11",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "workload_tab",
+   "fieldtype": "Tab Break",
+   "label": "Workload"
+  },
+  {
+   "fieldname": "workload_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Census"
+  },
+  {
+   "fieldname": "expected_patient_count",
+   "fieldtype": "Int",
+   "label": "Expected Patient Count"
+  },
+  {
+   "fieldname": "current_patient_census",
+   "fieldtype": "Int",
+   "label": "Current Patient Census"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "critical_patients",
+   "fieldtype": "Int",
+   "label": "Critical Patients"
+  },
+  {
+   "fieldname": "isolation_patients",
+   "fieldtype": "Int",
+   "label": "Isolation Patients"
+  },
+  {
+   "fieldname": "section_break_13",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "responsibilities_section",
+   "fieldtype": "Section Break",
+   "label": "Responsibilities"
+  },
+  {
+   "fieldname": "shift_responsibilities",
+   "fieldtype": "Text",
+   "label": "Shift Responsibilities"
+  },
+  {
+   "fieldname": "special_requirements",
+   "fieldtype": "Text",
+   "label": "Special Requirements"
+  },
+  {
+   "fieldname": "section_break_14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "status_tab",
+   "fieldtype": "Tab Break",
+   "label": "Status"
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Schedule Status"
+  },
+  {
+   "fieldname": "schedule_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Published",
+    "In Progress",
+    "Completed",
+    "Cancelled"
+   ],
+   "in_list_view": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "published",
+   "fieldtype": "Check",
+   "label": "Published to Staff",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "published_date",
+   "fieldtype": "Datetime",
+   "label": "Published Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "published_by",
+   "fieldtype": "Data",
+   "label": "Published By",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_16",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "series:HSS-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "HR Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Staff & Rosters Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Staff & Rosters Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Staff & Rosters Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Staff & Rosters Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

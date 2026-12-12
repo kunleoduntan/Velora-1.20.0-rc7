@@ -1,0 +1,85 @@
+{
+  "name": "Rent Price Prediction",
+  "module": "NexEstate",
+  "autoname": "series:NEX-RENT_PRICE_PREDICT.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "prediction_date",
+      "fieldtype": "Date",
+      "label": "Prediction Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "comparable_count",
+      "fieldtype": "Int",
+      "label": "Comparable Leases Used",
+      "read_only": true
+    },
+    {
+      "fieldname": "prediction_log",
+      "fieldtype": "Link",
+      "label": "Prediction Log",
+      "options": "AI Prediction Log",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Estimate (NGN)"
+    },
+    {
+      "fieldname": "predicted_rent",
+      "fieldtype": "Currency",
+      "label": "Predicted Rent (per cycle)",
+      "read_only": true
+    },
+    {
+      "fieldname": "comparable_min",
+      "fieldtype": "Currency",
+      "label": "Comparable Min",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "comparable_max",
+      "fieldtype": "Currency",
+      "label": "Comparable Max",
+      "read_only": true
+    },
+    {
+      "fieldname": "basis",
+      "fieldtype": "Text",
+      "label": "Basis",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

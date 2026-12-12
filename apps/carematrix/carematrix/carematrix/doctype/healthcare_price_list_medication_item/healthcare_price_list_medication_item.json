@@ -1,0 +1,57 @@
+{
+  "name": "Healthcare Price List Medication Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication_name",
+      "fieldtype": "Data",
+      "label": "Medication Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "medication_code",
+      "fieldtype": "Data",
+      "label": "Medication Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dosage_form",
+      "fieldtype": "Link",
+      "label": "Dosage Form",
+      "options": "Dosage Form"
+    },
+    {
+      "fieldname": "strength",
+      "fieldtype": "Data",
+      "label": "Strength"
+    },
+    {
+      "fieldname": "unit_price",
+      "fieldtype": "Currency",
+      "label": "Unit Price",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "discounted_price",
+      "fieldtype": "Currency",
+      "label": "Discounted Price",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dispensing_fee",
+      "fieldtype": "Currency",
+      "label": "Dispensing Fee"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

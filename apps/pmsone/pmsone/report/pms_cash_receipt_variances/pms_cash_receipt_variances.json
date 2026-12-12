@@ -1,0 +1,14 @@
+{
+  "name": "PMS Cash Receipt Variances",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Cash Receipt Check",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

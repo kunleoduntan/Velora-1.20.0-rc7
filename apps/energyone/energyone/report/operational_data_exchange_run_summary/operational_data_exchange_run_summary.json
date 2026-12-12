@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Data Exchange Run Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Data Exchange Run",
+  "description": "Batch 34 run summary",
+  "type": "summary",
+  "group_by": [
+    "contract",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

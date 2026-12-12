@@ -1,0 +1,109 @@
+{
+  "name": "Station Shift Attendant",
+  "module": "EnergyOne",
+  "description": "",
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "employee_reference",
+      "fieldtype": "Link",
+      "label": "Employee",
+      "required": true,
+      "in_list_view": true,
+      "description": "Existing VeloraERP HR Employee record; historical references must resolve before upgrade.",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "employee_name",
+      "fieldtype": "Data",
+      "label": "Employee Name",
+      "required": true,
+      "in_list_view": true,
+      "fetch_from": "employee_reference.employee_name",
+      "read_only": true
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Select",
+      "label": "Shift Role",
+      "options": [
+        "Attendant",
+        "Cashier",
+        "Supervisor",
+        "Manager"
+      ],
+      "default": "Attendant",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Data",
+      "label": "Remarks"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "write": true,
+      "create": true,
+      "delete": true,
+      "submit": true,
+      "cancel": true,
+      "report": true,
+      "export": true,
+      "print": true
+    },
+    {
+      "role": "EnergyOne Administrator",
+      "read": true,
+      "write": true,
+      "create": true,
+      "delete": true,
+      "submit": true,
+      "cancel": true,
+      "report": true,
+      "export": true,
+      "print": true
+    },
+    {
+      "role": "Energy Operations Manager",
+      "read": true,
+      "write": true,
+      "create": true,
+      "submit": true,
+      "cancel": true,
+      "report": true,
+      "export": true,
+      "print": true
+    },
+    {
+      "role": "Station Manager",
+      "read": true,
+      "write": true,
+      "create": true,
+      "submit": true,
+      "report": true,
+      "export": true,
+      "print": true
+    },
+    {
+      "role": "Forecourt Operator",
+      "read": true,
+      "write": true,
+      "create": true,
+      "submit": true,
+      "report": true,
+      "export": true,
+      "print": true
+    },
+    {
+      "role": "EnergyOne Auditor",
+      "read": true,
+      "report": true,
+      "export": true,
+      "print": true
+    }
+  ],
+  "istable": true
+}

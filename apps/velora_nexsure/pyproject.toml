@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "velora_nexsure"
+version = "1.0.0a9"
+requires-python = ">=3.10"
+dependencies = ["velora>=1.20.0rc7,<1.21"]
+[tool.setuptools.packages.find]
+include = ["velora_nexsure*"]
+[tool.setuptools.package-data]
+velora_nexsure = ["**/*.json", "**/*.js", "**/*.html", "**/*.css"]

@@ -1,0 +1,51 @@
+{
+  "name": "Poll Response",
+  "module": "NexEstate",
+  "autoname": "series:NEX-POLL_RESPONSE.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "poll",
+      "fieldtype": "Link",
+      "label": "Poll",
+      "options": "Estate Poll",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "respondent",
+      "fieldtype": "Data",
+      "label": "Respondent",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "selected_option",
+      "fieldtype": "Data",
+      "label": "Selected Option",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "submitted_on",
+      "fieldtype": "Datetime",
+      "label": "Submitted On",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

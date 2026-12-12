@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "ERP Integration Voucher Status",
+  "module": "EnergyOne",
+  "ref_doctype": "ERP Integration Outbox",
+  "description": "Counts of operational integration events by canonical ERP target and observed voucher lifecycle. Review individual outbox records for original and latest voucher references.",
+  "type": "summary",
+  "group_by": [
+    "target_doctype",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Integration Events"
+    }
+  ]
+}

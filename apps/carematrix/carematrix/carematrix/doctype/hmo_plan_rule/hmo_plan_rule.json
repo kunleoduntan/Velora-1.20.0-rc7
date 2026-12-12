@@ -1,0 +1,68 @@
+{
+  "name": "HMO Plan Rule",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "kind",
+      "fieldtype": "Select",
+      "label": "Kind",
+      "options": [
+        "Consultation",
+        "Laboratory",
+        "Radiology",
+        "Pharmacy",
+        "Procedure",
+        "Room",
+        "Package",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "item",
+      "fieldtype": "Data",
+      "label": "Specific Item",
+      "in_list_view": true,
+      "description": "A lab test, service, procedure or medicine code. Leave blank to apply to the whole kind"
+    },
+    {
+      "fieldname": "rule",
+      "fieldtype": "Select",
+      "label": "Rule",
+      "options": [
+        "Covered",
+        "Excluded",
+        "Needs Authorization",
+        "Limited"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "limit_amount",
+      "fieldtype": "Currency",
+      "label": "Limit Amount",
+      "depends_on": "eval:doc.rule==\"Limited\""
+    },
+    {
+      "fieldname": "limit_quantity",
+      "fieldtype": "Int",
+      "label": "Limit Quantity",
+      "depends_on": "eval:doc.rule==\"Limited\""
+    },
+    {
+      "fieldname": "copay_percentage",
+      "fieldtype": "Float",
+      "label": "Co-pay % (overrides the plan)"
+    },
+    {
+      "fieldname": "note",
+      "fieldtype": "Data",
+      "label": "Note"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

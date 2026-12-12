@@ -1,0 +1,14 @@
+{
+  "name": "PMS Tender Reconciliation",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Tender Check",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

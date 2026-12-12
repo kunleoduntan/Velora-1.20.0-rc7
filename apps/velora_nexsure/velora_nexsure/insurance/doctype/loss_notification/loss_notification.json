@@ -1,0 +1,105 @@
+{
+ "name": "Loss Notification",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-FNL-.#####",
+ "fields": [
+  {
+   "fieldname": "insurance_contract",
+   "label": "Policy Contract",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Policy Contract"
+  },
+  {
+   "fieldname": "loss_date",
+   "label": "Loss Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "notification_date",
+   "label": "Notification Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "coverage_name",
+   "label": "Coverage Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "loss_description",
+   "label": "Loss Description",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "external_reference",
+   "label": "External Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "eligibility_status",
+   "label": "Eligibility Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Notification And Assessment User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Notification And Assessment Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

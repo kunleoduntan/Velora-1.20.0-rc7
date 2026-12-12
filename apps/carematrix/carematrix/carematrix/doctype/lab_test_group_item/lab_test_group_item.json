@@ -1,0 +1,68 @@
+{
+  "name": "Lab Test Group Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "lab_test_template",
+      "fieldtype": "Link",
+      "label": "Lab Test Template",
+      "options": "Lab Test Master",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "test_name",
+      "fieldtype": "Data",
+      "label": "Test Name",
+      "read_only": true,
+      "in_list_view": true,
+      "fetch_from": "lab_test_template.test_name"
+    },
+    {
+      "fieldname": "test_code",
+      "fieldtype": "Data",
+      "label": "Test Code",
+      "read_only": true,
+      "fetch_from": "lab_test_template.test_code"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "is_required",
+      "fieldtype": "Check",
+      "label": "Required",
+      "in_list_view": true,
+      "default": 1
+    },
+    {
+      "fieldname": "individual_price",
+      "fieldtype": "Currency",
+      "label": "Individual Price",
+      "read_only": true,
+      "in_list_view": true,
+      "fetch_from": "lab_test_template.standard_rate"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "display_order",
+      "fieldtype": "Int",
+      "label": "Display Order"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

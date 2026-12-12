@@ -1,0 +1,153 @@
+{
+ "name": "Budget Release",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "label": "General",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "label": "Fiscal Year",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "options": "Financial Year",
+   "required": true
+  },
+  {
+   "fieldname": "release_date",
+   "label": "Release Date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "required": true
+  },
+  {
+   "fieldname": "cb_e1",
+   "label": " ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "release_channel",
+   "label": "Release Channel",
+   "fieldtype": "Select",
+   "description": "Spending Authority (AIE / warrant to commit) lets MDAs commit. Cash lets them pay.",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "options": [
+    "Spending Authority",
+    "Cash"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "release_type",
+   "label": "Release Type",
+   "fieldtype": "Select",
+   "options": [
+    "Warrant",
+    "Authority to Incur Expenditure",
+    "Quarterly Release",
+    "Supplementary Release",
+    "Other"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "period_label",
+   "label": "Period Label",
+   "fieldtype": "Data",
+   "description": "e.g. Q1, January"
+  },
+  {
+   "fieldname": "sb_l",
+   "label": "Lines",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "lines",
+   "label": "Lines",
+   "fieldtype": "Table",
+   "options": "Budget Release Line",
+   "required": true
+  },
+  {
+   "fieldname": "sb_t",
+   "label": "Totals",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "total_amount",
+   "label": "Total Amount",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb_e2",
+   "label": " ",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "issuing_authority",
+   "label": "Issuing Authority",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "reference",
+   "label": "Reference",
+   "fieldtype": "Data"
+  }
+ ],
+ "autoname": "series:GOV-BR-.########",
+ "track_changes": true,
+ "is_submittable": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

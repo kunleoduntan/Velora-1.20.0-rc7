@@ -1,0 +1,293 @@
+{
+ "name": "Practitioner Specialization",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "specialization_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Specialization Details"
+  },
+  {
+   "fieldname": "specialization_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "specialization_name",
+   "fieldtype": "Data",
+   "label": "Specialization Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "specialization_code",
+   "fieldtype": "Data",
+   "label": "Specialization Code",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Medical",
+    "Surgical",
+    "Diagnostic",
+    "Therapeutic",
+    "Allied Health"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "parent_specialty",
+   "fieldtype": "Link",
+   "label": "Parent Specialty",
+   "options": "Practitioner Specialization"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "display_order",
+   "fieldtype": "Int",
+   "label": "Display Order"
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Specialty Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "scope_of_practice",
+   "fieldtype": "Text",
+   "label": "Scope of Practice"
+  },
+  {
+   "fieldname": "training_tab",
+   "fieldtype": "Tab Break",
+   "label": "Training & Certification"
+  },
+  {
+   "fieldname": "training_section",
+   "fieldtype": "Section Break",
+   "label": "Training Requirements"
+  },
+  {
+   "fieldname": "training_duration",
+   "fieldtype": "Data",
+   "label": "Training Duration"
+  },
+  {
+   "fieldname": "educational_requirements",
+   "fieldtype": "Text",
+   "label": "Educational Requirements"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "board_certification_available",
+   "fieldtype": "Check",
+   "label": "Board Certification Available",
+   "default": 0
+  },
+  {
+   "fieldname": "certifying_body",
+   "fieldtype": "Data",
+   "label": "Certifying Body"
+  },
+  {
+   "fieldname": "services_tab",
+   "fieldtype": "Tab Break",
+   "label": "Services & Procedures"
+  },
+  {
+   "fieldname": "services_section",
+   "fieldtype": "Section Break",
+   "label": "Common Services"
+  },
+  {
+   "fieldname": "common_procedures",
+   "fieldtype": "Text",
+   "label": "Common Procedures"
+  },
+  {
+   "fieldname": "common_conditions_treated",
+   "fieldtype": "Text",
+   "label": "Common Conditions Treated"
+  },
+  {
+   "fieldname": "settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Settings"
+  },
+  {
+   "fieldname": "settings_section",
+   "fieldtype": "Section Break",
+   "label": "Specialty Settings"
+  },
+  {
+   "fieldname": "consultation_fee_range",
+   "fieldtype": "Data",
+   "label": "Consultation Fee Range"
+  },
+  {
+   "fieldname": "typical_consultation_duration",
+   "fieldtype": "Int",
+   "label": "Typical Consultation Duration (minutes)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "require_referral",
+   "fieldtype": "Check",
+   "label": "Require Referral",
+   "default": 0
+  },
+  {
+   "fieldname": "emergency_specialty",
+   "fieldtype": "Check",
+   "label": "Emergency Specialty",
+   "default": 0
+  },
+  {
+   "fieldname": "is_surgical",
+   "fieldtype": "Check",
+   "label": "Surgical",
+   "read_only": true
+  },
+  {
+   "fieldname": "specialty_area",
+   "fieldtype": "Data",
+   "label": "Area"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:specialization_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Front Desk Clinic Schedules User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Clinic Schedules Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

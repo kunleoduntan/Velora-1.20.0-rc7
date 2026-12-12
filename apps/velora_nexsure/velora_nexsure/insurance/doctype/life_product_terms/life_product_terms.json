@@ -1,0 +1,101 @@
+{
+ "name": "Life Product Terms",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-LTERM-.#####",
+ "fields": [
+  {
+   "fieldname": "product_version",
+   "label": "Product Version",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Product Version"
+  },
+  {
+   "fieldname": "benefit_type",
+   "label": "Benefit Type",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Term Life\nGroup Term Life\nEndowment\nAnnuity"
+  },
+  {
+   "fieldname": "mortality_table",
+   "label": "Mortality Table",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Mortality Table"
+  },
+  {
+   "fieldname": "expense_loading_percent",
+   "label": "Expense Loading Percent",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "processing_status",
+   "label": "Processing Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Life Assurance Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Life Assurance Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

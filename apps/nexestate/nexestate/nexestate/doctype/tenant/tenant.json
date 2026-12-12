@@ -1,0 +1,138 @@
+{
+ "name": "Tenant",
+ "module": "NexEstate",
+ "autoname": "series:NEX-TENANT.#####",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "tenant_name",
+   "fieldtype": "Data",
+   "label": "Tenant Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "tenant_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": "Individual\nCorporate",
+   "default": "Individual"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Lifecycle Status",
+   "options": "Prospect\nApplicant\nApproved\nActive\nRenewal\nMoved Out",
+   "in_list_view": true,
+   "default": "Prospect"
+  },
+  {
+   "fieldname": "current_property",
+   "fieldtype": "Link",
+   "label": "Current Property",
+   "options": "Property",
+   "in_list_view": true,
+   "read_only": true
+  },
+  {
+   "fieldname": "portal_user",
+   "fieldtype": "Data",
+   "label": "Portal User",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_contact",
+   "fieldtype": "Section Break",
+   "label": "Contact"
+  },
+  {
+   "fieldname": "mobile_number",
+   "fieldtype": "Data",
+   "label": "Mobile Number"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "national_id",
+   "fieldtype": "Data",
+   "label": "National ID / Passport No.",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "next_of_kin_name",
+   "fieldtype": "Data",
+   "label": "Next of Kin Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "next_of_kin_phone",
+   "fieldtype": "Data",
+   "label": "Next of Kin Phone",
+   "read_only": true
+  },
+  {
+   "fieldname": "next_of_kin_relationship",
+   "fieldtype": "Data",
+   "label": "Relationship",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true
+  },
+  {
+   "role": "NexEstate People And Reference Data User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate People And Reference Data Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

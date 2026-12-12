@@ -1,0 +1,103 @@
+{
+  "name": "Pharmacy Dispensing Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication",
+      "fieldtype": "Link",
+      "label": "Medication",
+      "options": "Healthcare Medication",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "medication_name",
+      "fieldtype": "Data",
+      "label": "Medication Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "prescribed_quantity",
+      "fieldtype": "Float",
+      "label": "Prescribed Qty",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dispensed_quantity",
+      "fieldtype": "Float",
+      "label": "Dispensed Qty",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "batch_number",
+      "fieldtype": "Data",
+      "label": "Batch Number"
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date"
+    },
+    {
+      "fieldname": "dispensed_by",
+      "fieldtype": "Data",
+      "label": "Dispensed By"
+    },
+    {
+      "fieldname": "dispensing_date",
+      "fieldtype": "Datetime",
+      "label": "Dispensing Date"
+    },
+    {
+      "fieldname": "patient_counseled",
+      "fieldtype": "Check",
+      "label": "Patient Counseled",
+      "default": 0
+    },
+    {
+      "fieldname": "stock_batch",
+      "fieldtype": "Data",
+      "label": "Batch",
+      "read_only": true,
+      "description": "Optional ERP reference: Batch. Validate in the active backend."
+    },
+    {
+      "fieldname": "unit_price",
+      "fieldtype": "Currency",
+      "label": "Unit Price"
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "read_only": true
+    },
+    {
+      "fieldname": "dosage",
+      "fieldtype": "Data",
+      "label": "Dosage"
+    },
+    {
+      "fieldname": "instructions",
+      "fieldtype": "Text",
+      "label": "Instructions"
+    },
+    {
+      "fieldname": "controlled",
+      "fieldtype": "Check",
+      "label": "Controlled",
+      "read_only": true
+    },
+    {
+      "fieldname": "stock_deducted",
+      "fieldtype": "Check",
+      "label": "Stock Deducted",
+      "read_only": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

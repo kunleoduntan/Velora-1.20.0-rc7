@@ -1,0 +1,28 @@
+{
+  "name": "CareMatrix Theatre Activity",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "Surgery",
+  "roles": [
+    "Doctor",
+    "Hospital Administrator",
+    "Internal Auditor",
+    "Medical Director",
+    "Nurse",
+    "System Manager",
+    "Theatre Staff"
+  ],
+  "description": "Current permission-visible operational records grouped by surgery_status. Not a statutory or historical balance report.",
+  "filters": [
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

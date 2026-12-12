@@ -1,0 +1,42 @@
+{
+  "name": "School Published Teacher Workload",
+  "module": "SchoolOne",
+  "type": "script",
+  "ref_doctype": "Class Timetable",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "description": "Published scheduled teaching slots by teacher and term; not actual hours worked or payroll time.",
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "academic_term",
+      "fieldtype": "Link",
+      "options": "Academic Term",
+      "required": false
+    },
+    {
+      "fieldname": "academic_session",
+      "fieldtype": "Link",
+      "options": "Academic Session",
+      "required": false
+    },
+    {
+      "fieldname": "campus",
+      "fieldtype": "Link",
+      "options": "Campus",
+      "required": false
+    },
+    {
+      "fieldname": "school_class",
+      "fieldtype": "Link",
+      "options": "Class",
+      "required": false
+    }
+  ]
+}

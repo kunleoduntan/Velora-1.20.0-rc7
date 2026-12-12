@@ -1,0 +1,41 @@
+[
+ {
+  "id": "classic_invoice",
+  "title": "Classic invoice",
+  "description": "Letterhead with logo, status badge, customer panel, item table, totals box, in words, linked documents and signature blocks (the Frappe-style layout, branded from your settings).",
+  "file": "classic_invoice.html",
+  "settings": {
+   "letterhead": "none"
+  }
+ },
+ {
+  "id": "modern_invoice",
+  "title": "Modern invoice",
+  "description": "Colour band header, tidy item table, totals and signature lines. Uses your brand colours.",
+  "file": "modern_invoice.html",
+  "settings": {
+   "letterhead": "none"
+  }
+ },
+ {
+  "id": "receipt_80mm",
+  "title": "Receipt (80 mm)",
+  "description": "Narrow thermal-style receipt for counters and cashiers.",
+  "file": "receipt_80mm.html",
+  "settings": {
+   "letterhead": "none",
+   "page": {
+    "size": "A5",
+    "orientation": "portrait",
+    "margin_mm": 4
+   }
+  }
+ },
+ {
+  "id": "business_letter",
+  "title": "Business letter",
+  "description": "A plain letter that sits under your letterhead.",
+  "file": "business_letter.html",
+  "settings": {}
+ }
+]

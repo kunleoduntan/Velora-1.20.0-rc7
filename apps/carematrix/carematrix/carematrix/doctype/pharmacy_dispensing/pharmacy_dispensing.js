@@ -1,0 +1,1 @@
+(function(){velora.ui.form.on('Pharmacy Dispensing',{refresh:function(frm){if(velora.calc.draft(frm,'Pharmacy Dispensing'))frm.set_intro('Draft amounts only. Stock, batch expiry, prescription quantities and clinical checks are validated when submitted.');}});})();

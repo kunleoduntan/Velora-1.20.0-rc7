@@ -1,0 +1,308 @@
+..............FFFFFFFFFFFFFF.........                                    [100%]
+=================================== FAILURES ===================================
+___________________________ test_registry[erp_only] ____________________________
+
+    def test_registry():
+        docs=[d for d in registry.all() if d.app=='nexestate']
+>       assert len(docs)==111
+E       assert 0 == 111
+E        +  where 0 = len([])
+
+apps/nexestate/tests/test_native.py:26: AssertionError
+_______________________ test_master_and_report[erp_only] _______________________
+
+    def test_master_and_report():
+>       estate=new_doc('Estate',estate_name='Example Estate').insert()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:32: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+velora/document/document.py:664: in new_doc
+    meta = registry.get(doctype)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fcceacfd950>
+doctype = 'Estate'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Estate' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+____________________________ test_staged[erp_only] _____________________________
+
+    def test_staged():
+>       with pytest.raises(ValidationError): new_doc('Rent Invoice').insert()
+                                             ^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+velora/document/document.py:664: in new_doc
+    meta = registry.get(doctype)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fcceacfd950>
+doctype = 'Rent Invoice'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Rent Invoice' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+_____________________________ test_guest[erp_only] _____________________________
+
+    def test_guest():
+        from velora.permissions import has_permission
+        with session_as(Session('guest',frozenset({'Guest'}))):
+>           assert not has_permission(registry.get('Property'),'read')
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:53: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fcceacfd950>
+doctype = 'Property'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Property' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+_______________________ test_people_and_leads[erp_only] ________________________
+
+    def test_people_and_leads():
+>       owner=new_doc('Landlord',landlord_name='Example owner',management_fee_percent=12).insert()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+velora/document/document.py:664: in new_doc
+    meta = registry.get(doctype)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fcceacfd950>
+doctype = 'Landlord'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Landlord' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+________________ test_staged_controllers_and_reports[erp_only] _________________
+
+    def test_staged_controllers_and_reports():
+        from nexestate.controls import StagedDocument
+        from velora.app_hubs import visible_app_hubs
+        from velora.permissions import has_permission
+        for d in registry.all():
+            if d.app=='nexestate' and not d.istable and d.hide_from_menu:
+                assert issubclass(registry.controller_for(d.name),StagedDocument)
+                with pytest.raises(ValidationError): new_doc(d.name).insert()
+        hubs=visible_app_hubs(registry,lambda d:has_permission(d,'read'),lambda r:True)
+>       hub=next(h for h in hubs if h['app']=='nexestate')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       StopIteration
+
+apps/nexestate/tests/test_native.py:75: StopIteration
+_____________________ test_operational_registers[erp_only] _____________________
+
+    def test_operational_registers():
+        from datetime import date
+>       e=new_doc('Estate',estate_name='Operations Estate').insert()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:86: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+velora/document/document.py:664: in new_doc
+    meta = registry.get(doctype)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fcceacfd950>
+doctype = 'Estate'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Estate' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+____________________________ test_registry[erp_pms] ____________________________
+
+    def test_registry():
+        docs=[d for d in registry.all() if d.app=='nexestate']
+>       assert len(docs)==111
+E       assert 0 == 111
+E        +  where 0 = len([])
+
+apps/nexestate/tests/test_native.py:26: AssertionError
+_______________________ test_master_and_report[erp_pms] ________________________
+
+    def test_master_and_report():
+>       estate=new_doc('Estate',estate_name='Example Estate').insert()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:32: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+velora/document/document.py:664: in new_doc
+    meta = registry.get(doctype)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fccea096ea0>
+doctype = 'Estate'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Estate' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+_____________________________ test_staged[erp_pms] _____________________________
+
+    def test_staged():
+>       with pytest.raises(ValidationError): new_doc('Rent Invoice').insert()
+                                             ^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+velora/document/document.py:664: in new_doc
+    meta = registry.get(doctype)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fccea096ea0>
+doctype = 'Rent Invoice'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Rent Invoice' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+_____________________________ test_guest[erp_pms] ______________________________
+
+    def test_guest():
+        from velora.permissions import has_permission
+        with session_as(Session('guest',frozenset({'Guest'}))):
+>           assert not has_permission(registry.get('Property'),'read')
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:53: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fccea096ea0>
+doctype = 'Property'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Property' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+________________________ test_people_and_leads[erp_pms] ________________________
+
+    def test_people_and_leads():
+>       owner=new_doc('Landlord',landlord_name='Example owner',management_fee_percent=12).insert()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+velora/document/document.py:664: in new_doc
+    meta = registry.get(doctype)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fccea096ea0>
+doctype = 'Landlord'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Landlord' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+_________________ test_staged_controllers_and_reports[erp_pms] _________________
+
+    def test_staged_controllers_and_reports():
+        from nexestate.controls import StagedDocument
+        from velora.app_hubs import visible_app_hubs
+        from velora.permissions import has_permission
+        for d in registry.all():
+            if d.app=='nexestate' and not d.istable and d.hide_from_menu:
+                assert issubclass(registry.controller_for(d.name),StagedDocument)
+                with pytest.raises(ValidationError): new_doc(d.name).insert()
+        hubs=visible_app_hubs(registry,lambda d:has_permission(d,'read'),lambda r:True)
+>       hub=next(h for h in hubs if h['app']=='nexestate')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       StopIteration
+
+apps/nexestate/tests/test_native.py:75: StopIteration
+_____________________ test_operational_registers[erp_pms] ______________________
+
+    def test_operational_registers():
+        from datetime import date
+>       e=new_doc('Estate',estate_name='Operations Estate').insert()
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/nexestate/tests/test_native.py:86: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+velora/document/document.py:664: in new_doc
+    meta = registry.get(doctype)
+           ^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <velora.meta.registry.Registry object at 0x7fccea096ea0>
+doctype = 'Estate'
+
+    def get(self, doctype: str) -> DocType:
+        try:
+            base = self._doctypes[doctype]
+        except KeyError:
+>           raise DoesNotExistError(f"DocType {doctype!r} does not exist") from None
+E           velora.exceptions.DoesNotExistError: DocType 'Estate' does not exist
+
+velora/meta/registry.py:215: DoesNotExistError
+=========================== short test summary info ============================
+FAILED apps/nexestate/tests/test_native.py::test_registry[erp_only] - assert 0 == 111
+ +  where 0 = len([])
+FAILED apps/nexestate/tests/test_native.py::test_master_and_report[erp_only] - velora.exceptions.DoesNotExistError: DocType 'Estate' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_staged[erp_only] - velora.exceptions.DoesNotExistError: DocType 'Rent Invoice' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_guest[erp_only] - velora.exceptions.DoesNotExistError: DocType 'Property' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_people_and_leads[erp_only] - velora.exceptions.DoesNotExistError: DocType 'Landlord' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_staged_controllers_and_reports[erp_only] - StopIteration
+FAILED apps/nexestate/tests/test_native.py::test_operational_registers[erp_only] - velora.exceptions.DoesNotExistError: DocType 'Estate' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_registry[erp_pms] - assert 0 == 111
+ +  where 0 = len([])
+FAILED apps/nexestate/tests/test_native.py::test_master_and_report[erp_pms] - velora.exceptions.DoesNotExistError: DocType 'Estate' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_staged[erp_pms] - velora.exceptions.DoesNotExistError: DocType 'Rent Invoice' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_guest[erp_pms] - velora.exceptions.DoesNotExistError: DocType 'Property' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_people_and_leads[erp_pms] - velora.exceptions.DoesNotExistError: DocType 'Landlord' does not exist
+FAILED apps/nexestate/tests/test_native.py::test_staged_controllers_and_reports[erp_pms] - StopIteration
+FAILED apps/nexestate/tests/test_native.py::test_operational_registers[erp_pms] - velora.exceptions.DoesNotExistError: DocType 'Estate' does not exist
+14 failed, 23 passed in 15.99s

@@ -1,0 +1,14 @@
+{
+  "doctype": "Report",
+  "name": "Mobile Field Capture Sync Status",
+  "report_name": "Mobile Field Capture Sync Status",
+  "ref_doctype": "Mobile Field Sync Batch",
+  "report_type": "Script Report",
+  "is_standard": "Yes",
+  "module": "EnergyOne",
+  "roles": [
+    "EnergyOne Manager",
+    "EnergyOne Operator",
+    "System Manager"
+  ]
+}

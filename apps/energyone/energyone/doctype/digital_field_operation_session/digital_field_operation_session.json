@@ -1,0 +1,123 @@
+{
+ "doctype": "DocType",
+ "name": "Digital Field Operation Session",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 30 Digital Field Operations & Offline Capture",
+ "fields": [
+  {
+   "fieldname": "session_id",
+   "label": "Session ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "assigned_user",
+   "label": "Assigned User",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "device_id",
+   "label": "Device ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "facility",
+   "label": "Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "started_at",
+   "label": "Started At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "ended_at",
+   "label": "Ended At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "session_status",
+   "label": "Session Status",
+   "fieldtype": "Select",
+   "options": "Draft\nActive\nCompleted\nAbandoned"
+  },
+  {
+   "fieldname": "offline_mode",
+   "label": "Offline Mode",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "last_sync_at",
+   "label": "Last Sync At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "sync_status",
+   "label": "Sync Status",
+   "fieldtype": "Select",
+   "options": "Not Synced\nQueued\nSyncing\nSynced\nConflict\nFailed"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

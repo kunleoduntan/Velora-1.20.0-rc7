@@ -1,0 +1,151 @@
+{
+ "name": "Pump",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Forecourt pump equipment master.",
+ "fields": [
+  {
+   "fieldname": "pump_code",
+   "fieldtype": "Data",
+   "label": "Pump Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "fuel_station",
+   "fieldtype": "Link",
+   "label": "Fuel Station",
+   "options": "Fuel Station",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "link_filters": [
+    [
+     "disabled",
+     "=",
+     0
+    ]
+   ]
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Out of Service",
+    "Decommissioned"
+   ],
+   "default": "Active",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled",
+   "default": 0,
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Station Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Forecourt Operator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Retail & Forecourt Forecourt Masters User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Retail & Forecourt Forecourt Masters Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Retail & Forecourt Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Retail & Forecourt Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "field:pump_code",
+ "title_field": "pump_code"
+}

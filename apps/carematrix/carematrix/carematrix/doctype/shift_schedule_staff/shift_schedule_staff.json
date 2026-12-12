@@ -1,0 +1,125 @@
+{
+  "name": "Shift Schedule Staff",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "employee",
+      "fieldtype": "Data",
+      "label": "Employee",
+      "required": true,
+      "in_list_view": true,
+      "description": "Optional ERP reference: Employee. Validate in the active backend."
+    },
+    {
+      "fieldname": "employee_name",
+      "fieldtype": "Data",
+      "label": "Employee Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "staff_type",
+      "fieldtype": "Select",
+      "label": "Staff Type",
+      "options": [
+        "Doctor",
+        "Nurse",
+        "Technician",
+        "Support Staff"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "role_in_shift",
+      "fieldtype": "Select",
+      "label": "Role in Shift",
+      "options": [
+        "Shift In-Charge",
+        "Team Leader",
+        "Staff",
+        "Float"
+      ]
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "shift_assignment",
+      "fieldtype": "Data",
+      "label": "Shift Assignment (ERPNext)",
+      "description": "Reference to an HRMS Shift Assignment, if HRMS is installed"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "confirmed",
+      "fieldtype": "Check",
+      "label": "Confirmed",
+      "default": 0
+    },
+    {
+      "fieldname": "confirmation_date",
+      "fieldtype": "Datetime",
+      "label": "Confirmation Date"
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "backup_staff",
+      "fieldtype": "Data",
+      "label": "Backup Staff",
+      "description": "Optional ERP reference: Employee. Validate in the active backend."
+    },
+    {
+      "fieldname": "backup_confirmed",
+      "fieldtype": "Check",
+      "label": "Backup Confirmed",
+      "default": 0
+    },
+    {
+      "fieldname": "section_break_5",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "contact_number",
+      "fieldtype": "Data",
+      "label": "Contact Number"
+    },
+    {
+      "fieldname": "special_qualifications",
+      "fieldtype": "Text",
+      "label": "Special Qualifications"
+    },
+    {
+      "fieldname": "column_break_6",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "can_be_shift_incharge",
+      "fieldtype": "Check",
+      "label": "Can Be Shift In-Charge",
+      "default": 0
+    },
+    {
+      "fieldname": "section_break_7",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

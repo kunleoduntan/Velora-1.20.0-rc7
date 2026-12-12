@@ -1,0 +1,32 @@
+{
+  "name": "CareMatrix Invoice Activity",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "Patient Invoice",
+  "roles": [
+    "Accounts User",
+    "Billing Officer",
+    "Cashier",
+    "Doctor",
+    "HMO Officer",
+    "Hospital Administrator",
+    "Internal Auditor",
+    "Medical Director",
+    "Nurse",
+    "Receptionist",
+    "System Manager"
+  ],
+  "description": "Current permission-visible operational records grouped by invoice_status. Not a statutory or historical balance report.",
+  "filters": [
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

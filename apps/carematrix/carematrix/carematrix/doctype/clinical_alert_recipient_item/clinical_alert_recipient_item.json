@@ -1,0 +1,52 @@
+{
+  "name": "Clinical Alert Recipient Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "recipient",
+      "fieldtype": "Data",
+      "label": "Recipient",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "recipient_type",
+      "fieldtype": "Select",
+      "label": "Recipient Type",
+      "options": [
+        "Primary",
+        "CC",
+        "Escalation"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "notification_method",
+      "fieldtype": "Select",
+      "label": "Notification Method",
+      "options": [
+        "Email",
+        "SMS",
+        "Push Notification",
+        "Phone Call",
+        "Pager"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "acknowledged",
+      "fieldtype": "Check",
+      "label": "Acknowledged",
+      "in_list_view": true,
+      "default": 0
+    },
+    {
+      "fieldname": "acknowledgment_time",
+      "fieldtype": "Datetime",
+      "label": "Acknowledgment Time"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

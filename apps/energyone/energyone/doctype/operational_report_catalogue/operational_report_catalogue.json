@@ -1,0 +1,111 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Report Catalogue",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Governed catalogue of EnergyOne operational report definitions",
+ "fields": [
+  {
+   "fieldname": "report_code",
+   "label": "Report Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "report_name",
+   "label": "Report Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "domain",
+   "label": "Domain",
+   "fieldtype": "Select",
+   "options": "Production\nHSE\nMaintenance\nIntegrity\nEnvironment\nCompliance\nLogistics\nCross Domain"
+  },
+  {
+   "fieldname": "report_reference",
+   "label": "Report Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "parameter_schema_json",
+   "label": "Parameter Schema JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "access_scope_reference",
+   "label": "Access Scope Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "formats_json",
+   "label": "Formats JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

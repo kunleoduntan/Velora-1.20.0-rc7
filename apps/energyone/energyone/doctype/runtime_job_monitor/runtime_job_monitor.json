@@ -1,0 +1,118 @@
+{
+ "doctype": "DocType",
+ "name": "Runtime Job Monitor",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Runtime job health and queue monitoring.",
+ "fields": [
+  {
+   "fieldname": "job_key",
+   "label": "Job Key",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "job_type",
+   "label": "Job Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Operational Automation\nKPI Recalculation\nIntegration Health Check\nOffline Sync Reconciliation\nReport Generation"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Queued\nRunning\nSucceeded\nFailed\nCancelled\nSkipped"
+  },
+  {
+   "fieldname": "last_run_at",
+   "label": "Last Run",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "next_run_at",
+   "label": "Next Run",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "active_run_count",
+   "label": "Active Runs",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "failure_count",
+   "label": "Failure Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "last_error",
+   "label": "Last Error",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "health_status",
+   "label": "Health Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Healthy\nDegraded\nFailed\nDisabled"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Automation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Automation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

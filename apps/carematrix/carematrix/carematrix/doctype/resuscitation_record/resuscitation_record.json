@@ -1,0 +1,639 @@
+{
+ "name": "Resuscitation Record",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "record_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Record Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "emergency_visit",
+   "fieldtype": "Link",
+   "label": "Emergency Visit",
+   "options": "Emergency Visit"
+  },
+  {
+   "fieldname": "event_date",
+   "fieldtype": "Date",
+   "label": "Event Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "event_time",
+   "fieldtype": "Data",
+   "label": "Event Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "event_location",
+   "fieldtype": "Select",
+   "label": "Event Location",
+   "options": [
+    "Emergency Department",
+    "ICU",
+    "Ward",
+    "Operation Theatre",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "event_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Event Details"
+  },
+  {
+   "fieldname": "event_section",
+   "fieldtype": "Section Break",
+   "label": "Cardiac Arrest Details"
+  },
+  {
+   "fieldname": "arrest_witnessed",
+   "fieldtype": "Check",
+   "label": "Arrest Witnessed",
+   "default": 0
+  },
+  {
+   "fieldname": "arrest_location",
+   "fieldtype": "Select",
+   "label": "Arrest Location",
+   "options": [
+    "In-Hospital",
+    "Out-of-Hospital"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "initial_rhythm",
+   "fieldtype": "Select",
+   "label": "Initial Rhythm",
+   "options": [
+    "VF",
+    "Pulseless VT",
+    "Asystole",
+    "PEA"
+   ]
+  },
+  {
+   "fieldname": "arrest_type",
+   "fieldtype": "Select",
+   "label": "Arrest Type",
+   "options": [
+    "Cardiac",
+    "Respiratory",
+    "Combined"
+   ]
+  },
+  {
+   "fieldname": "suspected_cause",
+   "fieldtype": "Text",
+   "label": "Suspected Cause"
+  },
+  {
+   "fieldname": "cpr_tab",
+   "fieldtype": "Tab Break",
+   "label": "CPR"
+  },
+  {
+   "fieldname": "cpr_section",
+   "fieldtype": "Section Break",
+   "label": "CPR Details"
+  },
+  {
+   "fieldname": "cpr_started_time",
+   "fieldtype": "Data",
+   "label": "CPR Started Time",
+   "required": true
+  },
+  {
+   "fieldname": "cpr_ended_time",
+   "fieldtype": "Data",
+   "label": "CPR Ended Time"
+  },
+  {
+   "fieldname": "total_cpr_duration",
+   "fieldtype": "Int",
+   "label": "Total CPR Duration (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "compressions_started_by",
+   "fieldtype": "Link",
+   "label": "Compressions Started By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "compression_quality",
+   "fieldtype": "Select",
+   "label": "Compression Quality",
+   "options": [
+    "Adequate",
+    "Inadequate"
+   ]
+  },
+  {
+   "fieldname": "compression_depth",
+   "fieldtype": "Data",
+   "label": "Compression Depth (cm)"
+  },
+  {
+   "fieldname": "compression_rate",
+   "fieldtype": "Int",
+   "label": "Compression Rate (/min)"
+  },
+  {
+   "fieldname": "airway_tab",
+   "fieldtype": "Tab Break",
+   "label": "Airway"
+  },
+  {
+   "fieldname": "airway_section",
+   "fieldtype": "Section Break",
+   "label": "Airway Management"
+  },
+  {
+   "fieldname": "initial_airway_management",
+   "fieldtype": "Select",
+   "label": "Initial Airway Management",
+   "options": [
+    "Bag-Valve-Mask",
+    "Oropharyngeal Airway",
+    "LMA",
+    "Endotracheal Tube"
+   ]
+  },
+  {
+   "fieldname": "airway_secured",
+   "fieldtype": "Check",
+   "label": "Airway Secured",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "airway_device",
+   "fieldtype": "Select",
+   "label": "Airway Device",
+   "options": [
+    "OPA",
+    "LMA",
+    "Endotracheal Tube"
+   ]
+  },
+  {
+   "fieldname": "intubation_performed",
+   "fieldtype": "Check",
+   "label": "Intubation Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "intubation_time",
+   "fieldtype": "Data",
+   "label": "Intubation Time"
+  },
+  {
+   "fieldname": "intubated_by",
+   "fieldtype": "Link",
+   "label": "Intubated By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "circulation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Circulation"
+  },
+  {
+   "fieldname": "circulation_section",
+   "fieldtype": "Section Break",
+   "label": "Vascular Access"
+  },
+  {
+   "fieldname": "iv_access_obtained",
+   "fieldtype": "Check",
+   "label": "IV Access Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "iv_access_site",
+   "fieldtype": "Select",
+   "label": "IV Access Site",
+   "options": [
+    "Peripheral",
+    "Central",
+    "Intraosseous"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "io_access",
+   "fieldtype": "Check",
+   "label": "IO Access",
+   "default": 0
+  },
+  {
+   "fieldname": "first_dose_epinephrine",
+   "fieldtype": "Data",
+   "label": "First Dose Epinephrine"
+  },
+  {
+   "fieldname": "medications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medications"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Medications Administered"
+  },
+  {
+   "fieldname": "medications_given",
+   "fieldtype": "Text",
+   "label": "Medications Given"
+  },
+  {
+   "fieldname": "epinephrine_doses",
+   "fieldtype": "Int",
+   "label": "Number of Epinephrine Doses"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "amiodarone_given",
+   "fieldtype": "Check",
+   "label": "Amiodarone Given",
+   "default": 0
+  },
+  {
+   "fieldname": "other_medications",
+   "fieldtype": "Text",
+   "label": "Other Medications"
+  },
+  {
+   "fieldname": "defibrillation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Defibrillation"
+  },
+  {
+   "fieldname": "defibrillation_section",
+   "fieldtype": "Section Break",
+   "label": "Defibrillation Details"
+  },
+  {
+   "fieldname": "defibrillation_performed",
+   "fieldtype": "Check",
+   "label": "Defibrillation Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "number_of_shocks",
+   "fieldtype": "Int",
+   "label": "Number of Shocks"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "first_shock_time",
+   "fieldtype": "Data",
+   "label": "First Shock Time"
+  },
+  {
+   "fieldname": "initial_energy_level",
+   "fieldtype": "Int",
+   "label": "Initial Energy Level (J)"
+  },
+  {
+   "fieldname": "total_energy_delivered",
+   "fieldtype": "Int",
+   "label": "Total Energy Delivered (J)"
+  },
+  {
+   "fieldname": "rosc_tab",
+   "fieldtype": "Tab Break",
+   "label": "ROSC"
+  },
+  {
+   "fieldname": "rosc_section",
+   "fieldtype": "Section Break",
+   "label": "Return of Spontaneous Circulation"
+  },
+  {
+   "fieldname": "rosc_achieved",
+   "fieldtype": "Check",
+   "label": "ROSC Achieved",
+   "default": 0
+  },
+  {
+   "fieldname": "rosc_time",
+   "fieldtype": "Data",
+   "label": "ROSC Time"
+  },
+  {
+   "fieldname": "time_to_rosc",
+   "fieldtype": "Int",
+   "label": "Time to ROSC (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sustained_rosc",
+   "fieldtype": "Check",
+   "label": "Sustained ROSC (>20 minutes)",
+   "default": 0
+  },
+  {
+   "fieldname": "post_rosc_rhythm",
+   "fieldtype": "Data",
+   "label": "Post-ROSC Rhythm"
+  },
+  {
+   "fieldname": "outcome_tab",
+   "fieldtype": "Tab Break",
+   "label": "Outcome"
+  },
+  {
+   "fieldname": "outcome_section",
+   "fieldtype": "Section Break",
+   "label": "Resuscitation Outcome"
+  },
+  {
+   "fieldname": "resuscitation_outcome",
+   "fieldtype": "Select",
+   "label": "Resuscitation Outcome",
+   "options": [
+    "ROSC Achieved",
+    "Death",
+    "Ongoing Resuscitation"
+   ]
+  },
+  {
+   "fieldname": "termination_time",
+   "fieldtype": "Data",
+   "label": "Termination Time"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "termination_reason",
+   "fieldtype": "Text",
+   "label": "Termination Reason"
+  },
+  {
+   "fieldname": "death_pronounced_time",
+   "fieldtype": "Data",
+   "label": "Death Pronounced Time"
+  },
+  {
+   "fieldname": "post_resuscitation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Post-Resuscitation"
+  },
+  {
+   "fieldname": "post_resuscitation_section",
+   "fieldtype": "Section Break",
+   "label": "Post-Resuscitation Care"
+  },
+  {
+   "fieldname": "post_resuscitation_care",
+   "fieldtype": "Text",
+   "label": "Post-Resuscitation Care"
+  },
+  {
+   "fieldname": "targeted_temperature_management",
+   "fieldtype": "Check",
+   "label": "Targeted Temperature Management",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transferred_to",
+   "fieldtype": "Select",
+   "label": "Transferred To",
+   "options": [
+    "ICU",
+    "CCU",
+    "Ward",
+    "Morgue"
+   ]
+  },
+  {
+   "fieldname": "neurological_status",
+   "fieldtype": "Text",
+   "label": "Neurological Status"
+  },
+  {
+   "fieldname": "team_tab",
+   "fieldtype": "Tab Break",
+   "label": "Team"
+  },
+  {
+   "fieldname": "team_section",
+   "fieldtype": "Section Break",
+   "label": "Resuscitation Team"
+  },
+  {
+   "fieldname": "team_leader",
+   "fieldtype": "Link",
+   "label": "Team Leader",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "team_members",
+   "fieldtype": "Text",
+   "label": "Team Members"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "resuscitation_notes",
+   "fieldtype": "Text",
+   "label": "Resuscitation Notes"
+  },
+  {
+   "fieldname": "timeline",
+   "fieldtype": "Text",
+   "label": "Timeline of Events"
+  }
+ ],
+ "autoname": "series:CPR-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Emergency & Trauma Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Emergency & Trauma Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Emergency & Trauma Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Emergency & Trauma Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

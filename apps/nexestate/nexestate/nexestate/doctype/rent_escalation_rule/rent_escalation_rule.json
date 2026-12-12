@@ -1,0 +1,93 @@
+{
+ "name": "Rent Escalation Rule",
+ "module": "NexEstate",
+ "autoname": "field:rule_name",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "rule_name",
+   "fieldtype": "Data",
+   "label": "Rule Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "escalation_type",
+   "fieldtype": "Select",
+   "label": "Escalation Type",
+   "options": "Percentage\nFixed Amount",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "escalation_percent",
+   "fieldtype": "Float",
+   "label": "Escalation (%)"
+  },
+  {
+   "fieldname": "escalation_fixed_amount",
+   "fieldtype": "Currency",
+   "label": "Escalation Amount (NGN)"
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Select",
+   "label": "Applies",
+   "options": "Annual\nBiennial\nOn Renewal",
+   "in_list_view": true,
+   "default": "On Renewal"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "delete": true
+  },
+  {
+   "role": "NexEstate Escalation Instalments And Handover User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Escalation Instalments And Handover Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

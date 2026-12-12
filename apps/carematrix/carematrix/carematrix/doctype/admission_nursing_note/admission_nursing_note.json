@@ -1,0 +1,56 @@
+{
+  "name": "Admission Nursing Note",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "date_time",
+      "fieldtype": "Datetime",
+      "label": "Date & Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "shift",
+      "fieldtype": "Select",
+      "label": "Shift",
+      "options": [
+        "Morning",
+        "Afternoon",
+        "Night"
+      ]
+    },
+    {
+      "fieldname": "note_type",
+      "fieldtype": "Select",
+      "label": "Note Type",
+      "options": [
+        "Progress Note",
+        "Assessment",
+        "Intervention",
+        "Handover Note"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "observation",
+      "fieldtype": "Text",
+      "label": "Observation",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "intervention",
+      "fieldtype": "Text",
+      "label": "Intervention"
+    },
+    {
+      "fieldname": "nurse",
+      "fieldtype": "Link",
+      "label": "Nurse",
+      "options": "Healthcare Practitioner"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

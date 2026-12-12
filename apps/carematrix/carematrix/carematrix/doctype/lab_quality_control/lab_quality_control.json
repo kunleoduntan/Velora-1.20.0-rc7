@@ -1,0 +1,483 @@
+{
+ "name": "Lab Quality Control",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "qc_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "QC Details"
+  },
+  {
+   "fieldname": "qc_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Control Information"
+  },
+  {
+   "fieldname": "qc_date",
+   "fieldtype": "Date",
+   "label": "QC Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "qc_time",
+   "fieldtype": "Data",
+   "label": "QC Time",
+   "required": true
+  },
+  {
+   "fieldname": "qc_type",
+   "fieldtype": "Select",
+   "label": "QC Type",
+   "options": [
+    "Internal QC",
+    "External QC",
+    "Proficiency Testing",
+    "Calibration Verification"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qc_level",
+   "fieldtype": "Select",
+   "label": "QC Level",
+   "options": [
+    "Level 1 (Low)",
+    "Level 2 (Normal)",
+    "Level 3 (High)"
+   ]
+  },
+  {
+   "fieldname": "qc_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Passed",
+    "Failed",
+    "Out of Range",
+    "Pending Review"
+   ],
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_tab",
+   "fieldtype": "Tab Break",
+   "label": "Test Details"
+  },
+  {
+   "fieldname": "test_section",
+   "fieldtype": "Section Break",
+   "label": "Test Information"
+  },
+  {
+   "fieldname": "test_master",
+   "fieldtype": "Link",
+   "label": "Test",
+   "options": "Lab Test Master",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_name",
+   "fieldtype": "Data",
+   "label": "Test Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "equipment",
+   "fieldtype": "Link",
+   "label": "Equipment",
+   "options": "Lab Equipment"
+  },
+  {
+   "fieldname": "reagent_lot",
+   "fieldtype": "Data",
+   "label": "Reagent Lot Number"
+  },
+  {
+   "fieldname": "control_material_tab",
+   "fieldtype": "Tab Break",
+   "label": "Control Material"
+  },
+  {
+   "fieldname": "control_section",
+   "fieldtype": "Section Break",
+   "label": "Control Material Details"
+  },
+  {
+   "fieldname": "control_material",
+   "fieldtype": "Data",
+   "label": "Control Material"
+  },
+  {
+   "fieldname": "control_lot_number",
+   "fieldtype": "Data",
+   "label": "Control Lot Number"
+  },
+  {
+   "fieldname": "control_expiry_date",
+   "fieldtype": "Date",
+   "label": "Control Expiry Date"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "expected_value",
+   "fieldtype": "Data",
+   "label": "Expected Value"
+  },
+  {
+   "fieldname": "acceptable_range",
+   "fieldtype": "Data",
+   "label": "Acceptable Range"
+  },
+  {
+   "fieldname": "results_tab",
+   "fieldtype": "Tab Break",
+   "label": "Results"
+  },
+  {
+   "fieldname": "results_section",
+   "fieldtype": "Section Break",
+   "label": "QC Results"
+  },
+  {
+   "fieldname": "observed_value",
+   "fieldtype": "Data",
+   "label": "Observed Value",
+   "required": true
+  },
+  {
+   "fieldname": "deviation",
+   "fieldtype": "Float",
+   "label": "Deviation (%)",
+   "read_only": true
+  },
+  {
+   "fieldname": "within_acceptable_range",
+   "fieldtype": "Check",
+   "label": "Within Acceptable Range",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "result_status",
+   "fieldtype": "Select",
+   "label": "Result Status",
+   "options": [
+    "In Control",
+    "Out of Control",
+    "Warning",
+    "Critical"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "coefficient_of_variation",
+   "fieldtype": "Float",
+   "label": "Coefficient of Variation (CV%)",
+   "read_only": true
+  },
+  {
+   "fieldname": "technician_tab",
+   "fieldtype": "Tab Break",
+   "label": "Technician"
+  },
+  {
+   "fieldname": "technician_section",
+   "fieldtype": "Section Break",
+   "label": "Performed By"
+  },
+  {
+   "fieldname": "performed_by",
+   "fieldtype": "Link",
+   "label": "Performed By",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "performed_date",
+   "fieldtype": "Datetime",
+   "label": "Performed Date",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "verified_by",
+   "fieldtype": "Link",
+   "label": "Verified By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "verified_date",
+   "fieldtype": "Datetime",
+   "label": "Verified Date"
+  },
+  {
+   "fieldname": "action_tab",
+   "fieldtype": "Tab Break",
+   "label": "Corrective Action"
+  },
+  {
+   "fieldname": "action_section",
+   "fieldtype": "Section Break",
+   "label": "Corrective Actions"
+  },
+  {
+   "fieldname": "corrective_action_required",
+   "fieldtype": "Check",
+   "label": "Corrective Action Required",
+   "default": 0
+  },
+  {
+   "fieldname": "corrective_action_taken",
+   "fieldtype": "Text",
+   "label": "Corrective Action Taken"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "action_date",
+   "fieldtype": "Datetime",
+   "label": "Action Date"
+  },
+  {
+   "fieldname": "action_by",
+   "fieldtype": "Data",
+   "label": "Action By"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "qc_notes",
+   "fieldtype": "Text",
+   "label": "QC Notes"
+  },
+  {
+   "fieldname": "issues_identified",
+   "fieldtype": "Text",
+   "label": "Issues Identified"
+  },
+  {
+   "fieldname": "control_statistics_section",
+   "fieldtype": "Section Break",
+   "label": "Control Statistics"
+  },
+  {
+   "fieldname": "target_mean",
+   "fieldtype": "Float",
+   "label": "Target Mean",
+   "required": true
+  },
+  {
+   "fieldname": "target_sd",
+   "fieldtype": "Float",
+   "label": "Target SD",
+   "required": true
+  },
+  {
+   "fieldname": "numeric_value",
+   "fieldtype": "Float",
+   "label": "Observed (number)",
+   "read_only": true
+  },
+  {
+   "fieldname": "z_score",
+   "fieldtype": "Float",
+   "label": "Z-score (SDs from the mean)",
+   "read_only": true
+  },
+  {
+   "fieldname": "westgard_violations",
+   "fieldtype": "Text",
+   "label": "Rules Broken",
+   "read_only": true
+  },
+  {
+   "fieldname": "has_violations",
+   "fieldtype": "Check",
+   "label": "Rule Broken",
+   "read_only": true
+  },
+  {
+   "fieldname": "qc_warning",
+   "fieldtype": "Check",
+   "label": "Warning (1-2s)",
+   "read_only": true
+  },
+  {
+   "fieldname": "overall_result",
+   "fieldtype": "Data",
+   "label": "Decision",
+   "read_only": true
+  },
+  {
+   "fieldname": "qc_number",
+   "fieldtype": "Data",
+   "label": "QC No.",
+   "read_only": true
+  },
+  {
+   "fieldname": "test_code",
+   "fieldtype": "Data",
+   "label": "Test Code",
+   "read_only": true
+  },
+  {
+   "fieldname": "test_group",
+   "fieldtype": "Data",
+   "label": "Test Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department",
+   "read_only": true
+  },
+  {
+   "fieldname": "equipment_name",
+   "fieldtype": "Data",
+   "label": "Equipment",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_qc_date",
+   "fieldtype": "Date",
+   "label": "Last QC on this Equipment",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:QC-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "test_name"
+}

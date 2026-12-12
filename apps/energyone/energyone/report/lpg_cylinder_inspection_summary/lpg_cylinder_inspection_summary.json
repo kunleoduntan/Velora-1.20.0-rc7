@@ -1,0 +1,17 @@
+{
+  "name": "LPG Cylinder Inspection Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "LPG Cylinder Inspection",
+  "description": "LPG Cylinder Inspection operational summary.",
+  "group_by": [
+    "result",
+    "disposition"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Inspections"
+    }
+  ]
+}

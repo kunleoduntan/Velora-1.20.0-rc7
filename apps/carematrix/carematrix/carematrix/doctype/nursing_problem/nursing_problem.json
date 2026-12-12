@@ -1,0 +1,55 @@
+{
+  "name": "Nursing Problem",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "problem",
+      "fieldtype": "Data",
+      "label": "Problem / Nursing Diagnosis",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "priority",
+      "fieldtype": "Select",
+      "label": "Priority",
+      "options": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "in_list_view": true,
+      "default": "Medium"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Active",
+        "Monitoring",
+        "Resolved"
+      ],
+      "in_list_view": true,
+      "default": "Active"
+    },
+    {
+      "fieldname": "goal",
+      "fieldtype": "Text",
+      "label": "Goal"
+    },
+    {
+      "fieldname": "target_date",
+      "fieldtype": "Date",
+      "label": "Target Date"
+    },
+    {
+      "fieldname": "resolved_date",
+      "fieldtype": "Date",
+      "label": "Resolved On"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

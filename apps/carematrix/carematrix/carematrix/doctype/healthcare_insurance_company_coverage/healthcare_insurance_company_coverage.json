@@ -1,0 +1,112 @@
+{
+  "name": "Healthcare Insurance Company Coverage",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "coverage_type",
+      "fieldtype": "Link",
+      "label": "Coverage Type",
+      "options": "Insurance Coverage Type",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "coverage_type_name",
+      "fieldtype": "Data",
+      "label": "Coverage Type Name",
+      "read_only": true,
+      "in_list_view": true,
+      "fetch_from": "coverage_type.coverage_type_name"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "coverage_percentage",
+      "fieldtype": "Float",
+      "label": "Coverage %",
+      "in_list_view": true,
+      "fetch_from": "coverage_type.default_coverage_percentage"
+    },
+    {
+      "fieldname": "deductible_amount",
+      "fieldtype": "Currency",
+      "label": "Deductible Amount",
+      "fetch_from": "coverage_type.default_deductible"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "copay_amount",
+      "fieldtype": "Currency",
+      "label": "Copay Amount",
+      "fetch_from": "coverage_type.default_copay"
+    },
+    {
+      "fieldname": "coinsurance_percentage",
+      "fieldtype": "Float",
+      "label": "Coinsurance %",
+      "fetch_from": "coverage_type.default_coinsurance"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "annual_limit",
+      "fieldtype": "Currency",
+      "label": "Annual Limit",
+      "fetch_from": "coverage_type.annual_maximum"
+    },
+    {
+      "fieldname": "lifetime_limit",
+      "fieldtype": "Currency",
+      "label": "Lifetime Limit",
+      "fetch_from": "coverage_type.lifetime_maximum"
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "effective_date",
+      "fieldtype": "Date",
+      "label": "Effective Date"
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date"
+    },
+    {
+      "fieldname": "column_break_5",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": 1
+    },
+    {
+      "fieldname": "section_break_6",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "special_conditions",
+      "fieldtype": "Text",
+      "label": "Special Conditions"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

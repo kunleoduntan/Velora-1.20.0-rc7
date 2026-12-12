@@ -1,0 +1,85 @@
+{
+ "name": "Student Transport Assignment",
+ "module": "SchoolOne",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "enrollment",
+   "fieldtype": "Link",
+   "label": "Enrollment",
+   "required": true,
+   "options": "Student Enrollment"
+  },
+  {
+   "fieldname": "transport_route",
+   "fieldtype": "Link",
+   "label": "Transport Route",
+   "required": true,
+   "options": "Transport Route"
+  },
+  {
+   "fieldname": "pickup_stop_name",
+   "fieldtype": "Data",
+   "label": "Pickup Stop Name",
+   "required": true
+  },
+  {
+   "fieldname": "drop_stop_name",
+   "fieldtype": "Data",
+   "label": "Drop Stop Name",
+   "required": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Student Services User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Student Services Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "autoname": "series:SCH-STUDENT-TRANSPORT-ASSIGNMENT.#####"
+}

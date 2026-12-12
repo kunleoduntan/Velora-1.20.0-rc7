@@ -1,0 +1,1 @@
+(function(){velora.ui.form.on('HMO Remittance',{refresh(frm){if(velora.calc.draft(frm,'HMO Remittance'))frm.set_intro('Cash and withheld tax must reconcile separately. All amounts and approval rules are validated on submission.');}});})();

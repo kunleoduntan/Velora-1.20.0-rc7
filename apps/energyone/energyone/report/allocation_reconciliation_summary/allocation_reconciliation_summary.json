@@ -1,0 +1,17 @@
+{
+  "name": "Allocation Reconciliation Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Production Allocation Reconciliation",
+  "description": "Allocation reconciliation and variance summary.",
+  "group_by": [
+    "stream",
+    "reconciliation_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

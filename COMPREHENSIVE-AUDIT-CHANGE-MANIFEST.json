@@ -1,0 +1,121 @@
+{
+  "baseline": "Velora-1.20.0-rc7-PMSOne-Cancellation-Alignment.zip",
+  "baseline_sha256": "1626ff21f4605d7ca58a25486267f91edddcd6e7c406198dafa190a350892cb8",
+  "files": [
+    {
+      "path": "frontend/src/api.ts",
+      "before_sha256": "e374622b0ce2a10278c780c7b436c9b35193d854076bdcc805cfe3faf8c63208",
+      "after_sha256": "2209e47438cb81304b226eea5e0048153d3f0731ccd8a08775f8aab4433df881"
+    },
+    {
+      "path": "frontend/src/components/DashboardChart.tsx",
+      "before_sha256": "c129aeb072861151e22aab53527abf2a678ca8c4d0ede09040425ff4e9b3cd39",
+      "after_sha256": "6a8c99af0ba7a2d33da485ae3639af6d96013333661fcc6162fa006c3416f8a8"
+    },
+    {
+      "path": "frontend/src/components/DashboardPage.tsx",
+      "before_sha256": "36483fc5c315e421e0aa52a0784fa854fc232a1dcae3d54c9c49ec791f601f31",
+      "after_sha256": "64c3ead596cfb8ed25a7735de934288df2887091aab3ff35a66af2d41d71adaf"
+    },
+    {
+      "path": "frontend/src/components/ExecutiveIntelligence.tsx",
+      "before_sha256": "7719452b7b309e94324ad6488262ef3567bd4cdd602e4aad1201700a9a83fb49",
+      "after_sha256": "d8ecd35a227b2bfc508e53d2e674840ca9b905c9b30228403c7ff6a6713d24e8"
+    },
+    {
+      "path": "frontend/src/components/HubOverview.tsx",
+      "before_sha256": "d22a69298ebbcdb481fb5c5b6b1d8395078075896c031a32a63e6809d41d4eb5",
+      "after_sha256": "e45328d272379eda8deec9c71c8ac162ec22de744fc61b46b4bda2db6c03199f"
+    },
+    {
+      "path": "frontend/src/components/VisualDirectory.tsx",
+      "before_sha256": null,
+      "after_sha256": "710dd89ff522687d44c0d5c09c2604d136a64d08c1255b30ff251fd3a94d6d54"
+    },
+    {
+      "path": "frontend/src/components/VisualisationCentre.tsx",
+      "before_sha256": "30b8f175333233d348c0a21a9b6bc9cb151fdc59f45c1b53fd4696f01a5c6cb6",
+      "after_sha256": "9177db0f0c5358100734b0bd91317e90680d4b4b1fc6c73f742f3ed15d6a9120"
+    },
+    {
+      "path": "frontend/src/dashboardProjection.ts",
+      "before_sha256": null,
+      "after_sha256": "d4a52b475c73e084fdd21c9738f7cef09402503aff19c2e265b15736439000f4"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "before_sha256": "c76f69e841e59fe113b6b130bbbb77da101e2e032683acaf1c9a937e9ac5422c",
+      "after_sha256": "abb47fdf5df031adb401e3d278a4156d99e80b84a06e3b87ad2bb61bb2c994b1"
+    },
+    {
+      "path": "frontend/src/tests/VisualDirectory.test.tsx",
+      "before_sha256": null,
+      "after_sha256": "0370856d2c913a00a347343ade2ebe115173e9ff1be1ddbe13c09e0451482afb"
+    },
+    {
+      "path": "frontend/src/visualDirectory.ts",
+      "before_sha256": null,
+      "after_sha256": "8f5c3d9b440811238593452cc35ee286bfaea4f4f975d3539a538bde727ee68b"
+    },
+    {
+      "path": "frontend/src/visualisation.ts",
+      "before_sha256": "1e35e2e22cac987927744efb97029a0a100b8564869ee166e485cb13d0d0ce98",
+      "after_sha256": "b678b519375dc919374a41f9d4fa0de3b8747554a54d5652508b9f84d0f3d468"
+    },
+    {
+      "path": "scripts/audit_wiring.py",
+      "before_sha256": "79c121128966a13649b7baa69ed56195bb43cf41e25e3924fd5f2fd8696a6d3b",
+      "after_sha256": "e1ea04e4ba78a912bc21437efbc66907bb55a2f22540d6ee5893ef3d5248e309"
+    },
+    {
+      "path": "scripts/general_source_audit.py",
+      "before_sha256": "cb932270a85a714d30d6d81e4803ec0b91c2a053ba4e43806395e73098a9bc28",
+      "after_sha256": "f7fa1edbc29f0ccc411c88ad6b720e8c23a209690e1023865c8fed59885d83c2"
+    },
+    {
+      "path": "scripts/release_gate.sh",
+      "before_sha256": "c478dc0af3663b6900f20af65c27bd9d5f4df65f32ba94687080f8498aea0709",
+      "after_sha256": "a76b2455dbe840ea5222e22d0ea3178cfcabf1280fc8f65cf07ebcc940b84edd"
+    },
+    {
+      "path": "scripts/test-dashboard-projection.cjs",
+      "before_sha256": null,
+      "after_sha256": "667d202e2fbf68a3a392c56a255c9024ec8ac999d3b7f3dfad1a6e61541df981"
+    },
+    {
+      "path": "scripts/test-visualisation.cjs",
+      "before_sha256": "badc117c546d69f1d2983eaab7eb222e51754d2e0da46243996f810c972068ba",
+      "after_sha256": "7795fbc3f1e5030ed27d58c262c45198b352fa278f5a1a0dd945addc5698accd"
+    },
+    {
+      "path": "tests/test_app_hubs_metadata.py",
+      "before_sha256": "2d48217f02e24ec53e176b1b76b6f2096489638a9950b9fd05f25759b1995b83",
+      "after_sha256": "7f39ad92a5849a573ec5014f0fb650ce38f717503b6e6c05e2eeae0926483d30"
+    },
+    {
+      "path": "tests/test_application_workspaces.py",
+      "before_sha256": "0f3fe7d9c1259e5ad5819162c22a18a1c49a4f7cb43878f988342d987dd54407",
+      "after_sha256": "9d319f17a3a9eb6770cddd651a274ed41be705e76771503fdea8589bdfbe63b6"
+    },
+    {
+      "path": "tests/test_dashboard_limits.py",
+      "before_sha256": "30e092328367d54d6ee4beaffd63e68fdad0ae9649cbf17089f18fbbba342f0c",
+      "after_sha256": "08cc0c426fdb63e5ecce96bd808540a69557cca31807070f3c77bc483a2fce9b"
+    },
+    {
+      "path": "velora/app_hubs.py",
+      "before_sha256": "5f1d7c0897f59d4ff0bedb14a8bd9ab0fb97b8354cb2737cc4d3ff1e06980e85",
+      "after_sha256": "5b60e62e69e56f6277b429348f291a56c2b144137d772a69c4ed08efbbdc10a6"
+    },
+    {
+      "path": "velora/application_workspaces.py",
+      "before_sha256": "88ac8bc554e8321dc8fa631f30c008a7697c264c3af5fe5b609c9606e7cc2d22",
+      "after_sha256": "fab73a1575e5524879cd0df24f64a7ddf930b3783b97000d707900f2ee651e9f"
+    },
+    {
+      "path": "velora/dashboards.py",
+      "before_sha256": "5f6f0a00dad14f296934c987961815627c759db609fce1ddf90a66607261b553",
+      "after_sha256": "51e6af1b2142d1a04d813d3579a504958c8c75b296cede6a0000475ebca36365"
+    }
+  ]
+}

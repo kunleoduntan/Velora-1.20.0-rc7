@@ -1,0 +1,3 @@
+// Local draft calculation; native metadata fetches and server validation remain authoritative.
+(function(){const c=velora.calc;function compute(frm){if(!c.draft(frm,"Well Production Daily Report"))return;const a=frm.doc;const oil=c.n(a.oil_volume),water=c.n(a.water_volume),hours=c.n(a.hours_on); const same=a.oil_volume_unit&&a.oil_volume_unit===a.water_volume_unit; c.set(frm,{water_cut_percent:same&&oil>=0&&water>=0?(oil+water?100*water/(oil+water):0):null,oil_rate:oil>=0&&hours>0?oil/hours:0});}
+velora.ui.form.on("Well Production Daily Report",{oil_volume:compute,water_volume:compute,hours_on:compute,oil_volume_unit:compute,water_volume_unit:compute});})();

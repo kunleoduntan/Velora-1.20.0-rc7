@@ -1,0 +1,23 @@
+{
+  "name": "Fee Billing Schedule Entry",
+  "module": "SchoolOne",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "academic_term",
+      "fieldtype": "Link",
+      "label": "Academic Term",
+      "required": true,
+      "options": "Academic Term"
+    },
+    {
+      "fieldname": "billing_date",
+      "fieldtype": "Date",
+      "label": "Billing Date",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

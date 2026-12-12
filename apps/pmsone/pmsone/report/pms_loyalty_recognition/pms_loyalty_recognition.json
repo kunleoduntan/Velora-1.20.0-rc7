@@ -1,0 +1,27 @@
+{
+  "name": "PMS Loyalty Recognition",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Hospitality Property",
+  "roles": [
+    "PMSOne Manager",
+    "PMSOne Front Desk",
+    "PMSOne Auditor"
+  ],
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Hospitality Property",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "as_of",
+      "fieldtype": "Date",
+      "label": "As Of",
+      "required": true
+    }
+  ]
+}

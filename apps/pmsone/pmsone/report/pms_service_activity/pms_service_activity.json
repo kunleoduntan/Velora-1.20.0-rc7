@@ -1,0 +1,16 @@
+{
+  "name": "PMS Service Activity",
+  "module": "PMSOne",
+  "type": "summary",
+  "ref_doctype": "PMS Service Order",
+  "group_by": [
+    "property",
+    "docstatus"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

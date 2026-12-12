@@ -1,0 +1,22 @@
+{
+  "name": "Maintenance Work Order Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Maintenance Work Order",
+  "description": "Maintenance Work Order Summary operational maintenance report.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Work Orders"
+    },
+    {
+      "fn": "sum",
+      "field": "downtime_minutes",
+      "label": "Downtime Minutes"
+    }
+  ]
+}

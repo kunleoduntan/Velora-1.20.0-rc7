@@ -1,0 +1,27 @@
+{
+  "name": "School Meal Enrollment Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Student Meal Enrollment",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "description": "Recorded meal enrollments by plan; not daily meals served or consumption.",
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    }
+  ],
+  "group_by": [
+    "meal_plan"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

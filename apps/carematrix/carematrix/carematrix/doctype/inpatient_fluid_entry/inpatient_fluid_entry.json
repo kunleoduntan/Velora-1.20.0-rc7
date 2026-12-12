@@ -1,0 +1,58 @@
+{
+  "name": "Inpatient Fluid Entry",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "entry_datetime",
+      "fieldtype": "Datetime",
+      "label": "Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "entry_type",
+      "fieldtype": "Select",
+      "label": "Type",
+      "options": [
+        "Intake",
+        "Output"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "fluid_type",
+      "fieldtype": "Select",
+      "label": "Fluid",
+      "options": [
+        "Oral",
+        "IV Crystalloid",
+        "IV Colloid",
+        "Blood Product",
+        "Enteral Feed",
+        "Urine",
+        "Drain",
+        "Vomit",
+        "Stool",
+        "NG Aspirate",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "volume_ml",
+      "fieldtype": "Float",
+      "label": "Volume (ml)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

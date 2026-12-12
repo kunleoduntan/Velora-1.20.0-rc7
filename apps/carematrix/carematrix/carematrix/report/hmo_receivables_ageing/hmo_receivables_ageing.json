@@ -1,0 +1,23 @@
+{
+  "name": "HMO Receivables Ageing",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "Insurance Claim",
+  "roles": [
+    "System Manager",
+    "Hospital Administrator",
+    "HMO Officer",
+    "Billing Officer",
+    "Internal Auditor",
+    "Medical Director"
+  ],
+  "description": "What each HMO owes the hospital, by how long it has been owed (from the claims; no access to the accounts needed).",
+  "filters": [
+    {
+      "fieldname": "hmo",
+      "label": "HMO",
+      "fieldtype": "Link",
+      "options": "Healthcare Insurance Company"
+    }
+  ]
+}

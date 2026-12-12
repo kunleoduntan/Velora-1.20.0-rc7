@@ -1,0 +1,44 @@
+{
+ "name": "CareMatrix Appointments by Practitioner",
+ "module": "CareMatrix",
+ "type": "summary",
+ "ref_doctype": "Patient Appointment",
+ "roles": [
+  "System Manager",
+  "Front Desk Viewer",
+  "Front Desk Administrator"
+ ],
+ "description": "Clinic load per practitioner.",
+ "group_by": [
+  "practitioner_name",
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "appointment_fee",
+   "label": "Fees"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "appointment_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "appointment_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "appointment_date",
+   "op": "<="
+  }
+ ]
+}

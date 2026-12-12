@@ -1,0 +1,1726 @@
+{
+ "name": "CareMatrix Settings",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "settings_name",
+   "fieldtype": "Data",
+   "label": "Settings Name",
+   "unique": true,
+   "read_only": true,
+   "default": "CareMatrix Settings"
+  },
+  {
+   "fieldname": "general_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "General Settings"
+  },
+  {
+   "fieldname": "general_section",
+   "fieldtype": "Section Break",
+   "label": "General Configuration"
+  },
+  {
+   "fieldname": "hospital_name",
+   "fieldtype": "Data",
+   "label": "Hospital Name",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "hospital_logo",
+   "fieldtype": "Data",
+   "label": "Hospital Logo"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_currency",
+   "fieldtype": "Data",
+   "label": "Default Currency",
+   "description": "Optional ERP reference: Currency. Validate in the active backend."
+  },
+  {
+   "fieldname": "date_format",
+   "fieldtype": "Select",
+   "label": "Date Format",
+   "options": [
+    "dd-mm-yyyy",
+    "mm-dd-yyyy",
+    "yyyy-mm-dd",
+    "dd/mm/yyyy",
+    "mm/dd/yyyy"
+   ]
+  },
+  {
+   "fieldname": "time_zone",
+   "fieldtype": "Select",
+   "label": "Time Zone",
+   "options": [
+    "Africa/Lagos",
+    "America/New_York",
+    "America/Chicago",
+    "America/Los_Angeles",
+    "Europe/London",
+    "Europe/Paris",
+    "Asia/Dubai",
+    "Asia/Kolkata",
+    "Asia/Shanghai",
+    "Australia/Sydney"
+   ]
+  },
+  {
+   "fieldname": "patient_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Settings"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Configuration"
+  },
+  {
+   "fieldname": "patient_id_prefix",
+   "fieldtype": "Data",
+   "label": "Patient ID Prefix",
+   "description": "e.g., PAT"
+  },
+  {
+   "fieldname": "patient_id_format",
+   "fieldtype": "Select",
+   "label": "Patient ID Format",
+   "options": [
+    "PREFIX-YYYY-XXXXX",
+    "PREFIX-XXXXX",
+    "YYYY-XXXXX",
+    "XXXXX"
+   ]
+  },
+  {
+   "fieldname": "auto_generate_patient_id",
+   "fieldtype": "Check",
+   "label": "Auto Generate Patient ID",
+   "default": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "require_patient_photo",
+   "fieldtype": "Check",
+   "label": "Require Patient Photo",
+   "default": 0
+  },
+  {
+   "fieldname": "allow_duplicate_patient",
+   "fieldtype": "Check",
+   "label": "Allow Duplicate Patient Records",
+   "default": 0
+  },
+  {
+   "fieldname": "patient_merge_enabled",
+   "fieldtype": "Check",
+   "label": "Enable Patient Merge Functionality",
+   "default": 0
+  },
+  {
+   "fieldname": "patient_portal_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Portal"
+  },
+  {
+   "fieldname": "enable_patient_portal",
+   "fieldtype": "Check",
+   "label": "Enable Patient Portal",
+   "default": 0
+  },
+  {
+   "fieldname": "portal_url",
+   "fieldtype": "Data",
+   "label": "Portal URL"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allow_appointment_booking",
+   "fieldtype": "Check",
+   "label": "Allow Online Appointment Booking",
+   "default": 0
+  },
+  {
+   "fieldname": "allow_lab_result_access",
+   "fieldtype": "Check",
+   "label": "Allow Lab Result Access",
+   "default": 0
+  },
+  {
+   "fieldname": "allow_prescription_access",
+   "fieldtype": "Check",
+   "label": "Allow Prescription Access",
+   "default": 0
+  },
+  {
+   "fieldname": "appointment_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Appointment Settings"
+  },
+  {
+   "fieldname": "appointment_section",
+   "fieldtype": "Section Break",
+   "label": "Appointment Configuration"
+  },
+  {
+   "fieldname": "default_appointment_duration",
+   "fieldtype": "Int",
+   "label": "Default Appointment Duration (minutes)",
+   "default": 30
+  },
+  {
+   "fieldname": "appointment_buffer_time",
+   "fieldtype": "Int",
+   "label": "Buffer Time Between Appointments (minutes)",
+   "default": 5
+  },
+  {
+   "fieldname": "allow_overlap_appointments",
+   "fieldtype": "Check",
+   "label": "Allow Overlapping Appointments",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "appointment_reminder_enabled",
+   "fieldtype": "Check",
+   "label": "Send Appointment Reminders",
+   "default": 0
+  },
+  {
+   "fieldname": "reminder_hours_before",
+   "fieldtype": "Int",
+   "label": "Send Reminder (hours before)",
+   "default": 24
+  },
+  {
+   "fieldname": "max_appointments_per_day",
+   "fieldtype": "Int",
+   "label": "Max Appointments Per Practitioner/Day"
+  },
+  {
+   "fieldname": "booking_section",
+   "fieldtype": "Section Break",
+   "label": "Booking Configuration"
+  },
+  {
+   "fieldname": "advance_booking_days",
+   "fieldtype": "Int",
+   "label": "Advance Booking Period (days)",
+   "default": 30
+  },
+  {
+   "fieldname": "online_booking_enabled",
+   "fieldtype": "Check",
+   "label": "Enable Online Booking",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "require_appointment_deposit",
+   "fieldtype": "Check",
+   "label": "Require Appointment Deposit",
+   "default": 0
+  },
+  {
+   "fieldname": "deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Deposit Amount"
+  },
+  {
+   "fieldname": "cancellation_policy",
+   "fieldtype": "Text",
+   "label": "Cancellation Policy"
+  },
+  {
+   "fieldname": "billing_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing Settings"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Configuration"
+  },
+  {
+   "fieldname": "enable_auto_billing",
+   "fieldtype": "Check",
+   "label": "Enable Automatic Billing",
+   "default": 0
+  },
+  {
+   "fieldname": "default_payment_terms",
+   "fieldtype": "Data",
+   "label": "Default Payment Terms",
+   "description": "Optional ERP reference: Payment Terms. Validate in the active backend."
+  },
+  {
+   "fieldname": "invoice_prefix",
+   "fieldtype": "Data",
+   "label": "Invoice Number Prefix",
+   "description": "e.g., INV"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_applicable",
+   "fieldtype": "Check",
+   "label": "Tax Applicable",
+   "default": 0
+  },
+  {
+   "fieldname": "default_tax_rate",
+   "fieldtype": "Float",
+   "label": "Default Tax Rate (%)"
+  },
+  {
+   "fieldname": "discount_allowed",
+   "fieldtype": "Check",
+   "label": "Allow Discounts",
+   "default": 0
+  },
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Methods"
+  },
+  {
+   "fieldname": "accept_cash",
+   "fieldtype": "Check",
+   "label": "Accept Cash",
+   "default": 0
+  },
+  {
+   "fieldname": "accept_card",
+   "fieldtype": "Check",
+   "label": "Accept Card Payments",
+   "default": 0
+  },
+  {
+   "fieldname": "accept_insurance",
+   "fieldtype": "Check",
+   "label": "Accept Insurance",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "accept_mobile_payment",
+   "fieldtype": "Check",
+   "label": "Accept Mobile Payments",
+   "default": 0
+  },
+  {
+   "fieldname": "payment_gateway",
+   "fieldtype": "Select",
+   "label": "Payment Gateway",
+   "options": [
+    "Stripe",
+    "PayPal",
+    "Square",
+    "Flutterwave",
+    "Paystack",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "auto_receipt_generation",
+   "fieldtype": "Check",
+   "label": "Auto Generate Payment Receipts",
+   "default": 0
+  },
+  {
+   "fieldname": "insurance_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance Processing"
+  },
+  {
+   "fieldname": "verify_insurance_eligibility",
+   "fieldtype": "Check",
+   "label": "Verify Insurance Eligibility",
+   "default": 0
+  },
+  {
+   "fieldname": "require_authorization",
+   "fieldtype": "Check",
+   "label": "Require Prior Authorization",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "claim_submission_method",
+   "fieldtype": "Select",
+   "label": "Claim Submission Method",
+   "options": [
+    "Electronic",
+    "Paper",
+    "Both"
+   ]
+  },
+  {
+   "fieldname": "default_insurance_provider",
+   "fieldtype": "Link",
+   "label": "Default Insurance Provider",
+   "options": "Healthcare Insurance Company"
+  },
+  {
+   "fieldname": "laboratory_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Laboratory Settings"
+  },
+  {
+   "fieldname": "lab_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Configuration"
+  },
+  {
+   "fieldname": "lab_result_approval_required",
+   "fieldtype": "Check",
+   "label": "Lab Result Approval Required",
+   "default": 0
+  },
+  {
+   "fieldname": "default_lab_turnaround_time",
+   "fieldtype": "Int",
+   "label": "Default Turnaround Time (hours)",
+   "default": 24
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "auto_send_results",
+   "fieldtype": "Check",
+   "label": "Auto Send Results to Patients",
+   "default": 0
+  },
+  {
+   "fieldname": "critical_value_alert_enabled",
+   "fieldtype": "Check",
+   "label": "Enable Critical Value Alerts",
+   "default": 0
+  },
+  {
+   "fieldname": "sample_section",
+   "fieldtype": "Section Break",
+   "label": "Sample Management"
+  },
+  {
+   "fieldname": "barcode_enabled",
+   "fieldtype": "Check",
+   "label": "Enable Barcode Tracking",
+   "default": 0
+  },
+  {
+   "fieldname": "default_sample_storage",
+   "fieldtype": "Data",
+   "label": "Default Sample Storage Location"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sample_retention_days",
+   "fieldtype": "Int",
+   "label": "Sample Retention Period (days)",
+   "default": 30
+  },
+  {
+   "fieldname": "require_sample_consent",
+   "fieldtype": "Check",
+   "label": "Require Sample Collection Consent",
+   "default": 0
+  },
+  {
+   "fieldname": "pharmacy_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pharmacy Settings"
+  },
+  {
+   "fieldname": "pharmacy_section",
+   "fieldtype": "Section Break",
+   "label": "Pharmacy Configuration"
+  },
+  {
+   "fieldname": "enable_pharmacy_module",
+   "fieldtype": "Check",
+   "label": "Enable Pharmacy Module",
+   "default": 0
+  },
+  {
+   "fieldname": "default_pharmacy",
+   "fieldtype": "Data",
+   "label": "Default Pharmacy"
+  },
+  {
+   "fieldname": "auto_generate_prescription",
+   "fieldtype": "Check",
+   "label": "Auto Generate Prescription",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "require_pharmacist_verification",
+   "fieldtype": "Check",
+   "label": "Require Pharmacist Verification",
+   "default": 0
+  },
+  {
+   "fieldname": "enable_barcode_scanning",
+   "fieldtype": "Check",
+   "label": "Enable Barcode Scanning",
+   "default": 0
+  },
+  {
+   "fieldname": "prescription_validity_days",
+   "fieldtype": "Int",
+   "label": "Prescription Validity (days)",
+   "default": 90
+  },
+  {
+   "fieldname": "inventory_section",
+   "fieldtype": "Section Break",
+   "label": "Inventory Management"
+  },
+  {
+   "fieldname": "enable_stock_alerts",
+   "fieldtype": "Check",
+   "label": "Enable Stock Alerts",
+   "default": 0
+  },
+  {
+   "fieldname": "minimum_stock_level",
+   "fieldtype": "Int",
+   "label": "Minimum Stock Level"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "auto_reorder_enabled",
+   "fieldtype": "Check",
+   "label": "Enable Auto Reorder",
+   "default": 0
+  },
+  {
+   "fieldname": "track_expiry_dates",
+   "fieldtype": "Check",
+   "label": "Track Expiry Dates",
+   "default": 0
+  },
+  {
+   "fieldname": "expiry_alert_days",
+   "fieldtype": "Int",
+   "label": "Expiry Alert (days before)",
+   "default": 30
+  },
+  {
+   "fieldname": "radiology_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Radiology Settings"
+  },
+  {
+   "fieldname": "radiology_section",
+   "fieldtype": "Section Break",
+   "label": "Radiology Configuration"
+  },
+  {
+   "fieldname": "default_radiology_turnaround",
+   "fieldtype": "Int",
+   "label": "Default Turnaround Time (hours)",
+   "default": 48
+  },
+  {
+   "fieldname": "require_radiologist_approval",
+   "fieldtype": "Check",
+   "label": "Require Radiologist Approval",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enable_pacs_integration",
+   "fieldtype": "Check",
+   "label": "Enable PACS Integration",
+   "default": 0
+  },
+  {
+   "fieldname": "pacs_server_url",
+   "fieldtype": "Data",
+   "label": "PACS Server URL"
+  },
+  {
+   "fieldname": "dicom_enabled",
+   "fieldtype": "Check",
+   "label": "DICOM Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "admission_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Admission Settings"
+  },
+  {
+   "fieldname": "admission_section",
+   "fieldtype": "Section Break",
+   "label": "Admission Configuration"
+  },
+  {
+   "fieldname": "auto_assign_bed",
+   "fieldtype": "Check",
+   "label": "Auto Assign Bed on Admission",
+   "default": 0
+  },
+  {
+   "fieldname": "default_admission_department",
+   "fieldtype": "Link",
+   "label": "Default Admission Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "require_admission_deposit",
+   "fieldtype": "Check",
+   "label": "Require Admission Deposit",
+   "default": 0
+  },
+  {
+   "fieldname": "admission_deposit_amount",
+   "fieldtype": "Currency",
+   "label": "Admission Deposit Amount"
+  },
+  {
+   "fieldname": "discharge_section",
+   "fieldtype": "Section Break",
+   "label": "Discharge Configuration"
+  },
+  {
+   "fieldname": "auto_generate_discharge_summary",
+   "fieldtype": "Check",
+   "label": "Auto Generate Discharge Summary",
+   "default": 0
+  },
+  {
+   "fieldname": "require_discharge_clearance",
+   "fieldtype": "Check",
+   "label": "Require Discharge Clearance",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discharge_medication_supply_days",
+   "fieldtype": "Int",
+   "label": "Discharge Medication Supply (days)",
+   "default": 7
+  },
+  {
+   "fieldname": "follow_up_appointment_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Appointment Required",
+   "default": 0
+  },
+  {
+   "fieldname": "emergency_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Emergency Settings"
+  },
+  {
+   "fieldname": "emergency_section",
+   "fieldtype": "Section Break",
+   "label": "Emergency Configuration"
+  },
+  {
+   "fieldname": "emergency_contact_number",
+   "fieldtype": "Data",
+   "label": "Emergency Contact Number"
+  },
+  {
+   "fieldname": "enable_emergency_triage",
+   "fieldtype": "Check",
+   "label": "Enable Emergency Triage",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_emergency_physician",
+   "fieldtype": "Link",
+   "label": "Default Emergency Physician",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "trauma_alert_enabled",
+   "fieldtype": "Check",
+   "label": "Enable Trauma Alerts",
+   "default": 0
+  },
+  {
+   "fieldname": "code_section",
+   "fieldtype": "Section Break",
+   "label": "Code Alerts"
+  },
+  {
+   "fieldname": "enable_code_blue_alert",
+   "fieldtype": "Check",
+   "label": "Enable Code Blue Alert",
+   "default": 0
+  },
+  {
+   "fieldname": "code_blue_number",
+   "fieldtype": "Data",
+   "label": "Code Blue Contact Number"
+  },
+  {
+   "fieldname": "column_break_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enable_rapid_response",
+   "fieldtype": "Check",
+   "label": "Enable Rapid Response Team",
+   "default": 0
+  },
+  {
+   "fieldname": "rapid_response_number",
+   "fieldtype": "Data",
+   "label": "Rapid Response Contact Number"
+  },
+  {
+   "fieldname": "ot_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "OT Settings"
+  },
+  {
+   "fieldname": "ot_section",
+   "fieldtype": "Section Break",
+   "label": "Operation Theatre Configuration"
+  },
+  {
+   "fieldname": "default_ot_setup_time",
+   "fieldtype": "Int",
+   "label": "Default OT Setup Time (minutes)",
+   "default": 30
+  },
+  {
+   "fieldname": "default_ot_cleanup_time",
+   "fieldtype": "Int",
+   "label": "Default OT Cleanup Time (minutes)",
+   "default": 20
+  },
+  {
+   "fieldname": "column_break_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "require_ot_checklist",
+   "fieldtype": "Check",
+   "label": "Require OT Safety Checklist",
+   "default": 0
+  },
+  {
+   "fieldname": "ot_equipment_tracking",
+   "fieldtype": "Check",
+   "label": "Enable OT Equipment Tracking",
+   "default": 0
+  },
+  {
+   "fieldname": "scheduling_section",
+   "fieldtype": "Section Break",
+   "label": "OT Scheduling"
+  },
+  {
+   "fieldname": "advance_ot_booking_days",
+   "fieldtype": "Int",
+   "label": "Advance OT Booking (days)",
+   "default": 14
+  },
+  {
+   "fieldname": "allow_emergency_ot_override",
+   "fieldtype": "Check",
+   "label": "Allow Emergency OT Override",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "require_anesthesia_clearance",
+   "fieldtype": "Check",
+   "label": "Require Anesthesia Clearance",
+   "default": 0
+  },
+  {
+   "fieldname": "send_ot_schedule_notifications",
+   "fieldtype": "Check",
+   "label": "Send OT Schedule Notifications",
+   "default": 0
+  },
+  {
+   "fieldname": "notification_templates_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notification Templates"
+  },
+  {
+   "fieldname": "appointment_notifications_section",
+   "fieldtype": "Section Break",
+   "label": "Appointment Notifications"
+  },
+  {
+   "fieldname": "send_appointment_confirmation",
+   "fieldtype": "Check",
+   "label": "Send Appointment Confirmation",
+   "default": 0
+  },
+  {
+   "fieldname": "send_appointment_reminder",
+   "fieldtype": "Check",
+   "label": "Send Appointment Reminder",
+   "default": 0
+  },
+  {
+   "fieldname": "send_appointment_cancellation",
+   "fieldtype": "Check",
+   "label": "Send Cancellation Notification",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_24",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "appointment_confirmation_template",
+   "fieldtype": "Link",
+   "label": "Confirmation Template",
+   "options": "Notification Template"
+  },
+  {
+   "fieldname": "appointment_reminder_template",
+   "fieldtype": "Link",
+   "label": "Reminder Template",
+   "options": "Notification Template"
+  },
+  {
+   "fieldname": "lab_notifications_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Notifications"
+  },
+  {
+   "fieldname": "send_lab_result_notification",
+   "fieldtype": "Check",
+   "label": "Send Lab Result Notification",
+   "default": 0
+  },
+  {
+   "fieldname": "send_critical_result_alert",
+   "fieldtype": "Check",
+   "label": "Send Critical Result Alert",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lab_result_template",
+   "fieldtype": "Link",
+   "label": "Lab Result Template",
+   "options": "Notification Template"
+  },
+  {
+   "fieldname": "critical_result_template",
+   "fieldtype": "Link",
+   "label": "Critical Result Template",
+   "options": "Notification Template"
+  },
+  {
+   "fieldname": "billing_notifications_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Notifications"
+  },
+  {
+   "fieldname": "send_invoice_notification",
+   "fieldtype": "Check",
+   "label": "Send Invoice Notification",
+   "default": 0
+  },
+  {
+   "fieldname": "send_payment_receipt",
+   "fieldtype": "Check",
+   "label": "Send Payment Receipt",
+   "default": 0
+  },
+  {
+   "fieldname": "send_payment_reminder",
+   "fieldtype": "Check",
+   "label": "Send Payment Reminder",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_26",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invoice_template",
+   "fieldtype": "Link",
+   "label": "Invoice Template",
+   "options": "Notification Template"
+  },
+  {
+   "fieldname": "receipt_template",
+   "fieldtype": "Link",
+   "label": "Receipt Template",
+   "options": "Notification Template"
+  },
+  {
+   "fieldname": "reminder_template",
+   "fieldtype": "Link",
+   "label": "Reminder Template",
+   "options": "Notification Template"
+  },
+  {
+   "fieldname": "telemedicine_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Telemedicine Settings"
+  },
+  {
+   "fieldname": "telemedicine_section",
+   "fieldtype": "Section Break",
+   "label": "Telemedicine Configuration"
+  },
+  {
+   "fieldname": "enable_telemedicine",
+   "fieldtype": "Check",
+   "label": "Enable Telemedicine",
+   "default": 0
+  },
+  {
+   "fieldname": "telemedicine_platform",
+   "fieldtype": "Select",
+   "label": "Telemedicine Platform",
+   "options": [
+    "Zoom",
+    "Microsoft Teams",
+    "Google Meet",
+    "Cisco Webex",
+    "Custom"
+   ]
+  },
+  {
+   "fieldname": "column_break_27",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_consultation_duration",
+   "fieldtype": "Int",
+   "label": "Default Consultation Duration (minutes)",
+   "default": 30
+  },
+  {
+   "fieldname": "require_video_consent",
+   "fieldtype": "Check",
+   "label": "Require Video Consultation Consent",
+   "default": 0
+  },
+  {
+   "fieldname": "recording_section",
+   "fieldtype": "Section Break",
+   "label": "Session Recording"
+  },
+  {
+   "fieldname": "allow_session_recording",
+   "fieldtype": "Check",
+   "label": "Allow Session Recording",
+   "default": 0
+  },
+  {
+   "fieldname": "recording_storage_location",
+   "fieldtype": "Data",
+   "label": "Recording Storage Location"
+  },
+  {
+   "fieldname": "column_break_28",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recording_retention_days",
+   "fieldtype": "Int",
+   "label": "Recording Retention (days)",
+   "default": 90
+  },
+  {
+   "fieldname": "require_recording_consent",
+   "fieldtype": "Check",
+   "label": "Require Recording Consent",
+   "default": 0
+  },
+  {
+   "fieldname": "quality_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality Settings"
+  },
+  {
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Configuration"
+  },
+  {
+   "fieldname": "enable_quality_module",
+   "fieldtype": "Check",
+   "label": "Enable Quality Module",
+   "default": 0
+  },
+  {
+   "fieldname": "default_audit_frequency",
+   "fieldtype": "Select",
+   "label": "Default Audit Frequency",
+   "options": [
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "column_break_29",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "incident_reporting_enabled",
+   "fieldtype": "Check",
+   "label": "Enable Incident Reporting",
+   "default": 0
+  },
+  {
+   "fieldname": "auto_assign_incidents",
+   "fieldtype": "Check",
+   "label": "Auto Assign Incidents",
+   "default": 0
+  },
+  {
+   "fieldname": "compliance_section",
+   "fieldtype": "Section Break",
+   "label": "Compliance"
+  },
+  {
+   "fieldname": "column_break_30",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "data_retention_period",
+   "fieldtype": "Int",
+   "label": "Data Retention Period (years)",
+   "default": 7
+  },
+  {
+   "fieldname": "audit_log_retention_days",
+   "fieldtype": "Int",
+   "label": "Audit Log Retention (days)",
+   "default": 365
+  },
+  {
+   "fieldname": "integration_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Integration Settings"
+  },
+  {
+   "fieldname": "hl7_section",
+   "fieldtype": "Section Break",
+   "label": "HL7 Integration"
+  },
+  {
+   "fieldname": "enable_hl7_integration",
+   "fieldtype": "Check",
+   "label": "Enable HL7 Integration",
+   "default": 0
+  },
+  {
+   "fieldname": "hl7_version",
+   "fieldtype": "Select",
+   "label": "HL7 Version",
+   "options": [
+    "HL7 v2.3",
+    "HL7 v2.4",
+    "HL7 v2.5",
+    "HL7 v2.6",
+    "HL7 v2.7"
+   ]
+  },
+  {
+   "fieldname": "hl7_endpoint",
+   "fieldtype": "Data",
+   "label": "HL7 Endpoint"
+  },
+  {
+   "fieldname": "column_break_35",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hl7_facility_id",
+   "fieldtype": "Data",
+   "label": "HL7 Facility ID"
+  },
+  {
+   "fieldname": "hl7_application_id",
+   "fieldtype": "Data",
+   "label": "HL7 Application ID"
+  },
+  {
+   "fieldname": "fhir_section",
+   "fieldtype": "Section Break",
+   "label": "FHIR Integration"
+  },
+  {
+   "fieldname": "enable_fhir_api",
+   "fieldtype": "Check",
+   "label": "Enable FHIR API",
+   "default": 0
+  },
+  {
+   "fieldname": "fhir_version",
+   "fieldtype": "Select",
+   "label": "FHIR Version",
+   "options": [
+    "FHIR R4",
+    "FHIR R5"
+   ]
+  },
+  {
+   "fieldname": "column_break_36",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fhir_base_url",
+   "fieldtype": "Data",
+   "label": "FHIR Base URL"
+  },
+  {
+   "fieldname": "fhir_authentication",
+   "fieldtype": "Select",
+   "label": "FHIR Authentication",
+   "options": [
+    "OAuth 2.0",
+    "API Key",
+    "Basic Auth"
+   ]
+  },
+  {
+   "fieldname": "reporting_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reporting Settings"
+  },
+  {
+   "fieldname": "reporting_section",
+   "fieldtype": "Section Break",
+   "label": "Reporting Configuration"
+  },
+  {
+   "fieldname": "enable_analytics",
+   "fieldtype": "Check",
+   "label": "Enable Analytics",
+   "default": 0
+  },
+  {
+   "fieldname": "default_report_format",
+   "fieldtype": "Select",
+   "label": "Default Report Format",
+   "options": [
+    "PDF",
+    "Excel",
+    "CSV",
+    "HTML"
+   ]
+  },
+  {
+   "fieldname": "column_break_38",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "auto_generate_reports",
+   "fieldtype": "Check",
+   "label": "Auto Generate Reports",
+   "default": 0
+  },
+  {
+   "fieldname": "report_distribution_list",
+   "fieldtype": "Text",
+   "label": "Report Distribution List"
+  },
+  {
+   "fieldname": "dashboard_section",
+   "fieldtype": "Section Break",
+   "label": "Dashboard Configuration"
+  },
+  {
+   "fieldname": "enable_real_time_dashboard",
+   "fieldtype": "Check",
+   "label": "Enable Real-Time Dashboard",
+   "default": 0
+  },
+  {
+   "fieldname": "dashboard_refresh_interval",
+   "fieldtype": "Int",
+   "label": "Dashboard Refresh Interval (seconds)",
+   "default": 60
+  },
+  {
+   "fieldname": "column_break_39",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_dashboard",
+   "fieldtype": "Link",
+   "label": "Default Dashboard",
+   "options": "Clinical Dashboard"
+  },
+  {
+   "fieldname": "clinical_coding_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Coding"
+  },
+  {
+   "fieldname": "coding_section",
+   "fieldtype": "Section Break",
+   "label": "Coding Systems"
+  },
+  {
+   "fieldname": "default_coding_system",
+   "fieldtype": "Select",
+   "label": "Default Coding System",
+   "options": [
+    "ICD-10",
+    "ICD-11",
+    "CPT",
+    "SNOMED CT"
+   ]
+  },
+  {
+   "fieldname": "enable_icd10",
+   "fieldtype": "Check",
+   "label": "Enable ICD-10",
+   "default": 0
+  },
+  {
+   "fieldname": "enable_cpt",
+   "fieldtype": "Check",
+   "label": "Enable CPT",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_40",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enable_snomed",
+   "fieldtype": "Check",
+   "label": "Enable SNOMED CT",
+   "default": 0
+  },
+  {
+   "fieldname": "enable_loinc",
+   "fieldtype": "Check",
+   "label": "Enable LOINC",
+   "default": 0
+  },
+  {
+   "fieldname": "auto_code_assignment",
+   "fieldtype": "Check",
+   "label": "Enable Auto Code Assignment",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consent Settings"
+  },
+  {
+   "fieldname": "consent_section",
+   "fieldtype": "Section Break",
+   "label": "Consent Management"
+  },
+  {
+   "fieldname": "require_treatment_consent",
+   "fieldtype": "Check",
+   "label": "Require Treatment Consent",
+   "default": 0
+  },
+  {
+   "fieldname": "require_data_sharing_consent",
+   "fieldtype": "Check",
+   "label": "Require Data Sharing Consent",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_41",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "digital_consent_enabled",
+   "fieldtype": "Check",
+   "label": "Enable Digital Consent",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_validity_days",
+   "fieldtype": "Int",
+   "label": "Consent Validity (days)"
+  },
+  {
+   "fieldname": "consent_storage_location",
+   "fieldtype": "Data",
+   "label": "Consent Storage Location"
+  },
+  {
+   "fieldname": "advanced_settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Advanced Settings"
+  },
+  {
+   "fieldname": "advanced_section",
+   "fieldtype": "Section Break",
+   "label": "Advanced Configuration"
+  },
+  {
+   "fieldname": "enable_multi_language",
+   "fieldtype": "Check",
+   "label": "Enable Multi-Language Support",
+   "default": 0
+  },
+  {
+   "fieldname": "default_language",
+   "fieldtype": "Select",
+   "label": "Default Language",
+   "options": [
+    "English",
+    "Spanish",
+    "French",
+    "Arabic",
+    "Chinese",
+    "Portuguese"
+   ]
+  },
+  {
+   "fieldname": "column_break_42",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enable_voice_recognition",
+   "fieldtype": "Check",
+   "label": "Enable Voice Recognition",
+   "default": 0
+  },
+  {
+   "fieldname": "enable_ai_assistance",
+   "fieldtype": "Check",
+   "label": "Enable AI Clinical Assistance",
+   "default": 0
+  },
+  {
+   "fieldname": "custom_fields_tab",
+   "fieldtype": "Tab Break",
+   "label": "Operating Rules"
+  },
+  {
+   "fieldname": "lab_sourcing_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Sourcing"
+  },
+  {
+   "fieldname": "has_inhouse_laboratory",
+   "fieldtype": "Check",
+   "label": "This Hospital Has an In-house Laboratory",
+   "default": 1,
+   "description": "Untick if tests are always sent to partner laboratories"
+  },
+  {
+   "fieldname": "default_partner_laboratory",
+   "fieldtype": "Link",
+   "label": "Default Partner Laboratory",
+   "options": "Partner Facility",
+   "depends_on": "eval:!doc.has_inhouse_laboratory"
+  },
+  {
+   "fieldname": "imaging_sourcing_section",
+   "fieldtype": "Section Break",
+   "label": "Imaging Sourcing"
+  },
+  {
+   "fieldname": "has_inhouse_radiology",
+   "fieldtype": "Check",
+   "label": "This Hospital Has In-house Imaging",
+   "default": 1
+  },
+  {
+   "fieldname": "default_partner_imaging",
+   "fieldtype": "Link",
+   "label": "Default Partner Imaging Centre",
+   "options": "Partner Facility",
+   "depends_on": "eval:!doc.has_inhouse_radiology"
+  },
+  {
+   "fieldname": "billing_accounts_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Accounts & Policy"
+  },
+  {
+   "fieldname": "income_account",
+   "fieldtype": "Data",
+   "label": "Default Income Account",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "service_item_group",
+   "fieldtype": "Data",
+   "label": "Service Item Group",
+   "description": "The ERP Item Group that holds the hospital's service items (consultations, tests, procedures, bed-days) Optional ERP reference: Item Group. Validate in the active backend."
+  },
+  {
+   "fieldname": "service_uom",
+   "fieldtype": "Data",
+   "label": "Service Unit",
+   "description": "The ERP Unit of Measure used on service items (for example Nos) Optional ERP reference: Unit of Measure. Validate in the active backend."
+  },
+  {
+   "fieldname": "pharmacy_warehouse",
+   "fieldtype": "Data",
+   "label": "Pharmacy Warehouse",
+   "description": "The ERP warehouse medicines are issued from when a dispensing or vaccination does not name another Optional ERP reference: Warehouse. Validate in the active backend."
+  },
+  {
+   "fieldname": "free_issue_account",
+   "fieldtype": "Data",
+   "label": "Free Issue Account",
+   "description": "Expense account debited when medicines or supplies are given free (the ERP credits the inventory account). Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Data",
+   "label": "Cost Center",
+   "description": "Optional ERP reference: Cost Centre. Validate in the active backend."
+  },
+  {
+   "fieldname": "tax_account",
+   "fieldtype": "Data",
+   "label": "Tax Account (VAT)",
+   "depends_on": "tax_applicable",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "claim_writeoff_account",
+   "fieldtype": "Data",
+   "label": "Insurance Claim Write-off Account",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "cb_acc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consultation_income_account",
+   "fieldtype": "Data",
+   "label": "Consultation Income",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "lab_income_account",
+   "fieldtype": "Data",
+   "label": "Laboratory Income",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "radiology_income_account",
+   "fieldtype": "Data",
+   "label": "Radiology Income",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "pharmacy_income_account",
+   "fieldtype": "Data",
+   "label": "Pharmacy Income",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "procedure_income_account",
+   "fieldtype": "Data",
+   "label": "Procedure & Surgery Income",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "room_income_account",
+   "fieldtype": "Data",
+   "label": "Accommodation Income",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "default_customer_group",
+   "fieldtype": "Data",
+   "label": "Customer Group for Patients and Insurers",
+   "description": "Optional ERP reference: Customer Group. Validate in the active backend."
+  },
+  {
+   "fieldname": "receivable_account",
+   "fieldtype": "Data",
+   "label": "Patient & Insurer Receivable Account",
+   "description": "Control account given to each billing customer created here. Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "advance_account",
+   "fieldtype": "Data",
+   "label": "Patient Deposits Account",
+   "description": "Liability account that holds deposits and advances until they are used or refunded. Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "cash_account",
+   "fieldtype": "Data",
+   "label": "Cash Account",
+   "description": "Where cash payments are banked. Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "settlement_bank_account",
+   "fieldtype": "Data",
+   "label": "Bank Account (cards, transfers, cheques, mobile money)",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "policy_cb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "max_discount_without_approval",
+   "fieldtype": "Float",
+   "label": "Largest Discount a Cashier May Give Alone (%)",
+   "default": 5.0,
+   "description": "Above this the invoice needs a reason and a second person's approval"
+  },
+  {
+   "fieldname": "interim_billing_section",
+   "fieldtype": "Section Break",
+   "label": "Interim Billing"
+  },
+  {
+   "fieldname": "interim_billing_days",
+   "fieldtype": "Int",
+   "label": "Issue an Interim Bill Every (days)",
+   "default": 7,
+   "description": "For admitted patients: billing is reminded when this many days have passed since the last bill"
+  },
+  {
+   "fieldname": "auto_issue_interim_bills",
+   "fieldtype": "Check",
+   "label": "Issue Interim Bills Automatically",
+   "description": "Off by default: the cashier reviews each interim bill before it is issued"
+  },
+  {
+   "fieldname": "appointment_rules_section",
+   "fieldtype": "Section Break",
+   "label": "Appointment Rules"
+  },
+  {
+   "fieldname": "late_cancellation_hours",
+   "fieldtype": "Int",
+   "label": "Late Cancellation: Less than (hours) Notice",
+   "default": 24
+  },
+  {
+   "fieldname": "no_show_grace_minutes",
+   "fieldtype": "Int",
+   "label": "Minutes After the Time Before a No-show Can Be Recorded",
+   "default": 30
+  },
+  {
+   "fieldname": "appointment_deposit_hold_hours",
+   "fieldtype": "Int",
+   "label": "Hold an Unpaid-deposit Booking for (hours)",
+   "default": 24,
+   "description": "After this long an appointment still waiting for its deposit is released. 0 = never."
+  },
+  {
+   "fieldname": "repeat_no_show_warning",
+   "fieldtype": "Int",
+   "label": "Warn at Booking After This Many No-shows (last 6 months)",
+   "default": 3
+  },
+  {
+   "fieldname": "qc_settings_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Control"
+  },
+  {
+   "fieldname": "qc_validity_hours",
+   "fieldtype": "Int",
+   "label": "A Passing QC Run Stays Valid For (hours)",
+   "default": 24,
+   "description": "Patient results cannot be released for a test with no passing QC run inside this time, or whose latest run failed"
+  },
+  {
+   "fieldname": "lab_manager_email",
+   "fieldtype": "Data",
+   "label": "Laboratory Manager E-mail"
+  },
+  {
+   "fieldname": "records_section",
+   "fieldtype": "Section Break",
+   "label": "Records"
+  },
+  {
+   "fieldname": "health_folio_section",
+   "fieldtype": "Section Break",
+   "label": "Health Folio"
+  },
+  {
+   "fieldname": "folio_care_window_days",
+   "fieldtype": "Int",
+   "label": "Treating Relationship Lasts (days)",
+   "default": 90,
+   "description": "A practitioner who saw, admitted or booked the patient within this many days may open the folio without giving a reason"
+  },
+  {
+   "fieldname": "folio_grant_hours",
+   "fieldtype": "Int",
+   "label": "Access Given for a Reason Lasts (hours)",
+   "default": 8
+  },
+  {
+   "fieldname": "folio_sensitive_terms",
+   "fieldtype": "Table",
+   "label": "Sensitive Terms",
+   "options": "Folio Sensitive Term",
+   "description": "Entries mentioning these terms (and anything a doctor marks confidential) are hidden unless sensitive access is requested with a reason"
+  },
+  {
+   "fieldname": "hmo_desk_section",
+   "fieldtype": "Section Break",
+   "label": "HMO Desk"
+  },
+  {
+   "fieldname": "hmo_authorization_sla_hours",
+   "fieldtype": "Int",
+   "label": "Target Hours for an HMO to Respond",
+   "default": 24
+  },
+  {
+   "fieldname": "hmo_los_alert_percent",
+   "fieldtype": "Float",
+   "label": "Warn When This % of Approved Days Is Used",
+   "default": 80.0
+  },
+  {
+   "fieldname": "wht_receivable_account",
+   "fieldtype": "Data",
+   "label": "Withholding Tax Receivable Account",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "capitation_income_account",
+   "fieldtype": "Data",
+   "label": "Capitation Income Account",
+   "description": "Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "roles_tab",
+   "fieldtype": "Tab Break",
+   "label": "Roles & Approvals"
+  },
+  {
+   "fieldname": "roles_section",
+   "fieldtype": "Section Break",
+   "label": "Who may do what"
+  },
+  {
+   "fieldname": "role_policy",
+   "fieldtype": "Table",
+   "label": "Capability Roles",
+   "options": "Capability Role",
+   "description": "Each row lets a role use one capability (approve a discount, sign a certificate, release a result...). Nothing is fixed in code: change the rows to fit your hospital."
+  }
+ ],
+ "autoname": "field:settings_name",
+ "track_changes": true,
+ "title_field": "settings_name",
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Analytics & Administration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Analytics & Administration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

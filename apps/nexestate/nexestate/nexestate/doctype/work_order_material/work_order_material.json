@@ -1,0 +1,40 @@
+{
+  "name": "Work Order Material",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "item_code",
+      "fieldtype": "Data",
+      "label": "Item",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "qty",
+      "fieldtype": "Float",
+      "label": "Qty",
+      "required": true,
+      "in_list_view": true,
+      "default": 1
+    },
+    {
+      "fieldname": "rate",
+      "fieldtype": "Currency",
+      "label": "Rate (NGN)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount (NGN)",
+      "read_only": true,
+      "in_list_view": true
+    }
+  ],
+  "permissions": []
+}

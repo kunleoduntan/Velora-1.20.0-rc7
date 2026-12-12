@@ -1,0 +1,74 @@
+{
+  "name": "Anesthesia Drug Administered",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "drug_name",
+      "fieldtype": "Data",
+      "label": "Drug",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "drug_category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": [
+        "Induction Agent",
+        "Volatile Agent",
+        "Opioid",
+        "Muscle Relaxant",
+        "Reversal Agent",
+        "Vasopressor",
+        "Analgesic",
+        "Anti-emetic",
+        "Local Anesthetic",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dose",
+      "fieldtype": "Float",
+      "label": "Dose",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dose_unit",
+      "fieldtype": "Select",
+      "label": "Unit",
+      "options": [
+        "mg",
+        "mcg",
+        "ml",
+        "g",
+        "IU",
+        "%"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Select",
+      "label": "Route",
+      "options": [
+        "IV",
+        "IM",
+        "Inhalation",
+        "Epidural",
+        "Spinal",
+        "Local Infiltration",
+        "Oral",
+        "Rectal"
+      ]
+    },
+    {
+      "fieldname": "time_given",
+      "fieldtype": "Datetime",
+      "label": "Time Given"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

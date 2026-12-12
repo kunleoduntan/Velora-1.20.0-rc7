@@ -1,0 +1,14 @@
+{
+  "doctype": "Report",
+  "name": "Operational Control Centre Shift Handover",
+  "report_name": "Operational Control Centre Shift Handover",
+  "ref_doctype": "Operational Control Centre Shift Handover",
+  "report_type": "Script Report",
+  "is_standard": "Yes",
+  "module": "EnergyOne",
+  "roles": [
+    "EnergyOne Manager",
+    "EnergyOne Operator",
+    "System Manager"
+  ]
+}

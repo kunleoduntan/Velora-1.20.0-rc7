@@ -1,0 +1,31 @@
+{
+  "name": "Move Out Damage Item",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "item_name",
+      "fieldtype": "Data",
+      "label": "Item",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "damage_description",
+      "fieldtype": "Data",
+      "label": "Damage Description",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "estimated_cost",
+      "fieldtype": "Currency",
+      "label": "Estimated Cost (NGN)",
+      "in_list_view": true
+    }
+  ],
+  "permissions": []
+}

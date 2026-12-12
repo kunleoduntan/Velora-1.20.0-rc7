@@ -1,0 +1,126 @@
+{
+ "name": "Claim Assessment",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-ASM-.#####",
+ "fields": [
+  {
+   "fieldname": "loss_claim",
+   "label": "Loss Claim",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Loss Claim"
+  },
+  {
+   "fieldname": "assessment_date",
+   "label": "Assessment Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "assessor_name",
+   "label": "Assessor Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "assessment_notes",
+   "label": "Assessment Notes",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "assessed_loss",
+   "label": "Assessed Loss",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "coverage_limit",
+   "label": "Coverage Limit",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "deductible",
+   "label": "Deductible",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "estimated_indemnity",
+   "label": "Estimated Indemnity",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "assessment_status",
+   "label": "Assessment Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Notification And Assessment User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Notification And Assessment Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

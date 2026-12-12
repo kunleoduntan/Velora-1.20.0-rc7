@@ -1,0 +1,95 @@
+{
+  "name": "Emergency Incident",
+  "module": "NexEstate",
+  "autoname": "series:NEX-EMERGENCY_INCIDENT.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "EMRG-.YYYY.-",
+      "default": "EMRG-.YYYY.-"
+    },
+    {
+      "fieldname": "emergency_type",
+      "fieldtype": "Select",
+      "label": "Emergency Type",
+      "options": "Fire\nMedical\nSecurity Threat\nFlood\nAccident\nOther",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "estate",
+      "fieldtype": "Link",
+      "label": "Estate",
+      "options": "Estate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Active\nResponding\nResolved",
+      "read_only": true,
+      "in_list_view": true,
+      "default": "Active"
+    },
+    {
+      "fieldname": "triggered_at",
+      "fieldtype": "Datetime",
+      "label": "Triggered At",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "resolved_at",
+      "fieldtype": "Datetime",
+      "label": "Resolved At",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Details"
+    },
+    {
+      "fieldname": "location_description",
+      "fieldtype": "Data",
+      "label": "Location Description"
+    },
+    {
+      "fieldname": "reported_by",
+      "fieldtype": "Data",
+      "label": "Reported By",
+      "read_only": true
+    },
+    {
+      "fieldname": "response_notes",
+      "fieldtype": "Text",
+      "label": "Response Notes"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

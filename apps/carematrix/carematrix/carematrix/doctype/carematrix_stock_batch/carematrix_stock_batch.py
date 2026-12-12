@@ -1,0 +1,1 @@
+from carematrix.standalone_stock import StockBatch as CareMatrixStockBatch

@@ -1,0 +1,50 @@
+{
+  "name": "Budget Revision Line",
+  "module": "GovernmentOne",
+  "fields": [
+    {
+      "fieldname": "mda",
+      "label": "MDA",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "options": "MDA",
+      "required": true
+    },
+    {
+      "fieldname": "fund",
+      "label": "Fund",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "options": "Fund"
+    },
+    {
+      "fieldname": "programme",
+      "label": "Programme",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "options": "Programme"
+    },
+    {
+      "fieldname": "account",
+      "label": "Account",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "options": "Account",
+      "required": true
+    },
+    {
+      "fieldname": "amount_change",
+      "label": "Amount Change",
+      "fieldtype": "Currency",
+      "description": "Positive adds budget, negative removes it.",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "remarks",
+      "label": "Remarks",
+      "fieldtype": "Data"
+    }
+  ],
+  "istable": true
+}

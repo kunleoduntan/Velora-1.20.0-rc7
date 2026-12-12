@@ -1,0 +1,601 @@
+{
+ "name": "Ambulance Service",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "service_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Service Details"
+  },
+  {
+   "fieldname": "service_section",
+   "fieldtype": "Section Break",
+   "label": "Service Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "service_date",
+   "fieldtype": "Date",
+   "label": "Service Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_time",
+   "fieldtype": "Data",
+   "label": "Service Time",
+   "required": true
+  },
+  {
+   "fieldname": "service_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Requested",
+    "Dispatched",
+    "En Route",
+    "On Scene",
+    "Transporting",
+    "Completed",
+    "Cancelled"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "service_type",
+   "fieldtype": "Select",
+   "label": "Service Type",
+   "options": [
+    "Emergency",
+    "Non-Emergency",
+    "Inter-Facility Transfer",
+    "Repatriation"
+   ]
+  },
+  {
+   "fieldname": "request_tab",
+   "fieldtype": "Tab Break",
+   "label": "Request"
+  },
+  {
+   "fieldname": "request_section",
+   "fieldtype": "Section Break",
+   "label": "Request Details"
+  },
+  {
+   "fieldname": "requested_by",
+   "fieldtype": "Data",
+   "label": "Requested By"
+  },
+  {
+   "fieldname": "request_time",
+   "fieldtype": "Datetime",
+   "label": "Request Time"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Critical",
+    "Urgent",
+    "Non-Urgent"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "caller_name",
+   "fieldtype": "Data",
+   "label": "Caller Name"
+  },
+  {
+   "fieldname": "caller_phone",
+   "fieldtype": "Data",
+   "label": "Caller Phone"
+  },
+  {
+   "fieldname": "caller_relationship",
+   "fieldtype": "Data",
+   "label": "Caller Relationship"
+  },
+  {
+   "fieldname": "location_tab",
+   "fieldtype": "Tab Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "pickup_section",
+   "fieldtype": "Section Break",
+   "label": "Pickup & Destination"
+  },
+  {
+   "fieldname": "pickup_address",
+   "fieldtype": "Text",
+   "label": "Pickup Address",
+   "required": true
+  },
+  {
+   "fieldname": "pickup_location_type",
+   "fieldtype": "Select",
+   "label": "Pickup Location Type",
+   "options": [
+    "Residence",
+    "Workplace",
+    "Public Place",
+    "Healthcare Facility",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "destination_address",
+   "fieldtype": "Text",
+   "label": "Destination Address",
+   "required": true
+  },
+  {
+   "fieldname": "destination_type",
+   "fieldtype": "Select",
+   "label": "Destination Type",
+   "options": [
+    "Emergency Department",
+    "Hospital Ward",
+    "Clinic",
+    "Home",
+    "Other Healthcare Facility"
+   ]
+  },
+  {
+   "fieldname": "distance",
+   "fieldtype": "Float",
+   "label": "Distance (km)"
+  },
+  {
+   "fieldname": "ambulance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Ambulance"
+  },
+  {
+   "fieldname": "ambulance_section",
+   "fieldtype": "Section Break",
+   "label": "Ambulance Details"
+  },
+  {
+   "fieldname": "ambulance_number",
+   "fieldtype": "Data",
+   "label": "Ambulance Number",
+   "required": true
+  },
+  {
+   "fieldname": "ambulance_type",
+   "fieldtype": "Select",
+   "label": "Ambulance Type",
+   "options": [
+    "Basic Life Support (BLS)",
+    "Advanced Life Support (ALS)",
+    "Critical Care Transport",
+    "Neonatal/Pediatric",
+    "Bariatric"
+   ]
+  },
+  {
+   "fieldname": "driver_name",
+   "fieldtype": "Data",
+   "label": "Driver Name"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "driver_phone",
+   "fieldtype": "Data",
+   "label": "Driver Phone"
+  },
+  {
+   "fieldname": "driver_license",
+   "fieldtype": "Data",
+   "label": "Driver License Number"
+  },
+  {
+   "fieldname": "paramedic_tab",
+   "fieldtype": "Tab Break",
+   "label": "Paramedic"
+  },
+  {
+   "fieldname": "paramedic_section",
+   "fieldtype": "Section Break",
+   "label": "Paramedic Staff"
+  },
+  {
+   "fieldname": "paramedic_name",
+   "fieldtype": "Link",
+   "label": "Paramedic",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "paramedic_license",
+   "fieldtype": "Data",
+   "label": "Paramedic License"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assistant_paramedic",
+   "fieldtype": "Link",
+   "label": "Assistant Paramedic",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "medical_equipment",
+   "fieldtype": "Text",
+   "label": "Medical Equipment On Board"
+  },
+  {
+   "fieldname": "patient_condition_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Condition"
+  },
+  {
+   "fieldname": "condition_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Condition at Pickup"
+  },
+  {
+   "fieldname": "chief_complaint",
+   "fieldtype": "Text",
+   "label": "Chief Complaint"
+  },
+  {
+   "fieldname": "initial_vital_signs",
+   "fieldtype": "Text",
+   "label": "Initial Vital Signs"
+  },
+  {
+   "fieldname": "patient_condition",
+   "fieldtype": "Select",
+   "label": "Patient Condition",
+   "options": [
+    "Stable",
+    "Unstable",
+    "Critical"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consciousness_level",
+   "fieldtype": "Select",
+   "label": "Consciousness Level",
+   "options": [
+    "Alert",
+    "Confused",
+    "Drowsy",
+    "Unconscious"
+   ]
+  },
+  {
+   "fieldname": "mobility_status",
+   "fieldtype": "Select",
+   "label": "Mobility Status",
+   "options": [
+    "Ambulatory",
+    "Wheelchair",
+    "Stretcher",
+    "Bedridden"
+   ]
+  },
+  {
+   "fieldname": "oxygen_required",
+   "fieldtype": "Check",
+   "label": "Oxygen Required",
+   "default": 0
+  },
+  {
+   "fieldname": "treatment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment"
+  },
+  {
+   "fieldname": "treatment_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment During Transport"
+  },
+  {
+   "fieldname": "treatment_provided",
+   "fieldtype": "Text",
+   "label": "Treatment Provided"
+  },
+  {
+   "fieldname": "medications_administered",
+   "fieldtype": "Text",
+   "label": "Medications Administered"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "interventions_performed",
+   "fieldtype": "Text",
+   "label": "Interventions Performed"
+  },
+  {
+   "fieldname": "complications",
+   "fieldtype": "Text",
+   "label": "Complications During Transport"
+  },
+  {
+   "fieldname": "timing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Timing"
+  },
+  {
+   "fieldname": "timing_section",
+   "fieldtype": "Section Break",
+   "label": "Service Timeline"
+  },
+  {
+   "fieldname": "dispatch_time",
+   "fieldtype": "Datetime",
+   "label": "Dispatch Time"
+  },
+  {
+   "fieldname": "arrival_at_scene_time",
+   "fieldtype": "Datetime",
+   "label": "Arrival at Scene Time"
+  },
+  {
+   "fieldname": "departure_from_scene_time",
+   "fieldtype": "Datetime",
+   "label": "Departure from Scene Time"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "arrival_at_destination_time",
+   "fieldtype": "Datetime",
+   "label": "Arrival at Destination Time"
+  },
+  {
+   "fieldname": "service_completion_time",
+   "fieldtype": "Datetime",
+   "label": "Service Completion Time"
+  },
+  {
+   "fieldname": "total_duration",
+   "fieldtype": "Int",
+   "label": "Total Duration (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "handover_tab",
+   "fieldtype": "Tab Break",
+   "label": "Handover"
+  },
+  {
+   "fieldname": "handover_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Handover"
+  },
+  {
+   "fieldname": "handover_to",
+   "fieldtype": "Link",
+   "label": "Handover To",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "handover_department",
+   "fieldtype": "Link",
+   "label": "Handover Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "handover_time",
+   "fieldtype": "Datetime",
+   "label": "Handover Time"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_condition_on_arrival",
+   "fieldtype": "Select",
+   "label": "Patient Condition on Arrival",
+   "options": [
+    "Stable",
+    "Unstable",
+    "Critical",
+    "Expired"
+   ]
+  },
+  {
+   "fieldname": "handover_notes",
+   "fieldtype": "Text",
+   "label": "Handover Notes"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "service_charge",
+   "fieldtype": "Currency",
+   "label": "Service Charge"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "additional_charges",
+   "fieldtype": "Currency",
+   "label": "Additional Charges"
+  },
+  {
+   "fieldname": "total_charges",
+   "fieldtype": "Currency",
+   "label": "Total Charges",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Service Notes"
+  },
+  {
+   "fieldname": "service_notes",
+   "fieldtype": "Text",
+   "label": "Service Notes"
+  }
+ ],
+ "autoname": "series:AMB-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Biomedical Engineer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Storekeeper",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Emergency & Trauma Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Emergency & Trauma Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Emergency & Trauma Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Emergency & Trauma Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

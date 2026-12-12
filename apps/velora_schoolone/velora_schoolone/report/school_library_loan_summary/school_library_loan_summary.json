@@ -1,0 +1,39 @@
+{
+  "name": "School Library Loan Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Library Transaction",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "group_by": [
+    "due_date"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "field": "due_date",
+      "op": ">="
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "field": "due_date",
+      "op": "<="
+    }
+  ],
+  "description": "Loan records by due date, including returned loans."
+}

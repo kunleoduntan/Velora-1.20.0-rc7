@@ -1,0 +1,180 @@
+{
+ "name": "Environmental Incident Record",
+ "module": "EnergyOne",
+ "description": "Environmental incidents, containment, investigation and regulatory response references.",
+ "track_changes": true,
+ "autoname": "series:EIR-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "incident_title",
+   "label": "Incident Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "incident_type",
+   "label": "Incident Type",
+   "fieldtype": "Select",
+   "options": "Oil Spill\nChemical Spill\nGas Release\nEmissions Exceedance\nEffluent Release\nWaste Incident\nNoise\nOther",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "severity",
+   "label": "Severity",
+   "fieldtype": "Select",
+   "options": "Minor\nModerate\nMajor\nCritical",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "occurred_at",
+   "label": "Occurred At",
+   "fieldtype": "Datetime",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reported_at",
+   "label": "Reported At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "estimated_quantity",
+   "label": "Estimated Quantity",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "quantity_unit",
+   "label": "Quantity Unit",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "affected_area_reference",
+   "label": "Affected Area Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "containment_status",
+   "label": "Containment Status",
+   "fieldtype": "Select",
+   "options": "Not Started\nIn Progress\nContained\nNot Applicable",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "incident_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Open\nInvestigating\nAction Required\nResolved\nClosed",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "investigation_reference",
+   "label": "Investigation Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "regulatory_notification_reference",
+   "label": "Regulatory Notification Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "cleanup_action_reference",
+   "label": "Cleanup Action Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "resolution_summary",
+   "label": "Resolution Summary",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "remarks",
+   "label": "Remarks",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "write": false,
+   "create": false,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Environment User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Health, Safety & Environment Environment Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Health, Safety & Environment Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

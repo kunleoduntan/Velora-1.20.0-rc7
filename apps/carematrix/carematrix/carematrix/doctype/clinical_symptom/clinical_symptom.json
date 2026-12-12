@@ -1,0 +1,389 @@
+{
+ "name": "Clinical Symptom",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "symptom_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Symptom Details"
+  },
+  {
+   "fieldname": "symptom_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "symptom_code",
+   "fieldtype": "Data",
+   "label": "Symptom Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "symptom_name",
+   "fieldtype": "Data",
+   "label": "Symptom Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "symptom_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Constitutional",
+    "Pain",
+    "Neurological",
+    "Cardiovascular",
+    "Respiratory",
+    "Gastrointestinal",
+    "Genitourinary",
+    "Musculoskeletal",
+    "Dermatological",
+    "Psychiatric",
+    "ENT",
+    "Ophthalmologic",
+    "Other"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "body_system",
+   "fieldtype": "Link",
+   "label": "Body System",
+   "options": "Body Part"
+  },
+  {
+   "fieldname": "snomed_code",
+   "fieldtype": "Data",
+   "label": "SNOMED CT Code"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Symptom Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "synonyms",
+   "fieldtype": "Text",
+   "label": "Synonyms/Alternative Terms"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "common_triggers",
+   "fieldtype": "Text",
+   "label": "Common Triggers"
+  },
+  {
+   "fieldname": "associated_symptoms",
+   "fieldtype": "Text",
+   "label": "Commonly Associated Symptoms"
+  },
+  {
+   "fieldname": "severity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Severity"
+  },
+  {
+   "fieldname": "severity_section",
+   "fieldtype": "Section Break",
+   "label": "Severity Assessment"
+  },
+  {
+   "fieldname": "severity_scale",
+   "fieldtype": "Select",
+   "label": "Severity Scale",
+   "options": [
+    "Mild-Moderate-Severe",
+    "0-10 Scale",
+    "Visual Analog Scale",
+    "Custom"
+   ]
+  },
+  {
+   "fieldname": "severity_criteria",
+   "fieldtype": "Text",
+   "label": "Severity Criteria"
+  },
+  {
+   "fieldname": "urgency_tab",
+   "fieldtype": "Tab Break",
+   "label": "Urgency"
+  },
+  {
+   "fieldname": "urgency_section",
+   "fieldtype": "Section Break",
+   "label": "Urgency Assessment"
+  },
+  {
+   "fieldname": "urgency_level",
+   "fieldtype": "Select",
+   "label": "Urgency Level",
+   "options": [
+    "Routine",
+    "Urgent",
+    "Emergent",
+    "Life-threatening"
+   ]
+  },
+  {
+   "fieldname": "red_flag_symptom",
+   "fieldtype": "Check",
+   "label": "Red Flag Symptom",
+   "default": 0
+  },
+  {
+   "fieldname": "emergency_criteria",
+   "fieldtype": "Text",
+   "label": "Emergency Criteria"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Assessment"
+  },
+  {
+   "fieldname": "assessment_questions",
+   "fieldtype": "Text",
+   "label": "Assessment Questions"
+  },
+  {
+   "fieldname": "differential_diagnoses",
+   "fieldtype": "Text",
+   "label": "Common Differential Diagnoses"
+  },
+  {
+   "fieldname": "investigations_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigations"
+  },
+  {
+   "fieldname": "investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Recommended Investigations"
+  },
+  {
+   "fieldname": "common_investigations",
+   "fieldtype": "Text",
+   "label": "Common Investigations"
+  },
+  {
+   "fieldname": "when_to_investigate",
+   "fieldtype": "Text",
+   "label": "When to Investigate"
+  },
+  {
+   "fieldname": "severity_urgency_section",
+   "fieldtype": "Section Break",
+   "label": "Severity & Urgency"
+  },
+  {
+   "fieldname": "severity_score",
+   "fieldtype": "Int",
+   "label": "Typical Severity (0-10)"
+  },
+  {
+   "fieldname": "default_severity",
+   "fieldtype": "Select",
+   "label": "Severity Band",
+   "options": [
+    "Minimal",
+    "Mild",
+    "Moderate",
+    "Severe"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "is_chronic_indicator",
+   "fieldtype": "Check",
+   "label": "Suggests a Chronic Condition"
+  },
+  {
+   "fieldname": "requires_urgent_care",
+   "fieldtype": "Check",
+   "label": "Needs Urgent Care",
+   "read_only": true,
+   "description": "Set from the urgency level and the red-flag tick"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:symptom_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

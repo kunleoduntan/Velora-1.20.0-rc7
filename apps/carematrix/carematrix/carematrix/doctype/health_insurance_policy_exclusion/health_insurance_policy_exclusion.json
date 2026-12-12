@@ -1,0 +1,50 @@
+{
+  "name": "Health Insurance Policy Exclusion",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "service_category",
+      "fieldtype": "Select",
+      "label": "Service Category",
+      "options": [
+        "Consultation",
+        "Procedure",
+        "Laboratory",
+        "Radiology",
+        "Pharmacy",
+        "Surgery",
+        "Physiotherapy",
+        "Emergency",
+        "Nursing",
+        "Maternity",
+        "Dental",
+        "Optical",
+        "Psychiatry",
+        "Oncology",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "exclusion_reason",
+      "fieldtype": "Data",
+      "label": "Exclusion Reason",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "effective_from",
+      "fieldtype": "Date",
+      "label": "Effective From",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

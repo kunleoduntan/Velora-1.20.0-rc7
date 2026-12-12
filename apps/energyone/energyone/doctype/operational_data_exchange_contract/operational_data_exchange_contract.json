@@ -1,0 +1,123 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Data Exchange Contract",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Versioned data exchange contract with payload format and mapping configuration",
+ "fields": [
+  {
+   "fieldname": "contract_code",
+   "label": "Contract Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "contract_name",
+   "label": "Contract Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "direction",
+   "label": "Direction",
+   "fieldtype": "Select",
+   "options": "Inbound\nOutbound\nBidirectional"
+  },
+  {
+   "fieldname": "domain",
+   "label": "Domain",
+   "fieldtype": "Select",
+   "options": "Production\nTelemetry\nMaintenance\nIntegrity\nCompliance\nField Operations\nERP Integration\nOther"
+  },
+  {
+   "fieldname": "payload_format",
+   "label": "Payload Format",
+   "fieldtype": "Select",
+   "options": "JSON\nCSV\nXML\nOther"
+  },
+  {
+   "fieldname": "schema_json",
+   "label": "Schema JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "mapping_json",
+   "label": "Mapping JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "auth_profile_reference",
+   "label": "Auth Profile Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "endpoint_reference",
+   "label": "Endpoint Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "version",
+   "label": "Version",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Data Exchange User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Data Exchange Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

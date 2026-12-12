@@ -1,0 +1,44 @@
+{
+  "name": "Financial Control Reconciliation",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Account",
+  "roles": [
+    "System Manager",
+    "Finance Manager",
+    "Accountant",
+    "Auditor"
+  ],
+  "description": "Current company control balances versus independent operational registers, with explicit incomplete coverage and exceptions.",
+  "filters": [
+    {
+      "fieldname": "scope",
+      "label": "Control Area",
+      "fieldtype": "Select",
+      "options": [
+        "All",
+        "Receivables",
+        "Payables",
+        "Inventory",
+        "Fixed Assets",
+        "Employee Finance",
+        "Payroll",
+        "Investments",
+        "Other Controls"
+      ],
+      "default": "All"
+    },
+    {
+      "fieldname": "exceptions_only",
+      "label": "Review and Exceptions Only",
+      "fieldtype": "Check",
+      "default": 0
+    },
+    {
+      "fieldname": "source_details",
+      "label": "Show Source Documents",
+      "fieldtype": "Check",
+      "default": 0
+    }
+  ]
+}

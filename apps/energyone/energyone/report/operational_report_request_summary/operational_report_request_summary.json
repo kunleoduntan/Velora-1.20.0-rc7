@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Report Request Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Report Request",
+  "description": "Batch 38 report request summary",
+  "type": "summary",
+  "group_by": [
+    "output_format",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

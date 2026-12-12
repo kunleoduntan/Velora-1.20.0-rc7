@@ -1,0 +1,22 @@
+{
+  "name": "Terminal Loading Performance",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Terminal Loading Operation",
+  "description": "Operational loading volume and completion status by facility.",
+  "group_by": [
+    "operational_facility",
+    "operation_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Loading Operations"
+    },
+    {
+      "fn": "sum",
+      "field": "measured_volume",
+      "label": "Measured Volume"
+    }
+  ]
+}

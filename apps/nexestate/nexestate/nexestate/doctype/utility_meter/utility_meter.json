@@ -1,0 +1,141 @@
+{
+ "name": "Utility Meter",
+ "module": "NexEstate",
+ "autoname": "field:meter_number",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "meter_number",
+   "fieldtype": "Data",
+   "label": "Meter Number",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "utility_type",
+   "fieldtype": "Link",
+   "label": "Utility Type",
+   "options": "Utility Type",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "meter_type",
+   "fieldtype": "Select",
+   "label": "Meter Type",
+   "options": "Prepaid\nPostpaid\nSmart Meter",
+   "default": "Postpaid"
+  },
+  {
+   "fieldname": "tariff",
+   "fieldtype": "Link",
+   "label": "Tariff",
+   "options": "Utility Tariff",
+   "required": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nFaulty\nDecommissioned",
+   "in_list_view": true,
+   "default": "Active"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": ""
+  },
+  {
+   "fieldname": "opening_date",
+   "label": "Opening Reading Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "opening_reading",
+   "label": "Opening Reading",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "opening_evidence",
+   "label": "Opening Evidence Reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "last_reading",
+   "fieldtype": "Float",
+   "label": "Last Reading",
+   "read_only": true,
+   "hidden": true
+  },
+  {
+   "fieldname": "last_reading_date",
+   "fieldtype": "Date",
+   "label": "Last Reading Date",
+   "read_only": true,
+   "hidden": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true
+  },
+  {
+   "role": "NexEstate Utility Metering User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Utility Metering Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "name": "Gate Log",
+  "module": "NexEstate",
+  "autoname": "series:NEX-GATE_LOG.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "log_type",
+      "fieldtype": "Select",
+      "label": "Log Type",
+      "options": "Visitor\nVehicle\nDelivery\nResident",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reference_doctype",
+      "fieldtype": "Select",
+      "label": "Reference Type",
+      "options": "Visitor Pass\nVehicle\nDelivery Authorization",
+      "hidden": true
+    },
+    {
+      "fieldname": "reference_name",
+      "fieldtype": "Data",
+      "label": "Reference (Pass/Vehicle/Delivery)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "direction",
+      "fieldtype": "Select",
+      "label": "Direction",
+      "options": "Entry\nExit",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "gate",
+      "fieldtype": "Data",
+      "label": "Gate"
+    },
+    {
+      "fieldname": "timestamp",
+      "fieldtype": "Datetime",
+      "label": "Timestamp",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "logged_by",
+      "fieldtype": "Data",
+      "label": "Logged By",
+      "read_only": true
+    },
+    {
+      "fieldname": "remarks",
+      "fieldtype": "Text",
+      "label": "Remarks"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

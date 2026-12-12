@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Release Evidence Catalogue",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Release Evidence",
+  "description": "Release evidence inventory.",
+  "type": "summary",
+  "group_by": [
+    "release_verification",
+    "evidence_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

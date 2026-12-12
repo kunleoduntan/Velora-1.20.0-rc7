@@ -1,0 +1,53 @@
+{
+  "name": "Reservation Room",
+  "module": "PMSOne",
+  "track_changes": false,
+  "fields": [
+    {
+      "fieldname": "room",
+      "fieldtype": "Link",
+      "label": "Room",
+      "required": true,
+      "in_list_view": true,
+      "options": "Room"
+    },
+    {
+      "fieldname": "rate_plan",
+      "fieldtype": "Link",
+      "label": "Rate Plan",
+      "required": true,
+      "in_list_view": true,
+      "options": "Rate Plan"
+    },
+    {
+      "fieldname": "guests",
+      "fieldtype": "Int",
+      "label": "Guests",
+      "required": true,
+      "default": 1
+    },
+    {
+      "fieldname": "nights",
+      "fieldtype": "Int",
+      "label": "Nights",
+      "read_only": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "read_only": true
+    },
+    {
+      "fieldname": "corporate_rate_agreement",
+      "fieldtype": "Link",
+      "label": "Corporate Rate Agreement",
+      "options": "PMS Corporate Rate Agreement",
+      "read_only": true
+    }
+  ],
+  "permissions": [],
+  "istable": true,
+  "is_submittable": false,
+  "hide_from_menu": false
+}

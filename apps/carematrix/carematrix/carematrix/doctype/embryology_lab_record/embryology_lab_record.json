@@ -1,0 +1,609 @@
+{
+ "name": "Embryology Lab Record",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "fertility_cycle",
+   "fieldtype": "Link",
+   "label": "Fertility Cycle",
+   "options": "Fertility Clinic",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "read_only": true,
+   "fetch_from": "fertility_cycle.patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true,
+   "fetch_from": "fertility_cycle.patient_name"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "embryologist",
+   "fieldtype": "Link",
+   "label": "Embryologist",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "lab_date",
+   "fieldtype": "Date",
+   "label": "Lab Date",
+   "default": "Today"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "retrieval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Egg Retrieval"
+  },
+  {
+   "fieldname": "retrieval_section",
+   "fieldtype": "Section Break",
+   "label": "Retrieval Details"
+  },
+  {
+   "fieldname": "retrieval_datetime",
+   "fieldtype": "Datetime",
+   "label": "Retrieval Date & Time",
+   "required": true
+  },
+  {
+   "fieldname": "eggs_retrieved",
+   "fieldtype": "Int",
+   "label": "Total Eggs Retrieved",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mature_mii",
+   "fieldtype": "Int",
+   "label": "Mature (MII)"
+  },
+  {
+   "fieldname": "immature_mi",
+   "fieldtype": "Int",
+   "label": "Immature (MI)"
+  },
+  {
+   "fieldname": "immature_gv",
+   "fieldtype": "Int",
+   "label": "Immature (GV)"
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "fertilization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Fertilization"
+  },
+  {
+   "fieldname": "fertilization_section",
+   "fieldtype": "Section Break",
+   "label": "Insemination"
+  },
+  {
+   "fieldname": "fertilization_method",
+   "fieldtype": "Select",
+   "label": "Fertilization Method",
+   "options": [
+    "Conventional IVF",
+    "ICSI",
+    "IMSI",
+    "PICSI",
+    "Split (IVF + ICSI)"
+   ]
+  },
+  {
+   "fieldname": "insemination_time",
+   "fieldtype": "Data",
+   "label": "Insemination Time"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sperm_source",
+   "fieldtype": "Select",
+   "label": "Sperm Source",
+   "options": [
+    "Fresh Ejaculate",
+    "Frozen Sperm",
+    "Surgical (TESE/PESA)",
+    "Donor Sperm"
+   ]
+  },
+  {
+   "fieldname": "sperm_preparation",
+   "fieldtype": "Select",
+   "label": "Sperm Preparation",
+   "options": [
+    "Swim-up",
+    "Density Gradient",
+    "Wash and Resuspension",
+    "Not Applicable"
+   ]
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "fertilization_check_section",
+   "fieldtype": "Section Break",
+   "label": "Fertilization Check (16-18 hours)"
+  },
+  {
+   "fieldname": "fertilization_check_time",
+   "fieldtype": "Data",
+   "label": "Check Time"
+  },
+  {
+   "fieldname": "eggs_2pn",
+   "fieldtype": "Int",
+   "label": "Normal Fertilization (2PN)"
+  },
+  {
+   "fieldname": "eggs_1pn",
+   "fieldtype": "Int",
+   "label": "Abnormal (1PN)"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "eggs_3pn",
+   "fieldtype": "Int",
+   "label": "Abnormal (3PN)"
+  },
+  {
+   "fieldname": "eggs_unfertilized",
+   "fieldtype": "Int",
+   "label": "Unfertilized"
+  },
+  {
+   "fieldname": "fertilization_rate",
+   "fieldtype": "Float",
+   "label": "Fertilization Rate %",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "embryo_development_tab",
+   "fieldtype": "Tab Break",
+   "label": "Embryo Development"
+  },
+  {
+   "fieldname": "embryo_development_section",
+   "fieldtype": "Section Break",
+   "label": "Daily Embryo Count"
+  },
+  {
+   "fieldname": "embryos_day1",
+   "fieldtype": "Int",
+   "label": "Day 1 (Pronuclear)"
+  },
+  {
+   "fieldname": "embryos_day2",
+   "fieldtype": "Int",
+   "label": "Day 2 (2-4 cells)"
+  },
+  {
+   "fieldname": "embryos_day3",
+   "fieldtype": "Int",
+   "label": "Day 3 (6-8 cells)"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "embryos_day4",
+   "fieldtype": "Int",
+   "label": "Day 4 (Morula)"
+  },
+  {
+   "fieldname": "embryos_day5",
+   "fieldtype": "Int",
+   "label": "Day 5 (Blastocyst)"
+  },
+  {
+   "fieldname": "embryos_day6",
+   "fieldtype": "Int",
+   "label": "Day 6 (Blastocyst)"
+  },
+  {
+   "fieldname": "section_break_10",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "day3_grading_section",
+   "fieldtype": "Section Break",
+   "label": "Day 3 Embryo Grading"
+  },
+  {
+   "fieldname": "embryos_day3_details",
+   "fieldtype": "Table",
+   "label": "Day 3 Embryo Details",
+   "options": "Embryo Day3 Grading"
+  },
+  {
+   "fieldname": "section_break_11",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "blastocyst_grading_section",
+   "fieldtype": "Section Break",
+   "label": "Blastocyst Grading (Day 5/6)"
+  },
+  {
+   "fieldname": "blastocyst_details",
+   "fieldtype": "Table",
+   "label": "Blastocyst Details",
+   "options": "Blastocyst Grading"
+  },
+  {
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "transfer_tab",
+   "fieldtype": "Tab Break",
+   "label": "Transfer"
+  },
+  {
+   "fieldname": "transfer_section",
+   "fieldtype": "Section Break",
+   "label": "Transfer Details"
+  },
+  {
+   "fieldname": "transfer_date",
+   "fieldtype": "Date",
+   "label": "Transfer Date"
+  },
+  {
+   "fieldname": "transfer_time",
+   "fieldtype": "Data",
+   "label": "Transfer Time"
+  },
+  {
+   "fieldname": "embryos_transferred_count",
+   "fieldtype": "Int",
+   "label": "Number Transferred"
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "embryo_stage_transferred",
+   "fieldtype": "Select",
+   "label": "Embryo Stage",
+   "options": [
+    "Day 2",
+    "Day 3",
+    "Day 5 (Blastocyst)",
+    "Day 6 (Blastocyst)"
+   ]
+  },
+  {
+   "fieldname": "transferred_embryo_grades",
+   "fieldtype": "Text",
+   "label": "Transferred Embryo Grades"
+  },
+  {
+   "fieldname": "section_break_14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "transferred_embryos_section",
+   "fieldtype": "Section Break",
+   "label": "Transferred Embryos"
+  },
+  {
+   "fieldname": "transferred_embryos",
+   "fieldtype": "Table",
+   "label": "Transferred Embryos",
+   "options": "Transferred Embryo Detail"
+  },
+  {
+   "fieldname": "section_break_15",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cryopreservation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Cryopreservation"
+  },
+  {
+   "fieldname": "freezing_section",
+   "fieldtype": "Section Break",
+   "label": "Freezing Details"
+  },
+  {
+   "fieldname": "freezing_date",
+   "fieldtype": "Date",
+   "label": "Freezing Date"
+  },
+  {
+   "fieldname": "freezing_method",
+   "fieldtype": "Select",
+   "label": "Freezing Method",
+   "options": [
+    "Vitrification",
+    "Slow Freezing"
+   ]
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_frozen",
+   "fieldtype": "Int",
+   "label": "Total Frozen"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "frozen_embryos_section",
+   "fieldtype": "Section Break",
+   "label": "Frozen Embryo Details"
+  },
+  {
+   "fieldname": "frozen_embryo_details",
+   "fieldtype": "Table",
+   "label": "Frozen Embryo Details",
+   "options": "Frozen Embryo Record"
+  },
+  {
+   "fieldname": "section_break_18",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pgt_tab",
+   "fieldtype": "Tab Break",
+   "label": "PGT (Genetic Testing)"
+  },
+  {
+   "fieldname": "pgt_section",
+   "fieldtype": "Section Break",
+   "label": "PGT Details"
+  },
+  {
+   "fieldname": "pgt_performed",
+   "fieldtype": "Check",
+   "label": "PGT Performed",
+   "default": 0
+  },
+  {
+   "fieldname": "pgt_type",
+   "fieldtype": "Select",
+   "label": "PGT Type",
+   "options": [
+    "PGT-A (Aneuploidy)",
+    "PGT-M (Monogenic)",
+    "PGT-SR (Structural Rearrangement)"
+   ],
+   "depends_on": "eval:doc.pgt_performed==1"
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "biopsy_date",
+   "fieldtype": "Date",
+   "label": "Biopsy Date",
+   "depends_on": "eval:doc.pgt_performed==1"
+  },
+  {
+   "fieldname": "biopsy_stage",
+   "fieldtype": "Select",
+   "label": "Biopsy Stage",
+   "options": [
+    "Day 3 (Cleavage Stage)",
+    "Day 5/6 (Trophectoderm)"
+   ],
+   "depends_on": "eval:doc.pgt_performed==1"
+  },
+  {
+   "fieldname": "section_break_20",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pgt_results_section",
+   "fieldtype": "Section Break",
+   "label": "PGT Results"
+  },
+  {
+   "fieldname": "pgt_results",
+   "fieldtype": "Table",
+   "label": "PGT Results",
+   "options": "PGT Result",
+   "depends_on": "eval:doc.pgt_performed==1"
+  },
+  {
+   "fieldname": "section_break_21",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Notes"
+  },
+  {
+   "fieldname": "lab_notes",
+   "fieldtype": "Text",
+   "label": "Lab Notes"
+  },
+  {
+   "fieldname": "special_observations",
+   "fieldtype": "Text",
+   "label": "Special Observations"
+  },
+  {
+   "fieldname": "section_break_22",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "series:EMB-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

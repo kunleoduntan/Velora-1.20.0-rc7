@@ -1,0 +1,47 @@
+{
+ "name": "School Attendance by Class",
+ "module": "SchoolOne",
+ "type": "summary",
+ "ref_doctype": "Student Attendance",
+ "roles": [
+  "System Manager",
+  "SchoolOne Viewer",
+  "SchoolOne Administrator"
+ ],
+ "description": "Attendance by class and status.",
+ "group_by": [
+  "class",
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "attendance_date",
+ "filters": [
+  {
+   "fieldname": "school",
+   "label": "School",
+   "fieldtype": "Link",
+   "options": "School",
+   "field": "school",
+   "op": "="
+  },
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "attendance_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "attendance_date",
+   "op": "<="
+  }
+ ]
+}

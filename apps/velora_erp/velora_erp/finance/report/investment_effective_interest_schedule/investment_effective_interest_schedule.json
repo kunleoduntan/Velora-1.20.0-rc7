@@ -1,0 +1,24 @@
+{
+  "name": "Investment Effective Interest Schedule",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Investment",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Contractual effective interest calculation, not an accounting posting or IFRS 9 certification.",
+  "filters": [
+    {
+      "fieldname": "investment",
+      "label": "Investment",
+      "fieldtype": "Link",
+      "options": "Investment",
+      "required": true
+    },
+    {
+      "fieldname": "measurement_date",
+      "label": "Measurement Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

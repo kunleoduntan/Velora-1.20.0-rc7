@@ -1,0 +1,44 @@
+[
+ {
+  "name": "School Fee Bill - Branded",
+  "doctype": "School Fee Bill",
+  "file": "print_formats/school_fee_bill.html",
+  "default": true
+ },
+ {
+  "name": "Report Card - Branded",
+  "doctype": "Report Card",
+  "file": "print_formats/report_card.html",
+  "default": true
+ },
+ {
+  "name": "Admission Offer - Branded",
+  "doctype": "Admission Offer",
+  "file": "print_formats/admission_offer.html",
+  "default": true
+ },
+ {
+  "name": "Student - Branded",
+  "doctype": "Student",
+  "file": "print_formats/student.html",
+  "default": true
+ },
+ {
+  "name": "Student Fee Structure - Branded",
+  "doctype": "Student Fee Structure",
+  "file": "print_formats/student_fee_structure.html",
+  "default": true
+ },
+ {
+  "name": "Clinic Visit - Branded",
+  "doctype": "Clinic Visit",
+  "file": "print_formats/clinic_visit.html",
+  "default": true
+ },
+ {
+  "name": "Disciplinary Incident - Branded",
+  "doctype": "Disciplinary Incident",
+  "file": "print_formats/disciplinary_incident.html",
+  "default": true
+ }
+]

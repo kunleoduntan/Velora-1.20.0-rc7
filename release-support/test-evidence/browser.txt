@@ -1,0 +1,5 @@
+BEFORE, stock list New: {"bg": "rgba(0, 0, 0, 0)", "fg": "rgb(255, 255, 255)", "img": "none", "opacity": "1", "filter": "none", "outline": "none", "icon": "rgb(255, 255, 255)", "disabled": false}
+PASS: patched source: 32 theme/palette combinations; 4 contrast checks each; neutral, disabled and keyboard focus checks passed.
+PASS: prebuilt CSS + overlay: 32 theme/palette combinations; 4 contrast checks each; neutral, disabled and keyboard focus checks passed.
+PASS: 256 normal/hover contrast checks; minimum 4.558:1 (required 4.5:1).
+No authenticated Desk navigation or full React build is claimed.

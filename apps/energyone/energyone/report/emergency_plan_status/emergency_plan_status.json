@@ -1,0 +1,17 @@
+{
+  "name": "Emergency Plan Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Emergency Response Plan",
+  "description": "Emergency Plan Status summary report.",
+  "group_by": [
+    "emergency_type",
+    "plan_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Plans"
+    }
+  ]
+}

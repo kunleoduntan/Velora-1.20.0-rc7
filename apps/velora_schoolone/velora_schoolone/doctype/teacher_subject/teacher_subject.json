@@ -1,0 +1,20 @@
+{
+  "name": "Teacher Subject",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "subject",
+      "fieldtype": "Link",
+      "options": "Subject",
+      "label": "Subject",
+      "in_list_view": 1,
+      "required": true
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

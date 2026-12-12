@@ -1,0 +1,171 @@
+{
+ "name": "Tank Calibration Record",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Operational tank calibration history and calibration-document reference. Does not create inventory or valuation data.",
+ "fields": [
+  {
+   "fieldname": "record_code",
+   "label": "Record Code",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "tank",
+   "label": "Tank",
+   "fieldtype": "Link",
+   "options": "Tank",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "calibration_date",
+   "label": "Calibration Date",
+   "fieldtype": "Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "effective_from",
+   "label": "Effective From",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "calibration_method",
+   "label": "Calibration Method",
+   "fieldtype": "Select",
+   "options": "Strapping Table\nVolumetric Calibration\nLaser Measurement\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "calibration_provider",
+   "label": "Calibration Provider",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "calibration_reference",
+   "label": "Certificate Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "calibration_document",
+   "label": "Calibration Certificate",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "calibration_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nValid\nSuperseded\nRejected",
+   "default": "Draft",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "next_due_date",
+   "label": "Next Calibration Due",
+   "fieldtype": "Date",
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "remarks",
+   "label": "Remarks",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true,
+   "print": true,
+   "email": true,
+   "share": true
+  },
+  {
+   "role": "Depot Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Measurement & Product Quality Meter Calibration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Measurement & Product Quality Meter Calibration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Measurement & Product Quality Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Measurement & Product Quality Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "field:record_code",
+ "title_field": "record_code"
+}

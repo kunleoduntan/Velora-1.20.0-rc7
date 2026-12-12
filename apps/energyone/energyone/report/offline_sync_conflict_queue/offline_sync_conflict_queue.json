@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Offline Sync Conflict Queue",
+  "module": "EnergyOne",
+  "ref_doctype": "Offline Field Sync Conflict",
+  "description": "Batch 30 digital field/offline audit report",
+  "type": "summary",
+  "group_by": [
+    "conflict_id",
+    "session"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

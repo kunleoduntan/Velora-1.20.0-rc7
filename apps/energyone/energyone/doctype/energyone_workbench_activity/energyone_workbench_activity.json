@@ -1,0 +1,112 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Workbench Activity",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Workbench user interaction and execution activity record.",
+ "fields": [
+  {
+   "fieldname": "profile_reference",
+   "label": "Workbench Profile",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "EnergyOne Workbench Profile"
+  },
+  {
+   "fieldname": "activity_type",
+   "label": "Activity Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Open\nRefresh\nFilter Change\nWidget Error\nShortcut Launch"
+  },
+  {
+   "fieldname": "widget_code",
+   "label": "Widget Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "actor_reference",
+   "label": "Actor Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "activity_time",
+   "label": "Activity Time",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "correlation_id",
+   "label": "Correlation ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "activity_detail",
+   "label": "Activity Detail",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "result_status",
+   "label": "Result Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Success\nFailed\nDenied"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

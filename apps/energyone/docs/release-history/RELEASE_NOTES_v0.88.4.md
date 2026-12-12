@@ -1,0 +1,13 @@
+# EnergyOne 0.88.4 — Native Velora architecture alignment
+
+Requires Velora >=1.19.3,<1.20.0 and installed VeloraERP (which itself requires ProjectOne in the supplied version). Previously EnergyOne had optional ERP integration; the direct Employee Link now makes ERP a required dependency. All 162 DocTypes and 158 reports retained. 17 declarative hubs map every 157 menu-visible parent DocTypes and every report exactly once. Native navigation, layout customization, favorites, new-tab links, report grid and XLSX export reused. No duplicate custom hub/report grid assets are registered.
+
+- Package layout corrected: hooks, lifecycle module, integration events, patches and assets live inside the importable energyone package; pyproject.toml added. Wheel built successfully for package verification.
+- Six DocType client scripts use the injected native `velora` API and local helper scope. Related field reads call `/api/resource/{doctype}/{name}`; async responses sequence-checked. No active Frappe page scripts. Previous unsupported Operations Centre, Runtime Intelligence and Automation Builder UI sources are archived under docs/legacy-ui, not executed. Their backend DocTypes, services and API endpoints remain; specialized dashboard UI parity is NOT provided by this release. Access their operational records via native hubs.
+- Station Shift Attendant uses existing ERP `Employee` Link while preserving the employee_reference fieldname; employee_name is fetched from Employee. Review and map historical free-text employee references before production migration. No automatic mapping or destructive migration is applied.
+- Six legacy script reports adapted to native ReportResult; legacy role-object metadata normalized. Native report grid, export permissions, audit logging and `.xlsx` output are framework-owned.
+- Existing user-created workspaces are not deleted; no new duplicate legacy workspace is seeded on install/migrate.
+
+Validation: 43 EnergyOne Python tests, 19 calculation and 7 form scenarios (Node), native registry load/schema migration on SQLite with ERP and ProjectOne, lifecycle hooks, administrator/restricted hub API, native client script delivery, XLSX API, 158 report runs and 158 workbook exports/open checks. Report checks used a new test database, not real populated operational data. See validation JSON.
+
+Deployment gate: framework React assets must be rebuilt from 1.19.3 source, because npm offline dependency installation failed. Real browser, permission-specific user acceptance, production data and database migration rehearsal still required. Keep the original 1.19.2 and EnergyOne backups. This is not a production-certified release.

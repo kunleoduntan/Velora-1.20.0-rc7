@@ -1,0 +1,255 @@
+{
+ "id": "velora_schoolone",
+ "title": "SchoolOne - Schools and Education",
+ "description": "Fee income, scholarships, boarding, transport and school operating accounts.",
+ "accounts": [
+  {
+   "code": "71201",
+   "name": "School fee income",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71202",
+   "name": "Tuition fees",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71203",
+   "name": "Registration fees",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71204",
+   "name": "Boarding fees",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71205",
+   "name": "Transport fees",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71206",
+   "name": "Meals fees",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71207",
+   "name": "Uniform and books sales",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71208",
+   "name": "Examination fees",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71209",
+   "name": "Extra-curricular fees",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71210",
+   "name": "Development levy",
+   "parent": "71201",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71211",
+   "name": "Fee reductions",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "CONTRA_REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71212",
+   "name": "Scholarships awarded",
+   "parent": "71211",
+   "group": "REVENUE",
+   "type": "CONTRA_REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71213",
+   "name": "Fee concessions and discounts",
+   "parent": "71211",
+   "group": "REVENUE",
+   "type": "CONTRA_REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71214",
+   "name": "Sibling discounts",
+   "parent": "71211",
+   "group": "REVENUE",
+   "type": "CONTRA_REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "21201",
+   "name": "Fees receivable",
+   "parent": "2200",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 1
+  },
+  {
+   "code": "21202",
+   "name": "Student fees receivable",
+   "parent": "21201",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21203",
+   "name": "Staff advances",
+   "parent": "21201",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41201",
+   "name": "Fees received in advance",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 1
+  },
+  {
+   "code": "41202",
+   "name": "Tuition and fees paid in advance",
+   "parent": "41201",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41203",
+   "name": "Caution and boarding deposits",
+   "parent": "41201",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41204",
+   "name": "PTA funds held",
+   "parent": "41201",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41205",
+   "name": "Examination fees payable",
+   "parent": "41201",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "81201",
+   "name": "School operating costs",
+   "parent": "8000",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 1
+  },
+  {
+   "code": "81202",
+   "name": "Teaching materials",
+   "parent": "81201",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81203",
+   "name": "Laboratory and library costs",
+   "parent": "81201",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81204",
+   "name": "Sports and activities",
+   "parent": "81201",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81205",
+   "name": "Boarding catering",
+   "parent": "81201",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81206",
+   "name": "School bus fuel and maintenance",
+   "parent": "81201",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81207",
+   "name": "Examination body fees",
+   "parent": "81201",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81208",
+   "name": "Student welfare and clinic",
+   "parent": "81201",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81209",
+   "name": "Bad debts - school fees",
+   "parent": "81201",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  }
+ ]
+}

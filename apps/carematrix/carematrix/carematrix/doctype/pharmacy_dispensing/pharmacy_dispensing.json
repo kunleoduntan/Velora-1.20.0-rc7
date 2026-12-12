@@ -1,0 +1,630 @@
+{
+ "name": "Pharmacy Dispensing",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "dispensing_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dispensing Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dispensing_date",
+   "fieldtype": "Date",
+   "label": "Dispensing Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "dispensing_time",
+   "fieldtype": "Data",
+   "label": "Dispensing Time",
+   "required": true
+  },
+  {
+   "fieldname": "dispensing_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Pending",
+    "In Progress",
+    "Completed",
+    "Partially Dispensed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Pending"
+  },
+  {
+   "fieldname": "prescription_section",
+   "fieldtype": "Section Break",
+   "label": "Prescription Information"
+  },
+  {
+   "fieldname": "prescription",
+   "fieldtype": "Link",
+   "label": "Prescription",
+   "options": "Prescription",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "prescribed_by",
+   "fieldtype": "Link",
+   "label": "Prescribed By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "prescription_date",
+   "fieldtype": "Date",
+   "label": "Prescription Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "medications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medications Dispensed"
+  },
+  {
+   "fieldname": "medications_section",
+   "fieldtype": "Section Break",
+   "label": "Dispensed Items"
+  },
+  {
+   "fieldname": "dispensed_items",
+   "fieldtype": "Table",
+   "label": "Dispensed Items",
+   "options": "Pharmacy Dispensing Item",
+   "required": true
+  },
+  {
+   "fieldname": "verification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Verification"
+  },
+  {
+   "fieldname": "verification_section",
+   "fieldtype": "Section Break",
+   "label": "Pharmacist Verification"
+  },
+  {
+   "fieldname": "prescription_verified",
+   "fieldtype": "Check",
+   "label": "Prescription Verified",
+   "default": 0,
+   "description": "Must be ticked before dispensing"
+  },
+  {
+   "fieldname": "drug_interactions_checked",
+   "fieldtype": "Check",
+   "label": "Drug Interactions Checked",
+   "default": 0,
+   "description": "Must be ticked before dispensing"
+  },
+  {
+   "fieldname": "allergies_checked",
+   "fieldtype": "Check",
+   "label": "Allergies Checked",
+   "default": 0,
+   "description": "Must be ticked before dispensing"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "dosage_verified",
+   "fieldtype": "Check",
+   "label": "Dosage Verified",
+   "default": 0,
+   "description": "Must be ticked before dispensing"
+  },
+  {
+   "fieldname": "patient_counseled",
+   "fieldtype": "Check",
+   "label": "Patient Counseled",
+   "default": 0
+  },
+  {
+   "fieldname": "counseling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Counseling"
+  },
+  {
+   "fieldname": "counseling_section",
+   "fieldtype": "Section Break",
+   "label": "Counseling Details"
+  },
+  {
+   "fieldname": "counseling_provided",
+   "fieldtype": "Check",
+   "label": "Counseling Provided",
+   "default": 0
+  },
+  {
+   "fieldname": "counseling_topics",
+   "fieldtype": "Text",
+   "label": "Counseling Topics Covered"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_understanding_confirmed",
+   "fieldtype": "Check",
+   "label": "Patient Understanding Confirmed",
+   "default": 0
+  },
+  {
+   "fieldname": "written_information_provided",
+   "fieldtype": "Check",
+   "label": "Written Information Provided",
+   "default": 0
+  },
+  {
+   "fieldname": "payment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Payment"
+  },
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Information"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_coverage",
+   "fieldtype": "Currency",
+   "label": "Insurance Coverage"
+  },
+  {
+   "fieldname": "patient_paid_amount",
+   "fieldtype": "Currency",
+   "label": "Patient Paid Amount"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "payment_method",
+   "fieldtype": "Select",
+   "label": "Payment Method",
+   "options": [
+    "Cash",
+    "Bank Transfer",
+    "Cheque",
+    "Card",
+    "Mobile Money",
+    "Direct Debit",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": [
+    "Unpaid",
+    "Partially Paid",
+    "Paid"
+   ]
+  },
+  {
+   "fieldname": "invoice_reference",
+   "fieldtype": "Data",
+   "label": "Invoice Reference",
+   "description": "Optional ERP reference: Sales Invoice. Validate in the active backend."
+  },
+  {
+   "fieldname": "pharmacy_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pharmacy Information"
+  },
+  {
+   "fieldname": "pharmacy_section",
+   "fieldtype": "Section Break",
+   "label": "Pharmacy Details"
+  },
+  {
+   "fieldname": "pharmacy_name",
+   "fieldtype": "Data",
+   "label": "Pharmacy Name"
+  },
+  {
+   "fieldname": "pharmacist",
+   "fieldtype": "Link",
+   "label": "Pharmacist",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "pharmacist_license_number",
+   "fieldtype": "Data",
+   "label": "Pharmacist License Number",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pharmacy_location",
+   "fieldtype": "Data",
+   "label": "Pharmacy Location"
+  },
+  {
+   "fieldname": "contact_number",
+   "fieldtype": "Data",
+   "label": "Contact Number"
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Information"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "follow_up_instructions",
+   "fieldtype": "Text",
+   "label": "Follow-up Instructions"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "dispensing_notes",
+   "fieldtype": "Text",
+   "label": "Dispensing Notes"
+  },
+  {
+   "fieldname": "pharmacist_observations",
+   "fieldtype": "Text",
+   "label": "Pharmacist Observations"
+  },
+  {
+   "fieldname": "totals_section",
+   "fieldtype": "Section Break",
+   "label": "Totals"
+  },
+  {
+   "fieldname": "subtotal",
+   "fieldtype": "Currency",
+   "label": "Subtotal",
+   "read_only": true
+  },
+  {
+   "fieldname": "tax_percent",
+   "fieldtype": "Float",
+   "label": "Tax %"
+  },
+  {
+   "fieldname": "tax_amount",
+   "fieldtype": "Currency",
+   "label": "Tax",
+   "read_only": true
+  },
+  {
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "label": "Discount"
+  },
+  {
+   "fieldname": "item_count",
+   "fieldtype": "Int",
+   "label": "Items",
+   "read_only": true
+  },
+  {
+   "fieldname": "people_section",
+   "fieldtype": "Section Break",
+   "label": "Prescriber & Pharmacist"
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Prescriber",
+   "read_only": true
+  },
+  {
+   "fieldname": "pharmacist_name",
+   "fieldtype": "Data",
+   "label": "Pharmacist",
+   "read_only": true
+  },
+  {
+   "fieldname": "controlled_witness",
+   "fieldtype": "Link",
+   "label": "Witness (controlled drugs)",
+   "options": "Healthcare Practitioner",
+   "description": "Required when any controlled drug is dispensed; must be a different person"
+  },
+  {
+   "fieldname": "refill_request",
+   "fieldtype": "Link",
+   "label": "Refill Request",
+   "options": "Prescription Refill Request"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "stock_source_section",
+   "fieldtype": "Section Break",
+   "label": "Stock Source"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Data",
+   "label": "Dispense From (warehouse)",
+   "description": "Leave blank to use the Pharmacy Warehouse in CareMatrix Settings; stock is taken earliest expiry first Optional ERP reference: Warehouse. Validate in the active backend.",
+   "required": false
+  },
+  {
+   "fieldname": "delivery_note",
+   "fieldtype": "Data",
+   "label": "Delivery Note (stock out)",
+   "read_only": true,
+   "no_copy": true,
+   "description": "Optional ERP reference: Delivery Note. Validate in the active backend."
+  },
+  {
+   "fieldname": "free_of_charge",
+   "fieldtype": "Check",
+   "label": "Free of Charge",
+   "description": "Given out without a sale: no bill; the stock leaves through one ERP Stock Entry."
+  },
+  {
+   "fieldname": "free_issue_reason",
+   "fieldtype": "Select",
+   "label": "Reason for Free Issue",
+   "options": [
+    "Charity",
+    "Staff Benefit",
+    "Sample",
+    "Programme (Government or NGO)",
+    "Donation Given",
+    "Hospital Use",
+    "Other"
+   ],
+   "depends_on": "free_of_charge"
+  },
+  {
+   "fieldname": "free_issue_account",
+   "fieldtype": "Data",
+   "label": "Free Issue Account (override)",
+   "depends_on": "free_of_charge",
+   "description": "Leave blank to use the account in CareMatrix Settings. Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "stock_entry",
+   "fieldtype": "Data",
+   "label": "Stock Entry (ERP)",
+   "read_only": 1,
+   "description": "Optional ERP reference: Stock Entry. Validate in the active backend."
+  },
+  {
+   "fieldname": "approval_status",
+   "label": "Approval Status",
+   "fieldtype": "Select",
+   "options": [
+    "Draft",
+    "Pending Approval",
+    "Approved",
+    "Rejected"
+   ],
+   "default": "Draft",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:DISP-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Pharmacy & Medication Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Pharmacy & Medication Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Pharmacy & Medication Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Pharmacy & Medication Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

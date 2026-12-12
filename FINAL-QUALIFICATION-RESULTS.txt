@@ -1,0 +1,24 @@
+FINAL CORRECTIVE HANDOFF — ACTUAL EXECUTION EVIDENCE
+Status: source installation handoff; not production certified.
+
+Framework/deployment/role tests:
+..........................................................s............. [ 78%]
+....................                                                     [100%]
+91 passed, 1 skipped in 7.34s
+
+Targeted PMSOne tests:
+............                                                             [100%]
+12 passed in 8.12s
+
+Final installed-wheel diagnostic:
+Successfully installed carematrix-2.7.2 energyone-0.88.10 pmsone-1.0.0a16 velora-1.20.0rc7 velora-admin-1.9.4 velora-erp-2.106.33 velora-governance-11.12.2 velora-projectone-2.25.5
+Installed-wheel imports, clean SQLite quickstart and standalone PMSOne and all-app integrated installation passed
+8 wheels verified: 119 local JavaScript files and 1176 DocType JSON files and 317 report definitions and 3 PMSOne UI/hub assets match byte-for-byte.
+Installation smoke passed; see /tmp/vel_close_qa_roles/installation-result.json
+Exit status: 0
+Historical Desk diagnostic only; no fresh frontend build.
+
+Static preflight: zero errors, zero warnings; no retired Frappe UI assets.
+
+Release prerequisites: BLOCKED — incomplete npm cache, registry DNS unavailable, psycopg absent and no disposable PostgreSQL QA database configured.
+Earlier 67 PMSOne and 35 ERP regression results are prior evidence, not a new full suite execution.

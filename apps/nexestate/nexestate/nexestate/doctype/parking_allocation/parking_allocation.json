@@ -1,0 +1,75 @@
+{
+  "name": "Parking Allocation",
+  "module": "NexEstate",
+  "autoname": "series:NEX-PARKING_ALLOCATION.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "vehicle",
+      "fieldtype": "Link",
+      "label": "Vehicle",
+      "options": "NexEstate Vehicle",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "parking_type",
+      "fieldtype": "Select",
+      "label": "Parking Type",
+      "options": "Resident\nGuest",
+      "in_list_view": true,
+      "default": "Resident"
+    },
+    {
+      "fieldname": "slot_number",
+      "fieldtype": "Data",
+      "label": "Slot Number"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Active\nExpired\nCancelled",
+      "in_list_view": true,
+      "default": "Active"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Validity (Guest parking only)"
+    },
+    {
+      "fieldname": "valid_from",
+      "fieldtype": "Datetime",
+      "label": "Valid From"
+    },
+    {
+      "fieldname": "valid_until",
+      "fieldtype": "Datetime",
+      "label": "Valid Until"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

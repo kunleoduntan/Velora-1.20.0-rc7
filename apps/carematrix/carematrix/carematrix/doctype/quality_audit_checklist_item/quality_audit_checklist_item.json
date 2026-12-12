@@ -1,0 +1,72 @@
+{
+  "name": "Quality Audit Checklist Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "checklist_item",
+      "fieldtype": "Data",
+      "label": "Checklist Item",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "item_category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": [
+        "Documentation",
+        "Process",
+        "Facility",
+        "Equipment",
+        "Staff",
+        "Patient Care",
+        "Safety"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "requirement",
+      "fieldtype": "Text",
+      "label": "Requirement"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Not Checked",
+        "Compliant",
+        "Non-Compliant",
+        "Partially Compliant",
+        "Not Applicable"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "compliance_level",
+      "fieldtype": "Select",
+      "label": "Compliance Level",
+      "options": [
+        "Full Compliance",
+        "Minor Deviation",
+        "Major Deviation",
+        "Critical Finding"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "findings",
+      "fieldtype": "Text",
+      "label": "Findings"
+    },
+    {
+      "fieldname": "corrective_action_required",
+      "fieldtype": "Check",
+      "label": "Corrective Action Required",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

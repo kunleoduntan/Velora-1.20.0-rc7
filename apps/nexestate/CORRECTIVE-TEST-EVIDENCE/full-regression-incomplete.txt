@@ -1,0 +1,2 @@
+Full run interrupted by execution limit; no complete test summary. Partial output (not counted):
+.ss.s

@@ -1,0 +1,16 @@
+{
+  "name": "PMS Restaurant Register",
+  "module": "PMSOne",
+  "type": "summary",
+  "ref_doctype": "Restaurant Order",
+  "group_by": [
+    "property",
+    "service_mode"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Tank Calibration Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Tank",
+  "description": "Tank counts by calibration status and operational facility.",
+  "group_by": [
+    "operational_facility",
+    "calibration_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Tank Count"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "calibration_status",
+      "label": "Calibration Status",
+      "fieldtype": "Select",
+      "options": [
+        "Not Calibrated",
+        "Current",
+        "Due",
+        "Expired",
+        "Under Review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Project Risk Status",
+  "module": "Projects",
+  "type": "summary",
+  "ref_doctype": "Project Risk",
+  "description": "Current authorised Project Risk records grouped by category, status. Counts include draft records where applicable; cancelled submittable records excluded.",
+  "group_by": [
+    "category",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

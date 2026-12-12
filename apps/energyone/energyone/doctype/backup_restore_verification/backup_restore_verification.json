@@ -1,0 +1,111 @@
+{
+ "doctype": "DocType",
+ "name": "Backup Restore Verification",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Backup and restore test evidence for deployment gates.",
+ "fields": [
+  {
+   "fieldname": "backup_reference",
+   "label": "Backup Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "backup_timestamp",
+   "label": "Backup Timestamp",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "backup_type",
+   "label": "Backup Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Database\nFull Site\nDatabase and Files"
+  },
+  {
+   "fieldname": "restore_test_status",
+   "label": "Restore Test Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Pending\nRunning\nPassed\nFailed"
+  },
+  {
+   "fieldname": "restore_test_at",
+   "label": "Restore Test At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "restore_environment",
+   "label": "Restore Environment",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "verification_notes",
+   "label": "Verification Notes",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "verified_by_reference",
+   "label": "Verified By Reference",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Release Assurance User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Release Assurance Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

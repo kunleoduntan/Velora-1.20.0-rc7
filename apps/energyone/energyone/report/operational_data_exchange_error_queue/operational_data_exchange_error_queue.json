@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Data Exchange Error Queue",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Data Exchange Error",
+  "description": "Batch 34 error queue",
+  "type": "summary",
+  "group_by": [
+    "error_type",
+    "resolution_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

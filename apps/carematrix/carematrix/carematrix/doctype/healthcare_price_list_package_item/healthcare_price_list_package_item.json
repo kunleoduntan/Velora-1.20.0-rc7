@@ -1,0 +1,61 @@
+{
+  "name": "Healthcare Price List Package Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "package",
+      "fieldtype": "Link",
+      "label": "Package",
+      "options": "Healthcare Package",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "package_code",
+      "fieldtype": "Data",
+      "label": "Package Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "package_type",
+      "fieldtype": "Select",
+      "label": "Package Type",
+      "options": [
+        "Health Checkup",
+        "Maternity",
+        "Surgical",
+        "Chronic Disease",
+        "Wellness",
+        "Dental",
+        "Other"
+      ]
+    },
+    {
+      "fieldname": "standard_rate",
+      "fieldtype": "Currency",
+      "label": "Standard Rate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "discounted_rate",
+      "fieldtype": "Currency",
+      "label": "Discounted Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "validity_days",
+      "fieldtype": "Int",
+      "label": "Validity (days)"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

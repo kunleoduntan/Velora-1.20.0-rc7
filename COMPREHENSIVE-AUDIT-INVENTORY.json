@@ -1,0 +1,141 @@
+{
+  "inventory": [
+    {
+      "area": "velora",
+      "python_files": 173,
+      "source_js_ts_files": 0,
+      "json_files": 2,
+      "doctype_json": 0,
+      "child_doctype_json": 0,
+      "report_json": 0,
+      "test_files": 0
+    },
+    {
+      "area": "velora_notify",
+      "python_files": 32,
+      "source_js_ts_files": 1,
+      "json_files": 10,
+      "doctype_json": 10,
+      "child_doctype_json": 3,
+      "report_json": 0,
+      "test_files": 0
+    },
+    {
+      "area": "velora_search",
+      "python_files": 6,
+      "source_js_ts_files": 0,
+      "json_files": 1,
+      "doctype_json": 1,
+      "child_doctype_json": 0,
+      "report_json": 0,
+      "test_files": 0
+    },
+    {
+      "area": "apps/carematrix",
+      "python_files": 745,
+      "source_js_ts_files": 14,
+      "json_files": 338,
+      "doctype_json": 322,
+      "child_doctype_json": 147,
+      "report_json": 15,
+      "test_files": 18
+    },
+    {
+      "area": "apps/energyone",
+      "python_files": 464,
+      "source_js_ts_files": 8,
+      "json_files": 326,
+      "doctype_json": 162,
+      "child_doctype_json": 5,
+      "report_json": 160,
+      "test_files": 10
+    },
+    {
+      "area": "apps/pmsone",
+      "python_files": 256,
+      "source_js_ts_files": 1,
+      "json_files": 119,
+      "doctype_json": 72,
+      "child_doctype_json": 6,
+      "report_json": 45,
+      "test_files": 16
+    },
+    {
+      "area": "apps/velora_admin",
+      "python_files": 162,
+      "source_js_ts_files": 1,
+      "json_files": 69,
+      "doctype_json": 64,
+      "child_doctype_json": 13,
+      "report_json": 4,
+      "test_files": 18
+    },
+    {
+      "area": "apps/velora_erp",
+      "python_files": 1079,
+      "source_js_ts_files": 88,
+      "json_files": 440,
+      "doctype_json": 343,
+      "child_doctype_json": 105,
+      "report_json": 89,
+      "test_files": 132
+    },
+    {
+      "area": "apps/velora_governance",
+      "python_files": 326,
+      "source_js_ts_files": 6,
+      "json_files": 152,
+      "doctype_json": 152,
+      "child_doctype_json": 38,
+      "report_json": 0,
+      "test_files": 35
+    },
+    {
+      "area": "apps/velora_projectone",
+      "python_files": 193,
+      "source_js_ts_files": 9,
+      "json_files": 60,
+      "doctype_json": 50,
+      "child_doctype_json": 3,
+      "report_json": 4,
+      "test_files": 26
+    },
+    {
+      "area": "frontend",
+      "python_files": 0,
+      "source_js_ts_files": 257,
+      "json_files": 11,
+      "doctype_json": 0,
+      "child_doctype_json": 0,
+      "report_json": 0,
+      "test_files": 0
+    },
+    {
+      "area": "tests",
+      "python_files": 197,
+      "source_js_ts_files": 0,
+      "json_files": 2,
+      "doctype_json": 0,
+      "child_doctype_json": 0,
+      "report_json": 0,
+      "test_files": 194
+    },
+    {
+      "area": "scripts",
+      "python_files": 13,
+      "source_js_ts_files": 0,
+      "json_files": 0,
+      "doctype_json": 0,
+      "child_doctype_json": 0,
+      "report_json": 0,
+      "test_files": 0
+    }
+  ],
+  "issues": [],
+  "duplicate_doctype_names": {},
+  "limitations": [
+    "Static file inventory only; dynamic registrations and code-defined reports are not counted as metadata files.",
+    "Duplicate names across optional apps require compatibility review, not automatic deletion.",
+    "No live database, browser, authorization completeness, accounting standards or dependency vulnerability certification."
+  ]
+}

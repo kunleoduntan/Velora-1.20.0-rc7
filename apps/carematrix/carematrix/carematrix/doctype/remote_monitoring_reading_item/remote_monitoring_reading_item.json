@@ -1,0 +1,71 @@
+{
+  "name": "Remote Monitoring Reading Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "reading_date",
+      "fieldtype": "Date",
+      "label": "Reading Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reading_time",
+      "fieldtype": "Data",
+      "label": "Reading Time",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "parameter",
+      "fieldtype": "Select",
+      "label": "Parameter",
+      "options": [
+        "Blood Pressure",
+        "Blood Glucose",
+        "Heart Rate",
+        "Oxygen Saturation",
+        "Weight",
+        "Temperature",
+        "Respiratory Rate",
+        "ECG",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "value",
+      "fieldtype": "Data",
+      "label": "Value",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "unit",
+      "fieldtype": "Data",
+      "label": "Unit",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Normal",
+        "Borderline",
+        "Abnormal",
+        "Critical"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "alert_triggered",
+      "fieldtype": "Check",
+      "label": "Alert Triggered",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

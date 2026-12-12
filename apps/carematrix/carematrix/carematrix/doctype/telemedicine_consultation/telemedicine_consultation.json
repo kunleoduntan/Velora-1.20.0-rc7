@@ -1,0 +1,590 @@
+{
+ "name": "Telemedicine Consultation",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "consultation_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consultation Details"
+  },
+  {
+   "fieldname": "consultation_section",
+   "fieldtype": "Section Break",
+   "label": "Consultation Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "consultation_date",
+   "fieldtype": "Date",
+   "label": "Consultation Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consultation_time",
+   "fieldtype": "Data",
+   "label": "Consultation Time",
+   "required": true
+  },
+  {
+   "fieldname": "consultation_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "Waiting Room",
+    "In Progress",
+    "Completed",
+    "Cancelled",
+    "No Show",
+    "Technical Issue"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "consultation_type",
+   "fieldtype": "Select",
+   "label": "Consultation Type",
+   "options": [
+    "Video Consultation",
+    "Audio Only",
+    "Chat Consultation"
+   ]
+  },
+  {
+   "fieldname": "appointment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Appointment"
+  },
+  {
+   "fieldname": "appointment_section",
+   "fieldtype": "Section Break",
+   "label": "Appointment Details"
+  },
+  {
+   "fieldname": "appointment",
+   "fieldtype": "Link",
+   "label": "Appointment",
+   "options": "Patient Appointment"
+  },
+  {
+   "fieldname": "scheduled_duration",
+   "fieldtype": "Int",
+   "label": "Scheduled Duration (minutes)"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "platform_tab",
+   "fieldtype": "Tab Break",
+   "label": "Platform"
+  },
+  {
+   "fieldname": "platform_section",
+   "fieldtype": "Section Break",
+   "label": "Telemedicine Platform"
+  },
+  {
+   "fieldname": "telemedicine_platform",
+   "fieldtype": "Select",
+   "label": "Platform",
+   "options": [
+    "Zoom",
+    "Microsoft Teams",
+    "Google Meet",
+    "Cisco Webex",
+    "ProprietaryPlatform",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "meeting_link",
+   "fieldtype": "Data",
+   "label": "Meeting Link"
+  },
+  {
+   "fieldname": "meeting_id",
+   "fieldtype": "Data",
+   "label": "Meeting ID"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "platform_notes",
+   "fieldtype": "Text",
+   "label": "Platform Notes"
+  },
+  {
+   "fieldname": "technical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Technical"
+  },
+  {
+   "fieldname": "technical_section",
+   "fieldtype": "Section Break",
+   "label": "Technical Details"
+  },
+  {
+   "fieldname": "connection_quality",
+   "fieldtype": "Select",
+   "label": "Connection Quality",
+   "options": [
+    "Excellent",
+    "Good",
+    "Fair",
+    "Poor"
+   ]
+  },
+  {
+   "fieldname": "video_enabled",
+   "fieldtype": "Check",
+   "label": "Video Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "audio_enabled",
+   "fieldtype": "Check",
+   "label": "Audio Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "screen_sharing_used",
+   "fieldtype": "Check",
+   "label": "Screen Sharing Used",
+   "default": 0
+  },
+  {
+   "fieldname": "technical_issues",
+   "fieldtype": "Check",
+   "label": "Technical Issues Encountered",
+   "default": 0
+  },
+  {
+   "fieldname": "issue_description",
+   "fieldtype": "Text",
+   "label": "Issue Description"
+  },
+  {
+   "fieldname": "consent_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consent"
+  },
+  {
+   "fieldname": "consent_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Consent"
+  },
+  {
+   "fieldname": "consent_obtained",
+   "fieldtype": "Check",
+   "label": "Consent Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_type",
+   "fieldtype": "Select",
+   "label": "Consent Type",
+   "options": [
+    "Verbal",
+    "Electronic",
+    "Written"
+   ]
+  },
+  {
+   "fieldname": "consent_date",
+   "fieldtype": "Date",
+   "label": "Consent Date"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consented_by",
+   "fieldtype": "Data",
+   "label": "Consented By"
+  },
+  {
+   "fieldname": "consent_notes",
+   "fieldtype": "Text",
+   "label": "Consent Notes"
+  },
+  {
+   "fieldname": "clinical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Assessment"
+  },
+  {
+   "fieldname": "chief_complaint",
+   "fieldtype": "Text",
+   "label": "Chief Complaint",
+   "required": true
+  },
+  {
+   "fieldname": "symptoms",
+   "fieldtype": "Text",
+   "label": "Symptoms"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clinical_findings",
+   "fieldtype": "Text",
+   "label": "Clinical Findings"
+  },
+  {
+   "fieldname": "assessment",
+   "fieldtype": "Text",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "prescriptions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Prescriptions"
+  },
+  {
+   "fieldname": "prescriptions_section",
+   "fieldtype": "Section Break",
+   "label": "Prescriptions"
+  },
+  {
+   "fieldname": "prescriptions_issued",
+   "fieldtype": "Check",
+   "label": "Prescriptions Issued",
+   "default": 0
+  },
+  {
+   "fieldname": "prescription_details",
+   "fieldtype": "Text",
+   "label": "Prescription Details"
+  },
+  {
+   "fieldname": "investigations_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigations"
+  },
+  {
+   "fieldname": "investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Investigations"
+  },
+  {
+   "fieldname": "investigations_ordered",
+   "fieldtype": "Check",
+   "label": "Investigations Ordered",
+   "default": 0
+  },
+  {
+   "fieldname": "investigation_details",
+   "fieldtype": "Text",
+   "label": "Investigation Details"
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Plan"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "follow_up_date",
+   "fieldtype": "Date",
+   "label": "Follow-up Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "follow_up_type",
+   "fieldtype": "Select",
+   "label": "Follow-up Type",
+   "options": [
+    "Telemedicine",
+    "In-Person",
+    "Phone Call"
+   ]
+  },
+  {
+   "fieldname": "follow_up_instructions",
+   "fieldtype": "Text",
+   "label": "Follow-up Instructions"
+  },
+  {
+   "fieldname": "recording_tab",
+   "fieldtype": "Tab Break",
+   "label": "Recording"
+  },
+  {
+   "fieldname": "recording_section",
+   "fieldtype": "Section Break",
+   "label": "Session Recording"
+  },
+  {
+   "fieldname": "session_recorded",
+   "fieldtype": "Check",
+   "label": "Session Recorded",
+   "default": 0
+  },
+  {
+   "fieldname": "recording_consent",
+   "fieldtype": "Check",
+   "label": "Recording Consent Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "recording_location",
+   "fieldtype": "Data",
+   "label": "Recording Location"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recording_duration",
+   "fieldtype": "Int",
+   "label": "Recording Duration (minutes)"
+  },
+  {
+   "fieldname": "recording_notes",
+   "fieldtype": "Text",
+   "label": "Recording Notes"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "consultation_charge",
+   "fieldtype": "Currency",
+   "label": "Consultation Charge"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invoiced",
+   "fieldtype": "Check",
+   "label": "Invoiced",
+   "default": 0
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Link",
+   "label": "Invoice",
+   "options": "Patient Invoice"
+  },
+  {
+   "fieldname": "documentation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documentation"
+  },
+  {
+   "fieldname": "documentation_section",
+   "fieldtype": "Section Break",
+   "label": "Consultation Documentation"
+  },
+  {
+   "fieldname": "consultation_notes",
+   "fieldtype": "Text",
+   "label": "Consultation Notes"
+  },
+  {
+   "fieldname": "attachments",
+   "fieldtype": "Text",
+   "label": "Attachments"
+  }
+ ],
+ "autoname": "series:TELE-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

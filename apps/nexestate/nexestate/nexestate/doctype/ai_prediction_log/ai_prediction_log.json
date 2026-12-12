@@ -1,0 +1,81 @@
+{
+  "name": "AI Prediction Log",
+  "module": "NexEstate",
+  "autoname": "series:NEX-AI_PREDICTION_LOG.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "prediction_type",
+      "fieldtype": "Select",
+      "label": "Prediction Type",
+      "options": "Rent Price\nMaintenance Failure\nCash Flow Forecast\nResident Query",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reference_doctype",
+      "fieldtype": "Data",
+      "label": "Reference Type",
+      "read_only": true
+    },
+    {
+      "fieldname": "reference_name",
+      "fieldtype": "Data",
+      "label": "Reference",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "method",
+      "fieldtype": "Data",
+      "label": "Method",
+      "read_only": true
+    },
+    {
+      "fieldname": "created_on",
+      "fieldtype": "Datetime",
+      "label": "Created On",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "created_by_user",
+      "fieldtype": "Data",
+      "label": "Created By",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "input_summary",
+      "fieldtype": "Text",
+      "label": "Input Summary",
+      "read_only": true
+    },
+    {
+      "fieldname": "output_summary",
+      "fieldtype": "Text",
+      "label": "Output Summary",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

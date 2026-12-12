@@ -1,0 +1,34 @@
+<style>
+.mi{font-family:{{ brand.font_stack|safe }};color:#1f2933;font-size:12px}
+.mi .band{background:{{ brand.primary }};color:#fff;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;border-radius:8px 8px 0 0}
+.mi .band h1{margin:0;font-size:24px;letter-spacing:2px;text-transform:uppercase}
+.mi .band small{opacity:.85;display:block;margin-top:2px}
+.mi .meta{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:16px 24px;background:{{ brand.soft }}}
+.mi .meta b{display:block;font-size:10px;text-transform:uppercase;letter-spacing:1px;color:{{ brand.primary }}}
+.mi table{width:100%;border-collapse:collapse;margin:16px 0}
+.mi th{text-align:left;border-bottom:2px solid {{ brand.primary }};padding:8px;font-size:11px;text-transform:uppercase;color:{{ brand.primary }}}
+.mi td{padding:8px;border-bottom:1px solid #e5e9ee}
+.mi .num{text-align:right;font-variant-numeric:tabular-nums}
+.mi .tot{margin-left:auto;width:46%}
+.mi .tot td{border:none;padding:4px 8px}
+.mi .tot .grand td{border-top:2px solid {{ brand.primary }};font-size:15px;font-weight:700;color:{{ brand.primary }}}
+.mi .words{background:{{ brand.soft }};border-left:4px solid {{ brand.accent }};padding:8px 12px;margin:10px 0}
+.mi .sign{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+.mi .sign div{border-top:1px solid #9aa5b1;padding-top:4px;text-align:center;color:#52606d}
+</style>
+<span data-brand-header hidden></span><span data-brand-footer hidden></span>
+<div class="mi">
+  <div class="band"><div>{{ brand.logo_html }}<h1>{{ doc.doctype or "Invoice" }}</h1><small>{{ brand.company_name }}</small></div>
+  <div style="text-align:right"><b style="font-size:16px">{{ doc.name }}</b><small>{{ doc.posting_date }}</small></div></div>
+  <div class="meta"><div><b>Billed to</b>{{ doc.customer_name or doc.customer }}</div><div><b>Due</b>{{ doc.due_date or "On receipt" }}</div><div><b>Status</b>{{ doc.status or "Draft" }}</div></div>
+  <table><thead><tr><th>#</th><th>Item</th><th class="num">Qty</th><th class="num">Rate</th><th class="num">Amount</th></tr></thead><tbody>
+  {% for row in doc.items %}<tr><td>{{ loop.index }}</td><td>{{ row.item_name or row.description or row.item_code }}</td><td class="num">{{ row.qty or row.quantity }}</td><td class="num">{{ row.get_formatted("rate") }}</td><td class="num">{{ row.get_formatted("amount") }}</td></tr>{% else %}<tr><td colspan="5">No lines</td></tr>{% endfor %}
+  </tbody></table>
+  <table class="tot"><tr><td>Net total</td><td class="num">{{ doc.get_formatted("net_total") or doc.get_formatted("net_amount") }}</td></tr>
+  <tr><td>Tax</td><td class="num">{{ doc.get_formatted("total_taxes_and_charges") }}</td></tr>
+  <tr class="grand"><td>Total</td><td class="num">{{ doc.get_formatted("grand_total") }}</td></tr></table>
+  {% if doc.grand_total %}<div class="words"><b>In words:</b> {{ frappe.utils.money_in_words(doc.grand_total, doc.currency) }}</div>{% endif %}
+  {% if doc.terms %}<p><b>Terms</b><br>{{ doc.terms }}</p>{% endif %}
+  <div class="sign"><div>Prepared by</div><div>Approved by</div><div>Received by</div></div>
+  <p style="text-align:center;color:#7b8794;margin-top:24px">{{ brand.tagline }}</p>
+</div>

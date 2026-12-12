@@ -1,0 +1,43 @@
+{
+ "name": "ERP Payments by Method",
+ "module": "Finance",
+ "type": "summary",
+ "ref_doctype": "Payment",
+ "roles": [
+  "System Manager",
+  "Accounting Documents Viewer",
+  "Accounting Documents Administrator"
+ ],
+ "description": "Money in and out by payment method.",
+ "group_by": [
+  "payment_method"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "amount",
+   "label": "Amount"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "payment_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "payment_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "payment_date",
+   "op": "<="
+  }
+ ]
+}

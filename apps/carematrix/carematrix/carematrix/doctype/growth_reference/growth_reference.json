@@ -1,0 +1,140 @@
+{
+ "name": "Growth Reference",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "indicator",
+   "fieldtype": "Select",
+   "label": "Indicator",
+   "options": [
+    "Weight-for-age",
+    "Length/Height-for-age",
+    "BMI-for-age",
+    "Head circumference-for-age"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "sex",
+   "fieldtype": "Select",
+   "label": "Sex",
+   "options": [
+    "Male",
+    "Female"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "age_months",
+   "fieldtype": "Float",
+   "label": "Age (months)",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "cb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "l_value",
+   "fieldtype": "Float",
+   "label": "L (skew)",
+   "required": true
+  },
+  {
+   "fieldname": "m_value",
+   "fieldtype": "Float",
+   "label": "M (median)",
+   "required": true
+  },
+  {
+   "fieldname": "s_value",
+   "fieldtype": "Float",
+   "label": "S (variation)",
+   "required": true
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Data",
+   "label": "Source",
+   "default": "WHO Child Growth Standards",
+   "description": "Load the official WHO tables (Data Import). CareMatrix ships no reference values."
+  }
+ ],
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "asc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "report": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "series:GR-.#######"
+}

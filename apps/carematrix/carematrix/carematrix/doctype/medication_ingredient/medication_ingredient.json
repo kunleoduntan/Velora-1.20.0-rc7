@@ -1,0 +1,56 @@
+{
+  "name": "Medication Ingredient",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "ingredient_name",
+      "fieldtype": "Data",
+      "label": "Ingredient Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "strength",
+      "fieldtype": "Float",
+      "label": "Strength",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "strength_unit",
+      "fieldtype": "Select",
+      "label": "Unit",
+      "options": [
+        "mg",
+        "g",
+        "mcg",
+        "ml",
+        "l",
+        "%",
+        "IU",
+        "mEq",
+        "mg/ml",
+        "mg/g",
+        "mcg/ml",
+        "mcg/g",
+        "Unit",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active Ingredient",
+      "in_list_view": true,
+      "default": 1
+    },
+    {
+      "fieldname": "purpose",
+      "fieldtype": "Data",
+      "label": "Purpose"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

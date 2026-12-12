@@ -1,0 +1,434 @@
+{
+ "name": "PACS Integration Log",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "log_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Log Details"
+  },
+  {
+   "fieldname": "integration_section",
+   "fieldtype": "Section Break",
+   "label": "Integration Information"
+  },
+  {
+   "fieldname": "log_date",
+   "fieldtype": "Date",
+   "label": "Log Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "log_time",
+   "fieldtype": "Data",
+   "label": "Log Time",
+   "required": true
+  },
+  {
+   "fieldname": "operation_type",
+   "fieldtype": "Select",
+   "label": "Operation Type",
+   "options": [
+    "Store",
+    "Query",
+    "Retrieve",
+    "Update",
+    "Delete",
+    "Verify"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "integration_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Pending",
+    "In Progress",
+    "Completed",
+    "Failed",
+    "Retrying"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "transaction_id",
+   "fieldtype": "Data",
+   "label": "Transaction ID"
+  },
+  {
+   "fieldname": "study_tab",
+   "fieldtype": "Tab Break",
+   "label": "Study Details"
+  },
+  {
+   "fieldname": "study_section",
+   "fieldtype": "Section Break",
+   "label": "Study Information"
+  },
+  {
+   "fieldname": "radiology_study",
+   "fieldtype": "Link",
+   "label": "Radiology Study",
+   "options": "Radiology Study",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "accession_number",
+   "fieldtype": "Data",
+   "label": "Accession Number",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "study_uid",
+   "fieldtype": "Data",
+   "label": "Study UID"
+  },
+  {
+   "fieldname": "modality",
+   "fieldtype": "Data",
+   "label": "Modality"
+  },
+  {
+   "fieldname": "pacs_tab",
+   "fieldtype": "Tab Break",
+   "label": "PACS Configuration"
+  },
+  {
+   "fieldname": "pacs_section",
+   "fieldtype": "Section Break",
+   "label": "PACS Server Details"
+  },
+  {
+   "fieldname": "pacs_server",
+   "fieldtype": "Data",
+   "label": "PACS Server"
+  },
+  {
+   "fieldname": "pacs_ae_title",
+   "fieldtype": "Data",
+   "label": "PACS AE Title"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "source_ae_title",
+   "fieldtype": "Data",
+   "label": "Source AE Title"
+  },
+  {
+   "fieldname": "destination_ae_title",
+   "fieldtype": "Data",
+   "label": "Destination AE Title"
+  },
+  {
+   "fieldname": "transfer_tab",
+   "fieldtype": "Tab Break",
+   "label": "Transfer Details"
+  },
+  {
+   "fieldname": "transfer_section",
+   "fieldtype": "Section Break",
+   "label": "Transfer Information"
+  },
+  {
+   "fieldname": "transfer_initiated",
+   "fieldtype": "Datetime",
+   "label": "Transfer Initiated"
+  },
+  {
+   "fieldname": "transfer_started",
+   "fieldtype": "Datetime",
+   "label": "Transfer Started"
+  },
+  {
+   "fieldname": "transfer_completed",
+   "fieldtype": "Datetime",
+   "label": "Transfer Completed"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transfer_duration",
+   "fieldtype": "Int",
+   "label": "Transfer Duration (seconds)"
+  },
+  {
+   "fieldname": "transfer_size",
+   "fieldtype": "Float",
+   "label": "Transfer Size (MB)"
+  },
+  {
+   "fieldname": "images_transferred",
+   "fieldtype": "Int",
+   "label": "Images Transferred"
+  },
+  {
+   "fieldname": "series_transferred",
+   "fieldtype": "Int",
+   "label": "Series Transferred"
+  },
+  {
+   "fieldname": "status_tab",
+   "fieldtype": "Tab Break",
+   "label": "Status"
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Operation Status"
+  },
+  {
+   "fieldname": "success",
+   "fieldtype": "Check",
+   "label": "Success",
+   "default": 0
+  },
+  {
+   "fieldname": "error_occurred",
+   "fieldtype": "Check",
+   "label": "Error Occurred",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "error_code",
+   "fieldtype": "Data",
+   "label": "Error Code"
+  },
+  {
+   "fieldname": "error_message",
+   "fieldtype": "Text",
+   "label": "Error Message"
+  },
+  {
+   "fieldname": "retry_count",
+   "fieldtype": "Int",
+   "label": "Retry Count"
+  },
+  {
+   "fieldname": "response_tab",
+   "fieldtype": "Tab Break",
+   "label": "Request/Response"
+  },
+  {
+   "fieldname": "response_section",
+   "fieldtype": "Section Break",
+   "label": "Request & Response"
+  },
+  {
+   "fieldname": "request_payload",
+   "fieldtype": "Text",
+   "label": "Request Payload"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "response_payload",
+   "fieldtype": "Text",
+   "label": "Response Payload"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "integration_notes",
+   "fieldtype": "Text",
+   "label": "Integration Notes"
+  },
+  {
+   "fieldname": "derived_section",
+   "fieldtype": "Section Break",
+   "label": "Derived"
+  },
+  {
+   "fieldname": "retry_exhausted",
+   "fieldtype": "Check",
+   "label": "Retries Exhausted",
+   "read_only": true
+  },
+  {
+   "fieldname": "transfer_speed_mbps",
+   "fieldtype": "Float",
+   "label": "Speed (MB/s)",
+   "read_only": true
+  },
+  {
+   "fieldname": "transfer_duration_display",
+   "fieldtype": "Data",
+   "label": "Duration",
+   "read_only": true
+  },
+  {
+   "fieldname": "dicom_hl7_section",
+   "fieldtype": "Section Break",
+   "label": "DICOM / HL7 Details"
+  },
+  {
+   "fieldname": "series_uid",
+   "fieldtype": "Data",
+   "label": "Series UID"
+  },
+  {
+   "fieldname": "instance_uid",
+   "fieldtype": "Data",
+   "label": "Instance UID"
+  },
+  {
+   "fieldname": "sop_class_uid",
+   "fieldtype": "Data",
+   "label": "SOP Class UID"
+  },
+  {
+   "fieldname": "hl7_message_type",
+   "fieldtype": "Data",
+   "label": "HL7 Message Type"
+  },
+  {
+   "fieldname": "hl7_version",
+   "fieldtype": "Data",
+   "label": "HL7 Version",
+   "default": "2.5"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:PACS-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiology & Imaging Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Radiology & Imaging Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Radiology & Imaging Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Radiology & Imaging Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

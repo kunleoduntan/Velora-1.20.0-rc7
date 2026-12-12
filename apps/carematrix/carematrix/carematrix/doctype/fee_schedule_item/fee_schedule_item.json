@@ -1,0 +1,14 @@
+{
+  "name": "Fee Schedule Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "fee_schedule_item",
+      "fieldtype": "Data",
+      "label": "Fee Schedule Item"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

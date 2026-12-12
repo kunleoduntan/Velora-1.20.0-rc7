@@ -1,0 +1,55 @@
+{
+  "name": "Supply Consumption Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "item_code",
+      "fieldtype": "Data",
+      "label": "Item Code",
+      "required": true,
+      "in_list_view": true,
+      "description": "Optional ERP reference: Inventory Item. Validate in the active backend."
+    },
+    {
+      "fieldname": "item_name",
+      "fieldtype": "Data",
+      "label": "Item Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity_consumed",
+      "fieldtype": "Float",
+      "label": "Quantity Consumed",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "unit_of_measure",
+      "fieldtype": "Data",
+      "label": "UOM",
+      "description": "Optional ERP reference: Unit of Measure. Validate in the active backend."
+    },
+    {
+      "fieldname": "warehouse",
+      "fieldtype": "Data",
+      "label": "Warehouse",
+      "description": "Optional ERP reference: Warehouse. Validate in the active backend."
+    },
+    {
+      "fieldname": "batch_no",
+      "fieldtype": "Data",
+      "label": "Batch No",
+      "description": "Optional ERP reference: Batch. Validate in the active backend."
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date",
+      "read_only": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

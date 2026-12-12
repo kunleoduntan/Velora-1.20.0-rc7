@@ -1,0 +1,14 @@
+{
+  "name": "PMS Walk-in Billing Reconciliation",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Restaurant Order",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

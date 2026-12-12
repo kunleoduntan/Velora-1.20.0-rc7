@@ -1,0 +1,53 @@
+{
+  "name": "Lab Test Normal Range",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "age_from",
+      "fieldtype": "Int",
+      "label": "Age From (years)"
+    },
+    {
+      "fieldname": "age_to",
+      "fieldtype": "Int",
+      "label": "Age To (years)"
+    },
+    {
+      "fieldname": "gender",
+      "fieldtype": "Select",
+      "label": "Gender",
+      "options": [
+        "All",
+        "Male",
+        "Female"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "min_value",
+      "fieldtype": "Float",
+      "label": "Min Value",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "max_value",
+      "fieldtype": "Float",
+      "label": "Max Value",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "unit",
+      "fieldtype": "Data",
+      "label": "Unit",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "condition",
+      "fieldtype": "Data",
+      "label": "Special Condition"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

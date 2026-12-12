@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Patient Invoice - Branded",
+  "doctype": "Patient Invoice",
+  "file": "print_formats/patient_invoice.html",
+  "default": true
+ },
+ {
+  "name": "Prescription - Branded",
+  "doctype": "Prescription",
+  "file": "print_formats/prescription.html",
+  "default": true
+ },
+ {
+  "name": "Patient Admission - Branded",
+  "doctype": "Patient Admission",
+  "file": "print_formats/patient_admission.html",
+  "default": true
+ },
+ {
+  "name": "Patient Discharge - Branded",
+  "doctype": "Patient Discharge",
+  "file": "print_formats/patient_discharge.html",
+  "default": true
+ },
+ {
+  "name": "Lab Test Result - Branded",
+  "doctype": "Lab Test Result",
+  "file": "print_formats/lab_test_result.html",
+  "default": true
+ },
+ {
+  "name": "Billing Statement - Branded",
+  "doctype": "Billing Statement",
+  "file": "print_formats/billing_statement.html",
+  "default": true
+ }
+]

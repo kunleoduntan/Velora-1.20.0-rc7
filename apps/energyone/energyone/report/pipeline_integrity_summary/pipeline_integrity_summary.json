@@ -1,0 +1,17 @@
+{
+  "name": "Pipeline Integrity Inspection Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Pipeline Integrity Inspection",
+  "description": "Pipeline Integrity Inspection Summary midstream operational report.",
+  "group_by": [
+    "pipeline_segment",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Inspections"
+    }
+  ]
+}

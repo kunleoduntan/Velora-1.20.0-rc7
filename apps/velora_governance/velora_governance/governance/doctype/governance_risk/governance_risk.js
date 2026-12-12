@@ -1,0 +1,3 @@
+// Native field preview; server validation is authoritative.
+(function(){const c=velora.calc;function compute(frm){if(!c.draft(frm,"Governance Risk"))return;const a=frm.doc,valid=v=>Number.isInteger(Number(v))&&Number(v)>=1&&Number(v)<=5,score=(x,y)=>valid(x)&&valid(y)?Number(x)*Number(y):null;c.set(frm,{inherent_score:score(a.inherent_likelihood,a.inherent_impact),residual_score:score(a.residual_likelihood||a.inherent_likelihood,a.residual_impact||a.inherent_impact)});}
+velora.ui.form.on("Governance Risk",{inherent_likelihood:compute,inherent_impact:compute,residual_likelihood:compute,residual_impact:compute});})();

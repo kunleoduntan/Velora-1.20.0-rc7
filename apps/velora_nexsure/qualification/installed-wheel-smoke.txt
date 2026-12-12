@@ -1,0 +1,3 @@
+NexSure wheel: 231 metadata/controller/report assets match source byte-for-byte
+standalone: installed-wheel import, clean SQLite migration, 63 native DocTypes, record creation and four Excel report exports PASSED
+erp-integrated: installed-wheel import, clean SQLite migration, 63 native DocTypes, record creation and four Excel report exports PASSED

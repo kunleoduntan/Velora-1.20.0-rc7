@@ -1,0 +1,137 @@
+{
+ "doctype": "DocType",
+ "name": "Mobile Field Operations Task",
+ "module": "EnergyOne",
+ "description": "Mobile-first operational field execution tasks.",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "task_title",
+   "label": "Task Title",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "task_type",
+   "label": "Task Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Inspection\nMeasurement\nSafety Observation\nMaintenance Check\nEnvironmental Sampling\nOperational Log\nEmergency Drill"
+  },
+  {
+   "fieldname": "facility",
+   "label": "Facility",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "operational_reference_doctype",
+   "label": "Operational Reference DocType",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "operational_reference",
+   "label": "Operational Reference",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "assigned_to",
+   "label": "Assigned To",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "due_datetime",
+   "label": "Due Date Time",
+   "fieldtype": "Datetime",
+   "reqd": 0
+  },
+  {
+   "fieldname": "priority",
+   "label": "Priority",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Low\nNormal\nHigh\nUrgent"
+  },
+  {
+   "fieldname": "task_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Open\nAssigned\nIn Progress\nSubmitted\nReviewed\nCancelled"
+  },
+  {
+   "fieldname": "instructions",
+   "label": "Instructions",
+   "fieldtype": "Text",
+   "reqd": 0
+  },
+  {
+   "fieldname": "submitted_datetime",
+   "label": "Submitted Date Time",
+   "fieldtype": "Datetime",
+   "reqd": 0
+  },
+  {
+   "fieldname": "review_notes",
+   "label": "Review Notes",
+   "fieldtype": "Text",
+   "reqd": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Digital Field Operations Field Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

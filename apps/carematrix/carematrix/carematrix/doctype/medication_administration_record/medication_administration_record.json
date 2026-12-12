@@ -1,0 +1,603 @@
+{
+ "name": "Medication Administration Record",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "record_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Record Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "record_date",
+   "fieldtype": "Date",
+   "label": "Record Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Select",
+   "label": "Shift",
+   "options": [
+    "Morning",
+    "Afternoon",
+    "Evening",
+    "Night"
+   ]
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "Administered",
+    "Refused",
+    "Omitted",
+    "Delayed"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Scheduled"
+  },
+  {
+   "fieldname": "medication_tab",
+   "fieldtype": "Tab Break",
+   "label": "Medication"
+  },
+  {
+   "fieldname": "medication_section",
+   "fieldtype": "Section Break",
+   "label": "Medication Details"
+  },
+  {
+   "fieldname": "medication",
+   "fieldtype": "Link",
+   "label": "Medication",
+   "options": "Healthcare Medication",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "medication_name",
+   "fieldtype": "Data",
+   "label": "Medication Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "prescribed_dose",
+   "fieldtype": "Data",
+   "label": "Prescribed Dose",
+   "required": true
+  },
+  {
+   "fieldname": "route",
+   "fieldtype": "Link",
+   "label": "Route",
+   "options": "Route of Administration"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Data",
+   "label": "Frequency"
+  },
+  {
+   "fieldname": "scheduled_time",
+   "fieldtype": "Data",
+   "label": "Scheduled Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "administration_tab",
+   "fieldtype": "Tab Break",
+   "label": "Administration"
+  },
+  {
+   "fieldname": "administration_section",
+   "fieldtype": "Section Break",
+   "label": "Administration Details"
+  },
+  {
+   "fieldname": "administered",
+   "fieldtype": "Check",
+   "label": "Administered",
+   "default": 0
+  },
+  {
+   "fieldname": "actual_administration_time",
+   "fieldtype": "Datetime",
+   "label": "Actual Administration Time"
+  },
+  {
+   "fieldname": "administered_dose",
+   "fieldtype": "Data",
+   "label": "Administered Dose"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "administered_by",
+   "fieldtype": "Link",
+   "label": "Administered By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "administration_method",
+   "fieldtype": "Select",
+   "label": "Administration Method",
+   "options": [
+    "Direct",
+    "IV Push",
+    "IV Infusion",
+    "IM Injection",
+    "SC Injection",
+    "Inhaled",
+    "Topical",
+    "Oral"
+   ]
+  },
+  {
+   "fieldname": "site_of_administration",
+   "fieldtype": "Data",
+   "label": "Site of Administration"
+  },
+  {
+   "fieldname": "verification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Verification"
+  },
+  {
+   "fieldname": "verification_section",
+   "fieldtype": "Section Break",
+   "label": "Safety Checks"
+  },
+  {
+   "fieldname": "patient_identification_verified",
+   "fieldtype": "Check",
+   "label": "Patient Identification Verified",
+   "default": 0
+  },
+  {
+   "fieldname": "medication_verified",
+   "fieldtype": "Check",
+   "label": "Right Medication Verified",
+   "default": 0
+  },
+  {
+   "fieldname": "dose_verified",
+   "fieldtype": "Check",
+   "label": "Right Dose Verified",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allergies_checked",
+   "fieldtype": "Check",
+   "label": "Allergies Checked",
+   "default": 0
+  },
+  {
+   "fieldname": "expiry_date_checked",
+   "fieldtype": "Check",
+   "label": "Expiry Date Checked",
+   "default": 0
+  },
+  {
+   "fieldname": "witnessed_by",
+   "fieldtype": "Link",
+   "label": "Witnessed By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "refusal_tab",
+   "fieldtype": "Tab Break",
+   "label": "Refusal"
+  },
+  {
+   "fieldname": "refusal_section",
+   "fieldtype": "Section Break",
+   "label": "Medication Refusal"
+  },
+  {
+   "fieldname": "medication_refused",
+   "fieldtype": "Check",
+   "label": "Medication Refused",
+   "default": 0
+  },
+  {
+   "fieldname": "refusal_reason",
+   "fieldtype": "Text",
+   "label": "Refusal Reason"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "refusal_time",
+   "fieldtype": "Datetime",
+   "label": "Refusal Time"
+  },
+  {
+   "fieldname": "physician_notified",
+   "fieldtype": "Check",
+   "label": "Physician Notified",
+   "default": 0
+  },
+  {
+   "fieldname": "omission_tab",
+   "fieldtype": "Tab Break",
+   "label": "Omission"
+  },
+  {
+   "fieldname": "omission_section",
+   "fieldtype": "Section Break",
+   "label": "Medication Omission"
+  },
+  {
+   "fieldname": "medication_omitted",
+   "fieldtype": "Check",
+   "label": "Medication Omitted",
+   "default": 0
+  },
+  {
+   "fieldname": "omission_reason",
+   "fieldtype": "Select",
+   "label": "Omission Reason",
+   "options": [
+    "Patient NPO",
+    "Patient in Procedure",
+    "Medication Not Available",
+    "Patient Asleep",
+    "Physician Order",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "omission_code",
+   "fieldtype": "Data",
+   "label": "Omission Code"
+  },
+  {
+   "fieldname": "omission_documented_by",
+   "fieldtype": "Link",
+   "label": "Documented By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Assessment"
+  },
+  {
+   "fieldname": "pre_administration_assessment",
+   "fieldtype": "Text",
+   "label": "Pre-Administration Assessment"
+  },
+  {
+   "fieldname": "post_administration_assessment",
+   "fieldtype": "Text",
+   "label": "Post-Administration Assessment"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "patient_response",
+   "fieldtype": "Select",
+   "label": "Patient Response",
+   "options": [
+    "Tolerated Well",
+    "Mild Reaction",
+    "Adverse Reaction",
+    "No Response"
+   ]
+  },
+  {
+   "fieldname": "adverse_reaction",
+   "fieldtype": "Text",
+   "label": "Adverse Reaction Details"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "administration_notes",
+   "fieldtype": "Text",
+   "label": "Administration Notes"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "snapshot_section",
+   "fieldtype": "Section Break",
+   "label": "Patient & Drug Snapshot"
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)",
+   "read_only": true
+  },
+  {
+   "fieldname": "drug_class",
+   "fieldtype": "Data",
+   "label": "Drug Class",
+   "read_only": true
+  },
+  {
+   "fieldname": "is_controlled_substance",
+   "fieldtype": "Check",
+   "label": "Controlled Substance",
+   "read_only": true
+  },
+  {
+   "fieldname": "inpatient_record",
+   "fieldtype": "Link",
+   "label": "Inpatient Record",
+   "options": "Inpatient Record"
+  },
+  {
+   "fieldname": "administered_by_name",
+   "fieldtype": "Data",
+   "label": "Administered By",
+   "read_only": true
+  },
+  {
+   "fieldname": "timing_section",
+   "fieldtype": "Section Break",
+   "label": "Timing"
+  },
+  {
+   "fieldname": "administration_variance",
+   "fieldtype": "Data",
+   "label": "Variance from Schedule",
+   "read_only": true
+  },
+  {
+   "fieldname": "next_dose_time",
+   "fieldtype": "Datetime",
+   "label": "Next Dose Due",
+   "read_only": true
+  },
+  {
+   "fieldname": "allergy_override_section",
+   "fieldtype": "Section Break",
+   "label": "Allergy Override (supervisor only)"
+  },
+  {
+   "fieldname": "allergy_override_reason",
+   "fieldtype": "Text",
+   "label": "Override Reason",
+   "description": "Only when the prescriber has confirmed the drug is safe despite the recorded allergy"
+  },
+  {
+   "fieldname": "allergy_override_by",
+   "fieldtype": "Link",
+   "label": "Authorised By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "panel_section",
+   "fieldtype": "Section Break",
+   "label": "Panel"
+  },
+  {
+   "fieldname": "source_order_section",
+   "fieldtype": "Section Break",
+   "label": "Source Order"
+  },
+  {
+   "fieldname": "medication_order",
+   "fieldtype": "Link",
+   "label": "Medication Order",
+   "options": "Medication Order",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:MAR-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

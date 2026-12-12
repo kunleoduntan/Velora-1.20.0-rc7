@@ -1,0 +1,29 @@
+{
+  "name": "Folio Sensitive Term",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "term",
+      "fieldtype": "Data",
+      "label": "Term (matched anywhere in the entry)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": [
+        "Mental Health",
+        "HIV/STI",
+        "Reproductive Health",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

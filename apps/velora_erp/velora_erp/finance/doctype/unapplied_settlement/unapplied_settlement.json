@@ -1,0 +1,194 @@
+{
+  "name": "Unapplied Settlement",
+  "module": "Finance",
+  "track_changes": true,
+  "is_submittable": true,
+  "description": "Apply posted base-currency cash on account to an invoice; customer advance application transfers the verified liability to receivables through the native posting engine. Ordinary same-control-account allocations do not post GL. Simple base-currency advance cancellation preserves the original batch and posts an exact linked reversal.",
+  "fields": [
+    {
+      "fieldname": "receipt",
+      "fieldtype": "Link",
+      "label": "Customer Receipt",
+      "options": "Receipt",
+      "description": "Select either a customer receipt or a supplier payment."
+    },
+    {
+      "fieldname": "payment",
+      "fieldtype": "Link",
+      "label": "Supplier Payment",
+      "options": "Payment"
+    },
+    {
+      "fieldname": "sales_invoice",
+      "fieldtype": "Link",
+      "label": "Sales Invoice",
+      "options": "Sales Invoice"
+    },
+    {
+      "fieldname": "purchase_invoice",
+      "fieldtype": "Link",
+      "label": "Purchase Invoice",
+      "options": "Purchase Invoice"
+    },
+    {
+      "fieldname": "settlement_date",
+      "fieldtype": "Date",
+      "label": "Settlement Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount to Apply",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "party",
+      "fieldtype": "Data",
+      "label": "Party",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "account",
+      "fieldtype": "Link",
+      "label": "Control Account",
+      "options": "Account",
+      "read_only": true,
+      "link_filters": [
+        [
+          "is_group",
+          "=",
+          0
+        ]
+      ]
+    },
+    {
+      "fieldname": "advance_account",
+      "fieldtype": "Link",
+      "label": "Original Advance Liability Account",
+      "options": "Account",
+      "read_only": true,
+      "link_filters": [
+        [
+          "is_group",
+          "=",
+          0
+        ]
+      ]
+    },
+    {
+      "fieldname": "posting_batch",
+      "fieldtype": "Link",
+      "label": "Financial Posting Batch",
+      "options": "Financial Posting Batch",
+      "read_only": true
+    },
+    {
+      "fieldname": "currency",
+      "fieldtype": "Link",
+      "label": "Currency",
+      "options": "Currency",
+      "read_only": true
+    },
+    {
+      "fieldname": "available_before",
+      "fieldtype": "Currency",
+      "label": "Unapplied Before Settlement",
+      "read_only": true
+    },
+    {
+      "fieldname": "outstanding_before",
+      "fieldtype": "Currency",
+      "label": "Invoice Outstanding Before Settlement",
+      "read_only": true
+    },
+    {
+      "fieldname": "narration",
+      "fieldtype": "Text",
+      "label": "Reason / Evidence",
+      "required": true
+    },
+    {
+      "fieldname": "approval_status",
+      "fieldtype": "Select",
+      "label": "Approval Status",
+      "options": [
+        "Pending",
+        "Approved",
+        "Rejected"
+      ],
+      "default": "Pending",
+      "required": true,
+      "in_list_view": true,
+      "in_standard_filter": true
+    },
+    {
+      "fieldname": "approved_by",
+      "fieldtype": "Data",
+      "label": "Approved By",
+      "read_only": true
+    },
+    {
+      "fieldname": "approved_on",
+      "fieldtype": "Datetime",
+      "label": "Approved On",
+      "read_only": true
+    },
+    {
+      "fieldname": "rejected_by",
+      "fieldtype": "Data",
+      "label": "Rejected By",
+      "read_only": true
+    },
+    {
+      "fieldname": "rejected_on",
+      "fieldtype": "Datetime",
+      "label": "Rejected On",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "write": true,
+      "create": true,
+      "submit": true,
+      "cancel": true,
+      "delete": true,
+      "report": true,
+      "export": true,
+      "print": true,
+      "amend": true
+    },
+    {
+      "role": "Finance Manager",
+      "read": true,
+      "write": true,
+      "create": true,
+      "submit": true,
+      "cancel": true,
+      "report": true,
+      "export": true,
+      "print": true,
+      "amend": true
+    },
+    {
+      "role": "Accountant",
+      "read": true,
+      "write": true,
+      "create": true,
+      "report": true,
+      "export": true
+    },
+    {
+      "role": "Auditor",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

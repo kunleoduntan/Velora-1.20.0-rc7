@@ -1,0 +1,70 @@
+{
+  "name": "Maintenance Failure Prediction",
+  "module": "NexEstate",
+  "autoname": "series:NEX-MAINTENANCE_FAILUR.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "facility",
+      "fieldtype": "Link",
+      "label": "Facility",
+      "options": "NexEstate Facility",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "prediction_date",
+      "fieldtype": "Date",
+      "label": "Prediction Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "predicted_risk",
+      "fieldtype": "Select",
+      "label": "Predicted Risk",
+      "options": "Low\nMedium\nHigh",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "prediction_log",
+      "fieldtype": "Link",
+      "label": "Prediction Log",
+      "options": "AI Prediction Log",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "work_orders_last_90_days",
+      "fieldtype": "Int",
+      "label": "Work Orders in Last 90 Days",
+      "read_only": true
+    },
+    {
+      "fieldname": "basis",
+      "fieldtype": "Text",
+      "label": "Basis",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "NexEstate Deposits Held by Status",
+ "module": "NexEstate",
+ "type": "summary",
+ "ref_doctype": "Security Deposit",
+ "roles": [
+  "System Manager",
+  "NexEstate Viewer",
+  "NexEstate Administrator"
+ ],
+ "description": "Security deposits held, applied and refunded.",
+ "group_by": [
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "deposit_amount",
+   "label": "Deposits"
+  },
+  {
+   "fn": "sum",
+   "field": "refunded_amount",
+   "label": "Refunded"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

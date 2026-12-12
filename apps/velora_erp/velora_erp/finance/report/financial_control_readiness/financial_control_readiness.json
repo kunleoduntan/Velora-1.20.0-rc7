@@ -1,0 +1,11 @@
+{
+  "name": "Financial Control Readiness",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Financial Control Snapshot",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Advisory daily control evidence screening; does not close or unlock financial periods.",
+  "filters": []
+}

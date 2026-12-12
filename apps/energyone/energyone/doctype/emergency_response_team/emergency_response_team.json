@@ -1,0 +1,128 @@
+{
+ "name": "Emergency Response Team",
+ "module": "EnergyOne",
+ "description": "Emergency response team configuration and member readiness.",
+ "track_changes": true,
+ "autoname": "series:ERT-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "team_name",
+   "label": "Team Name",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "team_type",
+   "label": "Team Type",
+   "fieldtype": "Select",
+   "options": "Fire\nMedical\nSpill Response\nRescue\nSecurity\nIncident Command\nGeneral Emergency",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "team_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Active\nInactive\nTraining",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "leader_reference",
+   "label": "Team Leader Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "members",
+   "label": "Members",
+   "fieldtype": "Table",
+   "options": "Emergency Response Team Member"
+  },
+  {
+   "fieldname": "response_notes",
+   "label": "Response Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "write": false,
+   "create": false,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Emergency Response User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Health, Safety & Environment Emergency Response Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Health, Safety & Environment Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

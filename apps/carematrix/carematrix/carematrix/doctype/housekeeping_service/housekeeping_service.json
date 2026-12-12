@@ -1,0 +1,563 @@
+{
+ "name": "Housekeeping Service",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "service_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Service Details"
+  },
+  {
+   "fieldname": "service_section",
+   "fieldtype": "Section Break",
+   "label": "Service Information"
+  },
+  {
+   "fieldname": "service_date",
+   "fieldtype": "Date",
+   "label": "Service Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "service_time",
+   "fieldtype": "Data",
+   "label": "Service Time"
+  },
+  {
+   "fieldname": "service_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Requested",
+    "Scheduled",
+    "Assigned",
+    "In Progress",
+    "Completed",
+    "Inspection Pending",
+    "Approved",
+    "Rejected"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_type",
+   "fieldtype": "Select",
+   "label": "Service Type",
+   "options": [
+    "Routine Cleaning",
+    "Deep Cleaning",
+    "Terminal Cleaning",
+    "Discharge Cleaning",
+    "Spill Cleanup",
+    "Emergency Cleaning",
+    "Scheduled Maintenance"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Routine",
+    "High",
+    "Urgent",
+    "Emergency"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "requested_by",
+   "fieldtype": "Data",
+   "label": "Requested By"
+  },
+  {
+   "fieldname": "location_tab",
+   "fieldtype": "Tab Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Service Location"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department",
+   "required": true
+  },
+  {
+   "fieldname": "location_type",
+   "fieldtype": "Select",
+   "label": "Location Type",
+   "options": [
+    "Patient Room",
+    "Operation Theatre",
+    "ICU",
+    "Emergency Department",
+    "Waiting Area",
+    "Corridor",
+    "Washroom",
+    "Office",
+    "Laboratory",
+    "Other"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "specific_location",
+   "fieldtype": "Data",
+   "label": "Specific Location"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "room_number",
+   "fieldtype": "Data",
+   "label": "Room Number"
+  },
+  {
+   "fieldname": "bed_number",
+   "fieldtype": "Data",
+   "label": "Bed Number"
+  },
+  {
+   "fieldname": "area_size",
+   "fieldtype": "Float",
+   "label": "Area Size (sq m)"
+  },
+  {
+   "fieldname": "tasks_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tasks"
+  },
+  {
+   "fieldname": "tasks_section",
+   "fieldtype": "Section Break",
+   "label": "Cleaning Tasks"
+  },
+  {
+   "fieldname": "cleaning_tasks",
+   "fieldtype": "Table",
+   "label": "Cleaning Tasks",
+   "options": "Housekeeping Task Item",
+   "required": true
+  },
+  {
+   "fieldname": "assignment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assignment"
+  },
+  {
+   "fieldname": "assignment_section",
+   "fieldtype": "Section Break",
+   "label": "Staff Assignment"
+  },
+  {
+   "fieldname": "assigned_to",
+   "fieldtype": "Data",
+   "label": "Assigned To",
+   "required": true
+  },
+  {
+   "fieldname": "assignment_date",
+   "fieldtype": "Date",
+   "label": "Assignment Date"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "team_size",
+   "fieldtype": "Int",
+   "label": "Team Size"
+  },
+  {
+   "fieldname": "supervisor",
+   "fieldtype": "Data",
+   "label": "Supervisor"
+  },
+  {
+   "fieldname": "execution_tab",
+   "fieldtype": "Tab Break",
+   "label": "Execution"
+  },
+  {
+   "fieldname": "execution_section",
+   "fieldtype": "Section Break",
+   "label": "Service Execution"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Datetime",
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Datetime",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "label": "Duration (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "work_completed",
+   "fieldtype": "Check",
+   "label": "Work Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "completion_percentage",
+   "fieldtype": "Float",
+   "label": "Completion Percentage"
+  },
+  {
+   "fieldname": "materials_tab",
+   "fieldtype": "Tab Break",
+   "label": "Materials"
+  },
+  {
+   "fieldname": "materials_section",
+   "fieldtype": "Section Break",
+   "label": "Materials & Equipment"
+  },
+  {
+   "fieldname": "cleaning_materials_used",
+   "fieldtype": "Text",
+   "label": "Cleaning Materials Used"
+  },
+  {
+   "fieldname": "disinfectants_used",
+   "fieldtype": "Text",
+   "label": "Disinfectants Used"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "equipment_used",
+   "fieldtype": "Text",
+   "label": "Equipment Used"
+  },
+  {
+   "fieldname": "supplies_consumed",
+   "fieldtype": "Text",
+   "label": "Supplies Consumed"
+  },
+  {
+   "fieldname": "quality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality"
+  },
+  {
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Inspection"
+  },
+  {
+   "fieldname": "quality_inspection_done",
+   "fieldtype": "Check",
+   "label": "Quality Inspection Done",
+   "default": 0
+  },
+  {
+   "fieldname": "inspected_by",
+   "fieldtype": "Data",
+   "label": "Inspected By"
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "label": "Inspection Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "inspection_result",
+   "fieldtype": "Select",
+   "label": "Inspection Result",
+   "options": [
+    "Passed",
+    "Failed",
+    "Conditional Pass"
+   ]
+  },
+  {
+   "fieldname": "deficiencies_found",
+   "fieldtype": "Text",
+   "label": "Deficiencies Found"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Text",
+   "label": "Corrective Action Taken"
+  },
+  {
+   "fieldname": "infection_control_tab",
+   "fieldtype": "Tab Break",
+   "label": "Infection Control"
+  },
+  {
+   "fieldname": "infection_section",
+   "fieldtype": "Section Break",
+   "label": "Infection Control Measures"
+  },
+  {
+   "fieldname": "isolation_precautions",
+   "fieldtype": "Select",
+   "label": "Isolation Precautions",
+   "options": [
+    "None",
+    "Standard",
+    "Contact",
+    "Droplet",
+    "Airborne",
+    "Protective"
+   ]
+  },
+  {
+   "fieldname": "ppe_required",
+   "fieldtype": "Text",
+   "label": "PPE Required"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "terminal_cleaning",
+   "fieldtype": "Check",
+   "label": "Terminal Cleaning",
+   "default": 0
+  },
+  {
+   "fieldname": "disinfection_protocol",
+   "fieldtype": "Text",
+   "label": "Disinfection Protocol"
+  },
+  {
+   "fieldname": "frequency_tab",
+   "fieldtype": "Tab Break",
+   "label": "Frequency"
+  },
+  {
+   "fieldname": "frequency_section",
+   "fieldtype": "Section Break",
+   "label": "Service Frequency"
+  },
+  {
+   "fieldname": "cleaning_frequency",
+   "fieldtype": "Select",
+   "label": "Cleaning Frequency",
+   "options": [
+    "Daily",
+    "Twice Daily",
+    "Thrice Daily",
+    "Weekly",
+    "Bi-Weekly",
+    "Monthly",
+    "As Needed"
+   ]
+  },
+  {
+   "fieldname": "scheduled_service",
+   "fieldtype": "Check",
+   "label": "Scheduled Service",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_scheduled_date",
+   "fieldtype": "Date",
+   "label": "Next Scheduled Date"
+  },
+  {
+   "fieldname": "recurring_service",
+   "fieldtype": "Check",
+   "label": "Recurring Service",
+   "default": 0
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "service_charge",
+   "fieldtype": "Currency",
+   "label": "Service Charge"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invoiced",
+   "fieldtype": "Check",
+   "label": "Invoiced",
+   "default": 0
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Link",
+   "label": "Invoice",
+   "options": "Patient Invoice"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Service Notes"
+  },
+  {
+   "fieldname": "service_notes",
+   "fieldtype": "Text",
+   "label": "Service Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  }
+ ],
+ "autoname": "series:HOUSE-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Biomedical Engineer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Storekeeper",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

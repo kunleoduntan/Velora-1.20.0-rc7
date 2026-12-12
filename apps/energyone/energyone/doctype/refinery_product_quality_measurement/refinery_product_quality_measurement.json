@@ -1,0 +1,171 @@
+{
+ "name": "Refinery Product Quality Measurement",
+ "module": "EnergyOne",
+ "description": "Operational product quality sampling and specification monitoring.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "refinery_process_unit",
+   "fieldtype": "Link",
+   "label": "Refinery Process Unit",
+   "options": "Refinery Process Unit",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measurement_date",
+   "fieldtype": "Date",
+   "label": "Measurement Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "product_stream",
+   "fieldtype": "Data",
+   "label": "Product / Stream",
+   "required": true
+  },
+  {
+   "fieldname": "parameter",
+   "fieldtype": "Data",
+   "label": "Quality Parameter",
+   "required": true
+  },
+  {
+   "fieldname": "measured_value",
+   "fieldtype": "Float",
+   "label": "Measured Value",
+   "precision": 5,
+   "required": true
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "label": "Unit",
+   "required": true
+  },
+  {
+   "fieldname": "specification_min",
+   "fieldtype": "Float",
+   "label": "Specification Minimum",
+   "precision": 5
+  },
+  {
+   "fieldname": "specification_max",
+   "fieldtype": "Float",
+   "label": "Specification Maximum",
+   "precision": 5
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Select",
+   "label": "Result",
+   "options": "Pending Review\nWithin Specification\nOut of Specification",
+   "default": "Pending Review",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "exception_reason",
+   "fieldtype": "Text",
+   "label": "Exception / Review Reason"
+  },
+  {
+   "fieldname": "sample_reference",
+   "fieldtype": "Data",
+   "label": "Sample / Laboratory Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Measurement & Product Quality Quality Measurement User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Measurement & Product Quality Quality Measurement Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Measurement & Product Quality Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Measurement & Product Quality Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:RPQ-.YYYY.-.#####"
+}

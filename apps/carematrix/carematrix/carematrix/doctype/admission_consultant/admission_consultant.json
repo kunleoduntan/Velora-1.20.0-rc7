@@ -1,0 +1,53 @@
+{
+  "name": "Admission Consultant",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "practitioner",
+      "fieldtype": "Link",
+      "label": "Practitioner",
+      "options": "Healthcare Practitioner",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "practitioner_name",
+      "fieldtype": "Data",
+      "label": "Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "specialty",
+      "fieldtype": "Link",
+      "label": "Specialty",
+      "options": "Medical Specialty"
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Select",
+      "label": "Role",
+      "options": [
+        "Primary Consultant",
+        "Secondary Consultant",
+        "Reviewing Doctor",
+        "On-call Doctor"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "consultation_date",
+      "fieldtype": "Date",
+      "label": "Consultation Date"
+    },
+    {
+      "fieldname": "is_primary",
+      "fieldtype": "Check",
+      "label": "Is Primary Consultant",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

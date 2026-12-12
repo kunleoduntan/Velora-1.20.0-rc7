@@ -1,0 +1,490 @@
+[
+ {
+  "name": "Executive Command Centre Command Control User",
+  "description": "Can work with command & control in Executive Command Centre"
+ },
+ {
+  "name": "Executive Command Centre Command Control Manager",
+  "description": "Can manage and approve command & control in Executive Command Centre"
+ },
+ {
+  "name": "Executive Command Centre Plans Schedules User",
+  "description": "Can work with plans & schedules in Executive Command Centre"
+ },
+ {
+  "name": "Executive Command Centre Plans Schedules Manager",
+  "description": "Can manage and approve plans & schedules in Executive Command Centre"
+ },
+ {
+  "name": "Executive Command Centre Viewer",
+  "description": "Read-only access to everything in Executive Command Centre"
+ },
+ {
+  "name": "Executive Command Centre Administrator",
+  "description": "Full access to everything in Executive Command Centre"
+ },
+ {
+  "name": "Upstream Operations Well Operations User",
+  "description": "Can work with well operations in Upstream Operations"
+ },
+ {
+  "name": "Upstream Operations Well Operations Manager",
+  "description": "Can manage and approve well operations in Upstream Operations"
+ },
+ {
+  "name": "Upstream Operations Drilling User",
+  "description": "Can work with drilling in Upstream Operations"
+ },
+ {
+  "name": "Upstream Operations Drilling Manager",
+  "description": "Can manage and approve drilling in Upstream Operations"
+ },
+ {
+  "name": "Upstream Operations Production Allocation User",
+  "description": "Can work with production allocation in Upstream Operations"
+ },
+ {
+  "name": "Upstream Operations Production Allocation Manager",
+  "description": "Can manage and approve production allocation in Upstream Operations"
+ },
+ {
+  "name": "Upstream Operations Viewer",
+  "description": "Read-only access to everything in Upstream Operations"
+ },
+ {
+  "name": "Upstream Operations Administrator",
+  "description": "Full access to everything in Upstream Operations"
+ },
+ {
+  "name": "Midstream Operations Pipeline Operations User",
+  "description": "Can work with pipeline operations in Midstream Operations"
+ },
+ {
+  "name": "Midstream Operations Pipeline Operations Manager",
+  "description": "Can manage and approve pipeline operations in Midstream Operations"
+ },
+ {
+  "name": "Midstream Operations Marine Terminals User",
+  "description": "Can work with marine terminals in Midstream Operations"
+ },
+ {
+  "name": "Midstream Operations Marine Terminals Manager",
+  "description": "Can manage and approve marine terminals in Midstream Operations"
+ },
+ {
+  "name": "Midstream Operations Viewer",
+  "description": "Read-only access to everything in Midstream Operations"
+ },
+ {
+  "name": "Midstream Operations Administrator",
+  "description": "Full access to everything in Midstream Operations"
+ },
+ {
+  "name": "Downstream & Refining Refining User",
+  "description": "Can work with refining in Downstream & Refining"
+ },
+ {
+  "name": "Downstream & Refining Refining Manager",
+  "description": "Can manage and approve refining in Downstream & Refining"
+ },
+ {
+  "name": "Downstream & Refining Viewer",
+  "description": "Read-only access to everything in Downstream & Refining"
+ },
+ {
+  "name": "Downstream & Refining Administrator",
+  "description": "Full access to everything in Downstream & Refining"
+ },
+ {
+  "name": "Terminal & Depot Terminal Depot User",
+  "description": "Can work with terminal & depot in Terminal & Depot"
+ },
+ {
+  "name": "Terminal & Depot Terminal Depot Manager",
+  "description": "Can manage and approve terminal & depot in Terminal & Depot"
+ },
+ {
+  "name": "Terminal & Depot Tank Operations User",
+  "description": "Can work with tank operations in Terminal & Depot"
+ },
+ {
+  "name": "Terminal & Depot Tank Operations Manager",
+  "description": "Can manage and approve tank operations in Terminal & Depot"
+ },
+ {
+  "name": "Terminal & Depot Viewer",
+  "description": "Read-only access to everything in Terminal & Depot"
+ },
+ {
+  "name": "Terminal & Depot Administrator",
+  "description": "Full access to everything in Terminal & Depot"
+ },
+ {
+  "name": "Retail & Forecourt Forecourt Masters User",
+  "description": "Can work with forecourt masters in Retail & Forecourt"
+ },
+ {
+  "name": "Retail & Forecourt Forecourt Masters Manager",
+  "description": "Can manage and approve forecourt masters in Retail & Forecourt"
+ },
+ {
+  "name": "Retail & Forecourt Shift Operations User",
+  "description": "Can work with shift operations in Retail & Forecourt"
+ },
+ {
+  "name": "Retail & Forecourt Shift Operations Manager",
+  "description": "Can manage and approve shift operations in Retail & Forecourt"
+ },
+ {
+  "name": "Retail & Forecourt Viewer",
+  "description": "Read-only access to everything in Retail & Forecourt"
+ },
+ {
+  "name": "Retail & Forecourt Administrator",
+  "description": "Full access to everything in Retail & Forecourt"
+ },
+ {
+  "name": "Gas, LNG & LPG Gas Processing User",
+  "description": "Can work with gas processing in Gas, LNG & LPG"
+ },
+ {
+  "name": "Gas, LNG & LPG Gas Processing Manager",
+  "description": "Can manage and approve gas processing in Gas, LNG & LPG"
+ },
+ {
+  "name": "Gas, LNG & LPG Lng Operations User",
+  "description": "Can work with lng operations in Gas, LNG & LPG"
+ },
+ {
+  "name": "Gas, LNG & LPG Lng Operations Manager",
+  "description": "Can manage and approve lng operations in Gas, LNG & LPG"
+ },
+ {
+  "name": "Gas, LNG & LPG Lpg Operations User",
+  "description": "Can work with lpg operations in Gas, LNG & LPG"
+ },
+ {
+  "name": "Gas, LNG & LPG Lpg Operations Manager",
+  "description": "Can manage and approve lpg operations in Gas, LNG & LPG"
+ },
+ {
+  "name": "Gas, LNG & LPG Viewer",
+  "description": "Read-only access to everything in Gas, LNG & LPG"
+ },
+ {
+  "name": "Gas, LNG & LPG Administrator",
+  "description": "Full access to everything in Gas, LNG & LPG"
+ },
+ {
+  "name": "Supply & Distribution Fleet Trips User",
+  "description": "Can work with fleet & trips in Supply & Distribution"
+ },
+ {
+  "name": "Supply & Distribution Fleet Trips Manager",
+  "description": "Can manage and approve fleet & trips in Supply & Distribution"
+ },
+ {
+  "name": "Supply & Distribution Viewer",
+  "description": "Read-only access to everything in Supply & Distribution"
+ },
+ {
+  "name": "Supply & Distribution Administrator",
+  "description": "Full access to everything in Supply & Distribution"
+ },
+ {
+  "name": "Maintenance & Asset Integrity Maintenance User",
+  "description": "Can work with maintenance in Maintenance & Asset Integrity"
+ },
+ {
+  "name": "Maintenance & Asset Integrity Maintenance Manager",
+  "description": "Can manage and approve maintenance in Maintenance & Asset Integrity"
+ },
+ {
+  "name": "Maintenance & Asset Integrity Integrity User",
+  "description": "Can work with integrity in Maintenance & Asset Integrity"
+ },
+ {
+  "name": "Maintenance & Asset Integrity Integrity Manager",
+  "description": "Can manage and approve integrity in Maintenance & Asset Integrity"
+ },
+ {
+  "name": "Maintenance & Asset Integrity Viewer",
+  "description": "Read-only access to everything in Maintenance & Asset Integrity"
+ },
+ {
+  "name": "Maintenance & Asset Integrity Administrator",
+  "description": "Full access to everything in Maintenance & Asset Integrity"
+ },
+ {
+  "name": "Health, Safety & Environment Safety Permits User",
+  "description": "Can work with safety & permits in Health, Safety & Environment"
+ },
+ {
+  "name": "Health, Safety & Environment Safety Permits Manager",
+  "description": "Can manage and approve safety & permits in Health, Safety & Environment"
+ },
+ {
+  "name": "Health, Safety & Environment Emergency Response User",
+  "description": "Can work with emergency response in Health, Safety & Environment"
+ },
+ {
+  "name": "Health, Safety & Environment Emergency Response Manager",
+  "description": "Can manage and approve emergency response in Health, Safety & Environment"
+ },
+ {
+  "name": "Health, Safety & Environment Environment User",
+  "description": "Can work with environment in Health, Safety & Environment"
+ },
+ {
+  "name": "Health, Safety & Environment Environment Manager",
+  "description": "Can manage and approve environment in Health, Safety & Environment"
+ },
+ {
+  "name": "Health, Safety & Environment Viewer",
+  "description": "Read-only access to everything in Health, Safety & Environment"
+ },
+ {
+  "name": "Health, Safety & Environment Administrator",
+  "description": "Full access to everything in Health, Safety & Environment"
+ },
+ {
+  "name": "Regulatory Compliance Compliance User",
+  "description": "Can work with compliance in Regulatory Compliance"
+ },
+ {
+  "name": "Regulatory Compliance Compliance Manager",
+  "description": "Can manage and approve compliance in Regulatory Compliance"
+ },
+ {
+  "name": "Regulatory Compliance Viewer",
+  "description": "Read-only access to everything in Regulatory Compliance"
+ },
+ {
+  "name": "Regulatory Compliance Administrator",
+  "description": "Full access to everything in Regulatory Compliance"
+ },
+ {
+  "name": "Commercial & Finance Integration Erp Integration User",
+  "description": "Can work with erp integration in Commercial & Finance Integration"
+ },
+ {
+  "name": "Commercial & Finance Integration Erp Integration Manager",
+  "description": "Can manage and approve erp integration in Commercial & Finance Integration"
+ },
+ {
+  "name": "Commercial & Finance Integration Viewer",
+  "description": "Read-only access to everything in Commercial & Finance Integration"
+ },
+ {
+  "name": "Commercial & Finance Integration Administrator",
+  "description": "Full access to everything in Commercial & Finance Integration"
+ },
+ {
+  "name": "Measurement & Product Quality Meter Calibration User",
+  "description": "Can work with meter & calibration in Measurement & Product Quality"
+ },
+ {
+  "name": "Measurement & Product Quality Meter Calibration Manager",
+  "description": "Can manage and approve meter & calibration in Measurement & Product Quality"
+ },
+ {
+  "name": "Measurement & Product Quality Quality Measurement User",
+  "description": "Can work with quality measurement in Measurement & Product Quality"
+ },
+ {
+  "name": "Measurement & Product Quality Quality Measurement Manager",
+  "description": "Can manage and approve quality measurement in Measurement & Product Quality"
+ },
+ {
+  "name": "Measurement & Product Quality Viewer",
+  "description": "Read-only access to everything in Measurement & Product Quality"
+ },
+ {
+  "name": "Measurement & Product Quality Administrator",
+  "description": "Full access to everything in Measurement & Product Quality"
+ },
+ {
+  "name": "Telemetry & Automation Telemetry User",
+  "description": "Can work with telemetry in Telemetry & Automation"
+ },
+ {
+  "name": "Telemetry & Automation Telemetry Manager",
+  "description": "Can manage and approve telemetry in Telemetry & Automation"
+ },
+ {
+  "name": "Telemetry & Automation Automation User",
+  "description": "Can work with automation in Telemetry & Automation"
+ },
+ {
+  "name": "Telemetry & Automation Automation Manager",
+  "description": "Can manage and approve automation in Telemetry & Automation"
+ },
+ {
+  "name": "Telemetry & Automation Integration Monitoring User",
+  "description": "Can work with integration monitoring in Telemetry & Automation"
+ },
+ {
+  "name": "Telemetry & Automation Integration Monitoring Manager",
+  "description": "Can manage and approve integration monitoring in Telemetry & Automation"
+ },
+ {
+  "name": "Telemetry & Automation Viewer",
+  "description": "Read-only access to everything in Telemetry & Automation"
+ },
+ {
+  "name": "Telemetry & Automation Administrator",
+  "description": "Full access to everything in Telemetry & Automation"
+ },
+ {
+  "name": "Operational Intelligence Analytics Kpis User",
+  "description": "Can work with analytics & kpis in Operational Intelligence"
+ },
+ {
+  "name": "Operational Intelligence Analytics Kpis Manager",
+  "description": "Can manage and approve analytics & kpis in Operational Intelligence"
+ },
+ {
+  "name": "Operational Intelligence Intelligence Anomalies User",
+  "description": "Can work with intelligence & anomalies in Operational Intelligence"
+ },
+ {
+  "name": "Operational Intelligence Intelligence Anomalies Manager",
+  "description": "Can manage and approve intelligence & anomalies in Operational Intelligence"
+ },
+ {
+  "name": "Operational Intelligence Data Exchange User",
+  "description": "Can work with data exchange in Operational Intelligence"
+ },
+ {
+  "name": "Operational Intelligence Data Exchange Manager",
+  "description": "Can manage and approve data exchange in Operational Intelligence"
+ },
+ {
+  "name": "Operational Intelligence Viewer",
+  "description": "Read-only access to everything in Operational Intelligence"
+ },
+ {
+  "name": "Operational Intelligence Administrator",
+  "description": "Full access to everything in Operational Intelligence"
+ },
+ {
+  "name": "Digital Field Operations Field Operations User",
+  "description": "Can work with field operations in Digital Field Operations"
+ },
+ {
+  "name": "Digital Field Operations Field Operations Manager",
+  "description": "Can manage and approve field operations in Digital Field Operations"
+ },
+ {
+  "name": "Digital Field Operations Offline Synchronization User",
+  "description": "Can work with offline synchronization in Digital Field Operations"
+ },
+ {
+  "name": "Digital Field Operations Offline Synchronization Manager",
+  "description": "Can manage and approve offline synchronization in Digital Field Operations"
+ },
+ {
+  "name": "Digital Field Operations Viewer",
+  "description": "Read-only access to everything in Digital Field Operations"
+ },
+ {
+  "name": "Digital Field Operations Administrator",
+  "description": "Full access to everything in Digital Field Operations"
+ },
+ {
+  "name": "Administration & Configuration Facility Setup User",
+  "description": "Can work with facility setup in Administration & Configuration"
+ },
+ {
+  "name": "Administration & Configuration Facility Setup Manager",
+  "description": "Can manage and approve facility setup in Administration & Configuration"
+ },
+ {
+  "name": "Administration & Configuration Application Setup User",
+  "description": "Can work with application setup in Administration & Configuration"
+ },
+ {
+  "name": "Administration & Configuration Application Setup Manager",
+  "description": "Can manage and approve application setup in Administration & Configuration"
+ },
+ {
+  "name": "Administration & Configuration Release Assurance User",
+  "description": "Can work with release & assurance in Administration & Configuration"
+ },
+ {
+  "name": "Administration & Configuration Release Assurance Manager",
+  "description": "Can manage and approve release & assurance in Administration & Configuration"
+ },
+ {
+  "name": "Administration & Configuration Viewer",
+  "description": "Read-only access to everything in Administration & Configuration"
+ },
+ {
+  "name": "Administration & Configuration Administrator",
+  "description": "Full access to everything in Administration & Configuration"
+ },
+ {
+  "name": "Compliance Officer",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "Depot Manager",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "Energy Operations Manager",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "EnergyOne Administrator",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "EnergyOne Auditor",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "EnergyOne Manager",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "EnergyOne Operations User",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "EnergyOne Operator",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "Fleet Dispatcher",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "Forecourt Operator",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "HSE Officer",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "LPG Operations Manager",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "Maintenance Manager",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "Station Manager",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "Telemetry Administrator",
+  "description": "Role used by energyone permissions"
+ },
+ {
+  "name": "Terminal Operator",
+  "description": "Role used by energyone permissions"
+ }
+]

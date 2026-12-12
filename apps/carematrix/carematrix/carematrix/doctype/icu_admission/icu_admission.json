@@ -1,0 +1,536 @@
+{
+ "name": "ICU Admission",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "admission_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Admission Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "icu_admission_date",
+   "fieldtype": "Date",
+   "label": "ICU Admission Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "icu_admission_time",
+   "fieldtype": "Data",
+   "label": "ICU Admission Time",
+   "required": true
+  },
+  {
+   "fieldname": "admission_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Discharged from ICU",
+    "Transferred",
+    "Expired"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "admission_source",
+   "fieldtype": "Select",
+   "label": "Admission Source",
+   "options": [
+    "Emergency Department",
+    "Operation Theatre",
+    "Ward",
+    "External Transfer",
+    "Direct Admission"
+   ]
+  },
+  {
+   "fieldname": "clinical_info_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "hospital_admission",
+   "fieldtype": "Link",
+   "label": "Hospital Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "emergency_visit",
+   "fieldtype": "Link",
+   "label": "Emergency Visit",
+   "options": "Emergency Visit"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "admitting_physician",
+   "fieldtype": "Link",
+   "label": "Admitting Physician",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "intensivist",
+   "fieldtype": "Link",
+   "label": "Intensivist",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "icu_allocation_tab",
+   "fieldtype": "Tab Break",
+   "label": "ICU Allocation"
+  },
+  {
+   "fieldname": "icu_section",
+   "fieldtype": "Section Break",
+   "label": "ICU Details"
+  },
+  {
+   "fieldname": "icu_unit",
+   "fieldtype": "Link",
+   "label": "ICU Unit",
+   "options": "Ward",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "bed",
+   "fieldtype": "Link",
+   "label": "Bed",
+   "options": "Bed",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bed_type",
+   "fieldtype": "Select",
+   "label": "Bed Type",
+   "options": [
+    "ICU",
+    "HDU",
+    "CCU",
+    "NICU",
+    "PICU",
+    "SICU"
+   ]
+  },
+  {
+   "fieldname": "isolation_required",
+   "fieldtype": "Check",
+   "label": "Isolation Required",
+   "default": 0
+  },
+  {
+   "fieldname": "isolation_type",
+   "fieldtype": "Select",
+   "label": "Isolation Type",
+   "options": [
+    "Contact Precautions",
+    "Droplet Precautions",
+    "Airborne Precautions",
+    "Protective Isolation"
+   ]
+  },
+  {
+   "fieldname": "diagnosis_tab",
+   "fieldtype": "Tab Break",
+   "label": "Diagnosis"
+  },
+  {
+   "fieldname": "diagnosis_section",
+   "fieldtype": "Section Break",
+   "label": "ICU Diagnosis"
+  },
+  {
+   "fieldname": "admission_diagnosis",
+   "fieldtype": "Text",
+   "label": "Admission Diagnosis",
+   "required": true
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Link",
+   "label": "Primary Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "secondary_diagnoses",
+   "fieldtype": "Text",
+   "label": "Secondary Diagnoses"
+  },
+  {
+   "fieldname": "indication_for_icu",
+   "fieldtype": "Text",
+   "label": "Indication for ICU Admission"
+  },
+  {
+   "fieldname": "severity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Severity Scores"
+  },
+  {
+   "fieldname": "severity_section",
+   "fieldtype": "Section Break",
+   "label": "Severity Assessment"
+  },
+  {
+   "fieldname": "apache_score",
+   "fieldtype": "Int",
+   "label": "APACHE II Score"
+  },
+  {
+   "fieldname": "sofa_score",
+   "fieldtype": "Int",
+   "label": "SOFA Score"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gcs_on_admission",
+   "fieldtype": "Int",
+   "label": "GCS on Admission"
+  },
+  {
+   "fieldname": "predicted_mortality",
+   "fieldtype": "Float",
+   "label": "Predicted Mortality (%)"
+  },
+  {
+   "fieldname": "vital_signs_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "vitals_section",
+   "fieldtype": "Section Break",
+   "label": "Admission Vital Signs"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature (°C)"
+  },
+  {
+   "fieldname": "blood_pressure",
+   "fieldtype": "Data",
+   "label": "Blood Pressure (mmHg)"
+  },
+  {
+   "fieldname": "pulse",
+   "fieldtype": "Int",
+   "label": "Pulse (bpm)"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Respiratory Rate (/min)"
+  },
+  {
+   "fieldname": "spo2",
+   "fieldtype": "Int",
+   "label": "SpO2 (%)"
+  },
+  {
+   "fieldname": "ventilator_required",
+   "fieldtype": "Check",
+   "label": "Ventilator Required",
+   "default": 0
+  },
+  {
+   "fieldname": "support_tab",
+   "fieldtype": "Tab Break",
+   "label": "Organ Support"
+  },
+  {
+   "fieldname": "support_section",
+   "fieldtype": "Section Break",
+   "label": "Organ Support Requirements"
+  },
+  {
+   "fieldname": "respiratory_support",
+   "fieldtype": "Select",
+   "label": "Respiratory Support",
+   "options": [
+    "None",
+    "Oxygen Therapy",
+    "NIV",
+    "Mechanical Ventilation",
+    "ECMO"
+   ]
+  },
+  {
+   "fieldname": "vasopressor_support",
+   "fieldtype": "Check",
+   "label": "Vasopressor Support",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "renal_replacement_therapy",
+   "fieldtype": "Check",
+   "label": "Renal Replacement Therapy",
+   "default": 0
+  },
+  {
+   "fieldname": "nutrition_support",
+   "fieldtype": "Select",
+   "label": "Nutrition Support",
+   "options": [
+    "Oral",
+    "Nasogastric",
+    "Total Parenteral Nutrition",
+    "None"
+   ]
+  },
+  {
+   "fieldname": "invasive_lines",
+   "fieldtype": "Text",
+   "label": "Invasive Lines/Catheters"
+  },
+  {
+   "fieldname": "goals_tab",
+   "fieldtype": "Tab Break",
+   "label": "Goals of Care"
+  },
+  {
+   "fieldname": "goals_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Goals"
+  },
+  {
+   "fieldname": "treatment_goals",
+   "fieldtype": "Text",
+   "label": "Treatment Goals"
+  },
+  {
+   "fieldname": "expected_length_of_stay",
+   "fieldtype": "Int",
+   "label": "Expected Length of Stay (days)"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "family_informed",
+   "fieldtype": "Check",
+   "label": "Family Informed",
+   "default": 0
+  },
+  {
+   "fieldname": "advance_directives",
+   "fieldtype": "Text",
+   "label": "Advance Directives"
+  },
+  {
+   "fieldname": "discharge_planning_tab",
+   "fieldtype": "Tab Break",
+   "label": "Discharge Planning"
+  },
+  {
+   "fieldname": "planning_section",
+   "fieldtype": "Section Break",
+   "label": "Discharge Plan"
+  },
+  {
+   "fieldname": "expected_discharge_date",
+   "fieldtype": "Date",
+   "label": "Expected Discharge Date"
+  },
+  {
+   "fieldname": "discharge_disposition",
+   "fieldtype": "Select",
+   "label": "Planned Discharge Disposition",
+   "options": [
+    "Ward",
+    "Step-Down Unit",
+    "Home",
+    "Rehabilitation Facility",
+    "Long-term Care"
+   ]
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "admission_notes",
+   "fieldtype": "Text",
+   "label": "ICU Admission Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  }
+ ],
+ "autoname": "series:ICUADM-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

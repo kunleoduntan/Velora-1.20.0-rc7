@@ -1,0 +1,14 @@
+{
+  "doctype": "Report",
+  "name": "Mobile Field Task Status",
+  "report_name": "Mobile Field Task Status",
+  "ref_doctype": "Mobile Field Operations Task",
+  "report_type": "Script Report",
+  "is_standard": "Yes",
+  "module": "EnergyOne",
+  "roles": [
+    "EnergyOne Manager",
+    "EnergyOne Operator",
+    "System Manager"
+  ]
+}

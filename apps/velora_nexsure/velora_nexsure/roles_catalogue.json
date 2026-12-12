@@ -1,0 +1,138 @@
+[
+ {
+  "name": "NexSure Insurance Configuration User",
+  "description": "Can work with insurance configuration in NexSure"
+ },
+ {
+  "name": "NexSure Insurance Configuration Manager",
+  "description": "Can manage and approve insurance configuration in NexSure"
+ },
+ {
+  "name": "NexSure Underwriting Preparation User",
+  "description": "Can work with underwriting preparation in NexSure"
+ },
+ {
+  "name": "NexSure Underwriting Preparation Manager",
+  "description": "Can manage and approve underwriting preparation in NexSure"
+ },
+ {
+  "name": "NexSure Policy Contracts User",
+  "description": "Can work with policy contracts in NexSure"
+ },
+ {
+  "name": "NexSure Policy Contracts Manager",
+  "description": "Can manage and approve policy contracts in NexSure"
+ },
+ {
+  "name": "NexSure Premium Schedules And Advances User",
+  "description": "Can work with premium schedules and advances in NexSure"
+ },
+ {
+  "name": "NexSure Premium Schedules And Advances Manager",
+  "description": "Can manage and approve premium schedules and advances in NexSure"
+ },
+ {
+  "name": "NexSure Notification And Assessment User",
+  "description": "Can work with notification and assessment in NexSure"
+ },
+ {
+  "name": "NexSure Notification And Assessment Manager",
+  "description": "Can manage and approve notification and assessment in NexSure"
+ },
+ {
+  "name": "NexSure Claim Reserves User",
+  "description": "Can work with claim reserves in NexSure"
+ },
+ {
+  "name": "NexSure Claim Reserves Manager",
+  "description": "Can manage and approve claim reserves in NexSure"
+ },
+ {
+  "name": "NexSure Settlement And Recovery User",
+  "description": "Can work with settlement and recovery in NexSure"
+ },
+ {
+  "name": "NexSure Settlement And Recovery Manager",
+  "description": "Can manage and approve settlement and recovery in NexSure"
+ },
+ {
+  "name": "NexSure Reinsurance Preparation User",
+  "description": "Can work with reinsurance preparation in NexSure"
+ },
+ {
+  "name": "NexSure Reinsurance Preparation Manager",
+  "description": "Can manage and approve reinsurance preparation in NexSure"
+ },
+ {
+  "name": "NexSure Life Assurance Preparation User",
+  "description": "Can work with life assurance preparation in NexSure"
+ },
+ {
+  "name": "NexSure Life Assurance Preparation Manager",
+  "description": "Can manage and approve life assurance preparation in NexSure"
+ },
+ {
+  "name": "NexSure Actuarial And Measurement Preparation User",
+  "description": "Can work with actuarial and measurement preparation in NexSure"
+ },
+ {
+  "name": "NexSure Actuarial And Measurement Preparation Manager",
+  "description": "Can manage and approve actuarial and measurement preparation in NexSure"
+ },
+ {
+  "name": "NexSure Financial And Regulatory Preparation User",
+  "description": "Can work with financial and regulatory preparation in NexSure"
+ },
+ {
+  "name": "NexSure Financial And Regulatory Preparation Manager",
+  "description": "Can manage and approve financial and regulatory preparation in NexSure"
+ },
+ {
+  "name": "NexSure Distribution And Operational Monitoring User",
+  "description": "Can work with distribution and operational monitoring in NexSure"
+ },
+ {
+  "name": "NexSure Distribution And Operational Monitoring Manager",
+  "description": "Can manage and approve distribution and operational monitoring in NexSure"
+ },
+ {
+  "name": "NexSure Viewer",
+  "description": "Read-only access to everything in NexSure"
+ },
+ {
+  "name": "NexSure Administrator",
+  "description": "Full access to everything in NexSure"
+ },
+ {
+  "name": "Return Premium Centre Return Premium Operations User",
+  "description": "Can work with return premium operations in Return Premium Centre"
+ },
+ {
+  "name": "Return Premium Centre Return Premium Operations Manager",
+  "description": "Can manage and approve return premium operations in Return Premium Centre"
+ },
+ {
+  "name": "Return Premium Centre Viewer",
+  "description": "Read-only access to everything in Return Premium Centre"
+ },
+ {
+  "name": "Return Premium Centre Administrator",
+  "description": "Full access to everything in Return Premium Centre"
+ },
+ {
+  "name": "Premium Notes Centre Premium Notes User",
+  "description": "Can work with premium notes in Premium Notes Centre"
+ },
+ {
+  "name": "Premium Notes Centre Premium Notes Manager",
+  "description": "Can manage and approve premium notes in Premium Notes Centre"
+ },
+ {
+  "name": "Premium Notes Centre Viewer",
+  "description": "Read-only access to everything in Premium Notes Centre"
+ },
+ {
+  "name": "Premium Notes Centre Administrator",
+  "description": "Full access to everything in Premium Notes Centre"
+ }
+]

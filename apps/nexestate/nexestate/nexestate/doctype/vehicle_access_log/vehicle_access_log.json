@@ -1,0 +1,57 @@
+{
+  "name": "Vehicle Access Log",
+  "module": "NexEstate",
+  "autoname": "series:NEX-VEHICLE_ACCESS_LOG.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "vehicle",
+      "fieldtype": "Link",
+      "label": "Vehicle",
+      "options": "NexEstate Vehicle",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "direction",
+      "fieldtype": "Select",
+      "label": "Direction",
+      "options": "Entry\nExit",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "timestamp",
+      "fieldtype": "Datetime",
+      "label": "Timestamp",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "gate",
+      "fieldtype": "Data",
+      "label": "Gate"
+    },
+    {
+      "fieldname": "logged_by",
+      "fieldtype": "Data",
+      "label": "Logged By",
+      "read_only": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

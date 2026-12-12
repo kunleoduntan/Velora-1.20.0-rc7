@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "KPI Review Actions",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational KPI Review",
+  "description": "Batch 31 KPI report",
+  "type": "summary",
+  "group_by": [
+    "review_period_start",
+    "review_period_end"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

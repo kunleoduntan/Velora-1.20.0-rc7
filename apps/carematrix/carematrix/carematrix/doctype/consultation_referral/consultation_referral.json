@@ -1,0 +1,56 @@
+{
+  "name": "Consultation Referral",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "referred_to_practitioner",
+      "fieldtype": "Link",
+      "label": "Referred To",
+      "options": "Healthcare Practitioner",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "specialty",
+      "fieldtype": "Link",
+      "label": "Specialty",
+      "options": "Medical Specialty",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "facility",
+      "fieldtype": "Data",
+      "label": "Facility/Hospital"
+    },
+    {
+      "fieldname": "reason",
+      "fieldtype": "Text",
+      "label": "Reason for Referral",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "urgency",
+      "fieldtype": "Select",
+      "label": "Urgency",
+      "options": [
+        "Routine",
+        "Urgent",
+        "Emergent"
+      ]
+    },
+    {
+      "fieldname": "referral_date",
+      "fieldtype": "Date",
+      "label": "Referral Date"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Additional Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

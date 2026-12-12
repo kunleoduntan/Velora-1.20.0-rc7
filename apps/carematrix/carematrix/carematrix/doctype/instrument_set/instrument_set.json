@@ -1,0 +1,612 @@
+{
+ "name": "Instrument Set",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "instrument_set_name",
+   "fieldtype": "Data",
+   "label": "Instrument Set Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "set_code",
+   "fieldtype": "Data",
+   "label": "Set Code",
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "set_category",
+   "fieldtype": "Select",
+   "label": "Set Category",
+   "options": [
+    "General Surgery",
+    "Orthopedic",
+    "Cardiac",
+    "Neurosurgery",
+    "Plastic Surgery",
+    "ENT",
+    "Ophthalmology",
+    "Gynecology",
+    "Urology",
+    "Thoracic",
+    "Vascular",
+    "Pediatric",
+    "Dental",
+    "Minor Procedure",
+    "Emergency"
+   ],
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Set Details"
+  },
+  {
+   "fieldname": "set_description",
+   "fieldtype": "Text",
+   "label": "Set Description"
+  },
+  {
+   "fieldname": "usage_indication",
+   "fieldtype": "Text",
+   "label": "Usage/Indication"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_instruments",
+   "fieldtype": "Int",
+   "label": "Total Number of Instruments",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_weight",
+   "fieldtype": "Float",
+   "label": "Total Weight (kg)"
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "instruments_tab",
+   "fieldtype": "Tab Break",
+   "label": "Instruments"
+  },
+  {
+   "fieldname": "instruments_section",
+   "fieldtype": "Section Break",
+   "label": "Instruments in Set"
+  },
+  {
+   "fieldname": "instruments",
+   "fieldtype": "Table",
+   "label": "Instruments",
+   "options": "Instrument Set Item"
+  },
+  {
+   "fieldname": "section_break_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "sterilization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sterilization"
+  },
+  {
+   "fieldname": "sterilization_section",
+   "fieldtype": "Section Break",
+   "label": "Sterilization Details"
+  },
+  {
+   "fieldname": "sterilization_method",
+   "fieldtype": "Select",
+   "label": "Sterilization Method",
+   "options": [
+    "Steam Autoclave",
+    "Ethylene Oxide (ETO)",
+    "Hydrogen Peroxide Plasma",
+    "Ozone",
+    "Dry Heat",
+    "Chemical Sterilization",
+    "Radiation"
+   ]
+  },
+  {
+   "fieldname": "sterilization_cycle_time",
+   "fieldtype": "Int",
+   "label": "Sterilization Cycle Time (Minutes)"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sterilization_temperature",
+   "fieldtype": "Data",
+   "label": "Sterilization Temperature"
+  },
+  {
+   "fieldname": "special_sterilization_notes",
+   "fieldtype": "Text",
+   "label": "Special Sterilization Notes"
+  },
+  {
+   "fieldname": "section_break_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "packaging_section",
+   "fieldtype": "Section Break",
+   "label": "Packaging"
+  },
+  {
+   "fieldname": "packaging_type",
+   "fieldtype": "Select",
+   "label": "Packaging Type",
+   "options": [
+    "Rigid Container",
+    "Flexible Pouch",
+    "Wrapped Tray",
+    "Peel Pack",
+    "Custom Container"
+   ]
+  },
+  {
+   "fieldname": "tray_type",
+   "fieldtype": "Data",
+   "label": "Tray Type/Size"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "requires_wrapping",
+   "fieldtype": "Check",
+   "label": "Requires Wrapping",
+   "default": 1
+  },
+  {
+   "fieldname": "wrapping_material",
+   "fieldtype": "Data",
+   "label": "Wrapping Material",
+   "depends_on": "eval:doc.requires_wrapping==1"
+  },
+  {
+   "fieldname": "section_break_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "storage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Storage & Inventory"
+  },
+  {
+   "fieldname": "storage_section",
+   "fieldtype": "Section Break",
+   "label": "Storage Location"
+  },
+  {
+   "fieldname": "storage_location",
+   "fieldtype": "Data",
+   "label": "Storage Location",
+   "description": "Optional ERP reference: Warehouse. Validate in the active backend."
+  },
+  {
+   "fieldname": "storage_shelf",
+   "fieldtype": "Data",
+   "label": "Storage Shelf/Bin"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reorder_level",
+   "fieldtype": "Int",
+   "label": "Reorder Level"
+  },
+  {
+   "fieldname": "current_stock",
+   "fieldtype": "Int",
+   "label": "Current Stock",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_11",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "tracking_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tracking"
+  },
+  {
+   "fieldname": "tracking_section",
+   "fieldtype": "Section Break",
+   "label": "Tracking Information"
+  },
+  {
+   "fieldname": "barcode",
+   "fieldtype": "Data",
+   "label": "Barcode"
+  },
+  {
+   "fieldname": "rfid_tag",
+   "fieldtype": "Data",
+   "label": "RFID Tag Number"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_sterilized_date",
+   "fieldtype": "Datetime",
+   "label": "Last Sterilized Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_used_date",
+   "fieldtype": "Datetime",
+   "label": "Last Used Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "next_maintenance_date",
+   "fieldtype": "Date",
+   "label": "Next Maintenance Date"
+  },
+  {
+   "fieldname": "section_break_13",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "usage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Usage"
+  },
+  {
+   "fieldname": "usage_section",
+   "fieldtype": "Section Break",
+   "label": "Usage Tracking"
+  },
+  {
+   "fieldname": "usage_count",
+   "fieldtype": "Int",
+   "label": "Total Usage Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "max_usage_cycles",
+   "fieldtype": "Int",
+   "label": "Maximum Usage Cycles"
+  },
+  {
+   "fieldname": "column_break_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "usage_remaining",
+   "fieldtype": "Int",
+   "label": "Usage Cycles Remaining",
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_inspection",
+   "fieldtype": "Check",
+   "label": "Requires Inspection Before Use",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_15",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cost_tab",
+   "fieldtype": "Tab Break",
+   "label": "Cost"
+  },
+  {
+   "fieldname": "cost_section",
+   "fieldtype": "Section Break",
+   "label": "Cost Information"
+  },
+  {
+   "fieldname": "set_cost",
+   "fieldtype": "Currency",
+   "label": "Set Cost (Purchase Price)"
+  },
+  {
+   "fieldname": "replacement_cost",
+   "fieldtype": "Currency",
+   "label": "Current Replacement Cost"
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_maintenance_cost",
+   "fieldtype": "Currency",
+   "label": "Last Maintenance Cost",
+   "read_only": true
+  },
+  {
+   "fieldname": "annual_maintenance_cost",
+   "fieldtype": "Currency",
+   "label": "Annual Maintenance Cost",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "supplier_tab",
+   "fieldtype": "Tab Break",
+   "label": "Supplier"
+  },
+  {
+   "fieldname": "supplier_section",
+   "fieldtype": "Section Break",
+   "label": "Supplier Information"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Data",
+   "label": "Supplier",
+   "description": "Optional ERP reference: Supplier. Validate in the active backend."
+  },
+  {
+   "fieldname": "supplier_part_number",
+   "fieldtype": "Data",
+   "label": "Supplier Part Number"
+  },
+  {
+   "fieldname": "column_break_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "purchase_date",
+   "fieldtype": "Date",
+   "label": "Purchase Date"
+  },
+  {
+   "fieldname": "warranty_expiry",
+   "fieldtype": "Date",
+   "label": "Warranty Expiry Date"
+  },
+  {
+   "fieldname": "section_break_19",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "quality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality Control"
+  },
+  {
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Control"
+  },
+  {
+   "fieldname": "quality_check_frequency",
+   "fieldtype": "Select",
+   "label": "Quality Check Frequency",
+   "options": [
+    "Daily",
+    "Weekly",
+    "Monthly",
+    "Quarterly",
+    "Annually",
+    "After Each Use"
+   ]
+  },
+  {
+   "fieldname": "last_quality_check",
+   "fieldtype": "Date",
+   "label": "Last Quality Check Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_quality_check",
+   "fieldtype": "Date",
+   "label": "Next Quality Check Date"
+  },
+  {
+   "fieldname": "quality_status",
+   "fieldtype": "Select",
+   "label": "Quality Status",
+   "options": [
+    "Passed",
+    "Failed",
+    "Pending",
+    "Out of Service",
+    "Under Repair"
+   ]
+  },
+  {
+   "fieldname": "section_break_21",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Instructions & Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Instructions"
+  },
+  {
+   "fieldname": "handling_instructions",
+   "fieldtype": "Text",
+   "label": "Handling Instructions"
+  },
+  {
+   "fieldname": "cleaning_instructions",
+   "fieldtype": "Text",
+   "label": "Cleaning Instructions"
+  },
+  {
+   "fieldname": "column_break_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "inspection_notes",
+   "fieldtype": "Text",
+   "label": "Inspection Notes"
+  },
+  {
+   "fieldname": "special_notes",
+   "fieldtype": "Text",
+   "label": "Special Notes"
+  },
+  {
+   "fieldname": "section_break_23",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "field:instrument_set_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Biomedical Engineer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Storekeeper",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Equipment, Stores & Facilities Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

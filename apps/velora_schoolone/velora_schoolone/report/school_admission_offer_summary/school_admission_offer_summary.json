@@ -1,0 +1,59 @@
+{
+  "name": "School Admission Offer Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Admission Offer",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "description": "Recorded non-cancelled admission offers by status; not a historical acceptance rate.",
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "academic_session",
+      "fieldtype": "Link",
+      "options": "Academic Session",
+      "required": false
+    },
+    {
+      "fieldname": "campus",
+      "fieldtype": "Link",
+      "options": "Campus",
+      "required": false,
+      "field": "offered_campus"
+    },
+    {
+      "fieldname": "school_class",
+      "fieldtype": "Link",
+      "options": "Class",
+      "required": false,
+      "field": "offered_class"
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "field": "offer_date",
+      "op": ">="
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "field": "offer_date",
+      "op": "<="
+    }
+  ],
+  "group_by": [
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

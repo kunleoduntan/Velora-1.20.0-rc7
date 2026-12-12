@@ -1,0 +1,103 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Intelligence Action",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Batch 32 Enterprise Operational Automation & Intelligence",
+ "fields": [
+  {
+   "fieldname": "execution",
+   "label": "Execution",
+   "fieldtype": "Link",
+   "options": "Operational Intelligence Execution"
+  },
+  {
+   "fieldname": "action_type",
+   "label": "Action Type",
+   "fieldtype": "Select",
+   "options": "Create Exception\nCreate Follow Up\nCreate Notification\nInvoke Framework Workflow\nCreate KPI Review"
+  },
+  {
+   "fieldname": "action_payload_json",
+   "label": "Action Payload JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "action_status",
+   "label": "Action Status",
+   "fieldtype": "Select",
+   "options": "Pending\nSucceeded\nFailed\nSkipped"
+  },
+  {
+   "fieldname": "result_reference",
+   "label": "Result Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "result_details",
+   "label": "Result Details",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "executed_at",
+   "label": "Executed At",
+   "fieldtype": "Datetime"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Intelligence Anomalies Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "name": "Emergency Response Drill",
+ "module": "EnergyOne",
+ "description": "Emergency preparedness exercise and after-action review.",
+ "track_changes": true,
+ "autoname": "series:ERD-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "drill_title",
+   "label": "Drill Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "response_plan",
+   "label": "Response Plan",
+   "fieldtype": "Link",
+   "options": "Emergency Response Plan",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "drill_type",
+   "label": "Drill Type",
+   "fieldtype": "Select",
+   "options": "Tabletop\nFire\nSpill\nGas Release\nEvacuation\nMedical\nSecurity\nMarine\nFull Scale",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "planned_date",
+   "label": "Planned Date",
+   "fieldtype": "Date",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "actual_start",
+   "label": "Actual Start",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "actual_end",
+   "label": "Actual End",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "drill_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Planned\nIn Progress\nCompleted\nCancelled",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "participants_count",
+   "label": "Participants",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "objectives_json",
+   "label": "Objectives JSON",
+   "fieldtype": "JSON"
+  },
+  {
+   "fieldname": "observations",
+   "label": "Observations",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "lessons_learned",
+   "label": "Lessons Learned",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "corrective_actions_reference",
+   "label": "Corrective Actions Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "drill_rating",
+   "label": "Rating",
+   "fieldtype": "Select",
+   "options": "Excellent\nGood\nSatisfactory\nNeeds Improvement\nUnsatisfactory",
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "write": false,
+   "create": false,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Emergency Response User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Health, Safety & Environment Emergency Response Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Health, Safety & Environment Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

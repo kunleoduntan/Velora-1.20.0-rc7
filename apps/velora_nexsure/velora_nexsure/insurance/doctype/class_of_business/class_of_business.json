@@ -1,0 +1,74 @@
+{
+ "name": "Class of Business",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-CLASS-.#####",
+ "fields": [
+  {
+   "fieldname": "class_name",
+   "label": "Class Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "business_type",
+   "label": "Business Type",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "General Insurance\nLife Assurance\nReinsurance"
+  },
+  {
+   "fieldname": "class_code",
+   "label": "Class Code",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Insurance Configuration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Insurance Configuration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

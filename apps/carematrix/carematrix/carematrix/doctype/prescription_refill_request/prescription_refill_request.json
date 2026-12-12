@@ -1,0 +1,499 @@
+{
+ "name": "Prescription Refill Request",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "request_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Request Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_mobile",
+   "fieldtype": "Data",
+   "label": "Patient Mobile",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "requested_date",
+   "fieldtype": "Datetime",
+   "label": "Request Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Pending",
+    "Under Review",
+    "Approved",
+    "Denied",
+    "Dispensed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Pending"
+  },
+  {
+   "fieldname": "urgency",
+   "fieldtype": "Select",
+   "label": "Urgency",
+   "options": [
+    "Routine",
+    "Urgent",
+    "Emergency"
+   ]
+  },
+  {
+   "fieldname": "prescription_tab",
+   "fieldtype": "Tab Break",
+   "label": "Prescription Details"
+  },
+  {
+   "fieldname": "prescription_section",
+   "fieldtype": "Section Break",
+   "label": "Original Prescription"
+  },
+  {
+   "fieldname": "original_prescription",
+   "fieldtype": "Link",
+   "label": "Original Prescription",
+   "options": "Prescription",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "medication",
+   "fieldtype": "Link",
+   "label": "Medication",
+   "options": "Healthcare Medication",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "medication_name",
+   "fieldtype": "Data",
+   "label": "Medication Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "prescribed_by",
+   "fieldtype": "Link",
+   "label": "Prescribed By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "original_prescription_date",
+   "fieldtype": "Date",
+   "label": "Original Prescription Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "refills_remaining",
+   "fieldtype": "Int",
+   "label": "Refills Remaining",
+   "read_only": true
+  },
+  {
+   "fieldname": "request_details_section",
+   "fieldtype": "Section Break",
+   "label": "Refill Request Details"
+  },
+  {
+   "fieldname": "quantity_requested",
+   "fieldtype": "Float",
+   "label": "Quantity Requested"
+  },
+  {
+   "fieldname": "reason_for_refill",
+   "fieldtype": "Text",
+   "label": "Reason for Refill"
+  },
+  {
+   "fieldname": "pharmacist_review_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pharmacist Review"
+  },
+  {
+   "fieldname": "review_section",
+   "fieldtype": "Section Break",
+   "label": "Review Details"
+  },
+  {
+   "fieldname": "reviewed_by",
+   "fieldtype": "Link",
+   "label": "Reviewed By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "review_date",
+   "fieldtype": "Datetime",
+   "label": "Review Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "review_notes",
+   "fieldtype": "Text",
+   "label": "Review Notes"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "refill_approved",
+   "fieldtype": "Check",
+   "label": "Refill Approved",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Datetime",
+   "label": "Approval Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "refills_authorized",
+   "fieldtype": "Int",
+   "label": "Refills Authorized",
+   "read_only": true
+  },
+  {
+   "fieldname": "physician_authorization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Physician Authorization"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Physician Authorization"
+  },
+  {
+   "fieldname": "physician_contact_required",
+   "fieldtype": "Check",
+   "label": "Physician Contact Required",
+   "default": 0
+  },
+  {
+   "fieldname": "physician_contacted",
+   "fieldtype": "Check",
+   "label": "Physician Contacted",
+   "default": 0
+  },
+  {
+   "fieldname": "physician_response",
+   "fieldtype": "Text",
+   "label": "Physician Response"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "authorization_date",
+   "fieldtype": "Datetime",
+   "label": "Authorization Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "authorized_by",
+   "fieldtype": "Link",
+   "label": "Authorized By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "dispensing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dispensing"
+  },
+  {
+   "fieldname": "dispensing_section",
+   "fieldtype": "Section Break",
+   "label": "Dispensing Information"
+  },
+  {
+   "fieldname": "refill_dispensed",
+   "fieldtype": "Check",
+   "label": "Refill Dispensed",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "dispensing_date",
+   "fieldtype": "Datetime",
+   "label": "Dispensing Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "dispensing_reference",
+   "fieldtype": "Link",
+   "label": "Dispensing Reference",
+   "options": "Pharmacy Dispensing",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quantity_dispensed",
+   "fieldtype": "Float",
+   "label": "Quantity Dispensed",
+   "read_only": true
+  },
+  {
+   "fieldname": "dispensed_by",
+   "fieldtype": "Link",
+   "label": "Dispensed By",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "patient_notes",
+   "fieldtype": "Text",
+   "label": "Patient Notes"
+  },
+  {
+   "fieldname": "internal_notes",
+   "fieldtype": "Text",
+   "label": "Internal Notes"
+  },
+  {
+   "fieldname": "request_details_section_2",
+   "fieldtype": "Section Break",
+   "label": "Request Details"
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Prescriber",
+   "read_only": true
+  },
+  {
+   "fieldname": "original_prescription_expiry",
+   "fieldtype": "Date",
+   "label": "Prescription Valid Until",
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_practitioner_review",
+   "fieldtype": "Check",
+   "label": "Needs Prescriber Review",
+   "read_only": true
+  },
+  {
+   "fieldname": "medication_list_summary",
+   "fieldtype": "Data",
+   "label": "Medication",
+   "read_only": true
+  },
+  {
+   "fieldname": "expected_pickup_date",
+   "fieldtype": "Date",
+   "label": "Expected Pickup"
+  },
+  {
+   "fieldname": "days_until_pickup",
+   "fieldtype": "Int",
+   "label": "Days Until Pickup",
+   "read_only": true
+  },
+  {
+   "fieldname": "rejection_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Denial",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:REFILL-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacy & Medication Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Pharmacy & Medication Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Pharmacy & Medication Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Pharmacy & Medication Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

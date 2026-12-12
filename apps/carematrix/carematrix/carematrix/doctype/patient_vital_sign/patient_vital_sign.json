@@ -1,0 +1,78 @@
+{
+  "name": "Patient Vital Sign",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "date_time",
+      "fieldtype": "Datetime",
+      "label": "Date & Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "temperature",
+      "fieldtype": "Float",
+      "label": "Temperature",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "temperature_unit",
+      "fieldtype": "Select",
+      "label": "Unit",
+      "options": [
+        "\u00b0C",
+        "\u00b0F"
+      ]
+    },
+    {
+      "fieldname": "pulse",
+      "fieldtype": "Int",
+      "label": "Pulse (bpm)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "respiratory_rate",
+      "fieldtype": "Int",
+      "label": "Respiratory Rate (per min)"
+    },
+    {
+      "fieldname": "blood_pressure_systolic",
+      "fieldtype": "Int",
+      "label": "BP Systolic (mmHg)"
+    },
+    {
+      "fieldname": "blood_pressure_diastolic",
+      "fieldtype": "Int",
+      "label": "BP Diastolic (mmHg)"
+    },
+    {
+      "fieldname": "oxygen_saturation",
+      "fieldtype": "Float",
+      "label": "Oxygen Saturation (SpO2)"
+    },
+    {
+      "fieldname": "weight",
+      "fieldtype": "Float",
+      "label": "Weight (kg)"
+    },
+    {
+      "fieldname": "height",
+      "fieldtype": "Float",
+      "label": "Height (cm)"
+    },
+    {
+      "fieldname": "bmi",
+      "fieldtype": "Float",
+      "label": "BMI",
+      "read_only": true
+    },
+    {
+      "fieldname": "recorded_by",
+      "fieldtype": "Data",
+      "label": "Recorded By"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

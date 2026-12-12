@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Automation Schedule Status",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Automation Schedule",
+  "description": "Batch 37 schedule status",
+  "type": "summary",
+  "group_by": [
+    "target_type",
+    "frequency"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

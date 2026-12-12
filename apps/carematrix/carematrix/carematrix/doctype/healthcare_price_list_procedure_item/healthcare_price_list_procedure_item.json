@@ -1,0 +1,68 @@
+{
+  "name": "Healthcare Price List Procedure Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "procedure",
+      "fieldtype": "Link",
+      "label": "Procedure",
+      "options": "Medical Procedure",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "procedure_code",
+      "fieldtype": "Data",
+      "label": "Procedure Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "cpt_code",
+      "fieldtype": "Data",
+      "label": "CPT Code"
+    },
+    {
+      "fieldname": "category",
+      "fieldtype": "Link",
+      "label": "Category",
+      "options": "Procedure Category"
+    },
+    {
+      "fieldname": "standard_rate",
+      "fieldtype": "Currency",
+      "label": "Standard Rate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "discounted_rate",
+      "fieldtype": "Currency",
+      "label": "Discounted Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "surgeon_fee",
+      "fieldtype": "Currency",
+      "label": "Surgeon Fee"
+    },
+    {
+      "fieldname": "anesthesia_fee",
+      "fieldtype": "Currency",
+      "label": "Anesthesia Fee"
+    },
+    {
+      "fieldname": "facility_fee",
+      "fieldtype": "Currency",
+      "label": "Facility Fee"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

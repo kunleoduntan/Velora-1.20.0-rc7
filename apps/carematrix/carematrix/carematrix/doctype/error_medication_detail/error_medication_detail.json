@@ -1,0 +1,129 @@
+{
+  "name": "Error Medication Detail",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication_name",
+      "fieldtype": "Link",
+      "label": "Medication Name",
+      "options": "Healthcare Medication",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "generic_name",
+      "fieldtype": "Data",
+      "label": "Generic Name",
+      "fetch_from": "medication_name.generic_name"
+    },
+    {
+      "fieldname": "strength",
+      "fieldtype": "Data",
+      "label": "Strength"
+    },
+    {
+      "fieldname": "form",
+      "fieldtype": "Data",
+      "label": "Form"
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Select",
+      "label": "Route",
+      "options": [
+        "Oral",
+        "IV",
+        "IM",
+        "Subcutaneous",
+        "Topical",
+        "Rectal",
+        "Inhalation",
+        "Intrathecal",
+        "Intraosseous",
+        "Ophthalmic",
+        "Otic",
+        "Nasal",
+        "Other"
+      ]
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "dose_ordered",
+      "fieldtype": "Data",
+      "label": "Dose Ordered"
+    },
+    {
+      "fieldname": "dose_administered",
+      "fieldtype": "Data",
+      "label": "Dose Administered"
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Data",
+      "label": "Frequency"
+    },
+    {
+      "fieldname": "prescribing_physician",
+      "fieldtype": "Data",
+      "label": "Prescribing Physician"
+    },
+    {
+      "fieldname": "error_details_section",
+      "fieldtype": "Section Break",
+      "label": "Error Details"
+    },
+    {
+      "fieldname": "error_type",
+      "fieldtype": "Select",
+      "label": "Medication Error Type",
+      "options": [
+        "Wrong Drug",
+        "Wrong Dose",
+        "Wrong Route",
+        "Wrong Patient",
+        "Wrong Time",
+        "Omission",
+        "Extra Dose",
+        "Wrong Formulation",
+        "Wrong Duration",
+        "Wrong Rate",
+        "Monitoring Error",
+        "Preparation Error",
+        "Administration Error",
+        "Transcription Error",
+        "Dispensing Error"
+      ]
+    },
+    {
+      "fieldname": "error_description",
+      "fieldtype": "Text",
+      "label": "Error Description"
+    },
+    {
+      "fieldname": "pharmacy_review",
+      "fieldtype": "Text",
+      "label": "Pharmacy Review"
+    },
+    {
+      "fieldname": "manufacturer",
+      "fieldtype": "Data",
+      "label": "Manufacturer"
+    },
+    {
+      "fieldname": "lot_number",
+      "fieldtype": "Data",
+      "label": "Lot / Batch Number"
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,44 @@
+{
+ "name": "PMS Reservations by Month",
+ "module": "PMSOne",
+ "type": "summary",
+ "ref_doctype": "Reservation",
+ "roles": [
+  "System Manager",
+  "PMSOne Hospitality Management Viewer",
+  "PMSOne Hospitality Management Administrator"
+ ],
+ "description": "Bookings by arrival month.",
+ "group_by": [
+  "arrival_date"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "total_amount",
+   "label": "Value"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "arrival_date",
+ "date_bucket": "month",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "arrival_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "arrival_date",
+   "op": "<="
+  }
+ ]
+}

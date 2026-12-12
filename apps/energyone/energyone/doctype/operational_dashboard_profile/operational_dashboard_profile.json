@@ -1,0 +1,106 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Dashboard Profile",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Configurable operational dashboard and widget layout",
+ "fields": [
+  {
+   "fieldname": "dashboard_code",
+   "label": "Dashboard Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "dashboard_name",
+   "label": "Dashboard Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "domain",
+   "label": "Domain",
+   "fieldtype": "Select",
+   "options": "Production\nSafety\nReliability\nMaintenance\nIntegrity\nEnvironment\nEnergy\nLogistics\nCompliance\nCross Domain"
+  },
+  {
+   "fieldname": "layout_json",
+   "label": "Layout JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "filters_json",
+   "label": "Filters JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "refresh_seconds",
+   "label": "Refresh Seconds",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "role_scope_json",
+   "label": "Role Scope JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

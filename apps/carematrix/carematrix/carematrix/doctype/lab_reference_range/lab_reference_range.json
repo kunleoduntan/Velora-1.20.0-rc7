@@ -1,0 +1,376 @@
+{
+ "name": "Lab Reference Range",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "reference_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reference Details"
+  },
+  {
+   "fieldname": "test_section",
+   "fieldtype": "Section Break",
+   "label": "Test Information"
+  },
+  {
+   "fieldname": "test_master",
+   "fieldtype": "Link",
+   "label": "Test",
+   "options": "Lab Test Master",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_name",
+   "fieldtype": "Data",
+   "label": "Test Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "test_parameter",
+   "fieldtype": "Data",
+   "label": "Test Parameter"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reference_type",
+   "fieldtype": "Select",
+   "label": "Reference Type",
+   "options": [
+    "Normal Range",
+    "Therapeutic Range",
+    "Toxic Range",
+    "Critical Range"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "range_tab",
+   "fieldtype": "Tab Break",
+   "label": "Range Values"
+  },
+  {
+   "fieldname": "range_section",
+   "fieldtype": "Section Break",
+   "label": "Reference Range"
+  },
+  {
+   "fieldname": "normal_range_low",
+   "fieldtype": "Float",
+   "label": "Normal Range Low",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "normal_range_high",
+   "fieldtype": "Float",
+   "label": "Normal Range High",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "unit",
+   "fieldtype": "Data",
+   "label": "Unit"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "critical_low",
+   "fieldtype": "Float",
+   "label": "Critical Low"
+  },
+  {
+   "fieldname": "critical_high",
+   "fieldtype": "Float",
+   "label": "Critical High"
+  },
+  {
+   "fieldname": "demographics_tab",
+   "fieldtype": "Tab Break",
+   "label": "Demographics"
+  },
+  {
+   "fieldname": "demographics_section",
+   "fieldtype": "Section Break",
+   "label": "Demographic Criteria"
+  },
+  {
+   "fieldname": "age_group",
+   "fieldtype": "Select",
+   "label": "Age Group",
+   "options": [
+    "All Ages",
+    "Neonate",
+    "Infant",
+    "Child",
+    "Adolescent",
+    "Adult",
+    "Geriatric",
+    "Custom Range"
+   ]
+  },
+  {
+   "fieldname": "age_from",
+   "fieldtype": "Int",
+   "label": "Age From (years)"
+  },
+  {
+   "fieldname": "age_to",
+   "fieldtype": "Int",
+   "label": "Age To (years)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": [
+    "All",
+    "Male",
+    "Female"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "ethnicity",
+   "fieldtype": "Data",
+   "label": "Ethnicity"
+  },
+  {
+   "fieldname": "conditions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Special Conditions"
+  },
+  {
+   "fieldname": "conditions_section",
+   "fieldtype": "Section Break",
+   "label": "Conditions"
+  },
+  {
+   "fieldname": "pregnancy_status",
+   "fieldtype": "Select",
+   "label": "Pregnancy Status",
+   "options": [
+    "All",
+    "Pregnant",
+    "Non-Pregnant",
+    "Trimester 1",
+    "Trimester 2",
+    "Trimester 3"
+   ]
+  },
+  {
+   "fieldname": "special_conditions",
+   "fieldtype": "Text",
+   "label": "Special Conditions"
+  },
+  {
+   "fieldname": "interpretation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interpretation"
+  },
+  {
+   "fieldname": "interpretation_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Interpretation"
+  },
+  {
+   "fieldname": "interpretation_low",
+   "fieldtype": "Text",
+   "label": "Low Value Interpretation"
+  },
+  {
+   "fieldname": "interpretation_high",
+   "fieldtype": "Text",
+   "label": "High Value Interpretation"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clinical_significance",
+   "fieldtype": "Text",
+   "label": "Clinical Significance"
+  },
+  {
+   "fieldname": "source_tab",
+   "fieldtype": "Tab Break",
+   "label": "Source & Validation"
+  },
+  {
+   "fieldname": "source_section",
+   "fieldtype": "Section Break",
+   "label": "Reference Source"
+  },
+  {
+   "fieldname": "reference_source",
+   "fieldtype": "Text",
+   "label": "Reference Source"
+  },
+  {
+   "fieldname": "validation_date",
+   "fieldtype": "Date",
+   "label": "Validation Date"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "validated_by",
+   "fieldtype": "Data",
+   "label": "Validated By"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "age_unit",
+   "fieldtype": "Select",
+   "label": "Age Unit",
+   "options": [
+    "Years",
+    "Months",
+    "Days"
+   ],
+   "default": "Years"
+  },
+  {
+   "fieldname": "display_range",
+   "fieldtype": "Data",
+   "label": "Range",
+   "read_only": true
+  },
+  {
+   "fieldname": "demographic_descriptor",
+   "fieldtype": "Data",
+   "label": "Applies To",
+   "read_only": true
+  },
+  {
+   "fieldname": "test_code",
+   "fieldtype": "Data",
+   "label": "Test Code",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:LREF-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "test_name"
+}

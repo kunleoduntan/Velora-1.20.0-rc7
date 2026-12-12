@@ -1,0 +1,144 @@
+{
+ "name": "Gas Processing Train",
+ "module": "EnergyOne",
+ "description": "Midstream gas processing operational gas processing train record. No financial posting.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "train_code",
+   "fieldtype": "Data",
+   "label": "Train Code",
+   "required": true
+  },
+  {
+   "fieldname": "train_name",
+   "fieldtype": "Data",
+   "label": "Train Name",
+   "required": true
+  },
+  {
+   "fieldname": "process_type",
+   "fieldtype": "Select",
+   "label": "Process Type",
+   "required": true,
+   "options": "Gas Separation\nGas Dehydration\nSweetening\nCompression\nFractionation\nOther"
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Float",
+   "label": "Nominal Capacity",
+   "precision": 3
+  },
+  {
+   "fieldname": "capacity_unit",
+   "fieldtype": "Select",
+   "label": "Capacity Unit",
+   "options": "Sm3/day\nscf/day\nMMscf/day"
+  },
+  {
+   "fieldname": "operational_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nStandby\nUnder Maintenance\nOut of Service",
+   "default": "Active",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_reference",
+   "fieldtype": "Data",
+   "label": "Equipment / ERP Asset Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Operational Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Gas, LNG & LPG Gas Processing User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Gas, LNG & LPG Gas Processing Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Gas, LNG & LPG Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Gas, LNG & LPG Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:GAS-.YYYY.-.#####"
+}

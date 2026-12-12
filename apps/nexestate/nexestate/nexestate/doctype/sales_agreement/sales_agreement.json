@@ -1,0 +1,164 @@
+{
+ "name": "Sales Agreement",
+ "module": "NexEstate",
+ "autoname": "series:NEX-SALES_AGREEMENT.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "SA-.YYYY.-",
+   "default": "SA-.YYYY.-"
+  },
+  {
+   "fieldname": "offer_letter",
+   "fieldtype": "Link",
+   "label": "Offer Letter",
+   "options": "Property Offer Letter"
+  },
+  {
+   "fieldname": "buyer",
+   "fieldtype": "Link",
+   "label": "Buyer",
+   "options": "Property Buyer",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "agreement_date",
+   "fieldtype": "Date",
+   "label": "Agreement Date",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "sale_price",
+   "fieldtype": "Currency",
+   "label": "Sale Price (NGN)",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "payment_plan",
+   "fieldtype": "Link",
+   "label": "Estate Payment Plan",
+   "options": "Estate Payment Plan",
+   "required": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nActive\nCompleted\nTerminated",
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Tracking"
+  },
+  {
+   "fieldname": "total_billed",
+   "fieldtype": "Currency",
+   "label": "Total Billed To Date (NGN)",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_collected",
+   "fieldtype": "Currency",
+   "label": "Total Collected To Date (NGN)",
+   "read_only": true
+  },
+  {
+   "fieldname": "erp_customer",
+   "label": "ERP Customer",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "erp_revenue_account",
+   "label": "ERP Revenue Account",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "transfer_evidence",
+   "label": "Completed Transfer Evidence",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "tax_review_reason",
+   "label": "Tax Review Evidence",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "cost_accounting_evidence",
+   "label": "Cost Accounting Evidence",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Property Sales Contracts User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Property Sales Contracts Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

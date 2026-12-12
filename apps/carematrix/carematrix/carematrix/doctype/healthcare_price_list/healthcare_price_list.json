@@ -1,0 +1,540 @@
+{
+ "name": "Healthcare Price List",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "price_list_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Price List Details"
+  },
+  {
+   "fieldname": "price_list_section",
+   "fieldtype": "Section Break",
+   "label": "Price List Information"
+  },
+  {
+   "fieldname": "price_list_name",
+   "fieldtype": "Data",
+   "label": "Price List Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "price_list_code",
+   "fieldtype": "Data",
+   "label": "Price List Code",
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "price_list_type",
+   "fieldtype": "Select",
+   "label": "Price List Type",
+   "options": [
+    "Standard",
+    "Insurance",
+    "Corporate",
+    "Government",
+    "Promotional",
+    "Package",
+    "Staff"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Data",
+   "label": "Currency",
+   "required": true,
+   "in_list_view": true,
+   "description": "Optional ERP reference: Currency. Validate in the active backend."
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Active",
+    "Inactive",
+    "Expired"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "in_list_view": true,
+   "default": 0
+  },
+  {
+   "fieldname": "applicability_tab",
+   "fieldtype": "Tab Break",
+   "label": "Applicability"
+  },
+  {
+   "fieldname": "applicability_section",
+   "fieldtype": "Section Break",
+   "label": "Price List Applicability"
+  },
+  {
+   "fieldname": "applicable_to",
+   "fieldtype": "Select",
+   "label": "Applicable To",
+   "options": [
+    "All Patients",
+    "Insurance",
+    "Corporate",
+    "Government",
+    "Specific Department"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "insurance_company",
+   "fieldtype": "Link",
+   "label": "Insurance Company",
+   "options": "Healthcare Insurance Company"
+  },
+  {
+   "fieldname": "patient_category",
+   "fieldtype": "Select",
+   "label": "Patient Category",
+   "options": [
+    "General",
+    "VIP",
+    "Staff",
+    "Pensioner",
+    "Student",
+    "Senior Citizen"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "label": "Is Default Price List",
+   "default": 0
+  },
+  {
+   "fieldname": "validity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Validity"
+  },
+  {
+   "fieldname": "validity_section",
+   "fieldtype": "Section Break",
+   "label": "Validity Period"
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Date",
+   "label": "Valid From",
+   "hidden": true
+  },
+  {
+   "fieldname": "valid_till",
+   "fieldtype": "Date",
+   "label": "Valid Till",
+   "hidden": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "effective_from",
+   "fieldtype": "Date",
+   "label": "Effective From",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "effective_to",
+   "fieldtype": "Date",
+   "label": "Effective To"
+  },
+  {
+   "fieldname": "pricing_rules_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pricing Rules"
+  },
+  {
+   "fieldname": "pricing_section",
+   "fieldtype": "Section Break",
+   "label": "Pricing Configuration"
+  },
+  {
+   "fieldname": "pricing_method",
+   "fieldtype": "Select",
+   "label": "Pricing Method",
+   "options": [
+    "Fixed Price",
+    "Markup on Cost",
+    "Discount on Standard",
+    "Negotiated Rates"
+   ]
+  },
+  {
+   "fieldname": "global_discount_percentage",
+   "fieldtype": "Float",
+   "label": "Global Discount Percentage"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discount_percentage",
+   "fieldtype": "Float",
+   "label": "Default Discount (%)"
+  },
+  {
+   "fieldname": "markup_percentage",
+   "fieldtype": "Float",
+   "label": "Default Markup (%)"
+  },
+  {
+   "fieldname": "round_to_nearest",
+   "fieldtype": "Select",
+   "label": "Round To Nearest",
+   "options": [
+    "No Rounding",
+    "1",
+    "5",
+    "10",
+    "50",
+    "100"
+   ]
+  },
+  {
+   "fieldname": "items_tab",
+   "fieldtype": "Tab Break",
+   "label": "Price List Items"
+  },
+  {
+   "fieldname": "items_section",
+   "fieldtype": "Section Break",
+   "label": "Services & Pricing"
+  },
+  {
+   "fieldname": "price_list_items",
+   "fieldtype": "Table",
+   "label": "Price List Items",
+   "options": "Healthcare Price List Item"
+  },
+  {
+   "fieldname": "dashboard_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard"
+  },
+  {
+   "fieldname": "dashboard_section",
+   "fieldtype": "Section Break",
+   "label": "Price List Dashboard"
+  },
+  {
+   "fieldname": "comparison_section",
+   "fieldtype": "Section Break",
+   "label": "Price Comparison"
+  },
+  {
+   "fieldname": "summary_tab",
+   "fieldtype": "Tab Break",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Price List Summary"
+  },
+  {
+   "fieldname": "total_services",
+   "fieldtype": "Int",
+   "label": "Total Services",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_discounted_services",
+   "fieldtype": "Int",
+   "label": "Total Discounted Services",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "avg_discount_percentage",
+   "fieldtype": "Float",
+   "label": "Average Discount %",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval & Review"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Approval Information"
+  },
+  {
+   "fieldname": "requires_approval",
+   "fieldtype": "Check",
+   "label": "Requires Approval",
+   "default": 0
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "review_frequency",
+   "fieldtype": "Select",
+   "label": "Review Frequency",
+   "options": [
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "last_review_date",
+   "fieldtype": "Date",
+   "label": "Last Review Date"
+  },
+  {
+   "fieldname": "next_review_date",
+   "fieldtype": "Date",
+   "label": "Next Review Date"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "price_list_notes",
+   "fieldtype": "Text",
+   "label": "Price List Notes"
+  },
+  {
+   "fieldname": "terms_and_conditions",
+   "fieldtype": "Text",
+   "label": "Terms and Conditions"
+  },
+  {
+   "fieldname": "kind_items_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory, Imaging, Pharmacy, Procedures, Rooms & Packages"
+  },
+  {
+   "fieldname": "lab_items",
+   "fieldtype": "Table",
+   "label": "Laboratory Tests",
+   "options": "Healthcare Price List Lab Item"
+  },
+  {
+   "fieldname": "radiology_items",
+   "fieldtype": "Table",
+   "label": "Imaging",
+   "options": "Healthcare Price List Radiology Item"
+  },
+  {
+   "fieldname": "medication_items",
+   "fieldtype": "Table",
+   "label": "Medications",
+   "options": "Healthcare Price List Medication Item"
+  },
+  {
+   "fieldname": "procedure_items",
+   "fieldtype": "Table",
+   "label": "Procedures",
+   "options": "Healthcare Price List Procedure Item"
+  },
+  {
+   "fieldname": "room_items",
+   "fieldtype": "Table",
+   "label": "Rooms",
+   "options": "Healthcare Price List Room Item"
+  },
+  {
+   "fieldname": "package_items",
+   "fieldtype": "Table",
+   "label": "Packages",
+   "options": "Healthcare Price List Package Item"
+  }
+ ],
+ "autoname": "series:HPL-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Accounts User",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing & Revenue Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Billing & Revenue Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Billing & Revenue Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Billing & Revenue Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

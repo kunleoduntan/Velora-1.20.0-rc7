@@ -1,0 +1,17 @@
+{
+  "name": "Maintenance Request Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Maintenance Request",
+  "description": "Maintenance Request Summary operational maintenance report.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Requests"
+    }
+  ]
+}

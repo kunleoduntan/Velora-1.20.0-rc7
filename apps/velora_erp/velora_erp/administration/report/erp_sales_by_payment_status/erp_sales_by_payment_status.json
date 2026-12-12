@@ -1,0 +1,43 @@
+{
+ "name": "ERP Sales by Payment Status",
+ "module": "Finance",
+ "type": "summary",
+ "ref_doctype": "Sales Invoice",
+ "roles": [
+  "System Manager",
+  "Accounting Documents Viewer",
+  "Accounting Documents Administrator"
+ ],
+ "description": "Sales invoices by payment status.",
+ "group_by": [
+  "payment_status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "base_grand_total",
+   "label": "Amount"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "invoice_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "invoice_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "invoice_date",
+   "op": "<="
+  }
+ ]
+}

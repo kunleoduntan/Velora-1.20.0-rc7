@@ -1,0 +1,44 @@
+{
+  "name": "Code Blue Team Member",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "team_member",
+      "fieldtype": "Link",
+      "label": "Team Member",
+      "options": "Healthcare Practitioner",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Select",
+      "label": "Role",
+      "options": [
+        "Team Leader",
+        "Airway Manager",
+        "Medication Administrator",
+        "Chest Compressions",
+        "Defibrillator",
+        "Recorder",
+        "Runner",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "arrival_time",
+      "fieldtype": "Data",
+      "label": "Arrival Time",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "departure_time",
+      "fieldtype": "Data",
+      "label": "Departure Time"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

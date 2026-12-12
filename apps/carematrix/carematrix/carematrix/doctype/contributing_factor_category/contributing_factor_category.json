@@ -1,0 +1,39 @@
+{
+  "name": "Contributing Factor Category",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "factor_category",
+      "fieldtype": "Select",
+      "label": "Contributing Factor Category",
+      "options": [
+        "Communication Failure",
+        "Clinical Judgment Error",
+        "Delayed Diagnosis",
+        "Delayed Treatment",
+        "Medication Error",
+        "Surgical Complication",
+        "Equipment Failure",
+        "System/Process Issue",
+        "Staffing Issue",
+        "Supervision Issue",
+        "Handoff Error",
+        "Documentation Error",
+        "Patient/Family Factor",
+        "Disease Severity",
+        "Co-morbid Conditions",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "user_change",
+      "fieldtype": "Data",
+      "label": "user change"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

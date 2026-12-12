@@ -1,0 +1,130 @@
+{
+ "doctype": "DocType",
+ "name": "Offline Mobile Device",
+ "module": "EnergyOne",
+ "autoname": "series:EMD-.####",
+ "track_changes": true,
+ "description": "Registered mobile/offline device identity, credential digest and revocation state. Raw tokens are never stored.",
+ "fields": [
+  {
+   "fieldname": "device_id",
+   "label": "Device ID",
+   "fieldtype": "Data",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "device_name",
+   "label": "Device Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "user_reference",
+   "label": "User Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "device_type",
+   "label": "Device Type",
+   "fieldtype": "Select",
+   "options": "Mobile Phone\nTablet\nField Terminal\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Pending\nActive\nSuspended\nRevoked\nExpired",
+   "default": "Pending",
+   "reqd": 1
+  },
+  {
+   "fieldname": "credential_digest",
+   "label": "Credential Digest",
+   "fieldtype": "Data",
+   "hidden": 1
+  },
+  {
+   "fieldname": "registered_at",
+   "label": "Registered At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "last_seen_at",
+   "label": "Last Seen At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "expires_at",
+   "label": "Credential Expires At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "last_ip_address",
+   "label": "Last IP Address",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "revocation_reason",
+   "label": "Revocation Reason",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "delete": 0
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "delete": 1
+  },
+  {
+   "role": "System Manager",
+   "read": 1,
+   "create": 1,
+   "write": 1,
+   "delete": 1
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

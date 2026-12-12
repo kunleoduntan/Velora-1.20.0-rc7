@@ -1,0 +1,17 @@
+{
+  "name": "Marine Vessel Port Call Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Marine Vessel Port Call",
+  "description": "Marine Vessel Port Call Summary operational report.",
+  "group_by": [
+    "marine_terminal_berth",
+    "port_call_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Port Calls"
+    }
+  ]
+}

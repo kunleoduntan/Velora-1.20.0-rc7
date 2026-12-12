@@ -1,0 +1,14 @@
+{
+  "name": "PMS Appointment Fulfilment Register",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Service Appointment",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

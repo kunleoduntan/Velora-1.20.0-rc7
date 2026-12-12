@@ -1,0 +1,30 @@
+{
+  "name": "Loading Bay Availability",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Terminal Loading Bay",
+  "description": "Loading bay count by operational facility and status.",
+  "group_by": [
+    "operational_facility",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Loading Bays"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "operational_status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": [
+        "Active",
+        "Standby",
+        "Under Maintenance",
+        "Out of Service"
+      ]
+    }
+  ]
+}

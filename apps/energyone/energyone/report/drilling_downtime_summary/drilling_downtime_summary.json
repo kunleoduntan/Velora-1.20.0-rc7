@@ -1,0 +1,22 @@
+{
+  "name": "Drilling Downtime Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Drilling Daily Report",
+  "description": "Drilling Downtime Summary upstream drilling operations report.",
+  "group_by": [
+    "well",
+    "report_status"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "hours_down",
+      "label": "Downtime Hours"
+    },
+    {
+      "fn": "count",
+      "label": "Reports"
+    }
+  ]
+}

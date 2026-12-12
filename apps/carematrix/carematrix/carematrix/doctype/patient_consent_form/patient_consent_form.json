@@ -1,0 +1,641 @@
+{
+ "name": "Patient Consent Form",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consent_date",
+   "fieldtype": "Date",
+   "label": "Consent Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "consent_time",
+   "fieldtype": "Data",
+   "label": "Consent Time",
+   "required": true
+  },
+  {
+   "fieldname": "consent_type",
+   "fieldtype": "Select",
+   "label": "Consent Type",
+   "options": [
+    "Informed Consent",
+    "Surgical Consent",
+    "Anesthesia Consent",
+    "Blood Transfusion Consent",
+    "Research Consent",
+    "Photography Consent",
+    "Release of Information",
+    "Treatment Consent",
+    "General Admission Consent"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "consent_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Pending",
+    "Obtained",
+    "Declined",
+    "Withdrawn",
+    "Expired"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Pending"
+  },
+  {
+   "fieldname": "consent_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consent Details"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Procedure/Treatment Details"
+  },
+  {
+   "fieldname": "procedure_treatment",
+   "fieldtype": "Link",
+   "label": "Procedure/Treatment",
+   "options": "Medical Procedure"
+  },
+  {
+   "fieldname": "procedure_description",
+   "fieldtype": "Text",
+   "label": "Procedure Description"
+  },
+  {
+   "fieldname": "indication",
+   "fieldtype": "Text",
+   "label": "Indication/Reason"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "risks_benefits_tab",
+   "fieldtype": "Tab Break",
+   "label": "Risks, Benefits & Alternatives"
+  },
+  {
+   "fieldname": "risks_section",
+   "fieldtype": "Section Break",
+   "label": "Risks"
+  },
+  {
+   "fieldname": "risks_explained",
+   "fieldtype": "Check",
+   "label": "Risks Explained to Patient",
+   "default": 0
+  },
+  {
+   "fieldname": "risks_details",
+   "fieldtype": "Text",
+   "label": "Risks Details"
+  },
+  {
+   "fieldname": "benefits_section",
+   "fieldtype": "Section Break",
+   "label": "Benefits"
+  },
+  {
+   "fieldname": "benefits_explained",
+   "fieldtype": "Check",
+   "label": "Benefits Explained to Patient",
+   "default": 0
+  },
+  {
+   "fieldname": "benefits_details",
+   "fieldtype": "Text",
+   "label": "Benefits Details"
+  },
+  {
+   "fieldname": "alternatives_section",
+   "fieldtype": "Section Break",
+   "label": "Alternatives"
+  },
+  {
+   "fieldname": "alternatives_explained",
+   "fieldtype": "Check",
+   "label": "Alternatives Explained to Patient",
+   "default": 0
+  },
+  {
+   "fieldname": "alternatives_details",
+   "fieldtype": "Text",
+   "label": "Alternatives Details"
+  },
+  {
+   "fieldname": "consent_given_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consent Given By"
+  },
+  {
+   "fieldname": "consent_section",
+   "fieldtype": "Section Break",
+   "label": "Consent Information"
+  },
+  {
+   "fieldname": "consent_given",
+   "fieldtype": "Check",
+   "label": "Consent Given",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_given_by",
+   "fieldtype": "Select",
+   "label": "Consent Given By",
+   "options": [
+    "Patient",
+    "Parent",
+    "Guardian",
+    "Next of Kin",
+    "Legal Representative"
+   ]
+  },
+  {
+   "fieldname": "relationship_to_patient",
+   "fieldtype": "Data",
+   "label": "Relationship to Patient"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "guardian_name",
+   "fieldtype": "Data",
+   "label": "Guardian/Representative Name"
+  },
+  {
+   "fieldname": "guardian_id",
+   "fieldtype": "Data",
+   "label": "Guardian ID Number"
+  },
+  {
+   "fieldname": "reason_for_guardian_consent",
+   "fieldtype": "Select",
+   "label": "Reason for Guardian Consent",
+   "options": [
+    "Minor",
+    "Mentally Incapacitated",
+    "Unconscious",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "understanding_tab",
+   "fieldtype": "Tab Break",
+   "label": "Understanding & Communication"
+  },
+  {
+   "fieldname": "understanding_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Understanding"
+  },
+  {
+   "fieldname": "patient_understanding_confirmed",
+   "fieldtype": "Check",
+   "label": "Patient Understanding Confirmed",
+   "default": 0
+  },
+  {
+   "fieldname": "questions_answered",
+   "fieldtype": "Check",
+   "label": "All Questions Answered",
+   "default": 0
+  },
+  {
+   "fieldname": "interpreter_used",
+   "fieldtype": "Check",
+   "label": "Interpreter Used",
+   "default": 0
+  },
+  {
+   "fieldname": "interpreter_name",
+   "fieldtype": "Data",
+   "label": "Interpreter Name"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "language",
+   "fieldtype": "Data",
+   "label": "Language Used"
+  },
+  {
+   "fieldname": "education_level_considered",
+   "fieldtype": "Check",
+   "label": "Education Level Considered",
+   "default": 0
+  },
+  {
+   "fieldname": "special_considerations",
+   "fieldtype": "Text",
+   "label": "Special Considerations"
+  },
+  {
+   "fieldname": "witness_tab",
+   "fieldtype": "Tab Break",
+   "label": "Witness"
+  },
+  {
+   "fieldname": "witness_section",
+   "fieldtype": "Section Break",
+   "label": "Witness Information"
+  },
+  {
+   "fieldname": "witness_required",
+   "fieldtype": "Check",
+   "label": "Witness Required",
+   "default": 0
+  },
+  {
+   "fieldname": "witness_name",
+   "fieldtype": "Data",
+   "label": "Witness Name"
+  },
+  {
+   "fieldname": "witness_designation",
+   "fieldtype": "Data",
+   "label": "Witness Designation"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "witness_signature",
+   "fieldtype": "Data",
+   "label": "Witness Signature"
+  },
+  {
+   "fieldname": "witness_date",
+   "fieldtype": "Date",
+   "label": "Witness Date"
+  },
+  {
+   "fieldname": "signatures_tab",
+   "fieldtype": "Tab Break",
+   "label": "Signatures"
+  },
+  {
+   "fieldname": "signature_section",
+   "fieldtype": "Section Break",
+   "label": "Signature Details"
+  },
+  {
+   "fieldname": "patient_signature",
+   "fieldtype": "Data",
+   "label": "Patient/Guardian Signature"
+  },
+  {
+   "fieldname": "patient_signature_date",
+   "fieldtype": "Date",
+   "label": "Date Signed"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "practitioner_signature",
+   "fieldtype": "Data",
+   "label": "Practitioner Signature"
+  },
+  {
+   "fieldname": "practitioner_signature_date",
+   "fieldtype": "Date",
+   "label": "Practitioner Date Signed"
+  },
+  {
+   "fieldname": "documentation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documentation"
+  },
+  {
+   "fieldname": "documentation_section",
+   "fieldtype": "Section Break",
+   "label": "Supporting Documentation"
+  },
+  {
+   "fieldname": "consent_form_attached",
+   "fieldtype": "Data",
+   "label": "Consent Form (Signed)"
+  },
+  {
+   "fieldname": "information_sheet_provided",
+   "fieldtype": "Check",
+   "label": "Information Sheet Provided",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "video_consent",
+   "fieldtype": "Data",
+   "label": "Video Consent Recording"
+  },
+  {
+   "fieldname": "audio_consent",
+   "fieldtype": "Data",
+   "label": "Audio Consent Recording"
+  },
+  {
+   "fieldname": "withdrawal_tab",
+   "fieldtype": "Tab Break",
+   "label": "Withdrawal"
+  },
+  {
+   "fieldname": "withdrawal_section",
+   "fieldtype": "Section Break",
+   "label": "Consent Withdrawal"
+  },
+  {
+   "fieldname": "consent_withdrawn",
+   "fieldtype": "Check",
+   "label": "Consent Withdrawn",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "withdrawal_date",
+   "fieldtype": "Datetime",
+   "label": "Withdrawal Date & Time",
+   "read_only": true
+  },
+  {
+   "fieldname": "withdrawal_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Withdrawal",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "withdrawn_by",
+   "fieldtype": "Data",
+   "label": "Withdrawn By",
+   "read_only": true
+  },
+  {
+   "fieldname": "withdrawal_documented_by",
+   "fieldtype": "Data",
+   "label": "Documented By",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "additional_notes",
+   "fieldtype": "Text",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "reference_validity_section",
+   "fieldtype": "Section Break",
+   "label": "Reference & Validity"
+  },
+  {
+   "fieldname": "consent_reference",
+   "fieldtype": "Data",
+   "label": "Reference",
+   "read_only": true
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Valid Until",
+   "read_only": true
+  },
+  {
+   "fieldname": "refusal_noted",
+   "fieldtype": "Check",
+   "label": "Patient Declined",
+   "description": "Record a refusal: nothing may go ahead on this form"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "patient_age_years",
+   "fieldtype": "Int",
+   "label": "Age (years)",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:CONSENT-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Front Desk Consent Communication User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Consent Communication Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

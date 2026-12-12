@@ -1,0 +1,127 @@
+{
+ "name": "Service Charge Budget",
+ "module": "NexEstate",
+ "autoname": "series:NEX-SERVICE_CHARGE_BUD.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "estate",
+   "fieldtype": "Link",
+   "label": "Estate",
+   "options": "Estate",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "budget_year",
+   "fieldtype": "Select",
+   "label": "Budget Year",
+   "options": "2024\n2025\n2026\n2027\n2028\n2029\n2030",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nApproved\nClosed",
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "allocation_method",
+   "fieldtype": "Select",
+   "label": "Allocation Method",
+   "options": "Equal Allocation\nArea-based\nConsumption-based",
+   "required": true,
+   "default": "Equal Allocation"
+  },
+  {
+   "fieldname": "consumption_utility_type",
+   "fieldtype": "Link",
+   "label": "Consumption Utility Type",
+   "options": "Utility Type",
+   "description": "Required for consumption-based allocation: metered consumption of this utility during the budget year decides each property's share."
+  },
+  {
+   "fieldname": "section_break_items",
+   "fieldtype": "Section Break",
+   "label": "Budget Lines"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "options": "Service Charge Budget Item",
+   "required": true
+  },
+  {
+   "fieldname": "section_break_total",
+   "fieldtype": "Section Break",
+   "label": ""
+  },
+  {
+   "fieldname": "total_budgeted_amount",
+   "fieldtype": "Currency",
+   "label": "Total Budgeted (NGN)",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Service Charges User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Service Charges Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

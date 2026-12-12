@@ -1,0 +1,1 @@
+PASS: 248 package assets matched the built wheel byte-for-byte, including all five HTML templates.

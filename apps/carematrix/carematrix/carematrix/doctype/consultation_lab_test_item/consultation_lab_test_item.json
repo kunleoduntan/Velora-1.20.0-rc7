@@ -1,0 +1,97 @@
+{
+ "name": "Consultation Lab Test Item",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "lab_test",
+   "fieldtype": "Link",
+   "label": "Lab Test",
+   "options": "Lab Test Master",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_name",
+   "fieldtype": "Data",
+   "label": "Test Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "test_code",
+   "fieldtype": "Data",
+   "label": "Test Code",
+   "read_only": true
+  },
+  {
+   "fieldname": "sample_type",
+   "fieldtype": "Link",
+   "label": "Sample Type",
+   "options": "Sample Type"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Routine",
+    "Urgent",
+    "STAT"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Ordered",
+    "Collected",
+    "Processing",
+    "Completed",
+    "Cancelled"
+   ]
+  },
+  {
+   "fieldname": "test_price",
+   "fieldtype": "Currency",
+   "label": "Price"
+  },
+  {
+   "fieldname": "turnaround",
+   "fieldtype": "Data",
+   "label": "Turnaround"
+  },
+  {
+   "fieldname": "fasting_required",
+   "fieldtype": "Check",
+   "label": "Fasting"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "order_created",
+   "fieldtype": "Check",
+   "label": "Ordered",
+   "read_only": true
+  },
+  {
+   "fieldname": "lab_request",
+   "fieldtype": "Data",
+   "label": "Lab Request",
+   "read_only": 1
+  }
+ ],
+ "istable": true,
+ "sort_field": "modified",
+ "sort_order": "desc"
+}

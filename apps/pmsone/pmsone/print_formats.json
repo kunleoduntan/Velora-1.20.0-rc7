@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Reservation - Branded",
+  "doctype": "Reservation",
+  "file": "print_formats/reservation.html",
+  "default": true
+ },
+ {
+  "name": "PMS Group Reservation - Branded",
+  "doctype": "PMS Group Reservation",
+  "file": "print_formats/pms_group_reservation.html",
+  "default": true
+ },
+ {
+  "name": "PMS Guest Deposit - Branded",
+  "doctype": "PMS Guest Deposit",
+  "file": "print_formats/pms_guest_deposit.html",
+  "default": true
+ },
+ {
+  "name": "Housekeeping Task - Branded",
+  "doctype": "Housekeeping Task",
+  "file": "print_formats/housekeeping_task.html",
+  "default": true
+ },
+ {
+  "name": "Room Inspection - Branded",
+  "doctype": "Room Inspection",
+  "file": "print_formats/room_inspection.html",
+  "default": true
+ },
+ {
+  "name": "Night Audit - Branded",
+  "doctype": "Night Audit",
+  "file": "print_formats/night_audit.html",
+  "default": true
+ }
+]

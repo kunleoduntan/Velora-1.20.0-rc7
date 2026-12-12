@@ -1,0 +1,26 @@
+{
+  "name": "HMO Capitated Category",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "kind",
+      "fieldtype": "Select",
+      "label": "Kind of Service",
+      "options": [
+        "Consultation",
+        "Laboratory",
+        "Radiology",
+        "Pharmacy",
+        "Procedure",
+        "Room",
+        "Package",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,33 @@
+# Velora v1.20.0-rc5 — Module dashboards and governed comparisons
+
+Baseline: exact v1.20.0rc4 integrated source archive. Framework v1.20.0rc5 (PEP 440); VeloraERP v2.106.32, CareMatrix v2.7.2 and other app business versions unchanged. All six bundled apps retained, with framework dependency bounds updated for rc5. No new DocTypes, transaction engine, accounting formula or ledger modifications.
+
+## Implemented
+
+- Permission-filtered named report presets for Finance, HR, Payroll, Inventory, Procurement, Sales, Assets, Treasury, Tax, CareMatrix and EnergyOne. The existing four-report widget limit is retained. A preset is shown only if it contains reports in the current authorised catalogue; selecting it replaces the current widget selection and resets sizing. Run dashboard explicitly to load data. Reports with required missing filters still direct users to the native report, e.g. quotation comparison requires RFQ selection. Presets do not confer permissions.
+- Governed financial statement panels available in Finance, Treasury and Budgeting. Users can select highlighted native rows and a second published statement column for side-by-side actual, budget, variance or prior-period comparison where those columns are configured. The native statement runner supplies the values and scope. Missing/ambiguous cells are not substituted, signs and zero preserved. No guessed mappings, statutory cash flow calculations or new financial ratios; saved layouts and approved budget mappings must exist. The comparison labels retain the column and period, without computing a new percentage or variance. Existing native reporting centre remains authoritative.
+- Six additional chart projections: Leave Utilisation (total/unpaid days), Performance Rating Distribution (native rating counts), Payroll Variance (previous/current gross), Batch Expiry (signed days left), HMO Authorization Turnaround (average hours), HMO Denial Analysis (claim counts). Existing first-12-row chart limit is retained and disclosed. HMO and leave date filters use their native semantics; no new period comparison for overlapping leave or payroll periods. HMO charts do not combine monetary amounts across currencies.
+- Expanded ProjectOne operational register overview (Project, Project Milestone, Project Task, Project Risk counts and status where present in authorised catalogue). EnergyOne adds Operational Facility, Operational Exception Record and Operational Maintenance Request counts to existing Tank and hub widgets. Administration keeps native service request, contract, renewal, facilities and fleet overview. Operational overview appears before executive report widgets. No independent project profitability or admin analytical engine; these apps do not ship registered report JSON files in this baseline. Existing app-specific workspaces and analytics retained.
+- Personal dashboard layout persistence now supports optional widget maximum heights 320/480/640 pixels (Auto omits the preference; scrollable content when needed), alongside normal/full width and drag reordering. The existing company-local preference API validates allowed sizes and widget membership. Width-only older layouts remain compatible. No arbitrary canvas or shared departmental layout.
+- Optional 5/15-minute foreground refresh after user-initiated dashboard run with at least one ready report. Off by default, pauses in hidden tabs, does not schedule another run while a batch is running, checks company context and stops when the current selection/period changes until another manual run. Requests remain sequential. This is a browser timer, not server scheduler or approved corporate KPI automation; already-in-flight network calls are not forcibly cancelled on context change, but stale results are discarded.
+
+## Batch 31–40 status
+31 Finance: three authorised report presets and native statement highlighted-cell selection. Dedicated default statutory statement layouts not generated.
+32 Cash flow/ratios/budget: native published comparison columns and panels in Treasury/Budgeting; configured layouts required. No new calculation engine.
+33 HR, payroll, admin: presets and HR/payroll charts; native Admin overview retained; deeper facilities and licence analytics outstanding.
+34 Procurement and inventory: presets and expiry chart. Native RFQ report needs explicit filter; procurement and replenishment controls unchanged.
+35 ProjectOne: operational status/count dashboard expanded. Project profitability, progress and earned-value analytics not newly integrated into this centre.
+36 CareMatrix: hospital, clinical and HMO/revenue presets plus two HMO charts. Existing standalone and optional ERP operation preserved; clinical/security and financial exception qualification still outstanding.
+37 EnergyOne: exception management presets and additional register widgets; comprehensive command centre/telemetry qualification outstanding.
+38 Layout: validated widget height options, widths, drag-order and personal storage. Free-form resizing/shared layouts outstanding.
+39 Refresh: foreground timer implemented at source/logic level; approved corporate KPI thresholds and scheduled server refresh outstanding.
+40 Targeted qualification performed; production qualification blocked.
+
+## Executed validation
+- 37 SQLite tests passed: report preferences (including new height persistence, rejection and isolation), app hub metadata, financial report layouts and financial reporting provider tests.
+- 55 executive logic tests/groups (20 initial, 11 rc3 extras, 3 personal target, 8 rc4, 10 rc5, 3 native statement comparison).
+- 18 visualisation, 14 report layout/formatting, 8 navigation, 8 session restoration cases/groups.
+- Total 140 targeted tests/assertion groups across these runs; not a full ecosystem regression. Five changed TS/TSX files syntax-transpiled successfully, not full React typecheck or build. Six app dependency constraints in both hooks and package metadata verified. Static release preflight 0 errors, 0 warnings.
+
+## Release restrictions
+Prerequisite checks run with CHROMIUM_PATH set to the available system Chromium: psycopg missing, incomplete offline npm cache, no configured disposable PostgreSQL QA database. Chromium availability alone does not qualify browser behavior. Fresh frontend compilation and actual browser interactions remain unverified. Compiled Desk remains unchanged and stale. Do not deploy new backend with stale Desk. Run `sh scripts/release_gate.sh` on provisioned isolated staging, not production. Full ecosystem regression, browser interaction, performance, PostgreSQL concurrency, installation and upgrade/recovery qualification remain outstanding. This is a source release candidate, not a certified installation bundle.

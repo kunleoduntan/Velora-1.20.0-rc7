@@ -1,0 +1,176 @@
+{
+ "name": "ERP Integration Outbox",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Durable integration queue with idempotency, retry and reconciliation metadata.",
+ "fields": [
+  {
+   "fieldname": "idempotency_key",
+   "fieldtype": "Data",
+   "label": "Idempotency Key",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "integration_event",
+   "fieldtype": "Data",
+   "label": "Integration Event",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "source_doctype",
+   "fieldtype": "Data",
+   "label": "Source DocType",
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "source_name",
+   "fieldtype": "Data",
+   "label": "Source Record",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "payload_json",
+   "fieldtype": "JSON",
+   "label": "Payload JSON",
+   "options": "JSON",
+   "required": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nProcessing\nDraft Created\nPosted\nFailed\nSkipped\nTarget Cancelled\nTarget Removed\nSource Cancelled",
+   "default": "Pending",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "attempt_count",
+   "fieldtype": "Int",
+   "label": "Attempt Count",
+   "default": 0,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "max_attempts",
+   "fieldtype": "Int",
+   "label": "Maximum Attempts",
+   "default": 8
+  },
+  {
+   "fieldname": "next_retry_at",
+   "fieldtype": "Datetime",
+   "label": "Next Retry At"
+  },
+  {
+   "fieldname": "last_attempt_at",
+   "fieldtype": "Datetime",
+   "label": "Last Attempt At"
+  },
+  {
+   "fieldname": "last_error",
+   "fieldtype": "Text",
+   "label": "Last Error"
+  },
+  {
+   "fieldname": "target_doctype",
+   "fieldtype": "Data",
+   "label": "ERP Target DocType",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "target_name",
+   "fieldtype": "Data",
+   "label": "ERP Target Record"
+  },
+  {
+   "fieldname": "posted_at",
+   "fieldtype": "Datetime",
+   "label": "Posted At"
+  },
+  {
+   "fieldname": "mapping_snapshot_json",
+   "fieldtype": "JSON",
+   "label": "Mapping Snapshot",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "current_target_name",
+   "fieldtype": "Data",
+   "label": "Latest ERP Target Record",
+   "read_only": true,
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Commercial & Finance Integration Erp Integration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Commercial & Finance Integration Erp Integration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Commercial & Finance Integration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Commercial & Finance Integration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "hash",
+ "title_field": "integration_event"
+}

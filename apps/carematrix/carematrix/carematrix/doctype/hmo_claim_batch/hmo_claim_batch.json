@@ -1,0 +1,293 @@
+{
+ "name": "HMO Claim Batch",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "hmo",
+   "fieldtype": "Link",
+   "label": "HMO",
+   "options": "Healthcare Insurance Company",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "period_from",
+   "fieldtype": "Date",
+   "label": "Period From",
+   "required": true
+  },
+  {
+   "fieldname": "period_to",
+   "fieldtype": "Date",
+   "label": "Period To",
+   "required": true
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Validated",
+    "Submitted",
+    "Acknowledged",
+    "Under Vetting",
+    "Partially Paid",
+    "Paid",
+    "Closed",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "claims_count",
+   "fieldtype": "Int",
+   "label": "Claims",
+   "read_only": true
+  },
+  {
+   "fieldname": "claims_sec",
+   "fieldtype": "Section Break",
+   "label": "Claims"
+  },
+  {
+   "fieldname": "claims",
+   "fieldtype": "Table",
+   "label": "Claims",
+   "options": "HMO Claim Batch Item"
+  },
+  {
+   "fieldname": "totals_sec",
+   "fieldtype": "Section Break",
+   "label": "Money"
+  },
+  {
+   "fieldname": "total_claimed",
+   "fieldtype": "Currency",
+   "label": "Claimed",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_approved",
+   "fieldtype": "Currency",
+   "label": "Approved",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_denied",
+   "fieldtype": "Currency",
+   "label": "Refused",
+   "read_only": true
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_paid",
+   "fieldtype": "Currency",
+   "label": "Paid",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_written_off",
+   "fieldtype": "Currency",
+   "label": "Written Off",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_outstanding",
+   "fieldtype": "Currency",
+   "label": "Still Owed",
+   "read_only": true
+  },
+  {
+   "fieldname": "validation_sec",
+   "fieldtype": "Section Break",
+   "label": "Checks Before Submission"
+  },
+  {
+   "fieldname": "blocking_issues",
+   "fieldtype": "Int",
+   "label": "Problems That Block",
+   "read_only": true
+  },
+  {
+   "fieldname": "warnings",
+   "fieldtype": "Int",
+   "label": "Warnings",
+   "read_only": true
+  },
+  {
+   "fieldname": "validation_summary",
+   "fieldtype": "Text",
+   "label": "Summary",
+   "read_only": true
+  },
+  {
+   "fieldname": "sub_sec",
+   "fieldtype": "Section Break",
+   "label": "Submission"
+  },
+  {
+   "fieldname": "submitted_on",
+   "fieldtype": "Datetime",
+   "label": "Submitted On",
+   "read_only": true
+  },
+  {
+   "fieldname": "submitted_by",
+   "fieldtype": "Data",
+   "label": "Submitted By",
+   "read_only": true
+  },
+  {
+   "fieldname": "submission_method",
+   "fieldtype": "Select",
+   "label": "How",
+   "options": [
+    "Portal",
+    "Email",
+    "Hand Delivery",
+    "Courier"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "acknowledgement_ref",
+   "fieldtype": "Data",
+   "label": "HMO Acknowledgement Reference",
+   "read_only": true
+  },
+  {
+   "fieldname": "acknowledgement_date",
+   "fieldtype": "Date",
+   "label": "Acknowledged On",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "ov_sec",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:BATCH-.#####",
+ "track_changes": true,
+ "title_field": "hmo",
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Insurance & HMO Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Insurance & HMO Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

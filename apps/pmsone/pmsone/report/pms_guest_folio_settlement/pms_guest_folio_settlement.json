@@ -1,0 +1,25 @@
+{
+  "name": "PMS Guest Folio Settlement",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Reservation",
+  "roles": [
+    "PMSOne Manager",
+    "PMSOne Auditor",
+    "PMSOne Front Desk"
+  ],
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    },
+    {
+      "fieldname": "reservation",
+      "fieldtype": "Link",
+      "options": "Reservation",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Overtime Register",
+  "module": "HR",
+  "type": "script",
+  "ref_doctype": "Overtime Request",
+  "roles": [
+    "System Manager",
+    "HR Manager",
+    "Payroll Manager",
+    "Finance Manager",
+    "Auditor"
+  ],
+  "description": "Overtime hours by employee and type with approval and payroll-input status.",
+  "filters": [
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "employee",
+      "label": "Employee",
+      "fieldtype": "Link",
+      "options": "Employee",
+      "multiple": true
+    },
+    {
+      "fieldname": "department",
+      "label": "Department",
+      "fieldtype": "Link",
+      "options": "Department",
+      "multiple": true
+    },
+    {
+      "fieldname": "branch",
+      "label": "Branch",
+      "fieldtype": "Link",
+      "options": "Branch",
+      "multiple": true
+    },
+    {
+      "fieldname": "approval_status",
+      "label": "Approval Status",
+      "fieldtype": "Select",
+      "options": [
+        "Draft",
+        "Pending Approval",
+        "Approved",
+        "Rejected",
+        "Cancelled"
+      ]
+    }
+  ]
+}

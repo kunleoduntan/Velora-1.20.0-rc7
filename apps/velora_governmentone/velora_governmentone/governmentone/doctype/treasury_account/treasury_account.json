@@ -1,0 +1,106 @@
+{
+ "name": "Treasury Account",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "account",
+   "label": "Native Bank or Cash Account",
+   "fieldtype": "Link",
+   "options": "Account",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "account_role",
+   "label": "Treasury Role",
+   "fieldtype": "Select",
+   "options": [
+    "Main",
+    "Collection",
+    "Sub-account",
+    "Other"
+   ],
+   "required": true,
+   "default": "Collection",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "mda",
+   "label": "Restricted MDA",
+   "fieldtype": "Link",
+   "options": "MDA"
+  },
+  {
+   "fieldname": "fund",
+   "label": "Restricted Fund",
+   "fieldtype": "Link",
+   "options": "Fund"
+  },
+  {
+   "fieldname": "active",
+   "label": "Active",
+   "fieldtype": "Check",
+   "default": 1,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "allow_overdrawn",
+   "label": "Allow Overdrawn",
+   "fieldtype": "Check",
+   "default": 0
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Text"
+  }
+ ],
+ "track_changes": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Revenue And Treasury User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Revenue And Treasury Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "is_submittable": false,
+ "autoname": "field:account"
+}

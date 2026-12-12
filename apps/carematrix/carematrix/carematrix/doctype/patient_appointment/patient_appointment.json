@@ -1,0 +1,592 @@
+{
+ "name": "Patient Appointment",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "appointment_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Appointment Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_mobile",
+   "fieldtype": "Data",
+   "label": "Mobile",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "appointment_date",
+   "fieldtype": "Date",
+   "label": "Appointment Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "appointment_time",
+   "fieldtype": "Data",
+   "label": "Appointment Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "label": "Duration (minutes)"
+  },
+  {
+   "fieldname": "appointment_type",
+   "fieldtype": "Select",
+   "label": "Appointment Type",
+   "options": [
+    "New Patient",
+    "Follow-up",
+    "Routine Check-up",
+    "Urgent",
+    "Telehealth"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "Confirmed",
+    "Checked In",
+    "In Progress",
+    "Completed",
+    "Cancelled",
+    "No Show"
+   ],
+   "required": true,
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Scheduled"
+  },
+  {
+   "fieldname": "practitioner_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Practitioner & Department"
+  },
+  {
+   "fieldname": "practitioner_section",
+   "fieldtype": "Section Break",
+   "label": "Practitioner Information"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "service_unit",
+   "fieldtype": "Link",
+   "label": "Service Unit",
+   "options": "Healthcare Service Unit"
+  },
+  {
+   "fieldname": "appointment_for",
+   "fieldtype": "Data",
+   "label": "Appointment For"
+  },
+  {
+   "fieldname": "referring_practitioner",
+   "fieldtype": "Link",
+   "label": "Referring Practitioner",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "visit_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Visit Details"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Visit Information"
+  },
+  {
+   "fieldname": "reason_for_visit",
+   "fieldtype": "Text",
+   "label": "Reason for Visit"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "payment_section",
+   "fieldtype": "Section Break",
+   "label": "Payment Information"
+  },
+  {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Select",
+   "label": "Mode of Payment",
+   "options": [
+    "Cash",
+    "Bank Transfer",
+    "Cheque",
+    "Card",
+    "Mobile Money",
+    "Direct Debit",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Currency",
+   "label": "Paid Amount",
+   "read_only": true
+  },
+  {
+   "fieldname": "billing_status",
+   "fieldtype": "Select",
+   "label": "Billing Status",
+   "options": [
+    "Unpaid",
+    "Partially Paid",
+    "Paid"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "confirmation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Confirmation & Reminders"
+  },
+  {
+   "fieldname": "confirmation_section",
+   "fieldtype": "Section Break",
+   "label": "Appointment Confirmation"
+  },
+  {
+   "fieldname": "confirmed",
+   "fieldtype": "Check",
+   "label": "Confirmed",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "confirmation_date",
+   "fieldtype": "Datetime",
+   "label": "Confirmation Date"
+  },
+  {
+   "fieldname": "confirmed_by",
+   "fieldtype": "Data",
+   "label": "Confirmed By"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reminder_sent",
+   "fieldtype": "Check",
+   "label": "Reminder Sent",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "reminder_sent_date",
+   "fieldtype": "Datetime",
+   "label": "Reminder Sent Date"
+  },
+  {
+   "fieldname": "cancellation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Cancellation & No Show"
+  },
+  {
+   "fieldname": "cancellation_section",
+   "fieldtype": "Section Break",
+   "label": "Cancellation Details"
+  },
+  {
+   "fieldname": "cancelled",
+   "fieldtype": "Check",
+   "label": "Cancelled",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "cancellation_reason",
+   "fieldtype": "Text",
+   "label": "Cancellation Reason"
+  },
+  {
+   "fieldname": "cancelled_by",
+   "fieldtype": "Data",
+   "label": "Cancelled By"
+  },
+  {
+   "fieldname": "cancellation_date",
+   "fieldtype": "Datetime",
+   "label": "Cancellation Date"
+  },
+  {
+   "fieldname": "no_show_section",
+   "fieldtype": "Section Break",
+   "label": "No Show Information"
+  },
+  {
+   "fieldname": "no_show",
+   "fieldtype": "Check",
+   "label": "No Show",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "no_show_notes",
+   "fieldtype": "Text",
+   "label": "No Show Notes"
+  },
+  {
+   "fieldname": "appointment_deposit_section",
+   "fieldtype": "Section Break",
+   "label": "Appointment Deposit"
+  },
+  {
+   "fieldname": "deposit_required",
+   "fieldtype": "Currency",
+   "label": "Deposit Required",
+   "read_only": true
+  },
+  {
+   "fieldname": "deposit_paid",
+   "fieldtype": "Currency",
+   "label": "Deposit Paid",
+   "read_only": true
+  },
+  {
+   "fieldname": "deposit_status",
+   "fieldtype": "Select",
+   "label": "Deposit",
+   "options": [
+    "Not Required",
+    "Outstanding",
+    "Paid",
+    "Waived"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "time_fee_section",
+   "fieldtype": "Section Break",
+   "label": "Time & Fee"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Data",
+   "label": "Ends",
+   "read_only": true
+  },
+  {
+   "fieldname": "appointment_fee",
+   "fieldtype": "Currency",
+   "label": "Fee",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_provider",
+   "fieldtype": "Data",
+   "label": "Insurer",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_policy_number",
+   "fieldtype": "Data",
+   "label": "Policy No.",
+   "read_only": true
+  },
+  {
+   "fieldname": "check_in_time",
+   "fieldtype": "Datetime",
+   "label": "Checked In",
+   "read_only": true
+  },
+  {
+   "fieldname": "queue_number",
+   "fieldtype": "Int",
+   "label": "Queue No.",
+   "read_only": true
+  },
+  {
+   "fieldname": "rescheduled_from",
+   "fieldtype": "Link",
+   "label": "Rescheduled From",
+   "options": "Patient Appointment",
+   "read_only": true
+  },
+  {
+   "fieldname": "late_cancellation",
+   "fieldtype": "Check",
+   "label": "Late Cancellation",
+   "read_only": true
+  },
+  {
+   "fieldname": "overbooking_section",
+   "fieldtype": "Section Break",
+   "label": "Booking Outside Working Hours"
+  },
+  {
+   "fieldname": "overbooked",
+   "fieldtype": "Check",
+   "label": "Overbooked / Outside Working Hours",
+   "description": "Needs a reason and a doctor or administrator's approval"
+  },
+  {
+   "fieldname": "override_reason",
+   "fieldtype": "Text",
+   "label": "Reason",
+   "depends_on": "overbooked",
+   "mandatory_depends_on": "overbooked"
+  },
+  {
+   "fieldname": "override_approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By",
+   "depends_on": "overbooked"
+  },
+  {
+   "fieldname": "appt_deposit_waiver_section",
+   "fieldtype": "Section Break",
+   "label": "Deposit Waiver"
+  },
+  {
+   "fieldname": "deposit_waived",
+   "fieldtype": "Check",
+   "label": "Waive the Deposit"
+  },
+  {
+   "fieldname": "deposit_waiver_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Waiving",
+   "depends_on": "deposit_waived",
+   "mandatory_depends_on": "deposit_waived"
+  },
+  {
+   "fieldname": "deposit_waiver_approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By",
+   "depends_on": "deposit_waived"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:APT-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Front Desk Register Book User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Register Book Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

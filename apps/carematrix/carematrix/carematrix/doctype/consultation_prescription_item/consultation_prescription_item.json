@@ -1,0 +1,98 @@
+{
+ "name": "Consultation Prescription Item",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "medication",
+   "fieldtype": "Link",
+   "label": "Medication",
+   "options": "Healthcare Medication",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "medication_name",
+   "fieldtype": "Data",
+   "label": "Medication Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "dosage",
+   "fieldtype": "Data",
+   "label": "Dosage",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "dosage_form",
+   "fieldtype": "Link",
+   "label": "Form",
+   "options": "Dosage Form"
+  },
+  {
+   "fieldname": "route",
+   "fieldtype": "Link",
+   "label": "Route",
+   "options": "Route of Administration",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Data",
+   "label": "Frequency",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "label": "Duration"
+  },
+  {
+   "fieldname": "duration_unit",
+   "fieldtype": "Select",
+   "label": "Unit",
+   "options": [
+    "Days",
+    "Weeks",
+    "Months"
+   ]
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "label": "Quantity"
+  },
+  {
+   "fieldname": "refills",
+   "fieldtype": "Int",
+   "label": "Refills Allowed"
+  },
+  {
+   "fieldname": "instructions",
+   "fieldtype": "Text",
+   "label": "Patient Instructions"
+  },
+  {
+   "fieldname": "indication",
+   "fieldtype": "Data",
+   "label": "Indication"
+  },
+  {
+   "fieldname": "order_created",
+   "fieldtype": "Check",
+   "label": "Prescribed",
+   "read_only": true
+  },
+  {
+   "fieldname": "prescription",
+   "fieldtype": "Data",
+   "label": "Prescription",
+   "read_only": 1
+  }
+ ],
+ "istable": true,
+ "sort_field": "modified",
+ "sort_order": "desc"
+}

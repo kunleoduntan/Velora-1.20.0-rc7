@@ -1,0 +1,14 @@
+{
+  "name": "PMS Cash Session Reviews",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Cash Session Review",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

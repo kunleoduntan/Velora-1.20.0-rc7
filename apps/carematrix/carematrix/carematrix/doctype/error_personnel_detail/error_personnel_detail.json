@@ -1,0 +1,59 @@
+{
+  "name": "Error Personnel Detail",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "staff_name",
+      "fieldtype": "Link",
+      "label": "Staff Name",
+      "options": "Healthcare Practitioner",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "full_name",
+      "fieldtype": "Data",
+      "label": "Full Name",
+      "read_only": true,
+      "in_list_view": true,
+      "fetch_from": "staff_name.full_name"
+    },
+    {
+      "fieldname": "role",
+      "fieldtype": "Data",
+      "label": "Role / Title",
+      "read_only": true,
+      "in_list_view": true,
+      "fetch_from": "staff_name.designation"
+    },
+    {
+      "fieldname": "involvement_type",
+      "fieldtype": "Select",
+      "label": "Involvement Type",
+      "options": [
+        "Directly Involved",
+        "Witness",
+        "Supervisor",
+        "Manager",
+        "Investigator",
+        "Consultant"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "department",
+      "fieldtype": "Link",
+      "label": "Department",
+      "options": "Medical Department",
+      "fetch_from": "staff_name.department"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

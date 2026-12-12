@@ -1,0 +1,606 @@
+{
+ "name": "Lab Sample Collection",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "collection_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Collection Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "collection_date",
+   "fieldtype": "Date",
+   "label": "Collection Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "collection_time",
+   "fieldtype": "Data",
+   "label": "Collection Time",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "collection_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "Collected",
+    "Rejected",
+    "Transported",
+    "Received at Lab"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Scheduled"
+  },
+  {
+   "fieldname": "request_section",
+   "fieldtype": "Section Break",
+   "label": "Request Information"
+  },
+  {
+   "fieldname": "lab_request",
+   "fieldtype": "Link",
+   "label": "Lab Request",
+   "options": "Lab Test Request",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "requesting_practitioner",
+   "fieldtype": "Link",
+   "label": "Requesting Practitioner",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Routine",
+    "Urgent",
+    "STAT",
+    "ASAP"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "samples_tab",
+   "fieldtype": "Tab Break",
+   "label": "Samples"
+  },
+  {
+   "fieldname": "samples_section",
+   "fieldtype": "Section Break",
+   "label": "Samples Collected"
+  },
+  {
+   "fieldname": "samples_collected",
+   "fieldtype": "Table",
+   "label": "Samples Collected",
+   "options": "Lab Sample Item",
+   "required": true
+  },
+  {
+   "fieldname": "collection_details_section",
+   "fieldtype": "Section Break",
+   "label": "Collection Details"
+  },
+  {
+   "fieldname": "collected_by",
+   "fieldtype": "Link",
+   "label": "Collected By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "collection_method",
+   "fieldtype": "Select",
+   "label": "Collection Method",
+   "options": [
+    "Venipuncture",
+    "Capillary",
+    "Arterial",
+    "Midstream Urine",
+    "Catheter",
+    "Swab",
+    "Biopsy",
+    "Aspiration",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "collection_site",
+   "fieldtype": "Data",
+   "label": "Collection Site"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fasting_status",
+   "fieldtype": "Select",
+   "label": "Fasting Status",
+   "options": [
+    "Fasting",
+    "Non-Fasting",
+    "Unknown"
+   ]
+  },
+  {
+   "fieldname": "patient_condition",
+   "fieldtype": "Select",
+   "label": "Patient Condition",
+   "options": [
+    "Cooperative",
+    "Anxious",
+    "Uncooperative",
+    "Unconscious",
+    "Pediatric"
+   ]
+  },
+  {
+   "fieldname": "patient_preparation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Preparation"
+  },
+  {
+   "fieldname": "preparation_section",
+   "fieldtype": "Section Break",
+   "label": "Preparation Status"
+  },
+  {
+   "fieldname": "patient_prepared",
+   "fieldtype": "Check",
+   "label": "Patient Prepared as Required",
+   "default": 0
+  },
+  {
+   "fieldname": "preparation_notes",
+   "fieldtype": "Text",
+   "label": "Preparation Notes"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "complications_during_collection",
+   "fieldtype": "Check",
+   "label": "Complications During Collection",
+   "default": 0
+  },
+  {
+   "fieldname": "complication_details",
+   "fieldtype": "Text",
+   "label": "Complication Details"
+  },
+  {
+   "fieldname": "sample_quality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sample Quality"
+  },
+  {
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Quality Assessment"
+  },
+  {
+   "fieldname": "sample_quality",
+   "fieldtype": "Select",
+   "label": "Sample Quality",
+   "options": [
+    "Acceptable",
+    "Hemolyzed",
+    "Lipemic",
+    "Icteric",
+    "Clotted",
+    "Insufficient",
+    "Contaminated"
+   ]
+  },
+  {
+   "fieldname": "sample_adequate",
+   "fieldtype": "Check",
+   "label": "Sample Adequate",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rejection_reason",
+   "fieldtype": "Select",
+   "label": "Rejection Reason",
+   "options": [
+    "Hemolyzed",
+    "Clotted",
+    "Insufficient Volume",
+    "Unlabeled",
+    "Incorrect Container",
+    "Expired",
+    "Contaminated"
+   ]
+  },
+  {
+   "fieldname": "quality_notes",
+   "fieldtype": "Text",
+   "label": "Quality Notes"
+  },
+  {
+   "fieldname": "labeling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Labeling"
+  },
+  {
+   "fieldname": "labeling_section",
+   "fieldtype": "Section Break",
+   "label": "Sample Labeling"
+  },
+  {
+   "fieldname": "sample_labeled",
+   "fieldtype": "Check",
+   "label": "Sample Properly Labeled",
+   "default": 0
+  },
+  {
+   "fieldname": "barcode_applied",
+   "fieldtype": "Check",
+   "label": "Barcode Applied",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sample_id",
+   "fieldtype": "Data",
+   "label": "Sample ID"
+  },
+  {
+   "fieldname": "requisition_number",
+   "fieldtype": "Data",
+   "label": "Requisition Number"
+  },
+  {
+   "fieldname": "transport_tab",
+   "fieldtype": "Tab Break",
+   "label": "Transport"
+  },
+  {
+   "fieldname": "transport_section",
+   "fieldtype": "Section Break",
+   "label": "Transport Details"
+  },
+  {
+   "fieldname": "transport_required",
+   "fieldtype": "Check",
+   "label": "Transport Required",
+   "default": 0
+  },
+  {
+   "fieldname": "transport_method",
+   "fieldtype": "Select",
+   "label": "Transport Method",
+   "options": [
+    "Hand Delivery",
+    "Pneumatic Tube",
+    "Courier",
+    "Biohazard Transport"
+   ]
+  },
+  {
+   "fieldname": "transport_temperature",
+   "fieldtype": "Select",
+   "label": "Transport Temperature",
+   "options": [
+    "Room Temperature",
+    "Refrigerated",
+    "Frozen",
+    "On Ice"
+   ]
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transported_by",
+   "fieldtype": "Data",
+   "label": "Transported By"
+  },
+  {
+   "fieldname": "transport_time",
+   "fieldtype": "Datetime",
+   "label": "Transport Time"
+  },
+  {
+   "fieldname": "received_tab",
+   "fieldtype": "Tab Break",
+   "label": "Lab Receipt"
+  },
+  {
+   "fieldname": "received_section",
+   "fieldtype": "Section Break",
+   "label": "Receipt at Laboratory"
+  },
+  {
+   "fieldname": "received_at_lab",
+   "fieldtype": "Check",
+   "label": "Received at Lab",
+   "default": 0
+  },
+  {
+   "fieldname": "received_by",
+   "fieldtype": "Data",
+   "label": "Received By"
+  },
+  {
+   "fieldname": "received_time",
+   "fieldtype": "Datetime",
+   "label": "Received Time"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sample_condition_on_receipt",
+   "fieldtype": "Select",
+   "label": "Sample Condition on Receipt",
+   "options": [
+    "Good",
+    "Acceptable",
+    "Compromised",
+    "Rejected"
+   ]
+  },
+  {
+   "fieldname": "receipt_notes",
+   "fieldtype": "Text",
+   "label": "Receipt Notes"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "collection_notes",
+   "fieldtype": "Text",
+   "label": "Collection Notes"
+  },
+  {
+   "fieldname": "special_observations",
+   "fieldtype": "Text",
+   "label": "Special Observations"
+  },
+  {
+   "fieldname": "receipt_review_section",
+   "fieldtype": "Section Break",
+   "label": "Receipt Review"
+  },
+  {
+   "fieldname": "transit_time_minutes",
+   "fieldtype": "Float",
+   "label": "Transit Time (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_review",
+   "fieldtype": "Check",
+   "label": "Needs Review",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "patient_details_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient_blood_group",
+   "fieldtype": "Data",
+   "label": "Blood Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "destination_section",
+   "fieldtype": "Section Break",
+   "label": "Destination"
+  },
+  {
+   "fieldname": "destination_partner",
+   "fieldtype": "Link",
+   "label": "Sent To (partner laboratory)",
+   "options": "Partner Facility",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:SAMP-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

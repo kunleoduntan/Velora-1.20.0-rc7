@@ -1,0 +1,33 @@
+{
+  "name": "PMS Event Commercial Register",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Hospitality Property",
+  "roles": [
+    "PMSOne Manager",
+    "PMSOne Front Desk",
+    "PMSOne Auditor"
+  ],
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Hospitality Property",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "label": "From Date",
+      "required": true
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "label": "To Date (Exclusive)",
+      "required": true
+    }
+  ]
+}

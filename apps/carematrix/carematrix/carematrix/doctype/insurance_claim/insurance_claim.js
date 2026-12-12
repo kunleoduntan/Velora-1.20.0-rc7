@@ -1,0 +1,1 @@
+(function(){velora.ui.form.on('Insurance Claim',{refresh(frm){if(velora.calc.draft(frm,'Insurance Claim'))frm.set_intro('Claim amounts are a draft preview. HMO decisions, source reconciliation and settlement are validated on the server.');}});})();

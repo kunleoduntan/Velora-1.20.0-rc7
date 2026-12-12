@@ -1,0 +1,202 @@
+{
+ "name": "Operational Meter Point",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Operational metering point configuration across upstream, midstream and downstream facilities.",
+ "fields": [
+  {
+   "fieldname": "meter_code",
+   "label": "Meter Code",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "meter_name",
+   "label": "Meter Name",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Operational Facility",
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "meter_category",
+   "label": "Meter Category",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Flow Meter\nTank Gauge\nMass Meter\nPressure Meter\nTemperature Meter\nOther",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measurement_unit",
+   "label": "Measurement Unit",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "m3\nlitre\nbarrel\nMT\nkg\nSCF\nMMBtu\nOther",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "meter_location",
+   "label": "Measurement Location",
+   "fieldtype": "Data",
+   "required": false
+  },
+  {
+   "fieldname": "equipment_reference",
+   "label": "Equipment Reference",
+   "fieldtype": "Data",
+   "required": false
+  },
+  {
+   "fieldname": "operational_status",
+   "label": "Operational Status",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Active\nStandby\nUnder Maintenance\nOut of Service",
+   "in_list_view": true,
+   "default": "Active"
+  },
+  {
+   "fieldname": "rollover_value",
+   "label": "Meter Rollover Value",
+   "fieldtype": "Float",
+   "required": false
+  },
+  {
+   "fieldname": "last_verified_date",
+   "label": "Last Verified Date",
+   "fieldtype": "Date",
+   "required": false
+  },
+  {
+   "fieldname": "verification_due_date",
+   "label": "Verification Due Date",
+   "fieldtype": "Date",
+   "required": false
+  },
+  {
+   "fieldname": "calibration_reference",
+   "label": "Calibration / Proving Reference",
+   "fieldtype": "Data",
+   "required": false
+  },
+  {
+   "fieldname": "remarks",
+   "label": "Remarks",
+   "fieldtype": "Text",
+   "required": false
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Depot Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "submit": true
+  },
+  {
+   "role": "Terminal Operator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "import": true,
+   "submit": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Measurement & Product Quality Meter Calibration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Measurement & Product Quality Meter Calibration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Measurement & Product Quality Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Measurement & Product Quality Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "field:meter_code",
+ "title_field": "meter_name"
+}

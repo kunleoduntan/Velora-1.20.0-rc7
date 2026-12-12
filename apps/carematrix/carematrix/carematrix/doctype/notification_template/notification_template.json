@@ -1,0 +1,460 @@
+{
+ "name": "Notification Template",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "template_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Template Details"
+  },
+  {
+   "fieldname": "template_section",
+   "fieldtype": "Section Break",
+   "label": "Template Information"
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "label": "Template Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "template_code",
+   "fieldtype": "Data",
+   "label": "Template Code",
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "template_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Appointment",
+    "Lab Result",
+    "Medication",
+    "Billing",
+    "Admission",
+    "Discharge",
+    "Emergency",
+    "General"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "notification_type",
+   "fieldtype": "Select",
+   "label": "Notification Type",
+   "options": [
+    "Informational",
+    "Reminder",
+    "Alert",
+    "Confirmation",
+    "Action Required"
+   ]
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "content_tab",
+   "fieldtype": "Tab Break",
+   "label": "Content"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "Template Content"
+  },
+  {
+   "fieldname": "subject_template",
+   "fieldtype": "Data",
+   "label": "Subject Template",
+   "required": true
+  },
+  {
+   "fieldname": "message_template",
+   "fieldtype": "Text",
+   "label": "Message Template",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sms_template",
+   "fieldtype": "Text",
+   "label": "SMS Template (160 characters)"
+  },
+  {
+   "fieldname": "email_template",
+   "fieldtype": "Text",
+   "label": "Email Template (HTML)"
+  },
+  {
+   "fieldname": "variables_tab",
+   "fieldtype": "Tab Break",
+   "label": "Variables"
+  },
+  {
+   "fieldname": "variables_section",
+   "fieldtype": "Section Break",
+   "label": "Template Variables"
+  },
+  {
+   "fieldname": "available_variables",
+   "fieldtype": "Text",
+   "label": "Available Variables"
+  },
+  {
+   "fieldname": "variable_instructions",
+   "fieldtype": "Text",
+   "label": "Variable Usage Instructions"
+  },
+  {
+   "fieldname": "channel_tab",
+   "fieldtype": "Tab Break",
+   "label": "Channels"
+  },
+  {
+   "fieldname": "channel_section",
+   "fieldtype": "Section Break",
+   "label": "Notification Channels"
+  },
+  {
+   "fieldname": "enable_email",
+   "fieldtype": "Check",
+   "label": "Enable Email",
+   "default": 0
+  },
+  {
+   "fieldname": "enable_sms",
+   "fieldtype": "Check",
+   "label": "Enable SMS",
+   "default": 0
+  },
+  {
+   "fieldname": "enable_push_notification",
+   "fieldtype": "Check",
+   "label": "Enable Push Notification",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "enable_in_app",
+   "fieldtype": "Check",
+   "label": "Enable In-App Notification",
+   "default": 0
+  },
+  {
+   "fieldname": "enable_whatsapp",
+   "fieldtype": "Check",
+   "label": "Enable WhatsApp",
+   "default": 0
+  },
+  {
+   "fieldname": "trigger_tab",
+   "fieldtype": "Tab Break",
+   "label": "Trigger"
+  },
+  {
+   "fieldname": "trigger_section",
+   "fieldtype": "Section Break",
+   "label": "Trigger Settings"
+  },
+  {
+   "fieldname": "trigger_event",
+   "fieldtype": "Select",
+   "label": "Trigger Event",
+   "options": [
+    "Appointment Booked",
+    "Appointment Reminder",
+    "Lab Result Ready",
+    "Prescription Ready",
+    "Billing Statement",
+    "Admission",
+    "Discharge",
+    "Manual"
+   ]
+  },
+  {
+   "fieldname": "trigger_condition",
+   "fieldtype": "Text",
+   "label": "Trigger Condition"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "auto_send",
+   "fieldtype": "Check",
+   "label": "Auto Send on Trigger",
+   "default": 0
+  },
+  {
+   "fieldname": "send_delay",
+   "fieldtype": "Int",
+   "label": "Send Delay (minutes)"
+  },
+  {
+   "fieldname": "recipients_tab",
+   "fieldtype": "Tab Break",
+   "label": "Recipients"
+  },
+  {
+   "fieldname": "recipients_section",
+   "fieldtype": "Section Break",
+   "label": "Default Recipients"
+  },
+  {
+   "fieldname": "default_recipients",
+   "fieldtype": "Select",
+   "label": "Default Recipients",
+   "options": [
+    "Patient",
+    "Practitioner",
+    "Department",
+    "Custom"
+   ]
+  },
+  {
+   "fieldname": "recipient_type",
+   "fieldtype": "Data",
+   "label": "Recipient Type"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cc_recipients",
+   "fieldtype": "Text",
+   "label": "CC Recipients"
+  },
+  {
+   "fieldname": "bcc_recipients",
+   "fieldtype": "Text",
+   "label": "BCC Recipients"
+  },
+  {
+   "fieldname": "scheduling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scheduling"
+  },
+  {
+   "fieldname": "scheduling_section",
+   "fieldtype": "Section Break",
+   "label": "Schedule Settings"
+  },
+  {
+   "fieldname": "schedule_enabled",
+   "fieldtype": "Check",
+   "label": "Schedule Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "schedule_time",
+   "fieldtype": "Data",
+   "label": "Schedule Time"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "schedule_frequency",
+   "fieldtype": "Select",
+   "label": "Schedule Frequency",
+   "options": [
+    "Daily",
+    "Weekly",
+    "Monthly",
+    "Custom"
+   ]
+  },
+  {
+   "fieldname": "schedule_days",
+   "fieldtype": "Data",
+   "label": "Schedule Days"
+  },
+  {
+   "fieldname": "branding_tab",
+   "fieldtype": "Tab Break",
+   "label": "Branding"
+  },
+  {
+   "fieldname": "branding_section",
+   "fieldtype": "Section Break",
+   "label": "Branding & Formatting"
+  },
+  {
+   "fieldname": "use_branding",
+   "fieldtype": "Check",
+   "label": "Use Hospital Branding",
+   "default": 0
+  },
+  {
+   "fieldname": "header_image",
+   "fieldtype": "Data",
+   "label": "Header Image"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "footer_text",
+   "fieldtype": "Text",
+   "label": "Footer Text"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Text",
+   "label": "Signature"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Template Notes"
+  },
+  {
+   "fieldname": "template_notes",
+   "fieldtype": "Text",
+   "label": "Template Notes"
+  },
+  {
+   "fieldname": "usage_instructions",
+   "fieldtype": "Text",
+   "label": "Usage Instructions"
+  }
+ ],
+ "autoname": "field:template_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Analytics & Administration Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Analytics & Administration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Analytics & Administration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

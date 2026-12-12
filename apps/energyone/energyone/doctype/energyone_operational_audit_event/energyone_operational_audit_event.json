@@ -1,0 +1,133 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Operational Audit Event",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Immutable audit event with redaction and integrity hash metadata.",
+ "fields": [
+  {
+   "fieldname": "event_key",
+   "label": "Event Key",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "event_time",
+   "label": "Event Time",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "actor_reference",
+   "label": "Actor Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "action_type",
+   "label": "Action Type",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "subject_doctype",
+   "label": "Subject DocType",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "subject_reference",
+   "label": "Subject Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "source_module",
+   "label": "Source Module",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "correlation_id",
+   "label": "Correlation ID",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "before_snapshot_json",
+   "label": "Before Snapshot JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "after_snapshot_json",
+   "label": "After Snapshot JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "redacted_fields_json",
+   "label": "Redacted Fields JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "event_summary",
+   "label": "Event Summary",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "integrity_hash",
+   "label": "Integrity Hash",
+   "fieldtype": "Data",
+   "reqd": 1
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 0,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 0,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

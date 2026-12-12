@@ -1,0 +1,57 @@
+{
+  "name": "Defibrillation Event Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "shock_number",
+      "fieldtype": "Int",
+      "label": "Shock Number",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "shock_time",
+      "fieldtype": "Data",
+      "label": "Shock Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "energy_joules",
+      "fieldtype": "Int",
+      "label": "Energy (Joules)",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rhythm_before",
+      "fieldtype": "Select",
+      "label": "Rhythm Before",
+      "options": [
+        "VF",
+        "VT",
+        "PEA",
+        "Asystole",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rhythm_after",
+      "fieldtype": "Select",
+      "label": "Rhythm After",
+      "options": [
+        "VF",
+        "VT",
+        "PEA",
+        "Asystole",
+        "Sinus Rhythm",
+        "Other"
+      ],
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

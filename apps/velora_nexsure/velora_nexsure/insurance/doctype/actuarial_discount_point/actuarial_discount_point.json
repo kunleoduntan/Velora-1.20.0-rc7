@@ -1,0 +1,23 @@
+{
+  "name": "Actuarial Discount Point",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "year",
+      "label": "Year",
+      "fieldtype": "Int",
+      "required": true
+    },
+    {
+      "fieldname": "spot_rate_percent",
+      "label": "Spot Rate Percent",
+      "fieldtype": "Float",
+      "required": true
+    }
+  ],
+  "permissions": []
+}

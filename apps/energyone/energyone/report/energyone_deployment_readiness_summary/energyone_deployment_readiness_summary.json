@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "EnergyOne Deployment Readiness Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Deployment Readiness Check",
+  "description": "Batch 35 readiness summary",
+  "type": "summary",
+  "group_by": [
+    "check_category",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

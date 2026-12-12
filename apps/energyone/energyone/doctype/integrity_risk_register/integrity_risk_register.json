@@ -1,0 +1,105 @@
+{
+ "name": "Integrity Risk Register",
+ "module": "EnergyOne",
+ "description": "Operational integrity risk register; does not create ERP financial risk or asset records.",
+ "track_changes": true,
+ "autoname": "series:IRR-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "risk_title",
+   "label": "Risk Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "integrity_profile",
+   "label": "Integrity Profile",
+   "fieldtype": "Link",
+   "options": "Operational Integrity Profile"
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "risk_category",
+   "label": "Risk Category",
+   "fieldtype": "Select",
+   "options": "Corrosion\nPressure\nStructural\nElectrical\nMechanical\nProcess Safety\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "risk_description",
+   "label": "Risk Description",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "risk_band",
+   "label": "Risk Band",
+   "fieldtype": "Select",
+   "options": "Low\nMedium\nHigh\nExtreme",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "risk_owner",
+   "label": "Risk Owner",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "mitigation_plan",
+   "label": "Mitigation Plan",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "review_date",
+   "label": "Review Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Open\nMitigating\nAccepted\nClosed",
+   "required": true,
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

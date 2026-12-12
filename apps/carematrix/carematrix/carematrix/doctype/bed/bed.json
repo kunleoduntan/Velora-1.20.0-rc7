@@ -1,0 +1,423 @@
+{
+ "name": "Bed",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "bed_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Bed Details"
+  },
+  {
+   "fieldname": "bed_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "bed_id",
+   "fieldtype": "Data",
+   "label": "Bed ID",
+   "unique": true,
+   "in_list_view": true,
+   "description": "Leave blank to auto-generate (BED-0001)"
+  },
+  {
+   "fieldname": "bed_number",
+   "fieldtype": "Data",
+   "label": "Bed Number",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "bed_name",
+   "fieldtype": "Data",
+   "label": "Bed Name"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "room_number",
+   "fieldtype": "Data",
+   "label": "Room Number"
+  },
+  {
+   "fieldname": "bed_type",
+   "fieldtype": "Select",
+   "label": "Bed Type",
+   "options": [
+    "General",
+    "ICU",
+    "HDU",
+    "PICU",
+    "NICU",
+    "Maternity",
+    "Isolation",
+    "Observation"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_available",
+   "fieldtype": "Check",
+   "label": "Available (derived)",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "occupancy_tab",
+   "fieldtype": "Tab Break",
+   "label": "Occupancy"
+  },
+  {
+   "fieldname": "occupancy_section",
+   "fieldtype": "Section Break",
+   "label": "Occupancy Details"
+  },
+  {
+   "fieldname": "occupied",
+   "fieldtype": "Check",
+   "label": "Occupied (derived)",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission",
+   "read_only": true
+  },
+  {
+   "fieldname": "occupied_from",
+   "fieldtype": "Datetime",
+   "label": "Occupied From",
+   "read_only": true
+  },
+  {
+   "fieldname": "expected_release",
+   "fieldtype": "Date",
+   "label": "Expected Release"
+  },
+  {
+   "fieldname": "features_tab",
+   "fieldtype": "Tab Break",
+   "label": "Features"
+  },
+  {
+   "fieldname": "features_section",
+   "fieldtype": "Section Break",
+   "label": "Bed Features"
+  },
+  {
+   "fieldname": "ventilator",
+   "fieldtype": "Check",
+   "label": "Ventilator",
+   "default": 0
+  },
+  {
+   "fieldname": "cardiac_monitor",
+   "fieldtype": "Check",
+   "label": "Cardiac Monitor",
+   "default": 0
+  },
+  {
+   "fieldname": "oxygen_supply",
+   "fieldtype": "Check",
+   "label": "Oxygen Supply",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "suction",
+   "fieldtype": "Check",
+   "label": "Suction",
+   "default": 0
+  },
+  {
+   "fieldname": "iv_pole",
+   "fieldtype": "Check",
+   "label": "IV Pole",
+   "default": 0
+  },
+  {
+   "fieldname": "overbed_table",
+   "fieldtype": "Check",
+   "label": "Overbed Table",
+   "default": 0
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Bed Description"
+  },
+  {
+   "fieldname": "bed_description",
+   "fieldtype": "Text",
+   "label": "Bed Description"
+  },
+  {
+   "fieldname": "status_billing_section",
+   "fieldtype": "Section Break",
+   "label": "Status & Billing"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Available",
+    "Occupied",
+    "Reserved",
+    "Cleaning",
+    "Maintenance",
+    "Out of Service"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Available"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": 1
+  },
+  {
+   "fieldname": "is_isolation",
+   "fieldtype": "Check",
+   "label": "Isolation Bed"
+  },
+  {
+   "fieldname": "daily_rate",
+   "fieldtype": "Currency",
+   "label": "Daily Rate"
+  },
+  {
+   "fieldname": "billing_category",
+   "fieldtype": "Select",
+   "label": "Billing Category",
+   "options": [
+    "Standard",
+    "Private",
+    "Semi-Private",
+    "ICU",
+    "HDU",
+    "Isolation"
+   ]
+  },
+  {
+   "fieldname": "cb_st",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nursing_station",
+   "fieldtype": "Link",
+   "label": "Nursing Station",
+   "options": "Nursing Station"
+  },
+  {
+   "fieldname": "ward_name",
+   "fieldtype": "Data",
+   "label": "Ward Name",
+   "read_only": true,
+   "fetch_from": "ward.ward_name"
+  },
+  {
+   "fieldname": "ward_type",
+   "fieldtype": "Data",
+   "label": "Ward Type",
+   "read_only": true,
+   "fetch_from": "ward.ward_type"
+  },
+  {
+   "fieldname": "floor",
+   "fieldtype": "Data",
+   "label": "Floor",
+   "read_only": true,
+   "fetch_from": "ward.floor"
+  },
+  {
+   "fieldname": "full_bed_number",
+   "fieldtype": "Data",
+   "label": "Full Bed Number",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_discharge_datetime",
+   "fieldtype": "Datetime",
+   "label": "Last Vacated",
+   "read_only": true
+  },
+  {
+   "fieldname": "cleaning_maintenance_section",
+   "fieldtype": "Section Break",
+   "label": "Cleaning & Maintenance"
+  },
+  {
+   "fieldname": "last_cleaned",
+   "fieldtype": "Datetime",
+   "label": "Last Cleaned"
+  },
+  {
+   "fieldname": "cleaned_by",
+   "fieldtype": "Data",
+   "label": "Cleaned By"
+  },
+  {
+   "fieldname": "maintenance_required",
+   "fieldtype": "Check",
+   "label": "Maintenance Required"
+  },
+  {
+   "fieldname": "maintenance_notes",
+   "fieldtype": "Text",
+   "label": "Maintenance Notes",
+   "depends_on": "maintenance_required"
+  }
+ ],
+ "autoname": "field:bed_id",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

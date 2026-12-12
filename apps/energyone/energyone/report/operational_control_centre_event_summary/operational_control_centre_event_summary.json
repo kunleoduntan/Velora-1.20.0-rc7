@@ -1,0 +1,14 @@
+{
+  "doctype": "Report",
+  "name": "Operational Control Centre Event Summary",
+  "report_name": "Operational Control Centre Event Summary",
+  "ref_doctype": "Operational Control Centre Event",
+  "report_type": "Script Report",
+  "is_standard": "Yes",
+  "module": "EnergyOne",
+  "roles": [
+    "EnergyOne Manager",
+    "EnergyOne Operator",
+    "System Manager"
+  ]
+}

@@ -1,0 +1,22 @@
+<div style="font-family: Arial, sans-serif; font-size: 13px; color: #111;">
+  {%- set hospital = frappe.db.get_value("CareMatrix Settings", "CareMatrix Settings", "hospital_name") or "" -%}
+  <div style="border-bottom: 3px solid #1d4ed8; padding-bottom: 8px; margin-bottom: 14px;">
+    <div style="font-size: 20px; font-weight: 700; color: #1d4ed8;">{{ hospital }}</div>
+    <div style="font-size: 15px; letter-spacing: .08em; margin-top: 2px;">PATIENT RECORD CARD</div>
+  </div>
+  <table style="width:100%; margin-bottom: 12px;"><tr>
+    <td style="vertical-align: top; width: 55%;"><b>Name:</b> {{ doc.patient_name }}<br><b>Hospital no.:</b> {{ doc.patient_id or doc.name }}<br><b>Sex:</b> {{ doc.gender }}<br>
+      <b>Date of birth:</b> {{ formatdate(doc.date_of_birth) }}{% if doc.dob_estimated %} (estimated){% endif %}<br><b>Age:</b> {{ doc.age_string or doc.age or "" }}<br><b>Blood group:</b> {{ doc.blood_group or "Not recorded" }}</td>
+    <td style="vertical-align: top;"><b>Mobile:</b> {{ doc.mobile or "" }}<br><b>Phone:</b> {{ doc.phone or "" }}<br><b>Email:</b> {{ doc.email or "" }}<br>
+      <b>Address:</b> {{ [doc.address_line1, doc.address_line2, doc.city, doc.state, doc.country] | select | join(", ") }}<br><b>Registered:</b> {{ formatdate(doc.registration_date) }}</td>
+  </tr></table>
+  <h4 style="margin:14px 0 4px;">Allergies</h4>
+  {% if doc.allergies %}<table style="width:100%; border-collapse: collapse;"><thead><tr style="background:#eef2ff;"><th style="padding:5px; text-align:left;">Allergen</th><th style="padding:5px; text-align:left;">Type</th><th style="padding:5px; text-align:left;">Severity</th><th style="padding:5px; text-align:left;">Reaction</th></tr></thead>
+    <tbody>{% for a in doc.allergies %}<tr style="border-bottom:1px solid #ddd;"><td style="padding:5px;">{{ a.allergen }}</td><td style="padding:5px;">{{ a.allergy_type or "" }}</td><td style="padding:5px;">{{ a.severity or "" }}</td><td style="padding:5px;">{{ a.reaction or "" }}</td></tr>{% endfor %}</tbody></table>
+  {% else %}<p>No known allergies recorded.</p>{% endif %}
+  <h4 style="margin:14px 0 4px;">Emergency contacts</h4>
+  {% if doc.emergency_contacts %}<table style="width:100%; border-collapse: collapse;"><tbody>{% for c in doc.emergency_contacts %}<tr style="border-bottom:1px solid #ddd;"><td style="padding:5px;">{{ c.contact_name }}{% if c.is_primary %} (primary){% endif %}</td><td style="padding:5px;">{{ c.relationship or "" }}</td><td style="padding:5px;">{{ c.phone or "" }}{% if c.alternate_phone %} / {{ c.alternate_phone }}{% endif %}</td></tr>{% endfor %}</tbody></table>
+  {% else %}<p>None recorded.</p>{% endif %}
+  {% if doc.chronic_conditions %}<h4 style="margin:14px 0 4px;">Chronic conditions</h4><p>{{ doc.chronic_conditions|striptags }}</p>{% endif %}
+  <p style="font-size:11px; color:#555; margin-top:18px;">This card is a registration summary. The patient's health folio holds the full record and is available only to authorised clinicians.</p>
+</div>

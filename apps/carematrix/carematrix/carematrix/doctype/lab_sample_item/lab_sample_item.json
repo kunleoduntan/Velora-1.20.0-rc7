@@ -1,0 +1,60 @@
+{
+  "name": "Lab Sample Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "sample_type",
+      "fieldtype": "Link",
+      "label": "Sample Type",
+      "options": "Sample Type",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "container_type",
+      "fieldtype": "Select",
+      "label": "Container",
+      "options": [
+        "Red Top",
+        "Green Top",
+        "Purple Top",
+        "Blue Top",
+        "Gray Top",
+        "Yellow Top",
+        "Plain",
+        "Sterile Container"
+      ]
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Data",
+      "label": "Quantity"
+    },
+    {
+      "fieldname": "collection_site",
+      "fieldtype": "Data",
+      "label": "Collection Site"
+    },
+    {
+      "fieldname": "collected_by",
+      "fieldtype": "Link",
+      "label": "Collected By",
+      "options": "Healthcare Practitioner",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "collection_time",
+      "fieldtype": "Datetime",
+      "label": "Collection Time",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "barcode",
+      "fieldtype": "Data",
+      "label": "Barcode/Label ID"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

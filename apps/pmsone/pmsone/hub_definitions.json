@@ -1,0 +1,354 @@
+[
+ {
+  "id": "front-office",
+  "title": "PMSOne Hospitality Management",
+  "icon": "clock",
+  "blurb": "Front office, hospitality services, operational charges, reconciliation and reporting",
+  "groups": [
+   {
+    "name": "Operations console",
+    "doctypes": [
+     "PMS Operations Console"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Front office",
+    "doctypes": [
+     "Guest Profile",
+     "Reservation",
+     "Check In",
+     "Check Out",
+     "Room Move"
+    ],
+    "reports": [
+     "PMS Room Status",
+     "PMS Reservation Register",
+     "PMS Room Availability"
+    ]
+   },
+   {
+    "name": "Configuration and availability",
+    "doctypes": [
+     "Hospitality Property",
+     "Room Type",
+     "Room",
+     "Rate Plan",
+     "Rate Restriction",
+     "Room Block"
+    ],
+    "reports": [
+     "PMS Current Room Rack"
+    ]
+   },
+   {
+    "name": "Financial operations",
+    "doctypes": [
+     "Hotel Business Date",
+     "Night Audit",
+     "PMS Billing Request",
+     "PMS Invoice Reissue"
+    ],
+    "reports": [
+     "PMS Night Audit Register",
+     "PMS Folio Register",
+     "PMS Billing Reconciliation",
+     "PMS Folio Charge Detail",
+     "PMS Daily Revenue Analysis",
+     "PMS Guest Folio Settlement"
+    ]
+   },
+   {
+    "name": "Front office actions",
+    "doctypes": [
+     "PMS No Show"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Service operations",
+    "doctypes": [
+     "PMS Service Rate",
+     "PMS Service Order"
+    ],
+    "reports": [
+     "PMS Service Activity"
+    ]
+   },
+   {
+    "name": "Housekeeping",
+    "doctypes": [
+     "Housekeeping Task",
+     "Room Inspection"
+    ],
+    "reports": [
+     "PMS Housekeeping Activity"
+    ]
+   },
+   {
+    "name": "Guest services",
+    "doctypes": [
+     "PMS Guest Request"
+    ],
+    "reports": [
+     "PMS Guest Request Queue"
+    ]
+   },
+   {
+    "name": "Events",
+    "doctypes": [
+     "Event Venue",
+     "Event Booking"
+    ],
+    "reports": [
+     "PMS Event Register"
+    ]
+   },
+   {
+    "name": "Restaurant & room service",
+    "doctypes": [
+     "Restaurant Table",
+     "Restaurant Order"
+    ],
+    "reports": [
+     "PMS Restaurant Register"
+    ]
+   },
+   {
+    "name": "Group bookings and extensions",
+    "doctypes": [
+     "PMS Group Reservation",
+     "PMS Stay Extension"
+    ],
+    "reports": [
+     "PMS Stay Extension Register",
+     "PMS Booking Forecast"
+    ]
+   },
+   {
+    "name": "Cash and correction controls",
+    "doctypes": [
+     "PMS Charge Correction",
+     "PMS Guest Deposit",
+     "PMS Cash Receipt Check",
+     "PMS Corporate Billing Instruction"
+    ],
+    "reports": [
+     "PMS Deposit Evidence",
+     "PMS Cash Receipt Variances"
+    ]
+   },
+   {
+    "name": "Kitchen and maintenance",
+    "doctypes": [
+     "PMS Kitchen Ticket",
+     "PMS Room Maintenance",
+     "PMS Maintenance Completion"
+    ],
+    "reports": [
+     "PMS Maintenance Schedule"
+    ]
+   },
+   {
+    "name": "Appointments and channel configuration",
+    "doctypes": [
+     "PMS Service Resource",
+     "PMS Service Appointment",
+     "PMS Channel Mapping"
+    ],
+    "reports": []
+   },
+   {
+    "name": "Kitchen costing and ERP inventory",
+    "doctypes": [
+     "PMS Menu Recipe",
+     "PMS Property Warehouse",
+     "PMS Kitchen Consumption"
+    ],
+    "reports": [
+     "PMS Kitchen Cost Evidence"
+    ]
+   },
+   {
+    "name": "Cash reconciliation evidence",
+    "doctypes": [
+     "PMS Cash Session Review"
+    ],
+    "reports": [
+     "PMS Cash Session Reviews"
+    ]
+   },
+   {
+    "name": "Dining and linen custody",
+    "doctypes": [
+     "PMS Dining Booking",
+     "PMS Linen Dispatch",
+     "PMS Linen Return"
+    ],
+    "reports": [
+     "PMS Linen Custody"
+    ]
+   },
+   {
+    "name": "Guest service completion and security",
+    "doctypes": [
+     "PMS Appointment Fulfilment",
+     "PMS Guest Feedback",
+     "PMS Security Incident"
+    ],
+    "reports": [
+     "PMS Appointment Fulfilment Register"
+    ]
+   },
+   {
+    "name": "Operational controls and migration",
+    "doctypes": [
+     "PMS External Booking Evidence",
+     "PMS Legacy Record Evidence"
+    ],
+    "reports": [
+     "PMS Booking Calendar Detail",
+     "PMS Front Office Exceptions",
+     "PMS External Booking Register"
+    ]
+   },
+   {
+    "name": "Financial and operational closure",
+    "doctypes": [
+     "PMS Split Billing",
+     "PMS Till Opening",
+     "PMS Till Closing",
+     "PMS Kitchen Issue Request",
+     "PMS Guest Request Resolution"
+    ],
+    "reports": [
+     "PMS Split Billing Reconciliation",
+     "PMS Till Reconciliation",
+     "PMS Kitchen Issue Queue",
+     "PMS Guest Resolution Register",
+     "PMS Property Operations Summary"
+    ]
+   },
+   {
+    "name": "Walk-in dining and operational worklists",
+    "doctypes": [
+     "PMS Walk-in Billing"
+    ],
+    "reports": [
+     "PMS Walk-in Billing Reconciliation",
+     "PMS Booking Calendar Matrix",
+     "PMS Kitchen Preparation Queue",
+     "PMS Restaurant Food Cost Analysis"
+    ]
+   },
+   {
+    "name": "Tender and linen cost control",
+    "doctypes": [
+     "PMS Tender Check",
+     "PMS Linen Consumption"
+    ],
+    "reports": [
+     "PMS Tender Reconciliation",
+     "PMS Linen Consumption Cost"
+    ]
+   },
+   {
+    "name": "Revenue assurance",
+    "doctypes": [],
+    "reports": [
+     "PMS Revenue Assurance",
+     "PMS Receipt Coverage"
+    ]
+   },
+   {
+    "name": "Management intelligence",
+    "doctypes": [
+     "PMS Property Cost Centre"
+    ],
+    "reports": [
+     "PMS Property and Room Category Forecast",
+     "PMS ERP Cost Centre Performance"
+    ]
+   },
+   {
+    "name": "Commercial and guest intelligence",
+    "doctypes": [
+     "PMS Corporate Rate Agreement",
+     "PMS Loyalty Programme",
+     "PMS Loyalty Membership",
+     "PMS Guest Preference",
+     "PMS Event Package"
+    ],
+    "reports": [
+     "PMS Repeat Guest History",
+     "PMS Loyalty Recognition",
+     "PMS Event Commercial Register"
+    ]
+   },
+   {
+    "name": "Business insight reports",
+    "doctypes": [],
+    "reports": [
+     "PMS Reservations by Month",
+     "PMS Reservation Value by Property",
+     "PMS Housekeeping by Type"
+    ]
+   }
+  ],
+  "overview": [
+   {
+    "id": "reservations",
+    "kind": "count",
+    "target": "Reservation",
+    "label": "Reservation records"
+   },
+   {
+    "id": "room-records",
+    "kind": "count",
+    "target": "Room",
+    "label": "Room records"
+   },
+   {
+    "id": "guest-request-records",
+    "kind": "count",
+    "target": "PMS Guest Request",
+    "label": "Guest request records"
+   },
+   {
+    "id": "appointment-records",
+    "kind": "metric",
+    "target": "PMS Service Appointment",
+    "label": "Submitted appointments",
+    "operation": "count",
+    "unit": "appointments",
+    "description": "All visible submitted appointment records; not a count of pending services.",
+    "submitted_only": true,
+    "date_field": "appointment_date"
+   },
+   {
+    "id": "booking-calendar",
+    "kind": "report",
+    "target": "PMS Booking Calendar Detail",
+    "label": "Booking calendar detail"
+   },
+   {
+    "id": "front-office-exceptions",
+    "kind": "report",
+    "target": "PMS Front Office Exceptions",
+    "label": "Front office exceptions"
+   },
+   {
+    "id": "booking-forecast",
+    "kind": "report",
+    "target": "PMS Booking Forecast",
+    "label": "Booking forecast"
+   },
+   {
+    "id": "property-operations-summary",
+    "kind": "report",
+    "target": "PMS Property Operations Summary",
+    "label": "Property operations summary"
+   }
+  ]
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Permit to Work - Branded",
+  "doctype": "Permit to Work",
+  "file": "print_formats/permit_to_work.html",
+  "default": true
+ },
+ {
+  "name": "HSE Incident - Branded",
+  "doctype": "HSE Incident",
+  "file": "print_formats/hse_incident.html",
+  "default": true
+ },
+ {
+  "name": "Maintenance Work Order - Branded",
+  "doctype": "Maintenance Work Order",
+  "file": "print_formats/maintenance_work_order.html",
+  "default": true
+ },
+ {
+  "name": "Tank Transfer Operation - Branded",
+  "doctype": "Tank Transfer Operation",
+  "file": "print_formats/tank_transfer_operation.html",
+  "default": true
+ },
+ {
+  "name": "Terminal Loading Operation - Branded",
+  "doctype": "Terminal Loading Operation",
+  "file": "print_formats/terminal_loading_operation.html",
+  "default": true
+ },
+ {
+  "name": "Regulatory Filing - Branded",
+  "doctype": "Regulatory Filing",
+  "file": "print_formats/regulatory_filing.html",
+  "default": true
+ }
+]

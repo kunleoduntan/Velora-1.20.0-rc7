@@ -1,0 +1,163 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Estate Budget",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "estate",
+      "label": "Estate",
+      "fieldtype": "Link",
+      "options": "Estate",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "budget_year",
+      "label": "Budget Year",
+      "fieldtype": "Select",
+      "options": "2024\n2025\n2026\n2027\n2028\n2029\n2030",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\nApproved\nClosed",
+      "default": "Draft",
+      "in_list_view": 1,
+      "read_only": 1
+    },
+    {
+      "fieldname": "service_charge_budget",
+      "label": "Service Charge Budget",
+      "fieldtype": "Link",
+      "options": "Service Charge Budget",
+      "description": "Rolls that budget's total into Total Expense Budget below"
+    },
+    {
+      "fieldname": "section_break_revenue",
+      "label": "Revenue Projections (NGN)",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "projected_rent_income",
+      "label": "Projected Rent Income",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "projected_sales_income",
+      "label": "Projected Sales Income",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "other_income",
+      "label": "Other Income",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "total_revenue_budget",
+      "label": "Total Revenue Budget",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "section_break_expense",
+      "label": "Expense Budget (NGN)",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "service_charge_expense_budget",
+      "label": "Service Charge Expense (from linked budget)",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "other_expense_budget",
+      "label": "Other Expense Budget",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "column_break_3",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "total_expense_budget",
+      "label": "Total Expense Budget",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "section_break_net",
+      "label": "",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "net_budget",
+      "label": "Net Budget",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "bold": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 1,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Estate Accountant",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

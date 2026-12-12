@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Release Verification Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Release Verification",
+  "description": "Release verification status by version.",
+  "type": "summary",
+  "group_by": [
+    "verification_status",
+    "release_version"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

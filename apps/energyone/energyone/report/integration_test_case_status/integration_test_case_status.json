@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Integration Test Case Status",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Integration Test Case",
+  "description": "Integration test cases by domain and status.",
+  "type": "summary",
+  "group_by": [
+    "test_domain",
+    "test_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

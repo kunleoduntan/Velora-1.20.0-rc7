@@ -1,0 +1,132 @@
+{
+ "name": "School Portal Access",
+ "module": "SchoolOne",
+ "track_changes": true,
+ "autoname": "series:SCH-PORTAL-ACCESS.#####",
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "options": "School",
+   "required": true
+  },
+  {
+   "fieldname": "portal_user_id",
+   "fieldtype": "Data",
+   "label": "Verified Portal User ID",
+   "required": true
+  },
+  {
+   "fieldname": "portal_role",
+   "fieldtype": "Select",
+   "label": "Portal Role",
+   "options": "Parent\nStudent\nTeacher\nApplicant",
+   "required": true
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "student",
+   "fieldtype": "Link",
+   "label": "Student",
+   "options": "Student"
+  },
+  {
+   "fieldname": "guardian",
+   "fieldtype": "Link",
+   "label": "Guardian",
+   "options": "Guardian"
+  },
+  {
+   "fieldname": "teacher",
+   "fieldtype": "Link",
+   "label": "Teacher",
+   "options": "Teacher"
+  },
+  {
+   "fieldname": "applicant",
+   "fieldtype": "Link",
+   "label": "Applicant",
+   "options": "Applicant"
+  },
+  {
+   "fieldname": "allow_attendance",
+   "fieldtype": "Check",
+   "label": "Allow recorded attendance",
+   "default": 0
+  },
+  {
+   "fieldname": "allow_results",
+   "fieldtype": "Check",
+   "label": "Allow published report cards",
+   "default": 0
+  },
+  {
+   "fieldname": "allow_fees",
+   "fieldtype": "Check",
+   "label": "Allow posted school fee invoices",
+   "default": 0,
+   "description": "Parent-only access to this student’s submitted school fee invoices."
+  },
+  {
+   "fieldname": "allow_application_status",
+   "fieldtype": "Check",
+   "label": "Allow own application status",
+   "default": 0,
+   "description": "Applicant-only access to application status and converted enrollment status; no internal assessment or acceptance evidence."
+  },
+  {
+   "fieldname": "allow_teacher_schedule",
+   "fieldtype": "Check",
+   "label": "Allow own timetable planning records",
+   "default": 0,
+   "description": "Teacher-only access to own draft timetable assignments; not an official published timetable."
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "SchoolOne Self Service Access User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Self Service Access Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

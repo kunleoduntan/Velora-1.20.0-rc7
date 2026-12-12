@@ -1,0 +1,118 @@
+{
+ "name": "Operational Plan",
+ "module": "EnergyOne",
+ "description": "Operational plan header for production, inspection, maintenance and field activity scheduling.",
+ "track_changes": true,
+ "autoname": "series:OP-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "plan_title",
+   "label": "Plan Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "plan_type",
+   "label": "Plan Type",
+   "fieldtype": "Select",
+   "options": "Production\nMaintenance\nInspection\nDrilling\nFacility Operations\nShutdown\nField Activity\nOther",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "period_start",
+   "label": "Period Start",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "period_end",
+   "label": "Period End",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "plan_status",
+   "label": "Plan Status",
+   "fieldtype": "Select",
+   "options": "Draft\nPlanned\nActive\nOn Hold\nCompleted\nCancelled",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "planning_owner",
+   "label": "Planning Owner",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "plan_objectives",
+   "label": "Plan Objectives",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "capacity_basis",
+   "label": "Capacity Basis",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "target_quantity",
+   "label": "Target Quantity",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "target_unit",
+   "label": "Target Unit",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "constraints",
+   "label": "Constraints",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Plans Schedules User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Plans Schedules Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

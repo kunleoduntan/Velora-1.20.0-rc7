@@ -1,0 +1,56 @@
+{
+  "name": "Sales Commission Structure",
+  "module": "NexEstate",
+  "autoname": "field:structure_name",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "structure_name",
+      "fieldtype": "Data",
+      "label": "Structure Name",
+      "required": true,
+      "unique": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "agent_type",
+      "fieldtype": "Select",
+      "label": "Agent Type",
+      "options": "Internal Sales Rep\nEstate Agent\nReferral Partner",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "commission_type",
+      "fieldtype": "Select",
+      "label": "Commission Type",
+      "options": "Percentage\nFixed Amount",
+      "default": "Percentage"
+    },
+    {
+      "fieldname": "commission_percent",
+      "fieldtype": "Float",
+      "label": "Commission (%)"
+    },
+    {
+      "fieldname": "commission_fixed_amount",
+      "fieldtype": "Currency",
+      "label": "Commission Amount (NGN)"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

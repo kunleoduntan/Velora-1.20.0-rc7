@@ -1,0 +1,5 @@
+standalone: Alpha 2 → Alpha 3 schema migration passed; 62 existing NexSure/financial tables, 119 existing rows preserved in all original columns
+erp: Alpha 2 → Alpha 3 schema migration passed; 67 existing NexSure/financial tables, 154 existing rows preserved in all original columns
+estate: Alpha 2 → Alpha 3 schema migration passed; 62 existing NexSure/financial tables, 119 existing rows preserved in all original columns
+erp_estate: Alpha 2 → Alpha 3 schema migration passed; 67 existing NexSure/financial tables, 154 existing rows preserved in all original columns
+integrated: Alpha 2 → Alpha 3 schema migration passed; 67 existing NexSure/financial tables, 154 existing rows preserved in all original columns

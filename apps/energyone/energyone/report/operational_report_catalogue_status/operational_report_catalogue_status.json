@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Report Catalogue Status",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Report Catalogue",
+  "description": "Batch 38 report catalogue status",
+  "type": "summary",
+  "group_by": [
+    "domain",
+    "enabled"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

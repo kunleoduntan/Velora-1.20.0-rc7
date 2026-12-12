@@ -1,0 +1,99 @@
+{
+  "name": "Roster Pattern Day",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "day_number",
+      "fieldtype": "Int",
+      "label": "Day Number",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "day_of_week",
+      "fieldtype": "Select",
+      "label": "Day of Week",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "shift_type",
+      "fieldtype": "Data",
+      "label": "Shift Type",
+      "required": true,
+      "in_list_view": true,
+      "description": "Shift name (HRMS Shift Type if you use HRMS)"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "required_role",
+      "fieldtype": "Select",
+      "label": "Required Role",
+      "options": [
+        "Shift In-Charge",
+        "Team Leader",
+        "Staff Nurse",
+        "Doctor",
+        "Technician",
+        "Support Staff"
+      ]
+    },
+    {
+      "fieldname": "number_of_staff_needed",
+      "fieldtype": "Int",
+      "label": "Number of Staff Needed"
+    },
+    {
+      "fieldname": "section_break_3",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "is_weekend",
+      "fieldtype": "Check",
+      "label": "Is Weekend",
+      "default": 0
+    },
+    {
+      "fieldname": "is_holiday",
+      "fieldtype": "Check",
+      "label": "Is Holiday",
+      "default": 0
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "special_coverage",
+      "fieldtype": "Text",
+      "label": "Special Coverage"
+    },
+    {
+      "fieldname": "section_break_5",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

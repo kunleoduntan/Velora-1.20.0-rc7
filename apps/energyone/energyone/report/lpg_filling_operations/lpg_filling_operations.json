@@ -1,0 +1,22 @@
+{
+  "name": "LPG Filling Operations",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "LPG Filling Operation",
+  "description": "LPG Filling Operation operational summary.",
+  "group_by": [
+    "lpg_plant",
+    "operation_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Operations"
+    },
+    {
+      "fn": "sum",
+      "field": "measured_quantity",
+      "label": "Measured Quantity"
+    }
+  ]
+}

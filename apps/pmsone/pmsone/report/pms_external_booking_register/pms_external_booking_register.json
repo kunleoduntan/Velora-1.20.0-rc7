@@ -1,0 +1,14 @@
+{
+  "name": "PMS External Booking Register",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS External Booking Evidence",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

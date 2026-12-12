@@ -1,0 +1,25 @@
+{
+  "name": "Government Commitment Balance",
+  "module": "GovernmentOne",
+  "type": "script",
+  "ref_doctype": "Commitment",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Current active commitment, release and obligation reconciliation; no GL or payments. Administrator only during alpha.",
+  "filters": [
+    {
+      "fieldname": "fiscal_year",
+      "label": "Financial Year",
+      "fieldtype": "Link",
+      "options": "Financial Year",
+      "required": true
+    },
+    {
+      "fieldname": "mda",
+      "label": "MDA",
+      "fieldtype": "Link",
+      "options": "MDA"
+    }
+  ]
+}

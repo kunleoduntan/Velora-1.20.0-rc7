@@ -1,0 +1,191 @@
+{
+ "name": "Landlord Settlement",
+ "module": "NexEstate",
+ "autoname": "series:NEX-LANDLORD_SETTLEMEN.#####",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "landlord",
+   "fieldtype": "Link",
+   "label": "Landlord",
+   "options": "Landlord",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "period_from",
+   "fieldtype": "Date",
+   "label": "Period From",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "period_to",
+   "fieldtype": "Date",
+   "label": "Period To",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nApproved\nPaid",
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Draft"
+  },
+  {
+   "fieldname": "section_break_amounts",
+   "fieldtype": "Section Break",
+   "label": "Amounts (NGN)"
+  },
+  {
+   "fieldname": "rent_received",
+   "fieldtype": "Currency",
+   "label": "Available to Pay Before This Settlement",
+   "read_only": true
+  },
+  {
+   "fieldname": "management_fee",
+   "fieldtype": "Currency",
+   "label": "Management Fee",
+   "read_only": true,
+   "description": "Commission is taken when rent is collected; other deductions are not supported in this release."
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "maintenance_expenses",
+   "fieldtype": "Currency",
+   "label": "Maintenance Expenses",
+   "read_only": true,
+   "description": "Commission is taken when rent is collected; other deductions are not supported in this release."
+  },
+  {
+   "fieldname": "agency_commission",
+   "fieldtype": "Currency",
+   "label": "Agency Commission",
+   "read_only": true,
+   "description": "Commission is taken when rent is collected; other deductions are not supported in this release."
+  },
+  {
+   "fieldname": "other_deductions",
+   "fieldtype": "Currency",
+   "label": "Other Deductions",
+   "read_only": true,
+   "description": "Commission is taken when rent is collected; other deductions are not supported in this release."
+  },
+  {
+   "fieldname": "section_break_net",
+   "fieldtype": "Section Break",
+   "label": ""
+  },
+  {
+   "fieldname": "net_payable",
+   "fieldtype": "Currency",
+   "label": "Net Payable",
+   "read_only": true,
+   "required": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "payment_date",
+   "fieldtype": "Date",
+   "label": "Payment Date",
+   "required": true
+  },
+  {
+   "fieldname": "payment_reference",
+   "fieldtype": "Data",
+   "label": "Payment Reference",
+   "required": true
+  },
+  {
+   "fieldname": "payment_method",
+   "fieldtype": "Select",
+   "label": "Payment Method",
+   "options": "Bank Transfer\nCash\nCheque\nCard\nMobile Money\nOther",
+   "default": "Bank Transfer"
+  },
+  {
+   "fieldname": "bank_account",
+   "fieldtype": "Data",
+   "label": "ERP Bank Account"
+  },
+  {
+   "fieldname": "landlord_liability_account",
+   "fieldtype": "Data",
+   "label": "Landlord Funds Payable Account"
+  },
+  {
+   "fieldname": "payment",
+   "fieldtype": "Data",
+   "label": "ERP Payment",
+   "read_only": true,
+   "hidden": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Landlord And Deposit Accounting User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Landlord And Deposit Accounting Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

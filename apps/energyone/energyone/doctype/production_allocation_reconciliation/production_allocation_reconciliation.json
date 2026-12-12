@@ -1,0 +1,108 @@
+{
+ "name": "Production Allocation Reconciliation",
+ "module": "EnergyOne",
+ "description": "Operational allocation reconciliation and variance tracking.",
+ "track_changes": true,
+ "autoname": "series:PARC-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "reconciliation_title",
+   "label": "Reconciliation Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "allocation_period",
+   "label": "Allocation Period",
+   "fieldtype": "Link",
+   "options": "Production Allocation Period",
+   "required": true
+  },
+  {
+   "fieldname": "stream",
+   "label": "Stream",
+   "fieldtype": "Select",
+   "options": "Oil\nGas\nWater\nCondensate\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "measured_total",
+   "label": "Measured Total",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "allocated_total",
+   "label": "Allocated Total",
+   "fieldtype": "Float",
+   "required": true
+  },
+  {
+   "fieldname": "variance_quantity",
+   "label": "Variance Quantity",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "variance_percent",
+   "label": "Variance Percent",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "variance_reason",
+   "label": "Variance Reason",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "resolution_action",
+   "label": "Resolution Action",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "reconciliation_status",
+   "label": "Reconciliation Status",
+   "fieldtype": "Select",
+   "options": "Open\nUnder Review\nResolved\nAccepted",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reviewer",
+   "label": "Reviewer",
+   "fieldtype": "Link",
+   "options": "Employee"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Production Allocation User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Production Allocation Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

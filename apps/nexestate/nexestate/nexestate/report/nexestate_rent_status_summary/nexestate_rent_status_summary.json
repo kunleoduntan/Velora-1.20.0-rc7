@@ -1,0 +1,26 @@
+{
+ "name": "NexEstate Rent Status Summary",
+ "module": "NexEstate",
+ "type": "summary",
+ "ref_doctype": "Rent Invoice",
+ "roles": [
+  "System Manager",
+  "NexEstate Viewer",
+  "NexEstate Administrator"
+ ],
+ "description": "Rent invoices by status.",
+ "group_by": [
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "total_amount",
+   "label": "Amount"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

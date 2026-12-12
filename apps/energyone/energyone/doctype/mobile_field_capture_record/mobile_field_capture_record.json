@@ -1,0 +1,137 @@
+{
+ "doctype": "DocType",
+ "name": "Mobile Field Capture Record",
+ "module": "EnergyOne",
+ "description": "Field capture record with offline queue and sync status.",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "task",
+   "label": "Task",
+   "fieldtype": "Link",
+   "reqd": 1,
+   "options": "Mobile Field Operations Task"
+  },
+  {
+   "fieldname": "capture_datetime",
+   "label": "Capture Date Time",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "capture_type",
+   "label": "Capture Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Reading\nObservation\nChecklist\nPhoto Reference\nGPS Reference\nIncident\nSample"
+  },
+  {
+   "fieldname": "captured_value",
+   "label": "Captured Value",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "unit",
+   "label": "Unit",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text",
+   "reqd": 0
+  },
+  {
+   "fieldname": "attachment_reference",
+   "label": "Attachment Reference",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "latitude",
+   "label": "Latitude",
+   "fieldtype": "Float",
+   "reqd": 0
+  },
+  {
+   "fieldname": "longitude",
+   "label": "Longitude",
+   "fieldtype": "Float",
+   "reqd": 0
+  },
+  {
+   "fieldname": "device_identifier",
+   "label": "Device Identifier",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "sync_status",
+   "label": "Sync Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Pending\nSynced\nFailed\nConflict"
+  },
+  {
+   "fieldname": "sync_message",
+   "label": "Sync Message",
+   "fieldtype": "Text",
+   "reqd": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Digital Field Operations Field Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Field Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+
+// Draft preview only; server validation and posting remain authoritative.
+(function(){const c=velora.calc;function preview(frm){if(!c.draft(frm,"Fixed Asset Book Balance"))return;const d=frm.doc,keys=["acquisition_cost","residual_value","accumulated_depreciation","accumulated_impairment"];const valid=c.numeric(d.acquisition_cost)&&keys.every(k=>d[k]==null||d[k]===""||c.numeric(d[k])&&c.n(d[k])>=0);const v=valid?c.round(c.n(d.acquisition_cost)-c.n(d.accumulated_depreciation)-c.n(d.accumulated_impairment)):null;c.set(frm,{carrying_amount:v!==null&&v>=c.n(d.residual_value)?v:null});}velora.ui.form.on("Fixed Asset Book Balance",{acquisition_cost:preview,residual_value:preview,accumulated_depreciation:preview,accumulated_impairment:preview});})();

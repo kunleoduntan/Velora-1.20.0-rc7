@@ -1,0 +1,38 @@
+{
+  "name": "Fee Structure Item",
+  "module": "SchoolOne",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "fee_category",
+      "fieldtype": "Link",
+      "label": "Fee Category",
+      "required": true,
+      "options": "Fee Category"
+    },
+    {
+      "fieldname": "term",
+      "fieldtype": "Link",
+      "label": "Term",
+      "required": true,
+      "options": "Academic Term"
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "required": true,
+      "default": 0
+    },
+    {
+      "fieldname": "is_mandatory",
+      "fieldtype": "Check",
+      "label": "Is Mandatory",
+      "required": false,
+      "default": 1
+    }
+  ],
+  "permissions": []
+}

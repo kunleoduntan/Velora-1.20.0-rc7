@@ -1,0 +1,48 @@
+{
+  "name": "Leave Balance",
+  "module": "HR",
+  "type": "script",
+  "ref_doctype": "Leave Allocation",
+  "roles": [
+    "System Manager",
+    "HR Manager",
+    "HR User",
+    "Auditor"
+  ],
+  "description": "Allocated, carried forward, used, pending and available leave days per employee and leave type.",
+  "filters": [
+    {
+      "fieldname": "employee",
+      "label": "Employee",
+      "fieldtype": "Link",
+      "options": "Employee",
+      "multiple": true
+    },
+    {
+      "fieldname": "department",
+      "label": "Department",
+      "fieldtype": "Link",
+      "options": "Department",
+      "multiple": true
+    },
+    {
+      "fieldname": "branch",
+      "label": "Branch",
+      "fieldtype": "Link",
+      "options": "Branch",
+      "multiple": true
+    },
+    {
+      "fieldname": "leave_type",
+      "label": "Leave Type",
+      "fieldtype": "Link",
+      "options": "Leave Type",
+      "multiple": true
+    },
+    {
+      "fieldname": "as_of",
+      "label": "As Of Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

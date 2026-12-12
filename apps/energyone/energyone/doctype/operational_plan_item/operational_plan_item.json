@@ -1,0 +1,126 @@
+{
+ "name": "Operational Plan Item",
+ "module": "EnergyOne",
+ "description": "Scheduled operational activity within an Operational Plan.",
+ "track_changes": true,
+ "autoname": "series:OPI-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "item_title",
+   "label": "Item Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "operational_plan",
+   "label": "Operational Plan",
+   "fieldtype": "Link",
+   "options": "Operational Plan",
+   "required": true
+  },
+  {
+   "fieldname": "activity_type",
+   "label": "Activity Type",
+   "fieldtype": "Select",
+   "options": "Production\nInspection\nMaintenance\nDrilling\nField Task\nShutdown Task\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "operational_reference",
+   "label": "Operational Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "scheduled_start",
+   "label": "Scheduled Start",
+   "fieldtype": "Datetime",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "scheduled_end",
+   "label": "Scheduled End",
+   "fieldtype": "Datetime",
+   "required": true
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "crew_reference",
+   "label": "Crew Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "capacity_target",
+   "label": "Capacity Target",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "target_unit",
+   "label": "Target Unit",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "priority",
+   "label": "Priority",
+   "fieldtype": "Select",
+   "options": "Low\nNormal\nHigh\nUrgent",
+   "required": true
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Planned\nReady\nIn Progress\nCompleted\nDeferred\nCancelled",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "dependency_reference",
+   "label": "Dependency Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Plans Schedules User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Plans Schedules Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

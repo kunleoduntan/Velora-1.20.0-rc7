@@ -1,0 +1,7 @@
+PMSOne Stage 1 corrective release — actual SQLite regression results
+Commands executed against supplied Velora rc7 plus byte-identical cumulative Stage1 Advance Closure patch.
+Group 1: test_stage1_deposit_integration.py test_enterprise.py test_erp_integration.py — 14 passed in 19.93s
+Group 2: test_stage1_deposit_integration.py test_front_office.py test_hospitality.py test_completion.py test_commercial.py test_guest_commercial.py — 32 passed in 19.78s
+Group 3: test_closure.py test_cost_control.py test_final_closure.py test_management.py test_operations_console.py test_outlet_pos.py test_qualification.py test_revenue_assurance.py — 22 passed in 29.69s
+67 distinct tests passed (new integration test repeated; counted once). All 67 tests collected. No skips in completed groups. Group 2 added explicit original-receipt cancellation safeguard assertion and reran the new test. Source version strings changed after tests, no runtime changes after final tests.
+Previous ERP patch: 35 passing tests reported in its original test results; ERP patch files verified byte-identical, not an additional run this turn. No PostgreSQL, browser, database upgrade, recovery or full all-app qualification performed.

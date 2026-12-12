@@ -1,0 +1,45 @@
+{
+  "name": "School Nursery Observation Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Nursery Observation",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "description": "Counts of recorded nursery observations by developmental area; not achievement ratings or a daily-care attendance register.",
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "academic_term",
+      "fieldtype": "Link",
+      "options": "Academic Term",
+      "required": false
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "field": "observation_date",
+      "op": ">="
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "field": "observation_date",
+      "op": "<="
+    }
+  ],
+  "group_by": [
+    "development_area"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

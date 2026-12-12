@@ -1,0 +1,66 @@
+{
+  "name": "MDA Budget Line",
+  "module": "GovernmentOne",
+  "fields": [
+    {
+      "fieldname": "fund",
+      "fieldtype": "Link",
+      "label": "Fund",
+      "options": "Fund",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "programme",
+      "fieldtype": "Link",
+      "label": "Programme",
+      "options": "Programme",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "account",
+      "fieldtype": "Link",
+      "label": "Account",
+      "options": "Account",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "funding_source",
+      "fieldtype": "Link",
+      "label": "Funding Source",
+      "options": "Funding Source"
+    },
+    {
+      "fieldname": "geographic_area",
+      "fieldtype": "Link",
+      "label": "Geographic Area",
+      "options": "Geographic Area"
+    },
+    {
+      "fieldname": "budget_class",
+      "fieldtype": "Select",
+      "label": "Budget Class",
+      "options": [
+        "Personnel",
+        "Overhead",
+        "Capital",
+        "Other"
+      ],
+      "in_list_view": 1,
+      "description": "Used to check the budget against Personnel / Overhead / Capital ceilings."
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Data",
+      "label": "Description"
+    }
+  ],
+  "istable": true
+}

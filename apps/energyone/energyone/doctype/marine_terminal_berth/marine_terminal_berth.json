@@ -1,0 +1,163 @@
+{
+ "name": "Marine Terminal Berth",
+ "module": "EnergyOne",
+ "description": "Marine terminal berth operational profile; no commercial vessel or cargo accounting.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "berth_code",
+   "fieldtype": "Data",
+   "label": "Berth Code",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "berth_name",
+   "fieldtype": "Data",
+   "label": "Berth Name",
+   "required": true
+  },
+  {
+   "fieldname": "berth_type",
+   "fieldtype": "Select",
+   "label": "Berth Type",
+   "options": "Oil Loading\nOil Unloading\nLNG Loading\nLPG Loading\nMulti-purpose\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "max_vessel_length",
+   "fieldtype": "Float",
+   "label": "Maximum Vessel Length",
+   "precision": 2
+  },
+  {
+   "fieldname": "max_draft",
+   "fieldtype": "Float",
+   "label": "Maximum Draft",
+   "precision": 2
+  },
+  {
+   "fieldname": "loading_rate",
+   "fieldtype": "Float",
+   "label": "Nominal Loading Rate",
+   "precision": 3
+  },
+  {
+   "fieldname": "loading_rate_unit",
+   "fieldtype": "Select",
+   "label": "Loading Rate Unit",
+   "options": "m3/hour\nbbl/hour\ntonnes/hour\nMT/hour"
+  },
+  {
+   "fieldname": "marine_meter_point",
+   "fieldtype": "Link",
+   "label": "Operational Meter Point",
+   "options": "Operational Meter Point"
+  },
+  {
+   "fieldname": "operational_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nStandby\nUnder Maintenance\nOut of Service",
+   "default": "Active",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_reference",
+   "fieldtype": "Data",
+   "label": "Equipment / ERP Asset Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Operational Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Midstream Operations Marine Terminals User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Midstream Operations Marine Terminals Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Midstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Midstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:BER-.YYYY.-.#####"
+}

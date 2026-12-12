@@ -1,0 +1,156 @@
+{
+ "name": "Premium Advance Collection",
+ "module": "NexSure",
+ "is_submittable": true,
+ "track_changes": true,
+ "autoname": "series:NS-PAC-.#####",
+ "fields": [
+  {
+   "fieldname": "policy_contract",
+   "label": "Policy Contract",
+   "fieldtype": "Link",
+   "options": "Policy Contract",
+   "required": true
+  },
+  {
+   "fieldname": "quotation",
+   "label": "Quotation",
+   "fieldtype": "Link",
+   "options": "Underwriting Quotation",
+   "read_only": true
+  },
+  {
+   "fieldname": "receipt_date",
+   "label": "Receipt Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "bank_account",
+   "label": "Bank Account",
+   "fieldtype": "Data",
+   "description": "Select an authorised active settlement bank before saving; default is optional. Approved source remains locked."
+  },
+  {
+   "fieldname": "advance_liability_account",
+   "label": "Advance Liability Account",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_reference",
+   "label": "Payment Reference",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "collection_evidence",
+   "label": "Collection Evidence",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "premium_amount",
+   "label": "Premium Amount",
+   "fieldtype": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "workflow_state",
+   "label": "Workflow State",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Premium Schedules And Advances User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Premium Schedules And Advances Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Premium Notes Centre Premium Notes User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Premium Notes Centre Premium Notes Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Premium Notes Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Premium Notes Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

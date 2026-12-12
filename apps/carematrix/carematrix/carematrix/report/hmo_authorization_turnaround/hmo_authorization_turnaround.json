@@ -1,0 +1,33 @@
+{
+  "name": "HMO Authorization Turnaround",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "HMO Authorization",
+  "roles": [
+    "System Manager",
+    "Hospital Administrator",
+    "HMO Officer",
+    "Billing Officer",
+    "Internal Auditor",
+    "Medical Director"
+  ],
+  "description": "How quickly each HMO answers authorisation requests against the target in CareMatrix Settings, and how often it says no.",
+  "filters": [
+    {
+      "fieldname": "hmo",
+      "label": "HMO",
+      "fieldtype": "Link",
+      "options": "Healthcare Insurance Company"
+    },
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ]
+}

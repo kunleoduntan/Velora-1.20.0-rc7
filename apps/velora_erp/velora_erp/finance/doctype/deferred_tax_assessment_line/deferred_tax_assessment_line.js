@@ -1,0 +1,3 @@
+
+// Draft preview only; server validation and posting remain authoritative.
+(function(){const c=velora.calc;function preview(frm,row,i){if(!c.draft(frm,"Deferred Tax Assessment")||frm.doc.auto_populate_fixed_asset_books||frm.doc.posting_inbox||![undefined,null,"","Draft"].includes(frm.doc.status))return;const r=c.rows(frm,"lines")[i];if(r)c.setRow(frm,"lines",i,c.deferredTaxLine(r)||{temporary_difference:null,difference_type:null,gross_deferred_tax:null,recognised_deferred_tax:null});}velora.ui.form.on("Deferred Tax Assessment Line",{preview,financial_carrying_amount:preview,tax_base:preview,tax_rate:preview,recognise_deferred_tax_asset:preview,recoverability_basis:preview});})();

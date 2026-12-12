@@ -1,0 +1,16 @@
+{
+  "name": "PMS Night Audit Register",
+  "module": "PMSOne",
+  "type": "summary",
+  "ref_doctype": "Night Audit",
+  "group_by": [
+    "property",
+    "docstatus"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Tank Measurement History",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Tank Operational Measurement",
+  "description": "Tank Measurement History \u2014 operational measurement reporting only.",
+  "group_by": [
+    "tank",
+    "measurement_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Measurements"
+    },
+    {
+      "fn": "sum",
+      "field": "observed_volume",
+      "label": "Observed Volume"
+    },
+    {
+      "fn": "sum",
+      "field": "corrected_volume",
+      "label": "Corrected Volume"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Operational Automation Failure Queue",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Operational Automation Execution",
+  "description": "Operational Automation Failure Queue summary report.",
+  "group_by": [
+    "automation_rule",
+    "execution_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Failed Executions"
+    }
+  ]
+}

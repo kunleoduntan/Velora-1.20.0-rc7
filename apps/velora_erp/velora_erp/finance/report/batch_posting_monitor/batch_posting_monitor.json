@@ -1,0 +1,9 @@
+{
+  "name": "Batch Posting Monitor", "module": "Finance", "type": "script", "ref_doctype": "Journal Entry Voucher",
+  "roles": ["System Manager", "Finance Manager", "Accountant", "Auditor"],
+  "description": "Inspect original batch rows, amendments, approval status and actual active ledger postings.",
+  "filters": [
+    {"fieldname":"batch_type","label":"Batch Type","fieldtype":"Select","options":["Journal Entry Voucher","Batch Bank Transaction","Bank Transaction Processor"],"required":true},
+    {"fieldname":"batch_name","label":"Batch Number","fieldtype":"Data","required":true}
+  ]
+}

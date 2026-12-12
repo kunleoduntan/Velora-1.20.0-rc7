@@ -1,0 +1,78 @@
+{
+  "name": "CareMatrix Stock Issue",
+  "module": "CareMatrix",
+  "autoname": "series:CM-.########",
+  "is_submittable": true,
+  "fields": [
+    {
+      "fieldname": "batch",
+      "label": "Batch",
+      "fieldtype": "Link",
+      "options": "CareMatrix Stock Batch",
+      "required": true
+    },
+    {
+      "fieldname": "medication",
+      "label": "Medication",
+      "fieldtype": "Link",
+      "options": "Healthcare Medication",
+      "required": true
+    },
+    {
+      "fieldname": "warehouse",
+      "label": "Warehouse",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "quantity",
+      "label": "Quantity",
+      "fieldtype": "Float",
+      "required": true
+    },
+    {
+      "fieldname": "reference",
+      "label": "Reference",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "remarks",
+      "label": "Remarks",
+      "fieldtype": "Text"
+    },
+    {
+      "fieldname": "patient",
+      "label": "Patient",
+      "fieldtype": "Link",
+      "options": "Healthcare Patient"
+    },
+    {
+      "fieldname": "issue_date",
+      "label": "Issue Date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "source_movement",
+      "label": "Source Stock Movement",
+      "fieldtype": "Data",
+      "read_only": true,
+      "description": "System-generated trace reference; lifecycle controlled by source document."
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    },
+    {
+      "role": "Pharmacist",
+      "read": 1
+    },
+    {
+      "role": "Storekeeper",
+      "read": 1
+    }
+  ]
+}

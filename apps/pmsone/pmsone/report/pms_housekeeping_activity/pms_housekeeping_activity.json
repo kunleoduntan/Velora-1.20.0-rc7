@@ -1,0 +1,16 @@
+{
+  "name": "PMS Housekeeping Activity",
+  "module": "PMSOne",
+  "type": "summary",
+  "ref_doctype": "Housekeeping Task",
+  "group_by": [
+    "property",
+    "cleaning_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+ "name": "Legal Case",
+ "module": "NexEstate",
+ "autoname": "series:NEX-LEGAL_CASE.#####",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "hide_from_menu": false,
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "LC-.YYYY.-",
+   "default": "LC-.YYYY.-"
+  },
+  {
+   "fieldname": "case_title",
+   "fieldtype": "Data",
+   "label": "Case Title",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "case_type",
+   "fieldtype": "Select",
+   "label": "Case Type",
+   "options": "Litigation\nDebt Recovery\nProperty Dispute\nContract Dispute\nOther",
+   "in_list_view": true,
+   "default": "Debt Recovery"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break",
+   "label": ""
+  },
+  {
+   "fieldname": "estate",
+   "fieldtype": "Link",
+   "label": "Estate",
+   "options": "Estate"
+  },
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "options": "Property"
+  },
+  {
+   "fieldname": "debt_collection_case",
+   "fieldtype": "Link",
+   "label": "Related Debt Collection Case",
+   "options": "Debt Collection Case"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": ""
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nIn Court\nResolved\nDismissed",
+   "in_list_view": true,
+   "default": "Open"
+  },
+  {
+   "fieldname": "filed_date",
+   "fieldtype": "Date",
+   "label": "Filed Date"
+  },
+  {
+   "fieldname": "lawyer",
+   "fieldtype": "Data",
+   "label": "Lawyer / Firm"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "outcome_notes",
+   "fieldtype": "Text",
+   "label": "Outcome Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "create": true,
+   "write": true
+  },
+  {
+   "role": "NexEstate Operational Registers User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexEstate Operational Registers Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexEstate Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexEstate Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

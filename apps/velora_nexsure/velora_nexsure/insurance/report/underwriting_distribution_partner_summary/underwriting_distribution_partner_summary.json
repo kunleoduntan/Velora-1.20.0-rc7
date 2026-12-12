@@ -1,0 +1,19 @@
+{
+  "name": "Underwriting Distribution Partner Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Underwriting Distribution Partner",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "partner_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records",
+      "alias": "record_count"
+    }
+  ]
+}

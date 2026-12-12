@@ -1,0 +1,58 @@
+{
+  "name": "Code Medication Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "medication_name",
+      "fieldtype": "Data",
+      "label": "Medication Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dose",
+      "fieldtype": "Data",
+      "label": "Dose",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Select",
+      "label": "Route",
+      "options": [
+        "IV",
+        "IO",
+        "Endotracheal",
+        "IM",
+        "Sublingual"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "administration_time",
+      "fieldtype": "Data",
+      "label": "Administration Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "administered_by",
+      "fieldtype": "Data",
+      "label": "Administered By"
+    },
+    {
+      "fieldname": "dose_unit",
+      "fieldtype": "Data",
+      "label": "Dose Unit"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

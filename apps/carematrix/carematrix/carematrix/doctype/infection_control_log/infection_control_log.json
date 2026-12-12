@@ -1,0 +1,646 @@
+{
+ "name": "Infection Control Log",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "log_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Log Details"
+  },
+  {
+   "fieldname": "log_section",
+   "fieldtype": "Section Break",
+   "label": "Log Information"
+  },
+  {
+   "fieldname": "log_date",
+   "fieldtype": "Date",
+   "label": "Log Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "log_time",
+   "fieldtype": "Data",
+   "label": "Log Time"
+  },
+  {
+   "fieldname": "log_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Under Treatment",
+    "Resolved",
+    "Closed"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "logged_by",
+   "fieldtype": "Data",
+   "label": "Logged By",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "infection_control_officer",
+   "fieldtype": "Link",
+   "label": "Infection Control Officer",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "patient_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward"
+  },
+  {
+   "fieldname": "bed",
+   "fieldtype": "Link",
+   "label": "Bed",
+   "options": "Bed"
+  },
+  {
+   "fieldname": "infection_tab",
+   "fieldtype": "Tab Break",
+   "label": "Infection"
+  },
+  {
+   "fieldname": "infection_section",
+   "fieldtype": "Section Break",
+   "label": "Infection Details"
+  },
+  {
+   "fieldname": "infection_type",
+   "fieldtype": "Select",
+   "label": "Infection Type",
+   "options": [
+    "Bloodstream Infection",
+    "Urinary Tract Infection",
+    "Surgical Site Infection",
+    "Pneumonia",
+    "Catheter-Associated Infection",
+    "Ventilator-Associated Pneumonia",
+    "C. difficile Infection",
+    "MRSA",
+    "VRE",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "infection_category",
+   "fieldtype": "Select",
+   "label": "Infection Category",
+   "options": [
+    "Bacterial",
+    "Viral",
+    "Fungal",
+    "Parasitic"
+   ]
+  },
+  {
+   "fieldname": "infection_site",
+   "fieldtype": "Data",
+   "label": "Infection Site"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "organism_identified",
+   "fieldtype": "Data",
+   "label": "Organism Identified"
+  },
+  {
+   "fieldname": "culture_result",
+   "fieldtype": "Text",
+   "label": "Culture Result"
+  },
+  {
+   "fieldname": "antibiotic_resistance",
+   "fieldtype": "Text",
+   "label": "Antibiotic Resistance Pattern"
+  },
+  {
+   "fieldname": "classification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "classification_section",
+   "fieldtype": "Section Break",
+   "label": "Infection Classification"
+  },
+  {
+   "fieldname": "healthcare_associated_infection",
+   "fieldtype": "Check",
+   "label": "Healthcare-Associated Infection (HAI)",
+   "default": 0
+  },
+  {
+   "fieldname": "infection_classification",
+   "fieldtype": "Select",
+   "label": "Classification",
+   "options": [
+    "Community-Acquired",
+    "Healthcare-Associated",
+    "Hospital-Acquired"
+   ]
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "onset_date",
+   "fieldtype": "Date",
+   "label": "Onset Date"
+  },
+  {
+   "fieldname": "detection_date",
+   "fieldtype": "Date",
+   "label": "Detection Date"
+  },
+  {
+   "fieldname": "incubation_period",
+   "fieldtype": "Int",
+   "label": "Incubation Period (days)"
+  },
+  {
+   "fieldname": "source_tab",
+   "fieldtype": "Tab Break",
+   "label": "Source"
+  },
+  {
+   "fieldname": "source_section",
+   "fieldtype": "Section Break",
+   "label": "Infection Source"
+  },
+  {
+   "fieldname": "suspected_source",
+   "fieldtype": "Text",
+   "label": "Suspected Source"
+  },
+  {
+   "fieldname": "transmission_mode",
+   "fieldtype": "Select",
+   "label": "Transmission Mode",
+   "options": [
+    "Contact",
+    "Droplet",
+    "Airborne",
+    "Vector-borne",
+    "Bloodborne",
+    "Foodborne",
+    "Waterborne"
+   ]
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "outbreak_related",
+   "fieldtype": "Check",
+   "label": "Outbreak Related",
+   "default": 0
+  },
+  {
+   "fieldname": "outbreak_reference",
+   "fieldtype": "Data",
+   "label": "Outbreak Reference"
+  },
+  {
+   "fieldname": "risk_factors_tab",
+   "fieldtype": "Tab Break",
+   "label": "Risk Factors"
+  },
+  {
+   "fieldname": "risk_section",
+   "fieldtype": "Section Break",
+   "label": "Risk Factors"
+  },
+  {
+   "fieldname": "risk_factors",
+   "fieldtype": "Text",
+   "label": "Risk Factors"
+  },
+  {
+   "fieldname": "underlying_conditions",
+   "fieldtype": "Text",
+   "label": "Underlying Conditions"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invasive_devices",
+   "fieldtype": "Text",
+   "label": "Invasive Devices"
+  },
+  {
+   "fieldname": "surgical_procedures",
+   "fieldtype": "Text",
+   "label": "Recent Surgical Procedures"
+  },
+  {
+   "fieldname": "interventions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Interventions"
+  },
+  {
+   "fieldname": "interventions_section",
+   "fieldtype": "Section Break",
+   "label": "Infection Control Interventions"
+  },
+  {
+   "fieldname": "isolation_required",
+   "fieldtype": "Check",
+   "label": "Isolation Required",
+   "default": 0
+  },
+  {
+   "fieldname": "isolation_type",
+   "fieldtype": "Select",
+   "label": "Isolation Type",
+   "options": [
+    "Contact Precautions",
+    "Droplet Precautions",
+    "Airborne Precautions",
+    "Protective Isolation",
+    "Strict Isolation"
+   ]
+  },
+  {
+   "fieldname": "isolation_start_date",
+   "fieldtype": "Date",
+   "label": "Isolation Start Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "isolation_end_date",
+   "fieldtype": "Date",
+   "label": "Isolation End Date"
+  },
+  {
+   "fieldname": "treatment_initiated",
+   "fieldtype": "Check",
+   "label": "Treatment Initiated",
+   "default": 0
+  },
+  {
+   "fieldname": "treatment_details",
+   "fieldtype": "Text",
+   "label": "Treatment Details"
+  },
+  {
+   "fieldname": "surveillance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Surveillance"
+  },
+  {
+   "fieldname": "surveillance_section",
+   "fieldtype": "Section Break",
+   "label": "Surveillance Activities"
+  },
+  {
+   "fieldname": "surveillance_required",
+   "fieldtype": "Check",
+   "label": "Surveillance Required",
+   "default": 0
+  },
+  {
+   "fieldname": "surveillance_frequency",
+   "fieldtype": "Select",
+   "label": "Surveillance Frequency",
+   "options": [
+    "Daily",
+    "Weekly",
+    "Bi-weekly",
+    "Monthly"
+   ]
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_surveillance_date",
+   "fieldtype": "Date",
+   "label": "Last Surveillance Date"
+  },
+  {
+   "fieldname": "next_surveillance_date",
+   "fieldtype": "Date",
+   "label": "Next Surveillance Date"
+  },
+  {
+   "fieldname": "prevention_tab",
+   "fieldtype": "Tab Break",
+   "label": "Prevention"
+  },
+  {
+   "fieldname": "prevention_section",
+   "fieldtype": "Section Break",
+   "label": "Prevention Measures"
+  },
+  {
+   "fieldname": "preventive_measures",
+   "fieldtype": "Text",
+   "label": "Preventive Measures Implemented"
+  },
+  {
+   "fieldname": "staff_education_required",
+   "fieldtype": "Check",
+   "label": "Staff Education Required",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "environmental_cleaning",
+   "fieldtype": "Text",
+   "label": "Environmental Cleaning"
+  },
+  {
+   "fieldname": "contact_tracing",
+   "fieldtype": "Text",
+   "label": "Contact Tracing"
+  },
+  {
+   "fieldname": "notification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notification"
+  },
+  {
+   "fieldname": "notification_section",
+   "fieldtype": "Section Break",
+   "label": "Public Health Notification"
+  },
+  {
+   "fieldname": "public_health_notifiable",
+   "fieldtype": "Check",
+   "label": "Public Health Notifiable",
+   "default": 0
+  },
+  {
+   "fieldname": "notification_date",
+   "fieldtype": "Date",
+   "label": "Notification Date"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "notified_to",
+   "fieldtype": "Data",
+   "label": "Notified To"
+  },
+  {
+   "fieldname": "reporting_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reporting"
+  },
+  {
+   "fieldname": "reporting_section",
+   "fieldtype": "Section Break",
+   "label": "Reporting Requirements"
+  },
+  {
+   "fieldname": "internal_reporting_completed",
+   "fieldtype": "Check",
+   "label": "Internal Reporting Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "external_reporting_required",
+   "fieldtype": "Check",
+   "label": "External Reporting Required",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "report_submitted_date",
+   "fieldtype": "Date",
+   "label": "Report Submitted Date"
+  },
+  {
+   "fieldname": "outcome_tab",
+   "fieldtype": "Tab Break",
+   "label": "Outcome"
+  },
+  {
+   "fieldname": "outcome_section",
+   "fieldtype": "Section Break",
+   "label": "Infection Outcome"
+  },
+  {
+   "fieldname": "infection_resolved",
+   "fieldtype": "Check",
+   "label": "Infection Resolved",
+   "default": 0
+  },
+  {
+   "fieldname": "resolution_date",
+   "fieldtype": "Date",
+   "label": "Resolution Date"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "outcome_status",
+   "fieldtype": "Select",
+   "label": "Outcome Status",
+   "options": [
+    "Recovered",
+    "Improved",
+    "Unchanged",
+    "Worsened",
+    "Death"
+   ]
+  },
+  {
+   "fieldname": "complications",
+   "fieldtype": "Text",
+   "label": "Complications"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "infection_notes",
+   "fieldtype": "Text",
+   "label": "Infection Notes"
+  }
+ ],
+ "autoname": "series:INFECT-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

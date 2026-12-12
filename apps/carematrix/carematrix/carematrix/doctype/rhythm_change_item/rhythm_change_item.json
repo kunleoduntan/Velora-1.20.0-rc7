@@ -1,0 +1,44 @@
+{
+  "name": "Rhythm Change Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "time",
+      "fieldtype": "Data",
+      "label": "Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "rhythm",
+      "fieldtype": "Select",
+      "label": "Rhythm",
+      "options": [
+        "VF",
+        "VT",
+        "PEA",
+        "Asystole",
+        "Sinus Rhythm",
+        "Atrial Fibrillation",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "pulse_present",
+      "fieldtype": "Check",
+      "label": "Pulse Present",
+      "in_list_view": true,
+      "default": 0
+    },
+    {
+      "fieldname": "intervention",
+      "fieldtype": "Data",
+      "label": "Intervention"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

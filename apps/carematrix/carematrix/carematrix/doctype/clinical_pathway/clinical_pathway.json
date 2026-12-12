@@ -1,0 +1,403 @@
+{
+ "name": "Clinical Pathway",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "pathway_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pathway Details"
+  },
+  {
+   "fieldname": "pathway_section",
+   "fieldtype": "Section Break",
+   "label": "Pathway Information"
+  },
+  {
+   "fieldname": "pathway_name",
+   "fieldtype": "Data",
+   "label": "Pathway Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "pathway_code",
+   "fieldtype": "Data",
+   "label": "Pathway Code",
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "pathway_type",
+   "fieldtype": "Select",
+   "label": "Pathway Type",
+   "options": [
+    "Diagnostic Pathway",
+    "Treatment Pathway",
+    "Surgical Pathway",
+    "Rehabilitation Pathway",
+    "Chronic Disease Management",
+    "Palliative Care"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Pathway Description"
+  },
+  {
+   "fieldname": "pathway_description",
+   "fieldtype": "Text",
+   "label": "Pathway Description",
+   "required": true
+  },
+  {
+   "fieldname": "indication",
+   "fieldtype": "Text",
+   "label": "Indication"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contraindications",
+   "fieldtype": "Text",
+   "label": "Contraindications"
+  },
+  {
+   "fieldname": "target_population",
+   "fieldtype": "Text",
+   "label": "Target Population"
+  },
+  {
+   "fieldname": "phases_tab",
+   "fieldtype": "Tab Break",
+   "label": "Phases"
+  },
+  {
+   "fieldname": "phases_section",
+   "fieldtype": "Section Break",
+   "label": "Pathway Phases"
+  },
+  {
+   "fieldname": "pathway_phases",
+   "fieldtype": "Table",
+   "label": "Pathway Phases",
+   "options": "Clinical Pathway Phase Item"
+  },
+  {
+   "fieldname": "timeline_tab",
+   "fieldtype": "Tab Break",
+   "label": "Timeline"
+  },
+  {
+   "fieldname": "timeline_section",
+   "fieldtype": "Section Break",
+   "label": "Timeline"
+  },
+  {
+   "fieldname": "expected_duration",
+   "fieldtype": "Int",
+   "label": "Expected Duration"
+  },
+  {
+   "fieldname": "duration_unit",
+   "fieldtype": "Select",
+   "label": "Duration Unit",
+   "options": [
+    "Hours",
+    "Days",
+    "Weeks",
+    "Months"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "minimum_duration",
+   "fieldtype": "Int",
+   "label": "Minimum Duration"
+  },
+  {
+   "fieldname": "maximum_duration",
+   "fieldtype": "Int",
+   "label": "Maximum Duration"
+  },
+  {
+   "fieldname": "outcomes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Outcomes"
+  },
+  {
+   "fieldname": "outcomes_section",
+   "fieldtype": "Section Break",
+   "label": "Expected Outcomes"
+  },
+  {
+   "fieldname": "expected_outcomes",
+   "fieldtype": "Text",
+   "label": "Expected Outcomes"
+  },
+  {
+   "fieldname": "success_criteria",
+   "fieldtype": "Text",
+   "label": "Success Criteria"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discharge_criteria",
+   "fieldtype": "Text",
+   "label": "Discharge Criteria"
+  },
+  {
+   "fieldname": "variance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Variance"
+  },
+  {
+   "fieldname": "variance_section",
+   "fieldtype": "Section Break",
+   "label": "Variance Management"
+  },
+  {
+   "fieldname": "common_variances",
+   "fieldtype": "Text",
+   "label": "Common Variances"
+  },
+  {
+   "fieldname": "variance_management",
+   "fieldtype": "Text",
+   "label": "Variance Management Protocol"
+  },
+  {
+   "fieldname": "metrics_tab",
+   "fieldtype": "Tab Break",
+   "label": "Metrics"
+  },
+  {
+   "fieldname": "metrics_section",
+   "fieldtype": "Section Break",
+   "label": "Performance Metrics"
+  },
+  {
+   "fieldname": "key_performance_indicators",
+   "fieldtype": "Text",
+   "label": "Key Performance Indicators"
+  },
+  {
+   "fieldname": "quality_metrics",
+   "fieldtype": "Text",
+   "label": "Quality Metrics"
+  },
+  {
+   "fieldname": "approval_tab",
+   "fieldtype": "Tab Break",
+   "label": "Approval"
+  },
+  {
+   "fieldname": "approval_section",
+   "fieldtype": "Section Break",
+   "label": "Approval & Review"
+  },
+  {
+   "fieldname": "approved",
+   "fieldtype": "Check",
+   "label": "Approved",
+   "default": 0
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Data",
+   "label": "Approved By"
+  },
+  {
+   "fieldname": "approval_date",
+   "fieldtype": "Date",
+   "label": "Approval Date"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "version",
+   "fieldtype": "Data",
+   "label": "Version"
+  },
+  {
+   "fieldname": "last_reviewed_date",
+   "fieldtype": "Date",
+   "label": "Last Reviewed Date"
+  },
+  {
+   "fieldname": "next_review_date",
+   "fieldtype": "Date",
+   "label": "Next Review Date"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "pathway_notes",
+   "fieldtype": "Text",
+   "label": "Pathway Notes"
+  },
+  {
+   "fieldname": "evidence_base",
+   "fieldtype": "Text",
+   "label": "Evidence Base"
+  }
+ ],
+ "autoname": "field:pathway_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

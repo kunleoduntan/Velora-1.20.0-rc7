@@ -1,0 +1,51 @@
+{
+  "name": "Medication Interaction",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "interacting_medication",
+      "fieldtype": "Link",
+      "label": "Interacting Medication",
+      "options": "Healthcare Medication",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "interaction_type",
+      "fieldtype": "Select",
+      "label": "Interaction Type",
+      "options": [
+        "Drug-Drug",
+        "Drug-Food",
+        "Drug-Disease"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": [
+        "Minor",
+        "Moderate",
+        "Major",
+        "Contraindicated"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "clinical_management",
+      "fieldtype": "Text",
+      "label": "Clinical Management"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,73 @@
+{
+  "name": "HMO Remittance Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "item_type",
+      "fieldtype": "Select",
+      "label": "For",
+      "options": [
+        "Claim",
+        "Capitation"
+      ],
+      "required": true,
+      "in_list_view": true,
+      "default": "Claim"
+    },
+    {
+      "fieldname": "insurance_claim",
+      "fieldtype": "Link",
+      "label": "Claim",
+      "options": "Insurance Claim",
+      "in_list_view": true,
+      "depends_on": "eval:doc.item_type==\"Claim\""
+    },
+    {
+      "fieldname": "capitation_run",
+      "fieldtype": "Link",
+      "label": "Capitation Run",
+      "options": "HMO Capitation Run",
+      "depends_on": "eval:doc.item_type==\"Capitation\""
+    },
+    {
+      "fieldname": "amount_paid",
+      "fieldtype": "Currency",
+      "label": "Paid",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "wht_amount",
+      "fieldtype": "Currency",
+      "label": "Withholding Tax Deducted",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "disallowed_amount",
+      "fieldtype": "Currency",
+      "label": "Disallowed (Written Off)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reason",
+      "fieldtype": "Link",
+      "label": "Reason Disallowed",
+      "options": "HMO Denial Reason"
+    },
+    {
+      "fieldname": "note",
+      "fieldtype": "Data",
+      "label": "Note"
+    },
+    {
+      "fieldname": "payment_entry",
+      "fieldtype": "Data",
+      "label": "Payment Entry",
+      "read_only": true,
+      "description": "Optional ERP reference: Receipt. Validate in the active backend."
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Surgery Blood Transfusion",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "blood_product",
+      "fieldtype": "Select",
+      "label": "Blood Product",
+      "options": [
+        "Whole Blood",
+        "Packed Red Cells",
+        "Fresh Frozen Plasma",
+        "Platelets",
+        "Cryoprecipitate"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "blood_group",
+      "fieldtype": "Select",
+      "label": "Blood Group",
+      "options": [
+        "A+",
+        "A-",
+        "B+",
+        "B-",
+        "AB+",
+        "AB-",
+        "O+",
+        "O-"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "units_transfused",
+      "fieldtype": "Float",
+      "label": "Units",
+      "in_list_view": true,
+      "default": 1.0
+    },
+    {
+      "fieldname": "volume_ml",
+      "fieldtype": "Float",
+      "label": "Volume (ml)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "bag_number",
+      "fieldtype": "Data",
+      "label": "Bag / Unit Number"
+    },
+    {
+      "fieldname": "start_time",
+      "fieldtype": "Datetime",
+      "label": "Start"
+    },
+    {
+      "fieldname": "end_time",
+      "fieldtype": "Datetime",
+      "label": "End"
+    },
+    {
+      "fieldname": "transfusion_reaction",
+      "fieldtype": "Check",
+      "label": "Reaction"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

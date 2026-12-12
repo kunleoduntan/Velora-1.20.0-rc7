@@ -1,0 +1,17 @@
+{
+  "name": "Integration Reconciliation Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "ERP Integration Health Snapshot",
+  "description": "Integration Reconciliation Summary monitoring summary.",
+  "group_by": [
+    "reconciliation_status",
+    "integration_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Reconciliation Snapshots"
+    }
+  ]
+}

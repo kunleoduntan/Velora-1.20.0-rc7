@@ -1,0 +1,199 @@
+{
+ "name": "Drilling Daily Report",
+ "module": "EnergyOne",
+ "description": "Upstream operational drilling daily report record. No commercial or accounting posting.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "well",
+   "fieldtype": "Link",
+   "label": "Well",
+   "options": "Well Operational Profile",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "report_date",
+   "fieldtype": "Date",
+   "label": "Report Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "shift_reference",
+   "fieldtype": "Data",
+   "label": "Shift Reference"
+  },
+  {
+   "fieldname": "rig_reference",
+   "fieldtype": "Data",
+   "label": "Rig Reference"
+  },
+  {
+   "fieldname": "depth_start",
+   "fieldtype": "Float",
+   "label": "Start Depth",
+   "required": true,
+   "precision": 3
+  },
+  {
+   "fieldname": "depth_end",
+   "fieldtype": "Float",
+   "label": "End Depth",
+   "required": true,
+   "precision": 3
+  },
+  {
+   "fieldname": "depth_unit",
+   "fieldtype": "Select",
+   "label": "Depth Unit",
+   "required": true,
+   "options": "m\nft"
+  },
+  {
+   "fieldname": "meters_drilled",
+   "fieldtype": "Float",
+   "label": "Depth Progress",
+   "precision": 3
+  },
+  {
+   "fieldname": "hours_operated",
+   "fieldtype": "Float",
+   "label": "Operating Hours",
+   "required": true,
+   "precision": 2
+  },
+  {
+   "fieldname": "hours_down",
+   "fieldtype": "Float",
+   "label": "Downtime Hours",
+   "default": 0,
+   "precision": 2
+  },
+  {
+   "fieldname": "activity",
+   "fieldtype": "Text",
+   "label": "Activity Summary",
+   "required": true
+  },
+  {
+   "fieldname": "mud_reference",
+   "fieldtype": "Data",
+   "label": "Mud System / Measurement Reference"
+  },
+  {
+   "fieldname": "mud_density",
+   "fieldtype": "Float",
+   "label": "Mud Density",
+   "precision": 3
+  },
+  {
+   "fieldname": "mud_density_unit",
+   "fieldtype": "Select",
+   "label": "Mud Density Unit",
+   "options": "kg/m3\nppg"
+  },
+  {
+   "fieldname": "downtime_reason",
+   "fieldtype": "Text",
+   "label": "Downtime Reason"
+  },
+  {
+   "fieldname": "safety_observation",
+   "fieldtype": "Text",
+   "label": "Safety Observation / Controls"
+  },
+  {
+   "fieldname": "report_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nSubmitted\nException",
+   "default": "Draft",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Upstream Operations Drilling User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Upstream Operations Drilling Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Upstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Upstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:DRI-.YYYY.-.#####"
+}

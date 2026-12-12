@@ -1,0 +1,25 @@
+{
+  "name": "Government Revenue Plan",
+  "module": "GovernmentOne",
+  "type": "script",
+  "ref_doctype": "Revenue Estimate",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Approved revenue estimates and frozen monthly allocations, not actual GL revenue.",
+  "filters": [
+    {
+      "fieldname": "fiscal_year",
+      "label": "Financial Year",
+      "fieldtype": "Link",
+      "options": "Financial Year",
+      "required": true
+    },
+    {
+      "fieldname": "mda",
+      "label": "MDA",
+      "fieldtype": "Link",
+      "options": "MDA"
+    }
+  ]
+}

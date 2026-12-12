@@ -1,0 +1,16 @@
+{
+  "name": "Tank Measurement Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Tank Operational Measurement",
+  "description": "Tank Measurement Status \u2014 operational measurement reporting only.",
+  "group_by": [
+    "measurement_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Measurement Records"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+ "name": "Meter Reading",
+ "module": "EnergyOne",
+ "description": "Submitted nozzle meter measurements and dispensed volume; sales transactions and inventory are owned by Velora ERP.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "station_shift",
+   "fieldtype": "Link",
+   "label": "Station Shift",
+   "options": "Station Shift",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "fuel_station",
+   "fieldtype": "Link",
+   "label": "Fuel Station",
+   "options": "Fuel Station",
+   "read_only": true,
+   "in_list_view": true,
+   "fetch_from": "station_shift.fuel_station"
+  },
+  {
+   "fieldname": "pump",
+   "fieldtype": "Link",
+   "label": "Pump",
+   "options": "Pump",
+   "required": false,
+   "read_only": true,
+   "fetch_from": "nozzle.pump"
+  },
+  {
+   "fieldname": "nozzle",
+   "fieldtype": "Link",
+   "label": "Nozzle",
+   "options": "Nozzle",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "opening_meter",
+   "fieldtype": "Float",
+   "label": "Opening Meter",
+   "required": true,
+   "precision": 3,
+   "fetch_from": "nozzle.last_closing_meter"
+  },
+  {
+   "fieldname": "closing_meter",
+   "fieldtype": "Float",
+   "label": "Closing Meter",
+   "required": true,
+   "precision": 3
+  },
+  {
+   "fieldname": "test_volume",
+   "fieldtype": "Float",
+   "label": "Test Volume",
+   "default": 0,
+   "precision": 3
+  },
+  {
+   "fieldname": "volume_dispensed",
+   "fieldtype": "Float",
+   "label": "Dispensed Volume",
+   "read_only": true,
+   "precision": 3,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Station Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Forecourt Operator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Retail & Forecourt Shift Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Retail & Forecourt Shift Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Retail & Forecourt Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Retail & Forecourt Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:MR-.YYYY.-.#####",
+ "title_field": "nozzle"
+}

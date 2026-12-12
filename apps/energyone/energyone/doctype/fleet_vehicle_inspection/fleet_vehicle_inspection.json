@@ -1,0 +1,142 @@
+{
+ "name": "Fleet Vehicle Inspection",
+ "module": "EnergyOne",
+ "description": "Operational vehicle inspection, defects, readiness and follow-up.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "vehicle",
+   "fieldtype": "Link",
+   "label": "Vehicle",
+   "options": "Fleet Vehicle Operational Profile",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "inspection_date",
+   "fieldtype": "Date",
+   "label": "Inspection Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "inspection_type",
+   "fieldtype": "Select",
+   "label": "Inspection Type",
+   "options": "Pre Trip\nPost Trip\nRoutine\nIncident Follow-up",
+   "required": true
+  },
+  {
+   "fieldname": "readiness",
+   "fieldtype": "Select",
+   "label": "Readiness",
+   "options": "Ready\nConditional\nNot Ready",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "defects",
+   "fieldtype": "Text",
+   "label": "Defects"
+  },
+  {
+   "fieldname": "action_required",
+   "fieldtype": "Text",
+   "label": "Action Required"
+  },
+  {
+   "fieldname": "next_due_date",
+   "fieldtype": "Date",
+   "label": "Next Due Date"
+  },
+  {
+   "fieldname": "inspector_reference",
+   "fieldtype": "Data",
+   "label": "Inspector Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Supply & Distribution Fleet Trips User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Supply & Distribution Fleet Trips Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Supply & Distribution Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Supply & Distribution Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:VINS-.YYYY.-.#####"
+}

@@ -1,0 +1,151 @@
+{
+ "name": "Classification",
+ "module": "GovernmentOne",
+ "autoname": "field:classification_code",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "sb_general",
+   "fieldtype": "Section Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "classification_name",
+   "fieldtype": "Data",
+   "label": "Classification Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "classification_code",
+   "fieldtype": "Data",
+   "label": "Classification Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "classification_type",
+   "fieldtype": "Select",
+   "label": "Classification Type",
+   "options": [
+    "Administrative",
+    "Economic",
+    "Functional",
+    "Programme",
+    "Fund",
+    "Geographic",
+    "COFOG",
+    "GFS",
+    "IPSAS Account Class"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "cb_c1",
+   "fieldtype": "Column Break",
+   "label": " "
+  },
+  {
+   "fieldname": "parent_classification",
+   "fieldtype": "Link",
+   "label": "Parent Classification",
+   "options": "Classification"
+  },
+  {
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group"
+  },
+  {
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": 1
+  },
+  {
+   "fieldname": "sb_ipsas",
+   "fieldtype": "Section Break",
+   "label": "IPSAS Account Class"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Asset",
+    "Liability",
+    "Net Assets",
+    "Revenue",
+    "Expense",
+    "Transfer",
+    "Financing",
+    "Other Comprehensive Revenue/Expense"
+   ]
+  },
+  {
+   "fieldname": "normal_balance",
+   "fieldtype": "Select",
+   "label": "Normal Balance",
+   "options": [
+    "Debit",
+    "Credit"
+   ]
+  },
+  {
+   "fieldname": "sb_desc",
+   "fieldtype": "Section Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "create": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "GovernmentOne Institutional Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Institutional Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,332 @@
+{
+  "name": "Patient Invoice Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "item_code",
+      "fieldtype": "Data",
+      "label": "Item Code",
+      "required": true,
+      "in_list_view": true,
+      "description": "Optional ERP reference: Inventory Item. Validate in the active backend."
+    },
+    {
+      "fieldname": "item_name",
+      "fieldtype": "Data",
+      "label": "Item Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "item_group",
+      "fieldtype": "Data",
+      "label": "Item Group",
+      "read_only": true,
+      "description": "Optional ERP reference: Item Group. Validate in the active backend."
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "service_date",
+      "fieldtype": "Date",
+      "label": "Service Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_unit",
+      "fieldtype": "Link",
+      "label": "Service Unit",
+      "options": "Healthcare Service Unit"
+    },
+    {
+      "fieldname": "practitioner",
+      "fieldtype": "Link",
+      "label": "Practitioner",
+      "options": "Healthcare Practitioner"
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "reference_doctype",
+      "fieldtype": "Data",
+      "label": "Reference DocType",
+      "read_only": true
+    },
+    {
+      "fieldname": "reference_name",
+      "fieldtype": "Data",
+      "label": "Reference Name"
+    },
+    {
+      "fieldname": "healthcare_service",
+      "fieldtype": "Link",
+      "label": "Healthcare Service",
+      "options": "Healthcare Service"
+    },
+    {
+      "fieldname": "section_break_3",
+      "fieldtype": "Section Break",
+      "label": "Quantity & Pricing"
+    },
+    {
+      "fieldname": "qty",
+      "fieldtype": "Float",
+      "label": "Quantity",
+      "required": true,
+      "in_list_view": true,
+      "default": 1.0
+    },
+    {
+      "fieldname": "uom",
+      "fieldtype": "Data",
+      "label": "UOM",
+      "read_only": true,
+      "description": "Optional ERP reference: Unit of Measure. Validate in the active backend."
+    },
+    {
+      "fieldname": "rate",
+      "fieldtype": "Currency",
+      "label": "Rate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "discount_percentage",
+      "fieldtype": "Float",
+      "label": "Discount %"
+    },
+    {
+      "fieldname": "discount_amount",
+      "fieldtype": "Currency",
+      "label": "Discount Amount",
+      "read_only": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "section_break_5",
+      "fieldtype": "Section Break",
+      "label": "Insurance Details"
+    },
+    {
+      "fieldname": "insurance_claim_coverage",
+      "fieldtype": "Check",
+      "label": "Insurance Claim Coverage",
+      "default": 0
+    },
+    {
+      "fieldname": "insurance_company",
+      "fieldtype": "Link",
+      "label": "Insurance Company",
+      "options": "Healthcare Insurance Company",
+      "depends_on": "eval:doc.insurance_claim_coverage==1"
+    },
+    {
+      "fieldname": "insurance_amount",
+      "fieldtype": "Currency",
+      "label": "Insurance Coverage Amount",
+      "depends_on": "eval:doc.insurance_claim_coverage==1"
+    },
+    {
+      "fieldname": "column_break_6",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "patient_share",
+      "fieldtype": "Currency",
+      "label": "Patient Share",
+      "read_only": true
+    },
+    {
+      "fieldname": "copay_amount",
+      "fieldtype": "Currency",
+      "label": "Copay Amount"
+    },
+    {
+      "fieldname": "deductible_amount",
+      "fieldtype": "Currency",
+      "label": "Deductible Amount"
+    },
+    {
+      "fieldname": "section_break_7",
+      "fieldtype": "Section Break",
+      "label": "Tax & Total"
+    },
+    {
+      "fieldname": "tax_template",
+      "fieldtype": "Data",
+      "label": "Tax Template"
+    },
+    {
+      "fieldname": "tax_amount",
+      "fieldtype": "Currency",
+      "label": "Tax Amount",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_8",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "total_amount",
+      "fieldtype": "Currency",
+      "label": "Total Amount",
+      "read_only": true
+    },
+    {
+      "fieldname": "outstanding_amount",
+      "fieldtype": "Currency",
+      "label": "Outstanding Amount",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_9",
+      "fieldtype": "Section Break",
+      "label": "Status"
+    },
+    {
+      "fieldname": "is_billable",
+      "fieldtype": "Check",
+      "label": "Is Billable",
+      "default": 1
+    },
+    {
+      "fieldname": "is_cancelled",
+      "fieldtype": "Check",
+      "label": "Is Cancelled",
+      "read_only": true,
+      "default": 0
+    },
+    {
+      "fieldname": "column_break_10",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "billing_status",
+      "fieldtype": "Select",
+      "label": "Billing Status",
+      "options": [
+        "Pending",
+        "Billed",
+        "Partially Paid",
+        "Paid",
+        "Cancelled"
+      ],
+      "read_only": true
+    },
+    {
+      "fieldname": "payment_status",
+      "fieldtype": "Select",
+      "label": "Payment Status",
+      "options": [
+        "Unpaid",
+        "Partially Paid",
+        "Paid",
+        "Refunded"
+      ],
+      "read_only": true
+    },
+    {
+      "fieldname": "kind",
+      "fieldtype": "Select",
+      "label": "Kind",
+      "options": [
+        "Consultation",
+        "Laboratory",
+        "Radiology",
+        "Pharmacy",
+        "Procedure",
+        "Room",
+        "Package",
+        "Other"
+      ],
+      "default": "Other"
+    },
+    {
+      "fieldname": "line_key",
+      "fieldtype": "Data",
+      "label": "Line Key",
+      "read_only": true
+    },
+    {
+      "fieldname": "requires_authorization",
+      "fieldtype": "Check",
+      "label": "Needs Authorisation"
+    },
+    {
+      "fieldname": "taxable",
+      "fieldtype": "Check",
+      "label": "Taxable"
+    },
+    {
+      "fieldname": "tax_rate",
+      "fieldtype": "Float",
+      "label": "Tax %"
+    },
+    {
+      "fieldname": "coverage_note",
+      "fieldtype": "Data",
+      "label": "Cover Note",
+      "read_only": true
+    },
+    {
+      "fieldname": "insurance_net_amount",
+      "fieldtype": "Currency",
+      "label": "Insurer Share (before tax)",
+      "read_only": true
+    },
+    {
+      "fieldname": "item_key",
+      "fieldtype": "Data",
+      "label": "Catalogue Code",
+      "read_only": true
+    },
+    {
+      "fieldname": "authorization",
+      "fieldtype": "Link",
+      "label": "HMO Authorization",
+      "options": "HMO Authorization",
+      "read_only": true
+    },
+    {
+      "fieldname": "authorization_item",
+      "fieldtype": "Data",
+      "label": "Authorization Line",
+      "read_only": true
+    },
+    {
+      "fieldname": "plan_rule",
+      "fieldtype": "Data",
+      "label": "Plan Rule Applied",
+      "read_only": true
+    },
+    {
+      "fieldname": "capitation_amount",
+      "fieldtype": "Currency",
+      "label": "Covered by Capitation",
+      "read_only": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

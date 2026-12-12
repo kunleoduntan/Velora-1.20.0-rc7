@@ -1,0 +1,390 @@
+{
+ "name": "Quality Indicator",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "indicator_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Indicator Details"
+  },
+  {
+   "fieldname": "indicator_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "indicator_name",
+   "fieldtype": "Data",
+   "label": "Indicator Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "indicator_code",
+   "fieldtype": "Data",
+   "label": "Indicator Code",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "indicator_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Clinical Quality",
+    "Patient Safety",
+    "Patient Experience",
+    "Operational Efficiency",
+    "Financial Performance",
+    "Staff Performance",
+    "Infection Control",
+    "Medication Safety"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "indicator_type",
+   "fieldtype": "Select",
+   "label": "Indicator Type",
+   "options": [
+    "Process Indicator",
+    "Outcome Indicator",
+    "Structure Indicator",
+    "Balancing Indicator"
+   ]
+  },
+  {
+   "fieldname": "measurement_unit",
+   "fieldtype": "Select",
+   "label": "Measurement Unit",
+   "options": [
+    "Percentage",
+    "Rate",
+    "Ratio",
+    "Count",
+    "Time",
+    "Cost"
+   ]
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "definition_tab",
+   "fieldtype": "Tab Break",
+   "label": "Definition"
+  },
+  {
+   "fieldname": "definition_section",
+   "fieldtype": "Section Break",
+   "label": "Indicator Definition"
+  },
+  {
+   "fieldname": "indicator_definition",
+   "fieldtype": "Text",
+   "label": "Indicator Definition",
+   "required": true
+  },
+  {
+   "fieldname": "numerator_definition",
+   "fieldtype": "Text",
+   "label": "Numerator Definition"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "denominator_definition",
+   "fieldtype": "Text",
+   "label": "Denominator Definition"
+  },
+  {
+   "fieldname": "data_source",
+   "fieldtype": "Text",
+   "label": "Data Source"
+  },
+  {
+   "fieldname": "targets_tab",
+   "fieldtype": "Tab Break",
+   "label": "Targets & Benchmarks"
+  },
+  {
+   "fieldname": "targets_section",
+   "fieldtype": "Section Break",
+   "label": "Performance Targets"
+  },
+  {
+   "fieldname": "target_value",
+   "fieldtype": "Float",
+   "label": "Target Value"
+  },
+  {
+   "fieldname": "threshold_warning",
+   "fieldtype": "Float",
+   "label": "Warning Threshold"
+  },
+  {
+   "fieldname": "threshold_critical",
+   "fieldtype": "Float",
+   "label": "Critical Threshold"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "benchmark_value",
+   "fieldtype": "Float",
+   "label": "Benchmark Value"
+  },
+  {
+   "fieldname": "benchmark_source",
+   "fieldtype": "Data",
+   "label": "Benchmark Source"
+  },
+  {
+   "fieldname": "measurement_tab",
+   "fieldtype": "Tab Break",
+   "label": "Measurement"
+  },
+  {
+   "fieldname": "measurement_section",
+   "fieldtype": "Section Break",
+   "label": "Measurement Details"
+  },
+  {
+   "fieldname": "measurement_frequency",
+   "fieldtype": "Select",
+   "label": "Measurement Frequency",
+   "options": [
+    "Daily",
+    "Weekly",
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "responsible_person",
+   "fieldtype": "Data",
+   "label": "Responsible Person"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "collection_method",
+   "fieldtype": "Text",
+   "label": "Data Collection Method"
+  },
+  {
+   "fieldname": "calculation_method",
+   "fieldtype": "Text",
+   "label": "Calculation Method"
+  },
+  {
+   "fieldname": "performance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Performance"
+  },
+  {
+   "fieldname": "performance_section",
+   "fieldtype": "Section Break",
+   "label": "Current Performance"
+  },
+  {
+   "fieldname": "current_value",
+   "fieldtype": "Float",
+   "label": "Current Value",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "last_measured_date",
+   "fieldtype": "Date",
+   "label": "Last Measured Date"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trend",
+   "fieldtype": "Select",
+   "label": "Trend",
+   "options": [
+    "Improving",
+    "Stable",
+    "Deteriorating"
+   ]
+  },
+  {
+   "fieldname": "performance_status",
+   "fieldtype": "Select",
+   "label": "Performance Status",
+   "options": [
+    "On Target",
+    "Above Target",
+    "Below Target",
+    "Warning",
+    "Critical"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "reporting_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reporting"
+  },
+  {
+   "fieldname": "reporting_section",
+   "fieldtype": "Section Break",
+   "label": "Reporting Details"
+  },
+  {
+   "fieldname": "reporting_frequency",
+   "fieldtype": "Select",
+   "label": "Reporting Frequency",
+   "options": [
+    "Monthly",
+    "Quarterly",
+    "Semi-Annually",
+    "Annually"
+   ]
+  },
+  {
+   "fieldname": "reported_to",
+   "fieldtype": "Text",
+   "label": "Reported To"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_reporting_date",
+   "fieldtype": "Date",
+   "label": "Next Reporting Date"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "indicator_notes",
+   "fieldtype": "Text",
+   "label": "Indicator Notes"
+  }
+ ],
+ "autoname": "field:indicator_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Quality, Safety & Compliance Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Patient Refund Linkage Review",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "Patient Payment",
+  "roles": ["System Manager"],
+  "description": "Read-only review of visible healthcare refund references. No inferred allocations, no accounting changes. Select one patient.",
+  "filters": [{"fieldname": "patient", "label": "Patient", "fieldtype": "Link", "options": "Healthcare Patient", "required": true}]
+}

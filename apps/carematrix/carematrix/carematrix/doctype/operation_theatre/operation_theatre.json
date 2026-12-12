@@ -1,0 +1,471 @@
+{
+ "name": "Operation Theatre",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "theatre_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Theatre Details"
+  },
+  {
+   "fieldname": "theatre_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "theatre_name",
+   "fieldtype": "Data",
+   "label": "Theatre Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "theatre_code",
+   "fieldtype": "Data",
+   "label": "Theatre Code",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "theatre_type",
+   "fieldtype": "Select",
+   "label": "Theatre Type",
+   "options": [
+    "General",
+    "Orthopedic",
+    "Cardiac",
+    "Neuro",
+    "Pediatric",
+    "Minor OT",
+    "Emergency OT",
+    "Hybrid OT"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "location_tab",
+   "fieldtype": "Tab Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Theatre Location"
+  },
+  {
+   "fieldname": "building",
+   "fieldtype": "Data",
+   "label": "Building"
+  },
+  {
+   "fieldname": "floor",
+   "fieldtype": "Data",
+   "label": "Floor"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "physical_location",
+   "fieldtype": "Data",
+   "label": "Physical Location"
+  },
+  {
+   "fieldname": "capacity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Capacity"
+  },
+  {
+   "fieldname": "capacity_section",
+   "fieldtype": "Section Break",
+   "label": "Theatre Capacity"
+  },
+  {
+   "fieldname": "seating_capacity",
+   "fieldtype": "Int",
+   "label": "Seating Capacity"
+  },
+  {
+   "fieldname": "max_surgical_team_size",
+   "fieldtype": "Int",
+   "label": "Max Surgical Team Size"
+  },
+  {
+   "fieldname": "equipment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Equipment"
+  },
+  {
+   "fieldname": "equipment_section",
+   "fieldtype": "Section Break",
+   "label": "Available Equipment"
+  },
+  {
+   "fieldname": "equipment_available",
+   "fieldtype": "Text",
+   "label": "Equipment Available"
+  },
+  {
+   "fieldname": "special_equipment",
+   "fieldtype": "Text",
+   "label": "Special Equipment"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "imaging_equipment",
+   "fieldtype": "Text",
+   "label": "Imaging Equipment"
+  },
+  {
+   "fieldname": "monitoring_equipment",
+   "fieldtype": "Text",
+   "label": "Monitoring Equipment"
+  },
+  {
+   "fieldname": "specialties_tab",
+   "fieldtype": "Tab Break",
+   "label": "Specialties"
+  },
+  {
+   "fieldname": "specialties_section",
+   "fieldtype": "Section Break",
+   "label": "Suitable Specialties"
+  },
+  {
+   "fieldname": "suitable_for_specialties",
+   "fieldtype": "Text",
+   "label": "Suitable for Specialties"
+  },
+  {
+   "fieldname": "procedure_types",
+   "fieldtype": "Text",
+   "label": "Procedure Types"
+  },
+  {
+   "fieldname": "features_tab",
+   "fieldtype": "Tab Break",
+   "label": "Features"
+  },
+  {
+   "fieldname": "features_section",
+   "fieldtype": "Section Break",
+   "label": "Theatre Features"
+  },
+  {
+   "fieldname": "laminar_flow",
+   "fieldtype": "Check",
+   "label": "Laminar Flow",
+   "default": 0
+  },
+  {
+   "fieldname": "video_recording",
+   "fieldtype": "Check",
+   "label": "Video Recording",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "teaching_facility",
+   "fieldtype": "Check",
+   "label": "Teaching Facility",
+   "default": 0
+  },
+  {
+   "fieldname": "emergency_use",
+   "fieldtype": "Check",
+   "label": "Available for Emergency Use",
+   "default": 0
+  },
+  {
+   "fieldname": "maintenance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Maintenance"
+  },
+  {
+   "fieldname": "maintenance_section",
+   "fieldtype": "Section Break",
+   "label": "Maintenance Details"
+  },
+  {
+   "fieldname": "last_maintenance_date",
+   "fieldtype": "Date",
+   "label": "Last Maintenance Date"
+  },
+  {
+   "fieldname": "next_maintenance_date",
+   "fieldtype": "Date",
+   "label": "Next Maintenance Date"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "maintenance_notes",
+   "fieldtype": "Text",
+   "label": "Maintenance Notes"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "hourly_rate",
+   "fieldtype": "Currency",
+   "label": "Hourly Rate"
+  },
+  {
+   "fieldname": "emergency_surcharge",
+   "fieldtype": "Currency",
+   "label": "Emergency Surcharge"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "theatre_description",
+   "fieldtype": "Text",
+   "label": "Theatre Description"
+  },
+  {
+   "fieldname": "special_notes",
+   "fieldtype": "Text",
+   "label": "Special Notes"
+  },
+  {
+   "fieldname": "status_capacity_section",
+   "fieldtype": "Section Break",
+   "label": "Status & Capacity"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Available",
+    "Occupied",
+    "Cleaning",
+    "Maintenance",
+    "Out of Service"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Available"
+  },
+  {
+   "fieldname": "table_count",
+   "fieldtype": "Int",
+   "label": "Operating Tables",
+   "default": 1
+  },
+  {
+   "fieldname": "recovery_beds",
+   "fieldtype": "Int",
+   "label": "Recovery Beds",
+   "default": 0
+  },
+  {
+   "fieldname": "min_turnover_minutes",
+   "fieldtype": "Int",
+   "label": "Min. Turnover (min)",
+   "description": "Filled from theatre type if blank"
+  },
+  {
+   "fieldname": "cb_cap",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "todays_cases",
+   "fieldtype": "Int",
+   "label": "Today's Cases",
+   "read_only": true
+  },
+  {
+   "fieldname": "cases_in_progress",
+   "fieldtype": "Int",
+   "label": "Cases In Progress",
+   "read_only": true
+  },
+  {
+   "fieldname": "installed_equipment_section",
+   "fieldtype": "Section Break",
+   "label": "Installed Equipment"
+  },
+  {
+   "fieldname": "has_anesthesia_machine",
+   "fieldtype": "Check",
+   "label": "Anesthesia Machine"
+  },
+  {
+   "fieldname": "has_image_intensifier",
+   "fieldtype": "Check",
+   "label": "Image Intensifier (C-arm)"
+  },
+  {
+   "fieldname": "has_laparoscopy",
+   "fieldtype": "Check",
+   "label": "Laparoscopy Tower"
+  },
+  {
+   "fieldname": "has_laser",
+   "fieldtype": "Check",
+   "label": "Laser"
+  },
+  {
+   "fieldname": "has_microscope",
+   "fieldtype": "Check",
+   "label": "Operating Microscope"
+  },
+  {
+   "fieldname": "has_robotic",
+   "fieldtype": "Check",
+   "label": "Robotic System"
+  }
+ ],
+ "autoname": "field:theatre_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Theatre & Surgery Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre & Surgery Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Theatre & Surgery Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Theatre & Surgery Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

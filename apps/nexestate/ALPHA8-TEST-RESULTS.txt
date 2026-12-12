@@ -1,0 +1,17 @@
+......                                                                   [100%]
+6 passed in 0.29s
+
+.s                                                                       [100%]
+1 passed, 1 skipped, 2 deselected in 1.71s
+
+.s.                                                                      [100%]
+2 passed, 1 skipped, 1 deselected in 15.13s
+
+Wheel METADATA:
+Metadata-Version: 2.4
+Name: nexestate
+Version: 0.1.0a8
+Requires-Python: >=3.10
+Requires-Dist: velora
+Provides-Extra: erp
+Requires-Dist: velora_erp; extra == "erp"

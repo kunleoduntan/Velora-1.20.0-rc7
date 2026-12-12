@@ -1,0 +1,809 @@
+{
+ "name": "Surgery",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "surgery_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Surgery Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "surgery_date",
+   "fieldtype": "Date",
+   "label": "Surgery Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "surgery_time",
+   "fieldtype": "Data",
+   "label": "Surgery Time",
+   "required": true
+  },
+  {
+   "fieldname": "surgery_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Cancelled",
+    "Postponed"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "urgency",
+   "fieldtype": "Select",
+   "label": "Urgency",
+   "options": [
+    "Elective",
+    "Urgent",
+    "Emergency"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "clinical_info_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "primary_surgeon",
+   "fieldtype": "Link",
+   "label": "Primary Surgeon",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "procedure_tab",
+   "fieldtype": "Tab Break",
+   "label": "Procedure"
+  },
+  {
+   "fieldname": "procedure_section",
+   "fieldtype": "Section Break",
+   "label": "Procedure Details"
+  },
+  {
+   "fieldname": "primary_procedure",
+   "fieldtype": "Link",
+   "label": "Primary Procedure",
+   "options": "Medical Procedure",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "procedure_type",
+   "fieldtype": "Select",
+   "label": "Procedure Type",
+   "options": [
+    "Minor",
+    "Major",
+    "Complex"
+   ]
+  },
+  {
+   "fieldname": "surgical_approach",
+   "fieldtype": "Select",
+   "label": "Surgical Approach",
+   "options": [
+    "Open",
+    "Laparoscopic",
+    "Robotic",
+    "Endoscopic",
+    "Minimally Invasive"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "additional_procedures",
+   "fieldtype": "Text",
+   "label": "Additional Procedures"
+  },
+  {
+   "fieldname": "icd_procedure_code",
+   "fieldtype": "Data",
+   "label": "ICD Procedure Code"
+  },
+  {
+   "fieldname": "cpt_code",
+   "fieldtype": "Data",
+   "label": "CPT Code"
+  },
+  {
+   "fieldname": "diagnosis_tab",
+   "fieldtype": "Tab Break",
+   "label": "Diagnosis"
+  },
+  {
+   "fieldname": "diagnosis_section",
+   "fieldtype": "Section Break",
+   "label": "Surgical Diagnosis"
+  },
+  {
+   "fieldname": "preoperative_diagnosis",
+   "fieldtype": "Text",
+   "label": "Preoperative Diagnosis",
+   "required": true
+  },
+  {
+   "fieldname": "postoperative_diagnosis",
+   "fieldtype": "Text",
+   "label": "Postoperative Diagnosis"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "indication_for_surgery",
+   "fieldtype": "Text",
+   "label": "Indication for Surgery"
+  },
+  {
+   "fieldname": "ot_booking_tab",
+   "fieldtype": "Tab Break",
+   "label": "OT Booking"
+  },
+  {
+   "fieldname": "ot_section",
+   "fieldtype": "Section Break",
+   "label": "Operation Theatre"
+  },
+  {
+   "fieldname": "ot_booking",
+   "fieldtype": "Link",
+   "label": "OT Booking",
+   "options": "OT Booking"
+  },
+  {
+   "fieldname": "operation_theatre",
+   "fieldtype": "Link",
+   "label": "Operation Theatre",
+   "options": "Operation Theatre",
+   "required": true
+  },
+  {
+   "fieldname": "scheduled_start_time",
+   "fieldtype": "Datetime",
+   "label": "Scheduled Start Time"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_start_time",
+   "fieldtype": "Datetime",
+   "label": "Actual Start Time"
+  },
+  {
+   "fieldname": "actual_end_time",
+   "fieldtype": "Datetime",
+   "label": "Actual End Time"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "label": "Duration (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "surgical_team_tab",
+   "fieldtype": "Tab Break",
+   "label": "Surgical Team"
+  },
+  {
+   "fieldname": "team_section",
+   "fieldtype": "Section Break",
+   "label": "Team Members"
+  },
+  {
+   "fieldname": "surgical_team",
+   "fieldtype": "Table",
+   "label": "Surgical Team",
+   "options": "Surgery Team Member"
+  },
+  {
+   "fieldname": "anesthesia_tab",
+   "fieldtype": "Tab Break",
+   "label": "Anesthesia"
+  },
+  {
+   "fieldname": "anesthesia_section",
+   "fieldtype": "Section Break",
+   "label": "Anesthesia Details"
+  },
+  {
+   "fieldname": "anesthesia_record",
+   "fieldtype": "Link",
+   "label": "Anesthesia Record",
+   "options": "Anesthesia Record"
+  },
+  {
+   "fieldname": "anesthesiologist",
+   "fieldtype": "Link",
+   "label": "Anesthesiologist",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "anesthesia_type",
+   "fieldtype": "Select",
+   "label": "Anesthesia Type",
+   "options": [
+    "General",
+    "Spinal",
+    "Epidural",
+    "Local",
+    "Regional",
+    "Sedation"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "asa_classification",
+   "fieldtype": "Select",
+   "label": "ASA Classification",
+   "options": [
+    "ASA I",
+    "ASA II",
+    "ASA III",
+    "ASA IV",
+    "ASA V",
+    "ASA VI"
+   ]
+  },
+  {
+   "fieldname": "anesthesia_notes",
+   "fieldtype": "Text",
+   "label": "Anesthesia Notes"
+  },
+  {
+   "fieldname": "operative_findings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Operative Findings"
+  },
+  {
+   "fieldname": "findings_section",
+   "fieldtype": "Section Break",
+   "label": "Intraoperative Findings"
+  },
+  {
+   "fieldname": "operative_findings",
+   "fieldtype": "Text",
+   "label": "Operative Findings",
+   "mandatory_depends_on": "eval:doc.docstatus==1"
+  },
+  {
+   "fieldname": "specimens_sent",
+   "fieldtype": "Text",
+   "label": "Specimens Sent for Pathology"
+  },
+  {
+   "fieldname": "complications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Complications"
+  },
+  {
+   "fieldname": "complications_section",
+   "fieldtype": "Section Break",
+   "label": "Intraoperative Events"
+  },
+  {
+   "fieldname": "intraoperative_complications",
+   "fieldtype": "Text",
+   "label": "Intraoperative Complications"
+  },
+  {
+   "fieldname": "estimated_blood_loss",
+   "fieldtype": "Float",
+   "label": "Estimated Blood Loss (ml)"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "blood_transfusion_required",
+   "fieldtype": "Check",
+   "label": "Blood Transfusion Required",
+   "default": 0
+  },
+  {
+   "fieldname": "units_transfused",
+   "fieldtype": "Float",
+   "label": "Units Transfused"
+  },
+  {
+   "fieldname": "postoperative_tab",
+   "fieldtype": "Tab Break",
+   "label": "Postoperative"
+  },
+  {
+   "fieldname": "postoperative_section",
+   "fieldtype": "Section Break",
+   "label": "Postoperative Care"
+  },
+  {
+   "fieldname": "postoperative_instructions",
+   "fieldtype": "Text",
+   "label": "Postoperative Instructions"
+  },
+  {
+   "fieldname": "postoperative_diagnosis_final",
+   "fieldtype": "Text",
+   "label": "Final Postoperative Diagnosis"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recovery_notes",
+   "fieldtype": "Text",
+   "label": "Recovery Notes"
+  },
+  {
+   "fieldname": "discharge_from_ot",
+   "fieldtype": "Datetime",
+   "label": "Discharge from OT"
+  },
+  {
+   "fieldname": "transferred_to",
+   "fieldtype": "Select",
+   "label": "Transferred To",
+   "options": [
+    "Recovery Room",
+    "ICU",
+    "Ward",
+    "Home"
+   ]
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "surgery_charges",
+   "fieldtype": "Currency",
+   "label": "Surgery Charges"
+  },
+  {
+   "fieldname": "ot_charges",
+   "fieldtype": "Currency",
+   "label": "OT Charges"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "anesthesia_charges",
+   "fieldtype": "Currency",
+   "label": "Anesthesia Charges"
+  },
+  {
+   "fieldname": "total_charges",
+   "fieldtype": "Currency",
+   "label": "Total Charges",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "operative_notes",
+   "fieldtype": "Text",
+   "label": "Operative Notes"
+  },
+  {
+   "fieldname": "surgeon_notes",
+   "fieldtype": "Text",
+   "label": "Surgeon Notes"
+  },
+  {
+   "fieldname": "patient_team_details_section",
+   "fieldtype": "Section Break",
+   "label": "Patient & Team Details"
+  },
+  {
+   "fieldname": "surgeon_name",
+   "fieldtype": "Data",
+   "label": "Surgeon Name",
+   "read_only": true,
+   "fetch_from": "primary_surgeon.full_name"
+  },
+  {
+   "fieldname": "patient_blood_group",
+   "fieldtype": "Data",
+   "label": "Blood Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "post_operative_note",
+   "fieldtype": "Link",
+   "label": "Post-Operative Note",
+   "options": "Post Operative Note",
+   "read_only": true
+  },
+  {
+   "fieldname": "timings_section",
+   "fieldtype": "Section Break",
+   "label": "Intra-operative Timings"
+  },
+  {
+   "fieldname": "patient_in_time",
+   "fieldtype": "Datetime",
+   "label": "Patient In (theatre)"
+  },
+  {
+   "fieldname": "anesthesia_start_datetime",
+   "fieldtype": "Datetime",
+   "label": "Anesthesia Start"
+  },
+  {
+   "fieldname": "incision_time",
+   "fieldtype": "Datetime",
+   "label": "Incision"
+  },
+  {
+   "fieldname": "cb_t",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "closure_time",
+   "fieldtype": "Datetime",
+   "label": "Closure"
+  },
+  {
+   "fieldname": "anesthesia_end_datetime",
+   "fieldtype": "Datetime",
+   "label": "Anesthesia End"
+  },
+  {
+   "fieldname": "patient_out_time",
+   "fieldtype": "Datetime",
+   "label": "Patient Out (theatre)"
+  },
+  {
+   "fieldname": "operative_time_display",
+   "fieldtype": "Data",
+   "label": "Operative Time",
+   "read_only": true
+  },
+  {
+   "fieldname": "skin_to_skin_minutes",
+   "fieldtype": "Int",
+   "label": "Skin-to-Skin (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "anesthesia_duration_minutes",
+   "fieldtype": "Int",
+   "label": "Anesthesia Duration (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "blood_fluids_section",
+   "fieldtype": "Section Break",
+   "label": "Blood, Fluids & Output"
+  },
+  {
+   "fieldname": "iv_fluids_ml",
+   "fieldtype": "Float",
+   "label": "IV Fluids (ml)"
+  },
+  {
+   "fieldname": "urine_output_ml",
+   "fieldtype": "Float",
+   "label": "Urine Output (ml)"
+  },
+  {
+   "fieldname": "blood_transfusions",
+   "fieldtype": "Table",
+   "label": "Blood Transfusions",
+   "options": "Surgery Blood Transfusion"
+  },
+  {
+   "fieldname": "total_blood_units",
+   "fieldtype": "Float",
+   "label": "Total Blood Units",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_blood_volume_ml",
+   "fieldtype": "Float",
+   "label": "Total Blood Volume (ml)",
+   "read_only": true
+  },
+  {
+   "fieldname": "implants_section",
+   "fieldtype": "Section Break",
+   "label": "Implants"
+  },
+  {
+   "fieldname": "implants_used",
+   "fieldtype": "Table",
+   "label": "Implants Used",
+   "options": "Surgery Implant Used"
+  },
+  {
+   "fieldname": "total_implant_cost",
+   "fieldtype": "Currency",
+   "label": "Total Implant Cost",
+   "read_only": true
+  },
+  {
+   "fieldname": "events_section",
+   "fieldtype": "Section Break",
+   "label": "Intra-operative Events"
+  },
+  {
+   "fieldname": "intraoperative_events",
+   "fieldtype": "Table",
+   "label": "Events",
+   "options": "Intraoperative Event"
+  },
+  {
+   "fieldname": "had_critical_events",
+   "fieldtype": "Check",
+   "label": "Had Critical Events",
+   "read_only": true
+  },
+  {
+   "fieldname": "additional_costs_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Costs & Tax"
+  },
+  {
+   "fieldname": "consumables_cost",
+   "fieldtype": "Currency",
+   "label": "Consumables"
+  },
+  {
+   "fieldname": "blood_cost",
+   "fieldtype": "Currency",
+   "label": "Blood Products"
+  },
+  {
+   "fieldname": "other_surgical_costs",
+   "fieldtype": "Currency",
+   "label": "Other Costs"
+  },
+  {
+   "fieldname": "cb_c",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tax_percentage",
+   "fieldtype": "Float",
+   "label": "Tax %"
+  },
+  {
+   "fieldname": "surgery_subtotal",
+   "fieldtype": "Currency",
+   "label": "Subtotal",
+   "read_only": true
+  },
+  {
+   "fieldname": "surgery_tax",
+   "fieldtype": "Currency",
+   "label": "Tax",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:SURG-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Theatre & Surgery Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre & Surgery Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Theatre & Surgery Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Theatre & Surgery Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

@@ -1,0 +1,97 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Maintenance Failure Prediction",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "facility",
+      "label": "Facility",
+      "fieldtype": "Link",
+      "options": "Facility",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "prediction_date",
+      "label": "Prediction Date",
+      "fieldtype": "Date",
+      "default": "Today",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "predicted_risk",
+      "label": "Predicted Risk",
+      "fieldtype": "Select",
+      "options": "Low\nMedium\nHigh",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "prediction_log",
+      "label": "Prediction Log",
+      "fieldtype": "Link",
+      "options": "AI Prediction Log",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_1",
+      "label": "",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "work_orders_last_90_days",
+      "label": "Work Orders in Last 90 Days",
+      "fieldtype": "Int",
+      "read_only": 1
+    },
+    {
+      "fieldname": "basis",
+      "label": "Basis",
+      "fieldtype": "Small Text",
+      "read_only": 1
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

@@ -1,0 +1,512 @@
+{
+ "name": "Chemotherapy Session",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "session_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Session Details"
+  },
+  {
+   "fieldname": "session_section",
+   "fieldtype": "Section Break",
+   "label": "Session Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "session_date",
+   "fieldtype": "Date",
+   "label": "Session Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cycle_number",
+   "fieldtype": "Int",
+   "label": "Cycle Number",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "day_of_cycle",
+   "fieldtype": "Int",
+   "label": "Day of Cycle"
+  },
+  {
+   "fieldname": "session_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Postponed",
+    "Cancelled"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "protocol_tab",
+   "fieldtype": "Tab Break",
+   "label": "Protocol"
+  },
+  {
+   "fieldname": "protocol_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Protocol"
+  },
+  {
+   "fieldname": "treatment_protocol",
+   "fieldtype": "Data",
+   "label": "Treatment Protocol",
+   "required": true
+  },
+  {
+   "fieldname": "cancer_type",
+   "fieldtype": "Data",
+   "label": "Cancer Type"
+  },
+  {
+   "fieldname": "cancer_stage",
+   "fieldtype": "Data",
+   "label": "Cancer Stage"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "treatment_intent",
+   "fieldtype": "Select",
+   "label": "Treatment Intent",
+   "options": [
+    "Curative",
+    "Adjuvant",
+    "Neoadjuvant",
+    "Palliative"
+   ]
+  },
+  {
+   "fieldname": "regimen",
+   "fieldtype": "Data",
+   "label": "Regimen"
+  },
+  {
+   "fieldname": "total_cycles_planned",
+   "fieldtype": "Int",
+   "label": "Total Cycles Planned"
+  },
+  {
+   "fieldname": "pre_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pre-Assessment"
+  },
+  {
+   "fieldname": "pre_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Treatment Assessment"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)"
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height (cm)"
+  },
+  {
+   "fieldname": "bsa",
+   "fieldtype": "Float",
+   "label": "BSA (m²)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "vital_signs",
+   "fieldtype": "Text",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "performance_status",
+   "fieldtype": "Select",
+   "label": "Performance Status (ECOG)",
+   "options": [
+    "0 - Fully Active",
+    "1 - Restricted",
+    "2 - Ambulatory",
+    "3 - Limited Self-Care",
+    "4 - Completely Disabled"
+   ]
+  },
+  {
+   "fieldname": "pre_medications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Pre-Medications"
+  },
+  {
+   "fieldname": "pre_meds_section",
+   "fieldtype": "Section Break",
+   "label": "Premedications"
+  },
+  {
+   "fieldname": "premedications_given",
+   "fieldtype": "Text",
+   "label": "Premedications Given"
+  },
+  {
+   "fieldname": "chemotherapy_tab",
+   "fieldtype": "Tab Break",
+   "label": "Chemotherapy"
+  },
+  {
+   "fieldname": "chemo_section",
+   "fieldtype": "Section Break",
+   "label": "Chemotherapy Drugs"
+  },
+  {
+   "fieldname": "chemotherapy_drugs",
+   "fieldtype": "Table",
+   "label": "Chemotherapy Drugs",
+   "options": "Chemotherapy Drug",
+   "required": true
+  },
+  {
+   "fieldname": "administration_tab",
+   "fieldtype": "Tab Break",
+   "label": "Administration"
+  },
+  {
+   "fieldname": "administration_section",
+   "fieldtype": "Section Break",
+   "label": "Administration Details"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Data",
+   "label": "Start Time",
+   "required": true
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Data",
+   "label": "End Time"
+  },
+  {
+   "fieldname": "duration",
+   "fieldtype": "Int",
+   "label": "Duration (minutes)",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "administration_route",
+   "fieldtype": "Select",
+   "label": "Administration Route",
+   "options": [
+    "Intravenous",
+    "Oral",
+    "Intramuscular",
+    "Subcutaneous",
+    "Intrathecal",
+    "Intraperitoneal"
+   ]
+  },
+  {
+   "fieldname": "infusion_site",
+   "fieldtype": "Data",
+   "label": "Infusion Site"
+  },
+  {
+   "fieldname": "access_device",
+   "fieldtype": "Select",
+   "label": "Access Device",
+   "options": [
+    "Peripheral IV",
+    "Central Line",
+    "Port-a-Cath",
+    "PICC Line"
+   ]
+  },
+  {
+   "fieldname": "monitoring_tab",
+   "fieldtype": "Tab Break",
+   "label": "Monitoring"
+  },
+  {
+   "fieldname": "monitoring_section",
+   "fieldtype": "Section Break",
+   "label": "Monitoring During Treatment"
+  },
+  {
+   "fieldname": "vital_signs_monitoring",
+   "fieldtype": "Text",
+   "label": "Vital Signs Monitoring"
+  },
+  {
+   "fieldname": "adverse_reactions",
+   "fieldtype": "Text",
+   "label": "Adverse Reactions"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "label": "Severity (CTCAE)",
+   "options": [
+    "Grade 1 - Mild",
+    "Grade 2 - Moderate",
+    "Grade 3 - Severe",
+    "Grade 4 - Life-Threatening",
+    "Grade 5 - Death"
+   ]
+  },
+  {
+   "fieldname": "interventions",
+   "fieldtype": "Text",
+   "label": "Interventions"
+  },
+  {
+   "fieldname": "post_assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Post-Assessment"
+  },
+  {
+   "fieldname": "post_section",
+   "fieldtype": "Section Break",
+   "label": "Post-Treatment Assessment"
+  },
+  {
+   "fieldname": "post_vital_signs",
+   "fieldtype": "Text",
+   "label": "Post-Treatment Vital Signs"
+  },
+  {
+   "fieldname": "patient_tolerance",
+   "fieldtype": "Select",
+   "label": "Patient Tolerance",
+   "options": [
+    "Excellent",
+    "Good",
+    "Fair",
+    "Poor"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discharge_condition",
+   "fieldtype": "Select",
+   "label": "Discharge Condition",
+   "options": [
+    "Stable",
+    "Requires Observation",
+    "Admission Required"
+   ]
+  },
+  {
+   "fieldname": "discharge_instructions",
+   "fieldtype": "Text",
+   "label": "Discharge Instructions"
+  },
+  {
+   "fieldname": "laboratory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Laboratory"
+  },
+  {
+   "fieldname": "laboratory_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Results"
+  },
+  {
+   "fieldname": "pre_treatment_labs",
+   "fieldtype": "Text",
+   "label": "Pre-Treatment Labs"
+  },
+  {
+   "fieldname": "post_treatment_labs",
+   "fieldtype": "Text",
+   "label": "Post-Treatment Labs"
+  },
+  {
+   "fieldname": "staff_tab",
+   "fieldtype": "Tab Break",
+   "label": "Staff"
+  },
+  {
+   "fieldname": "staff_section",
+   "fieldtype": "Section Break",
+   "label": "Staff Information"
+  },
+  {
+   "fieldname": "oncology_nurse",
+   "fieldtype": "Link",
+   "label": "Oncology Nurse",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "oncologist",
+   "fieldtype": "Link",
+   "label": "Oncologist",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Session Notes"
+  },
+  {
+   "fieldname": "session_notes",
+   "fieldtype": "Text",
+   "label": "Session Notes"
+  },
+  {
+   "fieldname": "next_session_date",
+   "fieldtype": "Date",
+   "label": "Next Scheduled Session"
+  }
+ ],
+ "autoname": "series:CHEMO-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

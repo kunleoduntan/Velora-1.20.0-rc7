@@ -1,0 +1,497 @@
+{
+ "name": "Medical Procedure",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "procedure_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Procedure Details"
+  },
+  {
+   "fieldname": "procedure_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "procedure_code",
+   "fieldtype": "Data",
+   "label": "Procedure Code",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "procedure_name",
+   "fieldtype": "Data",
+   "label": "Procedure Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "procedure_category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Diagnostic",
+    "Therapeutic",
+    "Surgical",
+    "Minimally Invasive",
+    "Interventional",
+    "Preventive",
+    "Rehabilitative"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "procedure_type",
+   "fieldtype": "Select",
+   "label": "Procedure Type",
+   "options": [
+    "Inpatient",
+    "Outpatient",
+    "Day Care",
+    "Emergency"
+   ]
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Medical Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "classification_tab",
+   "fieldtype": "Tab Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "classification_section",
+   "fieldtype": "Section Break",
+   "label": "Medical Classification"
+  },
+  {
+   "fieldname": "cpt_code",
+   "fieldtype": "Data",
+   "label": "CPT Code"
+  },
+  {
+   "fieldname": "hcpcs_code",
+   "fieldtype": "Data",
+   "label": "HCPCS Code"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "icd_procedure_code",
+   "fieldtype": "Data",
+   "label": "ICD Procedure Code"
+  },
+  {
+   "fieldname": "snomed_code",
+   "fieldtype": "Data",
+   "label": "SNOMED Code"
+  },
+  {
+   "fieldname": "description_tab",
+   "fieldtype": "Tab Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description_section",
+   "fieldtype": "Section Break",
+   "label": "Procedure Description"
+  },
+  {
+   "fieldname": "procedure_description",
+   "fieldtype": "Text",
+   "label": "Procedure Description"
+  },
+  {
+   "fieldname": "indications",
+   "fieldtype": "Text",
+   "label": "Indications"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contraindications",
+   "fieldtype": "Text",
+   "label": "Contraindications"
+  },
+  {
+   "fieldname": "complications",
+   "fieldtype": "Text",
+   "label": "Potential Complications"
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "technique",
+   "fieldtype": "Text",
+   "label": "Technique/Method"
+  },
+  {
+   "fieldname": "equipment_required",
+   "fieldtype": "Text",
+   "label": "Equipment Required"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "anesthesia_type",
+   "fieldtype": "Select",
+   "label": "Anesthesia Type",
+   "options": [
+    "None",
+    "Local",
+    "Regional",
+    "General",
+    "Sedation"
+   ]
+  },
+  {
+   "fieldname": "estimated_duration",
+   "fieldtype": "Int",
+   "label": "Estimated Duration (minutes)"
+  },
+  {
+   "fieldname": "staff_required",
+   "fieldtype": "Text",
+   "label": "Staff Required"
+  },
+  {
+   "fieldname": "preparation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Preparation"
+  },
+  {
+   "fieldname": "preparation_section",
+   "fieldtype": "Section Break",
+   "label": "Pre-Procedure Preparation"
+  },
+  {
+   "fieldname": "pre_procedure_requirements",
+   "fieldtype": "Text",
+   "label": "Pre-Procedure Requirements"
+  },
+  {
+   "fieldname": "patient_preparation",
+   "fieldtype": "Text",
+   "label": "Patient Preparation Instructions"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fasting_required",
+   "fieldtype": "Check",
+   "label": "Fasting Required",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_required",
+   "fieldtype": "Check",
+   "label": "Consent Required",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_template",
+   "fieldtype": "Text",
+   "label": "Consent Template"
+  },
+  {
+   "fieldname": "post_procedure_tab",
+   "fieldtype": "Tab Break",
+   "label": "Post-Procedure"
+  },
+  {
+   "fieldname": "post_section",
+   "fieldtype": "Section Break",
+   "label": "Post-Procedure Care"
+  },
+  {
+   "fieldname": "post_procedure_care",
+   "fieldtype": "Text",
+   "label": "Post-Procedure Care Instructions"
+  },
+  {
+   "fieldname": "recovery_time",
+   "fieldtype": "Data",
+   "label": "Typical Recovery Time"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discharge_criteria",
+   "fieldtype": "Text",
+   "label": "Discharge Criteria"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Information"
+  },
+  {
+   "fieldname": "billable",
+   "fieldtype": "Check",
+   "label": "Billable",
+   "default": 0
+  },
+  {
+   "fieldname": "standard_charge",
+   "fieldtype": "Currency",
+   "label": "Standard Charge"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "insurance_code",
+   "fieldtype": "Data",
+   "label": "Insurance Code"
+  },
+  {
+   "fieldname": "approval_required",
+   "fieldtype": "Check",
+   "label": "Insurance Approval Required",
+   "default": 0
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "procedure_notes",
+   "fieldtype": "Text",
+   "label": "Procedure Notes"
+  },
+  {
+   "fieldname": "costing_section",
+   "fieldtype": "Section Break",
+   "label": "Costing"
+  },
+  {
+   "fieldname": "base_cost",
+   "fieldtype": "Currency",
+   "label": "Professional / Base Cost"
+  },
+  {
+   "fieldname": "consumable_cost",
+   "fieldtype": "Currency",
+   "label": "Consumables"
+  },
+  {
+   "fieldname": "equipment_cost",
+   "fieldtype": "Currency",
+   "label": "Equipment"
+  },
+  {
+   "fieldname": "markup_percent",
+   "fieldtype": "Float",
+   "label": "Markup %"
+  },
+  {
+   "fieldname": "total_procedure_cost",
+   "fieldtype": "Currency",
+   "label": "Total Cost",
+   "read_only": true
+  },
+  {
+   "fieldname": "recommended_price",
+   "fieldtype": "Currency",
+   "label": "Recommended Price",
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_anaesthesia",
+   "fieldtype": "Check",
+   "label": "Needs Anaesthesia",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:procedure_code",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing & Revenue Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Billing & Revenue Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Billing & Revenue Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Billing & Revenue Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

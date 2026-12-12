@@ -1,0 +1,43 @@
+{
+ "name": "Government Releases by Type",
+ "module": "GovernmentOne",
+ "type": "summary",
+ "ref_doctype": "Budget Release",
+ "roles": [
+  "System Manager",
+  "GovernmentOne Viewer",
+  "GovernmentOne Administrator"
+ ],
+ "description": "Budget releases by type.",
+ "group_by": [
+  "release_type"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "total_amount",
+   "label": "Released"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "release_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "release_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "release_date",
+   "op": "<="
+  }
+ ]
+}

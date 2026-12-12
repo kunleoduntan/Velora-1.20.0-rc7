@@ -1,0 +1,137 @@
+{
+  "name": "Critical Patient Handover",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "patient",
+      "fieldtype": "Link",
+      "label": "Patient",
+      "options": "Healthcare Patient",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "patient_name",
+      "fieldtype": "Data",
+      "label": "Patient Name",
+      "read_only": true,
+      "in_list_view": true,
+      "fetch_from": "patient.patient_name"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "room_bed",
+      "fieldtype": "Data",
+      "label": "Room/Bed",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "diagnosis",
+      "fieldtype": "Text",
+      "label": "Diagnosis"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "critical_status",
+      "fieldtype": "Select",
+      "label": "Critical Status",
+      "options": [
+        "Stable",
+        "Critical",
+        "Unstable",
+        "Deteriorating",
+        "Improving"
+      ]
+    },
+    {
+      "fieldname": "special_monitoring_required",
+      "fieldtype": "Text",
+      "label": "Special Monitoring Required"
+    },
+    {
+      "fieldname": "section_break_3",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "medications_due",
+      "fieldtype": "Text",
+      "label": "Medications Due"
+    },
+    {
+      "fieldname": "procedures_scheduled",
+      "fieldtype": "Text",
+      "label": "Procedures Scheduled"
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "lab_tests_pending",
+      "fieldtype": "Text",
+      "label": "Lab Tests Pending"
+    },
+    {
+      "fieldname": "section_break_5",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "family_contact_status",
+      "fieldtype": "Text",
+      "label": "Family Contact Status"
+    },
+    {
+      "fieldname": "isolation_precautions",
+      "fieldtype": "Text",
+      "label": "Isolation Precautions"
+    },
+    {
+      "fieldname": "section_break_6",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "code_status",
+      "fieldtype": "Select",
+      "label": "Code Status",
+      "options": [
+        "Full Code",
+        "DNR",
+        "DNI",
+        "Comfort Care Only"
+      ]
+    },
+    {
+      "fieldname": "allergy_alerts",
+      "fieldtype": "Text",
+      "label": "Allergy Alerts"
+    },
+    {
+      "fieldname": "column_break_7",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "fall_risk",
+      "fieldtype": "Check",
+      "label": "Fall Risk",
+      "default": 0
+    },
+    {
+      "fieldname": "section_break_8",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

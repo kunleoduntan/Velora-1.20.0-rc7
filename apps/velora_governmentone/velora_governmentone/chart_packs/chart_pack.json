@@ -1,0 +1,263 @@
+{
+ "id": "velora_governmentone",
+ "title": "GovernmentOne - Public Sector (IPSAS)",
+ "description": "Treasury, revenue and expenditure accounts aligned to IPSAS-style reporting for MDAs.",
+ "accounts": [
+  {
+   "code": "71301",
+   "name": "Government revenue",
+   "parent": "7000",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 1
+  },
+  {
+   "code": "71302",
+   "name": "Statutory allocation",
+   "parent": "71301",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71303",
+   "name": "Internally generated revenue",
+   "parent": "71301",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71304",
+   "name": "Tax revenue",
+   "parent": "71301",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71305",
+   "name": "Fines, fees and licences",
+   "parent": "71301",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71306",
+   "name": "Grants received",
+   "parent": "71301",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "71307",
+   "name": "Donor funding received",
+   "parent": "71301",
+   "group": "REVENUE",
+   "type": "REVENUE",
+   "is_group": 0
+  },
+  {
+   "code": "21301",
+   "name": "Treasury accounts",
+   "parent": "2600",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 1
+  },
+  {
+   "code": "21302",
+   "name": "Treasury single account",
+   "parent": "21301",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 0
+  },
+  {
+   "code": "21303",
+   "name": "Revenue collection account",
+   "parent": "21301",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 0
+  },
+  {
+   "code": "21304",
+   "name": "Project and donor account",
+   "parent": "21301",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 0
+  },
+  {
+   "code": "21305",
+   "name": "Imprest account",
+   "parent": "21301",
+   "group": "CASH AND CASH EQUIVALENT",
+   "type": "BANK",
+   "is_group": 0
+  },
+  {
+   "code": "21306",
+   "name": "Government receivables",
+   "parent": "2200",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 1
+  },
+  {
+   "code": "21307",
+   "name": "Revenue receivable",
+   "parent": "21306",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21308",
+   "name": "Staff advances and imprest",
+   "parent": "21306",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "21309",
+   "name": "Remittances receivable",
+   "parent": "21306",
+   "group": "TRADE & OTHER RECEIVABLES",
+   "type": "RECEIVABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41301",
+   "name": "Government payables",
+   "parent": "4020",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 1
+  },
+  {
+   "code": "41302",
+   "name": "Accrued personnel costs",
+   "parent": "41301",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41303",
+   "name": "Contractors payable",
+   "parent": "41301",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41304",
+   "name": "Retention monies",
+   "parent": "41301",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41305",
+   "name": "Deductions at source payable",
+   "parent": "41301",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "41306",
+   "name": "Unremitted revenue",
+   "parent": "41301",
+   "group": "OTHER ACCRUED EXPENSES",
+   "type": "PAYABLE",
+   "is_group": 0
+  },
+  {
+   "code": "31301",
+   "name": "Accumulated funds",
+   "parent": "3000",
+   "group": "RETAINED EARNINGS",
+   "type": "EQUITY",
+   "is_group": 1
+  },
+  {
+   "code": "31302",
+   "name": "Accumulated surplus or deficit",
+   "parent": "31301",
+   "group": "RETAINED EARNINGS",
+   "type": "EQUITY",
+   "is_group": 0
+  },
+  {
+   "code": "31303",
+   "name": "Capital fund",
+   "parent": "31301",
+   "group": "RETAINED EARNINGS",
+   "type": "EQUITY",
+   "is_group": 0
+  },
+  {
+   "code": "31304",
+   "name": "Revaluation reserve - public assets",
+   "parent": "31301",
+   "group": "RETAINED EARNINGS",
+   "type": "EQUITY",
+   "is_group": 0
+  },
+  {
+   "code": "81301",
+   "name": "Government expenditure",
+   "parent": "8000",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 1
+  },
+  {
+   "code": "81302",
+   "name": "Personnel costs",
+   "parent": "81301",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81303",
+   "name": "Overhead costs",
+   "parent": "81301",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81304",
+   "name": "Social benefits",
+   "parent": "81301",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81305",
+   "name": "Grants and subsidies paid",
+   "parent": "81301",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  },
+  {
+   "code": "81306",
+   "name": "Capital expenditure transferred",
+   "parent": "81301",
+   "group": "ADMINISTRATIVE EXPENSES",
+   "type": "OPERATING_EXPENSE",
+   "is_group": 0
+  }
+ ]
+}

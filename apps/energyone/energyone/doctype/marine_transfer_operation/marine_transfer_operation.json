@@ -1,0 +1,185 @@
+{
+ "name": "Marine Transfer Operation",
+ "module": "EnergyOne",
+ "description": "Operational marine loading/unloading execution and measured volume reconciliation; no commercial dispatch.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "marine_vessel_port_call",
+   "fieldtype": "Link",
+   "label": "Vessel Port Call",
+   "options": "Marine Vessel Port Call",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "marine_terminal_berth",
+   "fieldtype": "Link",
+   "label": "Marine Terminal Berth",
+   "options": "Marine Terminal Berth",
+   "required": true
+  },
+  {
+   "fieldname": "operation_type",
+   "fieldtype": "Select",
+   "label": "Operation Type",
+   "options": "Loading\nUnloading\nTransfer\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "product_stream",
+   "fieldtype": "Data",
+   "label": "Operational Product / Stream",
+   "required": true
+  },
+  {
+   "fieldname": "measurement_method",
+   "fieldtype": "Select",
+   "label": "Measurement Method",
+   "options": "Meter\nTank Measurement\nWeight\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "start_datetime",
+   "fieldtype": "Datetime",
+   "label": "Start Date and Time",
+   "required": true
+  },
+  {
+   "fieldname": "end_datetime",
+   "fieldtype": "Datetime",
+   "label": "End Date and Time"
+  },
+  {
+   "fieldname": "start_measurement",
+   "fieldtype": "Float",
+   "label": "Start Measurement",
+   "precision": 3
+  },
+  {
+   "fieldname": "end_measurement",
+   "fieldtype": "Float",
+   "label": "End Measurement",
+   "precision": 3
+  },
+  {
+   "fieldname": "measured_volume",
+   "fieldtype": "Float",
+   "label": "Measured Volume",
+   "precision": 3
+  },
+  {
+   "fieldname": "measurement_unit",
+   "fieldtype": "Select",
+   "label": "Measurement Unit",
+   "options": "m3\nbbl\ntonnes\nMT",
+   "required": true
+  },
+  {
+   "fieldname": "operational_status",
+   "fieldtype": "Select",
+   "label": "Operation Status",
+   "options": "Planned\nIn Progress\nCompleted\nInterrupted\nException",
+   "default": "Planned",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "discrepancy_reason",
+   "fieldtype": "Text",
+   "label": "Discrepancy / Exception Reason"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Midstream Operations Marine Terminals User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Midstream Operations Marine Terminals Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Midstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Midstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:MTO-.YYYY.-.#####"
+}

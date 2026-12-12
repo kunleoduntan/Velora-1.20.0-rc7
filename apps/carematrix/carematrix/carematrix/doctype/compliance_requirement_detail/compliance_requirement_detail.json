@@ -1,0 +1,128 @@
+{
+  "name": "Compliance Requirement Detail",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "requirement_name",
+      "fieldtype": "Data",
+      "label": "Requirement Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "requirement_description",
+      "fieldtype": "Text",
+      "label": "Description",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "standard_clause",
+      "fieldtype": "Data",
+      "label": "Standard / Clause Reference"
+    },
+    {
+      "fieldname": "priority",
+      "fieldtype": "Select",
+      "label": "Priority",
+      "options": [
+        "Critical",
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "compliance_status",
+      "fieldtype": "Select",
+      "label": "Compliance Status",
+      "options": [
+        "Not Assessed",
+        "Compliant",
+        "Partially Compliant",
+        "Non-Compliant",
+        "Not Applicable",
+        "In Progress"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "evidence_required",
+      "fieldtype": "Text",
+      "label": "Evidence Required"
+    },
+    {
+      "fieldname": "evidence_provided",
+      "fieldtype": "Text",
+      "label": "Evidence Provided"
+    },
+    {
+      "fieldname": "due_date",
+      "fieldtype": "Date",
+      "label": "Due Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "is_overdue",
+      "fieldtype": "Check",
+      "label": "Is Overdue",
+      "read_only": true,
+      "default": 0
+    },
+    {
+      "fieldname": "column_break_9",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "responsible_person",
+      "fieldtype": "Data",
+      "label": "Responsible Person"
+    },
+    {
+      "fieldname": "verification_method",
+      "fieldtype": "Select",
+      "label": "Verification Method",
+      "options": [
+        "Document Review",
+        "Site Inspection",
+        "Interview",
+        "Observation",
+        "Testing",
+        "Audit"
+      ]
+    },
+    {
+      "fieldname": "verified_by",
+      "fieldtype": "Data",
+      "label": "Verified By"
+    },
+    {
+      "fieldname": "verification_date",
+      "fieldtype": "Date",
+      "label": "Verification Date"
+    },
+    {
+      "fieldname": "comments",
+      "fieldtype": "Text",
+      "label": "Comments"
+    },
+    {
+      "fieldname": "evidence_section",
+      "fieldtype": "Section Break",
+      "label": "Evidence"
+    },
+    {
+      "fieldname": "evidence_attachments",
+      "fieldtype": "Table",
+      "label": "Evidence Attachments",
+      "options": "Evidence Attachments"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

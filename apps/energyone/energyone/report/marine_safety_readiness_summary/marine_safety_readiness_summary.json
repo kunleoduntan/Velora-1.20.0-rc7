@@ -1,0 +1,17 @@
+{
+  "name": "Marine Safety Readiness Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Marine Vessel Port Call",
+  "description": "Marine Safety Readiness Summary operational report.",
+  "group_by": [
+    "safety_readiness",
+    "port_call_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Port Calls"
+    }
+  ]
+}

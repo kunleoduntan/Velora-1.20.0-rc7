@@ -1,0 +1,114 @@
+{
+ "doctype": "DocType",
+ "name": "EnergyOne Workbench Profile",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Configurable role-based operational workbench",
+ "fields": [
+  {
+   "fieldname": "profile_code",
+   "label": "Profile Code",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "profile_name",
+   "label": "Profile Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "role_reference",
+   "label": "Role Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "workbench_widgets",
+   "label": "Workbench Widgets",
+   "fieldtype": "Table",
+   "options": "EnergyOne Workbench Widget"
+  },
+  {
+   "fieldname": "default_filters_json",
+   "label": "Default Filters JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "layout_json",
+   "label": "Layout JSON",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "active",
+   "label": "Active",
+   "fieldtype": "Check",
+   "reqd": 1
+  },
+  {
+   "fieldname": "refresh_seconds",
+   "label": "Refresh Seconds",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Application Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

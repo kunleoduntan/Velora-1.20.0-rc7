@@ -1,0 +1,67 @@
+{
+  "name": "Healthcare Price List Room Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "room_type",
+      "fieldtype": "Select",
+      "label": "Room Type",
+      "options": [
+        "General Ward",
+        "Private Room",
+        "Semi-Private Room",
+        "ICU",
+        "Pediatric Room",
+        "Maternity Room",
+        "Suite",
+        "Isolation Room"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "room_category",
+      "fieldtype": "Select",
+      "label": "Room Category",
+      "options": [
+        "Standard",
+        "Deluxe",
+        "VIP",
+        "Economy"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "daily_rate",
+      "fieldtype": "Currency",
+      "label": "Daily Rate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "hourly_rate",
+      "fieldtype": "Currency",
+      "label": "Hourly Rate"
+    },
+    {
+      "fieldname": "discounted_daily_rate",
+      "fieldtype": "Currency",
+      "label": "Discounted Daily Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "icu_surcharge",
+      "fieldtype": "Currency",
+      "label": "ICU Surcharge"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

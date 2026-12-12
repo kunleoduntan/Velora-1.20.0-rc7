@@ -1,0 +1,79 @@
+{
+  "name": "Rent Restructuring Request",
+  "module": "NexEstate",
+  "autoname": "series:NEX-RENT_RESTRUCTURING.#####",
+  "istable": false,
+  "is_submittable": true,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "lease",
+      "fieldtype": "Link",
+      "label": "Lease Agreement",
+      "options": "Lease Agreement",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "requested_by",
+      "fieldtype": "Data",
+      "label": "Requested By"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Pending\nApproved\nRejected",
+      "read_only": true,
+      "in_list_view": true,
+      "default": "Pending"
+    },
+    {
+      "fieldname": "section_break_terms",
+      "fieldtype": "Section Break",
+      "label": "Requested New Terms"
+    },
+    {
+      "fieldname": "new_billing_cycle",
+      "fieldtype": "Select",
+      "label": "New Billing Cycle",
+      "options": "Monthly\nQuarterly\nBiannual\nAnnual\nCustom"
+    },
+    {
+      "fieldname": "new_rent_amount",
+      "fieldtype": "Currency",
+      "label": "New Rent Amount (per cycle)"
+    },
+    {
+      "fieldname": "column_break_2",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "effective_from",
+      "fieldtype": "Date",
+      "label": "Effective From",
+      "required": true
+    },
+    {
+      "fieldname": "reason",
+      "fieldtype": "Text",
+      "label": "Reason",
+      "required": true
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

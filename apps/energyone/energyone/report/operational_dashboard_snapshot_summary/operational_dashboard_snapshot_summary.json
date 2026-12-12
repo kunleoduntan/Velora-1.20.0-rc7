@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Dashboard Snapshot Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Dashboard Snapshot",
+  "description": "Batch 33 snapshot summary",
+  "type": "summary",
+  "group_by": [
+    "dashboard_profile",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

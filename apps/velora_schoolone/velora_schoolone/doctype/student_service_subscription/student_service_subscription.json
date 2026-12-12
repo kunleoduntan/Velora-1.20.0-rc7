@@ -1,0 +1,38 @@
+{
+  "name": "Student Service Subscription",
+  "module": "SchoolOne",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "academic_session",
+      "fieldtype": "Link",
+      "label": "Academic Session",
+      "required": true,
+      "options": "Academic Session"
+    },
+    {
+      "fieldname": "service_category",
+      "fieldtype": "Link",
+      "label": "Service Category",
+      "required": true,
+      "options": "Fee Category"
+    },
+    {
+      "fieldname": "is_opted_in",
+      "fieldtype": "Check",
+      "label": "Is Opted In",
+      "required": false,
+      "default": 0
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "required": true,
+      "default": 0
+    }
+  ],
+  "permissions": []
+}

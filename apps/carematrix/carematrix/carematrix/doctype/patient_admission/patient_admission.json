@@ -1,0 +1,969 @@
+{
+ "name": "Patient Admission",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "admission_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Admission Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "admission_date",
+   "fieldtype": "Date",
+   "label": "Admission Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "admission_time",
+   "fieldtype": "Data",
+   "label": "Admission Time",
+   "required": true
+  },
+  {
+   "fieldname": "admission_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Admitted",
+    "Under Observation",
+    "Active",
+    "Discharged",
+    "Transferred",
+    "Absconded",
+    "Died",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "default": "Active"
+  },
+  {
+   "fieldname": "admission_type",
+   "fieldtype": "Select",
+   "label": "Admission Type",
+   "options": [
+    "Emergency",
+    "Elective",
+    "Maternity",
+    "Newborn",
+    "Day Care",
+    "Observation"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "clinical_info_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Encounter",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "admitting_practitioner",
+   "fieldtype": "Link",
+   "label": "Admitting Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "admission_source",
+   "fieldtype": "Select",
+   "label": "Admission Source",
+   "options": [
+    "Emergency Department",
+    "Outpatient Clinic",
+    "Referral",
+    "Direct Admission",
+    "Transfer from Other Facility"
+   ]
+  },
+  {
+   "fieldname": "bed_assignment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Bed Assignment"
+  },
+  {
+   "fieldname": "bed_section",
+   "fieldtype": "Section Break",
+   "label": "Bed Details"
+  },
+  {
+   "fieldname": "ward",
+   "fieldtype": "Link",
+   "label": "Ward",
+   "options": "Ward",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "bed",
+   "fieldtype": "Link",
+   "label": "Bed",
+   "options": "Bed",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "nursing_station",
+   "fieldtype": "Link",
+   "label": "Nursing Station",
+   "options": "Nursing Station"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "room_type",
+   "fieldtype": "Select",
+   "label": "Room Type",
+   "options": [
+    "General Ward",
+    "Private Room",
+    "Semi-Private",
+    "ICU",
+    "HDU",
+    "PICU",
+    "NICU",
+    "Isolation"
+   ]
+  },
+  {
+   "fieldname": "bed_assigned_date",
+   "fieldtype": "Datetime",
+   "label": "Bed Assigned Date"
+  },
+  {
+   "fieldname": "expected_discharge_date",
+   "fieldtype": "Date",
+   "label": "Expected Discharge Date"
+  },
+  {
+   "fieldname": "clinical_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "chief_complaint",
+   "fieldtype": "Text",
+   "label": "Chief Complaint"
+  },
+  {
+   "fieldname": "provisional_diagnosis",
+   "fieldtype": "Link",
+   "label": "Provisional Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "admitting_diagnosis",
+   "fieldtype": "Text",
+   "label": "Admitting Diagnosis",
+   "mandatory_depends_on": "eval:doc.admission_type!=\"Emergency\" && doc.docstatus==1"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "past_medical_history",
+   "fieldtype": "Text",
+   "label": "Past Medical History"
+  },
+  {
+   "fieldname": "current_medications",
+   "fieldtype": "Text",
+   "label": "Current Medications"
+  },
+  {
+   "fieldname": "allergies",
+   "fieldtype": "Text",
+   "label": "Allergies"
+  },
+  {
+   "fieldname": "vitals_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vital Signs"
+  },
+  {
+   "fieldname": "vitals_section",
+   "fieldtype": "Section Break",
+   "label": "Admission Vital Signs"
+  },
+  {
+   "fieldname": "temperature",
+   "fieldtype": "Float",
+   "label": "Temperature (°C)"
+  },
+  {
+   "fieldname": "blood_pressure",
+   "fieldtype": "Data",
+   "label": "Blood Pressure (mmHg)"
+  },
+  {
+   "fieldname": "pulse",
+   "fieldtype": "Int",
+   "label": "Pulse (bpm)"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "respiratory_rate",
+   "fieldtype": "Int",
+   "label": "Respiratory Rate (/min)"
+  },
+  {
+   "fieldname": "spo2",
+   "fieldtype": "Int",
+   "label": "SpO2 (%)"
+  },
+  {
+   "fieldname": "weight",
+   "fieldtype": "Float",
+   "label": "Weight (kg)"
+  },
+  {
+   "fieldname": "height",
+   "fieldtype": "Float",
+   "label": "Height (cm)"
+  },
+  {
+   "fieldname": "care_team_tab",
+   "fieldtype": "Tab Break",
+   "label": "Care Team"
+  },
+  {
+   "fieldname": "team_section",
+   "fieldtype": "Section Break",
+   "label": "Care Team Members"
+  },
+  {
+   "fieldname": "attending_physician",
+   "fieldtype": "Link",
+   "label": "Attending Physician",
+   "options": "Healthcare Practitioner",
+   "description": "Defaults to the admitting practitioner"
+  },
+  {
+   "fieldname": "consulting_physicians",
+   "fieldtype": "Text",
+   "label": "Consulting Physicians"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "primary_nurse",
+   "fieldtype": "Link",
+   "label": "Primary Nurse",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "case_manager",
+   "fieldtype": "Data",
+   "label": "Case Manager"
+  },
+  {
+   "fieldname": "insurance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Insurance"
+  },
+  {
+   "fieldname": "insurance_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance Information"
+  },
+  {
+   "fieldname": "insurance_company",
+   "fieldtype": "Link",
+   "label": "Insurance Company",
+   "options": "Healthcare Insurance Company"
+  },
+  {
+   "fieldname": "insurance_policy",
+   "fieldtype": "Data",
+   "label": "Insurance Policy"
+  },
+  {
+   "fieldname": "policy_holder_name",
+   "fieldtype": "Data",
+   "label": "Policy Holder Name"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "authorization_number",
+   "fieldtype": "Data",
+   "label": "Authorization Number"
+  },
+  {
+   "fieldname": "authorization_obtained",
+   "fieldtype": "Check",
+   "label": "Authorization Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "estimated_length_of_stay",
+   "fieldtype": "Int",
+   "label": "Estimated Length of Stay (days)"
+  },
+  {
+   "fieldname": "consent_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consent"
+  },
+  {
+   "fieldname": "consent_section",
+   "fieldtype": "Section Break",
+   "label": "Consent Information"
+  },
+  {
+   "fieldname": "admission_consent_obtained",
+   "fieldtype": "Check",
+   "label": "Admission Consent Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_date",
+   "fieldtype": "Datetime",
+   "label": "Consent Date"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consent_obtained_from",
+   "fieldtype": "Data",
+   "label": "Consent Obtained From"
+  },
+  {
+   "fieldname": "advance_directives",
+   "fieldtype": "Text",
+   "label": "Advance Directives"
+  },
+  {
+   "fieldname": "precautions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Precautions"
+  },
+  {
+   "fieldname": "precautions_section",
+   "fieldtype": "Section Break",
+   "label": "Safety Precautions"
+  },
+  {
+   "fieldname": "isolation_required",
+   "fieldtype": "Check",
+   "label": "Isolation Required",
+   "default": 0
+  },
+  {
+   "fieldname": "isolation_type",
+   "fieldtype": "Select",
+   "label": "Isolation Type",
+   "options": [
+    "Contact Precautions",
+    "Droplet Precautions",
+    "Airborne Precautions",
+    "Protective Isolation",
+    "Strict Isolation"
+   ]
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fall_risk",
+   "fieldtype": "Select",
+   "label": "Fall Risk",
+   "options": [
+    "Low",
+    "Moderate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "suicide_risk",
+   "fieldtype": "Select",
+   "label": "Suicide Risk",
+   "options": [
+    "None",
+    "Low",
+    "Moderate",
+    "High"
+   ]
+  },
+  {
+   "fieldname": "special_precautions",
+   "fieldtype": "Text",
+   "label": "Special Precautions"
+  },
+  {
+   "fieldname": "discharge_planning_tab",
+   "fieldtype": "Tab Break",
+   "label": "Discharge Planning"
+  },
+  {
+   "fieldname": "planning_section",
+   "fieldtype": "Section Break",
+   "label": "Discharge Planning"
+  },
+  {
+   "fieldname": "discharge_planning_started",
+   "fieldtype": "Check",
+   "label": "Discharge Planning Started",
+   "default": 0
+  },
+  {
+   "fieldname": "estimated_discharge_date",
+   "fieldtype": "Date",
+   "label": "Estimated Discharge Date"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "discharge_disposition",
+   "fieldtype": "Select",
+   "label": "Planned Discharge Disposition",
+   "options": [
+    "Home",
+    "Home with Home Health",
+    "Skilled Nursing Facility",
+    "Rehabilitation Facility",
+    "Long-term Care",
+    "Transfer to Another Hospital",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "discharge_planning_notes",
+   "fieldtype": "Text",
+   "label": "Discharge Planning Notes"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "admission_notes",
+   "fieldtype": "Text",
+   "label": "Admission Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "stay_timing_section",
+   "fieldtype": "Section Break",
+   "label": "Stay & Timing"
+  },
+  {
+   "fieldname": "admission_datetime",
+   "fieldtype": "Datetime",
+   "label": "Admission Date & Time",
+   "read_only": true
+  },
+  {
+   "fieldname": "discharge_datetime",
+   "fieldtype": "Datetime",
+   "label": "Discharge Date & Time",
+   "read_only": true
+  },
+  {
+   "fieldname": "length_of_stay_hours",
+   "fieldtype": "Float",
+   "label": "Length of Stay (hours)",
+   "read_only": true
+  },
+  {
+   "fieldname": "length_of_stay_days",
+   "fieldtype": "Float",
+   "label": "Length of Stay (days)",
+   "read_only": true
+  },
+  {
+   "fieldname": "length_of_stay_display",
+   "fieldtype": "Data",
+   "label": "Length of Stay",
+   "read_only": true
+  },
+  {
+   "fieldname": "bed_snapshot_section",
+   "fieldtype": "Section Break",
+   "label": "Bed & Patient Snapshot"
+  },
+  {
+   "fieldname": "ward_name",
+   "fieldtype": "Data",
+   "label": "Ward Name",
+   "read_only": true,
+   "fetch_from": "ward.ward_name"
+  },
+  {
+   "fieldname": "ward_type",
+   "fieldtype": "Data",
+   "label": "Ward Type",
+   "read_only": true,
+   "fetch_from": "ward.ward_type"
+  },
+  {
+   "fieldname": "floor",
+   "fieldtype": "Data",
+   "label": "Floor",
+   "read_only": true,
+   "fetch_from": "bed.floor"
+  },
+  {
+   "fieldname": "isolation_bed",
+   "fieldtype": "Check",
+   "label": "Isolation Bed",
+   "read_only": true
+  },
+  {
+   "fieldname": "bed_daily_rate",
+   "fieldtype": "Currency",
+   "label": "Bed Daily Rate"
+  },
+  {
+   "fieldname": "patient_blood_group",
+   "fieldtype": "Data",
+   "label": "Blood Group",
+   "read_only": true
+  },
+  {
+   "fieldname": "attending_physician_name",
+   "fieldtype": "Data",
+   "label": "Attending Physician",
+   "read_only": true
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Data",
+   "label": "Primary Diagnosis",
+   "read_only": true
+  },
+  {
+   "fieldname": "emergency_contact",
+   "fieldtype": "Data",
+   "label": "Emergency Contact",
+   "read_only": true
+  },
+  {
+   "fieldname": "emergency_contact_phone",
+   "fieldtype": "Data",
+   "label": "Emergency Contact Phone",
+   "read_only": true
+  },
+  {
+   "fieldname": "clinical_flags_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Flags"
+  },
+  {
+   "fieldname": "acuity_level",
+   "fieldtype": "Select",
+   "label": "Acuity",
+   "options": [
+    "1 - Critical",
+    "2 - High",
+    "3 - Moderate",
+    "4 - Low"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "has_allergy",
+   "fieldtype": "Check",
+   "label": "Has Known Allergy",
+   "read_only": true
+  },
+  {
+   "fieldname": "dnr_order",
+   "fieldtype": "Check",
+   "label": "DNR Order"
+  },
+  {
+   "fieldname": "dnr_order_date",
+   "fieldtype": "Date",
+   "label": "DNR Order Date",
+   "depends_on": "dnr_order",
+   "mandatory_depends_on": "dnr_order"
+  },
+  {
+   "fieldname": "emergency_notes",
+   "fieldtype": "Text",
+   "label": "Emergency Handover Notes",
+   "depends_on": "eval:doc.admission_type==\"Emergency\""
+  },
+  {
+   "fieldname": "billing_estimate_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Estimate"
+  },
+  {
+   "fieldname": "nursing_fee",
+   "fieldtype": "Currency",
+   "label": "Nursing Fee"
+  },
+  {
+   "fieldname": "attending_physician_fee",
+   "fieldtype": "Currency",
+   "label": "Physician Fee"
+  },
+  {
+   "fieldname": "other_charges",
+   "fieldtype": "Currency",
+   "label": "Other Charges"
+  },
+  {
+   "fieldname": "insurance_coverage_percentage",
+   "fieldtype": "Float",
+   "label": "Insurance Coverage %",
+   "description": "Defaults to the insurer default, then 80%"
+  },
+  {
+   "fieldname": "bed_charge_total",
+   "fieldtype": "Currency",
+   "label": "Bed Charges",
+   "read_only": true
+  },
+  {
+   "fieldname": "estimated_total",
+   "fieldtype": "Currency",
+   "label": "Estimated Total",
+   "read_only": true
+  },
+  {
+   "fieldname": "estimated_insurance_coverage",
+   "fieldtype": "Currency",
+   "label": "Est. Insurance Cover",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_liability_estimate",
+   "fieldtype": "Currency",
+   "label": "Est. Patient Liability",
+   "read_only": true
+  },
+  {
+   "fieldname": "skin_integrity_section",
+   "fieldtype": "Section Break",
+   "label": "Skin Integrity"
+  },
+  {
+   "fieldname": "pressure_ulcer_risk",
+   "fieldtype": "Select",
+   "label": "Pressure Ulcer Risk",
+   "options": [
+    "Low",
+    "Moderate",
+    "High",
+    "Very High"
+   ]
+  },
+  {
+   "fieldname": "admission_deposit_section",
+   "fieldtype": "Section Break",
+   "label": "Admission Deposit"
+  },
+  {
+   "fieldname": "deposit_required",
+   "fieldtype": "Currency",
+   "label": "Deposit Required",
+   "read_only": true
+  },
+  {
+   "fieldname": "deposit_paid",
+   "fieldtype": "Currency",
+   "label": "Deposit Paid",
+   "read_only": true
+  },
+  {
+   "fieldname": "deposit_status",
+   "fieldtype": "Select",
+   "label": "Deposit",
+   "options": [
+    "Not Required",
+    "Outstanding",
+    "Paid",
+    "Waived"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "deposit_waived",
+   "fieldtype": "Check",
+   "label": "Waive the Deposit"
+  },
+  {
+   "fieldname": "deposit_waiver_reason",
+   "fieldtype": "Text",
+   "label": "Reason for Waiving",
+   "depends_on": "deposit_waived",
+   "mandatory_depends_on": "deposit_waived"
+  },
+  {
+   "fieldname": "deposit_waiver_approved_by",
+   "fieldtype": "Data",
+   "label": "Waiver Approved By",
+   "depends_on": "deposit_waived"
+  },
+  {
+   "fieldname": "hmo_authorization",
+   "fieldtype": "Link",
+   "label": "HMO Authorization",
+   "options": "HMO Authorization",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:ADM-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Front Desk Walk In Admission User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Walk In Admission Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Insurance Authorization Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "service_description",
+      "fieldtype": "Data",
+      "label": "Service Description",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "authorization_number",
+      "fieldtype": "Data",
+      "label": "Authorization Number",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "authorization_date",
+      "fieldtype": "Date",
+      "label": "Authorization Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "authorized_quantity",
+      "fieldtype": "Int",
+      "label": "Authorized Quantity"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Active",
+        "Expired",
+        "Revoked",
+        "Used"
+      ],
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,133 @@
+{
+ "name": "Claim Disbursement",
+ "module": "NexSure",
+ "is_submittable": true,
+ "track_changes": true,
+ "autoname": "series:NS-CDS-.#####",
+ "fields": [
+  {
+   "fieldname": "claim_admission",
+   "label": "Claim Admission",
+   "fieldtype": "Link",
+   "options": "Claim Admission",
+   "required": true
+  },
+  {
+   "fieldname": "settlement_amount",
+   "label": "Settlement Amount",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "bank_account",
+   "label": "Bank Account",
+   "fieldtype": "Data",
+   "description": "Select an authorised active settlement bank before saving; default is optional. Approved source remains locked."
+  },
+  {
+   "fieldname": "liability_account",
+   "label": "Liability Account",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "beneficiary",
+   "label": "Beneficiary",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "payment_reference",
+   "label": "Payment Reference",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "transaction_date",
+   "label": "Transaction Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Evidence Reference",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "workflow_state",
+   "label": "Workflow State",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "erp_payment",
+   "label": "ERP Payment",
+   "fieldtype": "Data",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "payment_status",
+   "label": "Payment Status",
+   "fieldtype": "Data",
+   "read_only": true,
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Settlement And Recovery User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Settlement And Recovery Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

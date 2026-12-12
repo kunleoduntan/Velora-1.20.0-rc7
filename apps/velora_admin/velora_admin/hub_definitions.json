@@ -1,0 +1,131 @@
+[
+ {
+  "id": "administration",
+  "title": "Administration",
+  "blurb": "Requests, facilities, assets, vehicles, visitors, contracts and approvals",
+  "icon": "grid",
+  "color": "#0f766e",
+  "groups": [
+   {
+    "name": "Settings and set-up",
+    "doctypes": [
+     "Administration Settings",
+     "Business Calendar",
+     "Checklist Template",
+     "Document Category",
+     "Fulfilment Template",
+     "Request Type",
+     "Vendor Category"
+    ]
+   },
+   {
+    "name": "Approvals and automation",
+    "doctypes": [
+     "Approval Delegation",
+     "Approval Escalation Rule",
+     "Approval Matrix",
+     "Automation Rule"
+    ]
+   },
+   {
+    "name": "People and organisation",
+    "doctypes": [
+     "Office Location",
+     "Organisation Unit",
+     "Person",
+     "Person Checklist",
+     "Reporting Line"
+    ]
+   },
+   {
+    "name": "Vehicles and travel",
+    "doctypes": [
+     "Administrative Travel Request",
+     "Administrative Vehicle",
+     "Travel Request",
+     "Trip",
+     "Trip Request",
+     "Vehicle"
+    ]
+   },
+   {
+    "name": "Facilities and assets",
+    "doctypes": [
+     "Access Card",
+     "Facility",
+     "Facility Asset",
+     "Facility Space",
+     "Facility Work Order",
+     "Maintenance Request",
+     "Office Asset"
+    ]
+   },
+   {
+    "name": "Visitors and security",
+    "doctypes": [
+     "Administrative Visitor",
+     "Security Incident",
+     "Visitor"
+    ]
+   },
+   {
+    "name": "Supplies and stock",
+    "doctypes": [
+     "Stock Transaction",
+     "Supply Item"
+    ]
+   },
+   {
+    "name": "Documents and correspondence",
+    "doctypes": [
+     "Administrative Correspondence",
+     "Correspondence",
+     "Document Register"
+    ]
+   },
+   {
+    "name": "Contracts and vendors",
+    "doctypes": [
+     "Contract",
+     "Renewal Register",
+     "Vendor",
+     "Vendor Administration Profile"
+    ]
+   },
+   {
+    "name": "Compliance and risk",
+    "doctypes": [
+     "Compliance Requirement",
+     "Risk Register"
+    ]
+   },
+   {
+    "name": "Events",
+    "doctypes": [
+     "Administrative Event",
+     "Event"
+    ]
+   },
+   {
+    "name": "Requests and services",
+    "doctypes": [
+     "Knowledge Article",
+     "Request",
+     "Request Fulfilment",
+     "Service",
+     "Service Feedback",
+     "Task"
+    ]
+   },
+   {
+    "name": "Reports",
+    "reports": [
+     "Admin Contract Status",
+     "Admin Facility Work Orders",
+     "Admin Renewal Status",
+     "Admin Request Status"
+    ]
+   }
+  ]
+ }
+]

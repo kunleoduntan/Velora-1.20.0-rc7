@@ -1,0 +1,67 @@
+{
+  "name": "Healthcare Service Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "healthcare_service",
+      "fieldtype": "Link",
+      "label": "Healthcare Service",
+      "options": "Healthcare Service",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_name",
+      "fieldtype": "Data",
+      "label": "Service Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_type",
+      "fieldtype": "Link",
+      "label": "Service Type",
+      "options": "Healthcare Service Type"
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Qty",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "unit_price",
+      "fieldtype": "Currency",
+      "label": "Unit Price",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "discount",
+      "fieldtype": "Float",
+      "label": "Discount %"
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "practitioner",
+      "fieldtype": "Link",
+      "label": "Practitioner",
+      "options": "Healthcare Practitioner"
+    },
+    {
+      "fieldname": "service_date",
+      "fieldtype": "Date",
+      "label": "Service Date"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

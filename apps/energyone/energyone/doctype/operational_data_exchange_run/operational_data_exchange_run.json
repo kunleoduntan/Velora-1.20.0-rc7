@@ -1,0 +1,127 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Data Exchange Run",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Auditable inbound/outbound data exchange run record",
+ "fields": [
+  {
+   "fieldname": "contract",
+   "label": "Contract",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "direction",
+   "label": "Direction",
+   "fieldtype": "Select",
+   "options": "Inbound\nOutbound"
+  },
+  {
+   "fieldname": "started_at",
+   "label": "Started At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "completed_at",
+   "label": "Completed At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Queued\nRunning\nSucceeded\nPartial\nFailed\nCancelled"
+  },
+  {
+   "fieldname": "idempotency_key",
+   "label": "Idempotency Key",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "records_received",
+   "label": "Records Received",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "records_accepted",
+   "label": "Records Accepted",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "records_rejected",
+   "label": "Records Rejected",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "checksum",
+   "label": "Payload Checksum",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "retry_count",
+   "label": "Retry Count",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "error_summary",
+   "label": "Error Summary",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Data Exchange User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Data Exchange Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

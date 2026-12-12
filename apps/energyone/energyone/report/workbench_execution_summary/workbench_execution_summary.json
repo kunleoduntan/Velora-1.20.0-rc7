@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Workbench Execution Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Workbench Execution",
+  "description": "Workbench execution status and counts.",
+  "type": "summary",
+  "group_by": [
+    "profile_reference",
+    "execution_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

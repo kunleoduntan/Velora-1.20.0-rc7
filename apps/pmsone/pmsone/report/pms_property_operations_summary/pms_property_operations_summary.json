@@ -1,0 +1,14 @@
+{
+  "name": "PMS Property Operations Summary",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Room",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

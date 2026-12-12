@@ -1,0 +1,35 @@
+{
+  "name": "Partner Imaging Service",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "radiology_exam",
+      "fieldtype": "Link",
+      "label": "Examination",
+      "options": "Radiology Examination",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "partner_price",
+      "fieldtype": "Currency",
+      "label": "Partner Price",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "turnaround_hours",
+      "fieldtype": "Int",
+      "label": "Report Turnaround (hours)",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

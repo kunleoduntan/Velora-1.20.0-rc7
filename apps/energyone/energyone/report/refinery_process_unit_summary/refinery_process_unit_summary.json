@@ -1,0 +1,18 @@
+{
+  "name": "Refinery Process Unit Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Refinery Process Unit",
+  "description": "Refinery Process Unit Summary operational report.",
+  "group_by": [
+    "operational_facility",
+    "unit_type"
+  ],
+  "measures": [
+    {
+      "fn": "sum",
+      "field": "capacity",
+      "label": "Nominal Capacity"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Company access and Shortcut Hub polish — actual verification
+
+........................sss..                                            [100%]
+26 passed, 3 skipped, 22 deselected in 19.44s
+
+Node checks: 7 changed TypeScript/TSX files passed syntax/transpilation; catalogue membership, deduplication, search, create permissions, new-tab routing, and user/company storage isolation assertions passed. Previous 18-file syntax and routing/return-reference checks passed. Python compileall passed.
+
+Frontend build attempt (offline):
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: /home/oai/.npm/_logs/2026-12-04T21_55_16_161Z-debug-0.log
+
+React interaction tests, fresh browser rendering, full typecheck, PostgreSQL benchmark and complete integrated regression NOT executed.

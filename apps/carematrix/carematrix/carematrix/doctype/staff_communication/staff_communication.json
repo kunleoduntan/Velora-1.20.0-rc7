@@ -1,0 +1,545 @@
+{
+ "name": "Staff Communication",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "communication_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Communication Details"
+  },
+  {
+   "fieldname": "communication_section",
+   "fieldtype": "Section Break",
+   "label": "Communication Information"
+  },
+  {
+   "fieldname": "communication_date",
+   "fieldtype": "Date",
+   "label": "Communication Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "communication_time",
+   "fieldtype": "Data",
+   "label": "Communication Time"
+  },
+  {
+   "fieldname": "communication_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Scheduled",
+    "Sent",
+    "Delivered",
+    "Read",
+    "Acknowledged",
+    "Expired",
+    "Cancelled"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "communication_type",
+   "fieldtype": "Select",
+   "label": "Type",
+   "options": [
+    "Announcement",
+    "Alert",
+    "Notification",
+    "Reminder",
+    "Update",
+    "Memo",
+    "Policy Change",
+    "Schedule Change",
+    "Emergency Communication",
+    "Training Notice"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "communication_method",
+   "fieldtype": "Select",
+   "label": "Method",
+   "options": [
+    "Email",
+    "SMS",
+    "Push Notification",
+    "In-App Message",
+    "Bulletin Board",
+    "All Methods"
+   ]
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Low",
+    "Medium",
+    "High",
+    "Urgent",
+    "Critical"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "subject_tab",
+   "fieldtype": "Tab Break",
+   "label": "Subject"
+  },
+  {
+   "fieldname": "subject_section",
+   "fieldtype": "Section Break",
+   "label": "Communication Subject"
+  },
+  {
+   "fieldname": "subject",
+   "fieldtype": "Data",
+   "label": "Subject",
+   "required": true
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": [
+    "Clinical",
+    "Administrative",
+    "Operational",
+    "HR",
+    "Safety",
+    "Compliance",
+    "Training",
+    "IT",
+    "Facilities",
+    "General"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "related_to",
+   "fieldtype": "Data",
+   "label": "Related To"
+  },
+  {
+   "fieldname": "content_tab",
+   "fieldtype": "Tab Break",
+   "label": "Content"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "Message Content"
+  },
+  {
+   "fieldname": "message_content",
+   "fieldtype": "Text",
+   "label": "Message Content",
+   "required": true
+  },
+  {
+   "fieldname": "attachments",
+   "fieldtype": "Text",
+   "label": "Attachments"
+  },
+  {
+   "fieldname": "sender_tab",
+   "fieldtype": "Tab Break",
+   "label": "Sender"
+  },
+  {
+   "fieldname": "sender_section",
+   "fieldtype": "Section Break",
+   "label": "Sender Information"
+  },
+  {
+   "fieldname": "sent_by",
+   "fieldtype": "Data",
+   "label": "Sent By",
+   "required": true
+  },
+  {
+   "fieldname": "sender_role",
+   "fieldtype": "Data",
+   "label": "Sender Role"
+  },
+  {
+   "fieldname": "sender_department",
+   "fieldtype": "Link",
+   "label": "Sender Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sent_date",
+   "fieldtype": "Date",
+   "label": "Sent Date"
+  },
+  {
+   "fieldname": "sent_time",
+   "fieldtype": "Data",
+   "label": "Sent Time"
+  },
+  {
+   "fieldname": "recipient_tab",
+   "fieldtype": "Tab Break",
+   "label": "Recipients"
+  },
+  {
+   "fieldname": "recipient_section",
+   "fieldtype": "Section Break",
+   "label": "Recipient Selection"
+  },
+  {
+   "fieldname": "recipient_type",
+   "fieldtype": "Select",
+   "label": "Recipient Type",
+   "options": [
+    "Individual",
+    "Department",
+    "Role",
+    "All Staff",
+    "Custom Group"
+   ]
+  },
+  {
+   "fieldname": "individual_recipients",
+   "fieldtype": "Text",
+   "label": "Individual Recipients"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department_recipients",
+   "fieldtype": "Text",
+   "label": "Department Recipients"
+  },
+  {
+   "fieldname": "role_recipients",
+   "fieldtype": "Text",
+   "label": "Role Recipients"
+  },
+  {
+   "fieldname": "broadcast_all",
+   "fieldtype": "Check",
+   "label": "Broadcast to All Staff",
+   "default": 0
+  },
+  {
+   "fieldname": "delivery_tab",
+   "fieldtype": "Tab Break",
+   "label": "Delivery"
+  },
+  {
+   "fieldname": "delivery_section",
+   "fieldtype": "Section Break",
+   "label": "Delivery Status"
+  },
+  {
+   "fieldname": "delivery_status",
+   "fieldtype": "Select",
+   "label": "Delivery Status",
+   "options": [
+    "Pending",
+    "In Progress",
+    "Completed",
+    "Partially Failed",
+    "Failed"
+   ]
+  },
+  {
+   "fieldname": "total_recipients",
+   "fieldtype": "Int",
+   "label": "Total Recipients",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "delivered_count",
+   "fieldtype": "Int",
+   "label": "Delivered Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "read_count",
+   "fieldtype": "Int",
+   "label": "Read Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "failed_count",
+   "fieldtype": "Int",
+   "label": "Failed Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "acknowledgment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Acknowledgment"
+  },
+  {
+   "fieldname": "acknowledgment_section",
+   "fieldtype": "Section Break",
+   "label": "Acknowledgment Details"
+  },
+  {
+   "fieldname": "acknowledgment_required",
+   "fieldtype": "Check",
+   "label": "Acknowledgment Required",
+   "default": 0
+  },
+  {
+   "fieldname": "acknowledgment_deadline",
+   "fieldtype": "Datetime",
+   "label": "Acknowledgment Deadline"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "acknowledged_count",
+   "fieldtype": "Int",
+   "label": "Acknowledged Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "pending_acknowledgment",
+   "fieldtype": "Int",
+   "label": "Pending Acknowledgment",
+   "read_only": true
+  },
+  {
+   "fieldname": "response_tab",
+   "fieldtype": "Tab Break",
+   "label": "Response"
+  },
+  {
+   "fieldname": "response_section",
+   "fieldtype": "Section Break",
+   "label": "Response Details"
+  },
+  {
+   "fieldname": "response_required",
+   "fieldtype": "Check",
+   "label": "Response Required",
+   "default": 0
+  },
+  {
+   "fieldname": "responses_received",
+   "fieldtype": "Int",
+   "label": "Responses Received",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "response_summary",
+   "fieldtype": "Text",
+   "label": "Response Summary"
+  },
+  {
+   "fieldname": "escalation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Escalation"
+  },
+  {
+   "fieldname": "escalation_section",
+   "fieldtype": "Section Break",
+   "label": "Escalation Settings"
+  },
+  {
+   "fieldname": "escalation_enabled",
+   "fieldtype": "Check",
+   "label": "Escalation Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "escalation_time",
+   "fieldtype": "Int",
+   "label": "Escalation Time (hours)"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "escalate_to",
+   "fieldtype": "Data",
+   "label": "Escalate To"
+  },
+  {
+   "fieldname": "escalated",
+   "fieldtype": "Check",
+   "label": "Escalated",
+   "default": 0
+  },
+  {
+   "fieldname": "validity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Validity"
+  },
+  {
+   "fieldname": "validity_section",
+   "fieldtype": "Section Break",
+   "label": "Validity Period"
+  },
+  {
+   "fieldname": "valid_from",
+   "fieldtype": "Datetime",
+   "label": "Valid From"
+  },
+  {
+   "fieldname": "valid_to",
+   "fieldtype": "Datetime",
+   "label": "Valid To"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "expires",
+   "fieldtype": "Check",
+   "label": "Expires",
+   "default": 0
+  },
+  {
+   "fieldname": "archived",
+   "fieldtype": "Check",
+   "label": "Archived",
+   "default": 0
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Communication Notes"
+  },
+  {
+   "fieldname": "communication_notes",
+   "fieldtype": "Text",
+   "label": "Communication Notes"
+  }
+ ],
+ "autoname": "series:SCOM-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "HR Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Staff & Rosters Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Staff & Rosters Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Staff & Rosters Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Staff & Rosters Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

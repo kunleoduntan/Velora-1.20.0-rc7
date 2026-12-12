@@ -1,0 +1,31 @@
+{
+ "name": "NexEstate Rent Arrears by Tenant",
+ "module": "NexEstate",
+ "type": "summary",
+ "ref_doctype": "Rent Invoice",
+ "roles": [
+  "System Manager",
+  "NexEstate Viewer",
+  "NexEstate Administrator"
+ ],
+ "description": "Which tenants owe rent, largest balances first.",
+ "group_by": [
+  "tenant"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "outstanding_amount",
+   "label": "Outstanding"
+  },
+  {
+   "fn": "sum",
+   "field": "total_amount",
+   "label": "Billed"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

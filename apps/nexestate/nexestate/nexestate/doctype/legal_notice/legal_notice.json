@@ -1,0 +1,89 @@
+{
+  "name": "Legal Notice",
+  "module": "NexEstate",
+  "autoname": "series:NEX-LEGAL_NOTICE.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "LN-.YYYY.-",
+      "default": "LN-.YYYY.-"
+    },
+    {
+      "fieldname": "notice_type",
+      "fieldtype": "Select",
+      "label": "Notice Type",
+      "options": "Demand Notice\nFinal Notice\nEviction Notice\nCease and Desist\nOther",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "legal_case",
+      "fieldtype": "Link",
+      "label": "Legal Case",
+      "options": "Legal Case"
+    },
+    {
+      "fieldname": "debt_collection_case",
+      "fieldtype": "Link",
+      "label": "Debt Collection Case",
+      "options": "Debt Collection Case"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "recipient_name",
+      "fieldtype": "Data",
+      "label": "Recipient Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "issued_date",
+      "fieldtype": "Date",
+      "label": "Issued Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "delivery_method",
+      "fieldtype": "Select",
+      "label": "Delivery Method",
+      "options": "Hand Delivery\nCourier\nEmail\nPost",
+      "default": "Email"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Draft\nIssued\nAcknowledged",
+      "in_list_view": true,
+      "default": "Draft"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": ""
+    },
+    {
+      "fieldname": "notice_document",
+      "fieldtype": "Text",
+      "label": "Notice Document"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Offline Sync Device Health Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Offline Sync Device Health",
+  "description": "Batch 45\u201347 operational summary for Offline Sync Device Health.",
+  "group_by": [
+    "device_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "field": "device_status",
+      "label": "Record Count"
+    }
+  ]
+}

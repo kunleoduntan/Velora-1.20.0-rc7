@@ -1,0 +1,36 @@
+{
+ "name": "School Fees by Status",
+ "module": "SchoolOne",
+ "type": "summary",
+ "ref_doctype": "School Fee Bill",
+ "roles": [
+  "System Manager",
+  "SchoolOne Viewer",
+  "SchoolOne Administrator"
+ ],
+ "description": "Fee bills by status.",
+ "group_by": [
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "net_amount",
+   "label": "Amount"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "filters": [
+  {
+   "fieldname": "school",
+   "label": "School",
+   "fieldtype": "Link",
+   "options": "School",
+   "field": "school",
+   "op": "="
+  }
+ ]
+}

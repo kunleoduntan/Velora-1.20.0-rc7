@@ -1,0 +1,185 @@
+{
+ "name": "Pipeline Segment Operational Profile",
+ "module": "EnergyOne",
+ "description": "Midstream operational pipeline segment operational profile record. No commercial or accounting posting.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "segment_code",
+   "fieldtype": "Data",
+   "label": "Segment Code",
+   "required": true
+  },
+  {
+   "fieldname": "segment_name",
+   "fieldtype": "Data",
+   "label": "Segment Name",
+   "required": true
+  },
+  {
+   "fieldname": "pipeline_type",
+   "fieldtype": "Select",
+   "label": "Pipeline Type",
+   "required": true,
+   "options": "Crude Oil\nGas\nProduct\nWater\nOther"
+  },
+  {
+   "fieldname": "route_reference",
+   "fieldtype": "Data",
+   "label": "Route / GIS Reference"
+  },
+  {
+   "fieldname": "length",
+   "fieldtype": "Float",
+   "label": "Segment Length",
+   "precision": 3
+  },
+  {
+   "fieldname": "length_unit",
+   "fieldtype": "Select",
+   "label": "Length Unit",
+   "options": "km\nmile\nm"
+  },
+  {
+   "fieldname": "nominal_diameter",
+   "fieldtype": "Float",
+   "label": "Nominal Diameter",
+   "precision": 3
+  },
+  {
+   "fieldname": "diameter_unit",
+   "fieldtype": "Select",
+   "label": "Diameter Unit",
+   "options": "mm\ninch"
+  },
+  {
+   "fieldname": "design_pressure",
+   "fieldtype": "Float",
+   "label": "Design Pressure",
+   "precision": 3
+  },
+  {
+   "fieldname": "pressure_unit",
+   "fieldtype": "Select",
+   "label": "Pressure Unit",
+   "options": "bar\npsi\nkPa"
+  },
+  {
+   "fieldname": "maximum_operating_pressure",
+   "fieldtype": "Float",
+   "label": "Maximum Operational Pressure",
+   "precision": 3
+  },
+  {
+   "fieldname": "flow_direction",
+   "fieldtype": "Select",
+   "label": "Flow Direction",
+   "options": "Forward\nReverse\nBidirectional"
+  },
+  {
+   "fieldname": "operational_status",
+   "fieldtype": "Select",
+   "label": "Operational Status",
+   "options": "Active\nStandby\nIsolated\nUnder Maintenance\nOut of Service",
+   "default": "Active",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "erp_asset_reference",
+   "fieldtype": "Data",
+   "label": "Optional ERP Asset Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Operational Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Midstream Operations Pipeline Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Midstream Operations Pipeline Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Midstream Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Midstream Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:PIP-.YYYY.-.#####"
+}

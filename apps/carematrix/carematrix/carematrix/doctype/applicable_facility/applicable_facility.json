@@ -1,0 +1,17 @@
+{
+  "name": "Applicable Facility",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "facility",
+      "fieldtype": "Data",
+      "label": "Facility",
+      "required": true,
+      "in_list_view": true,
+      "description": "Optional ERP reference: Branch. Validate in the active backend."
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

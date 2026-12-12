@@ -1,0 +1,65 @@
+{
+  "name": "Performance Metric Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "metric_name",
+      "fieldtype": "Data",
+      "label": "Metric Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "metric_category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": [
+        "Clinical",
+        "Operational",
+        "Financial",
+        "Quality",
+        "Safety"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "target_value",
+      "fieldtype": "Float",
+      "label": "Target Value",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "actual_value",
+      "fieldtype": "Float",
+      "label": "Actual Value",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "variance",
+      "fieldtype": "Float",
+      "label": "Variance",
+      "read_only": true
+    },
+    {
+      "fieldname": "variance_percentage",
+      "fieldtype": "Float",
+      "label": "Variance %",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "On Target",
+        "Above Target",
+        "Below Target"
+      ],
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

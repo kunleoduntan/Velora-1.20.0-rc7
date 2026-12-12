@@ -1,0 +1,14 @@
+{
+  "name": "PMS Linen Consumption Cost",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Linen Consumption",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "name": "Lab Test Parameter",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "parameter_name",
+      "fieldtype": "Data",
+      "label": "Parameter",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "result_value",
+      "fieldtype": "Data",
+      "label": "Result",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "unit",
+      "fieldtype": "Data",
+      "label": "Unit",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "normal_range",
+      "fieldtype": "Data",
+      "label": "Normal Range",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "abnormal_flag",
+      "fieldtype": "Select",
+      "label": "Flag",
+      "options": [
+        "Normal",
+        "High",
+        "Low",
+        "Critical High",
+        "Critical Low"
+      ]
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    },
+    {
+      "fieldname": "parameter_code",
+      "fieldtype": "Data",
+      "label": "Code"
+    },
+    {
+      "fieldname": "data_type",
+      "fieldtype": "Select",
+      "label": "Data Type",
+      "options": [
+        "Numeric",
+        "Text",
+        "Select"
+      ],
+      "default": "Numeric"
+    },
+    {
+      "fieldname": "low_normal",
+      "fieldtype": "Float",
+      "label": "Normal Low"
+    },
+    {
+      "fieldname": "high_normal",
+      "fieldtype": "Float",
+      "label": "Normal High"
+    },
+    {
+      "fieldname": "critical_low",
+      "fieldtype": "Float",
+      "label": "Critical Low"
+    },
+    {
+      "fieldname": "critical_high",
+      "fieldtype": "Float",
+      "label": "Critical High"
+    },
+    {
+      "fieldname": "numeric_value",
+      "fieldtype": "Float",
+      "label": "Numeric Value",
+      "read_only": true
+    },
+    {
+      "fieldname": "interpretation",
+      "fieldtype": "Select",
+      "label": "Interpretation",
+      "options": [
+        "Normal",
+        "Low",
+        "High",
+        "Critical Low",
+        "Critical High",
+        "Noted"
+      ],
+      "read_only": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

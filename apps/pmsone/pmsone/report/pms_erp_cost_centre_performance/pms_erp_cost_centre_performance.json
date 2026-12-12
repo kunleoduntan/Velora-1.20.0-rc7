@@ -1,0 +1,22 @@
+{
+  "name": "PMS ERP Cost Centre Performance",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "Hospitality Property",
+  "roles": [
+    "PMSOne Manager",
+    "PMSOne Auditor"
+  ],
+  "filters": [
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "required": true
+    }
+  ]
+}

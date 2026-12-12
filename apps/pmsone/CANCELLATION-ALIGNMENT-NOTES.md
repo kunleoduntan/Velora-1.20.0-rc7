@@ -1,0 +1,2 @@
+# PMSOne Alpha 16 — cancellation alignment
+No new modules, DocTypes or reports. Active operational queries exclude cancelled submittable records. Cash, tender, till and inventory evidence reports suppress invalid active values and retain original evidence. Use the established integrated VeloraERP cancellation engine and protected audit log. Refer to the integrated release notes for qualification scope. 25 distinct targeted tests passed on SQLite; full production qualification outstanding.

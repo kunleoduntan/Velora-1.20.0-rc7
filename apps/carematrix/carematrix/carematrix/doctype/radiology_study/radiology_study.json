@@ -1,0 +1,672 @@
+{
+ "name": "Radiology Study",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "study_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Study Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "study_date",
+   "fieldtype": "Date",
+   "label": "Study Date",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "study_time",
+   "fieldtype": "Data",
+   "label": "Study Time"
+  },
+  {
+   "fieldname": "study_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Reported",
+    "Cancelled"
+   ],
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": "Scheduled"
+  },
+  {
+   "fieldname": "accession_number",
+   "fieldtype": "Data",
+   "label": "Accession Number",
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "request_section",
+   "fieldtype": "Section Break",
+   "label": "Request Information"
+  },
+  {
+   "fieldname": "radiology_request",
+   "fieldtype": "Link",
+   "label": "Radiology Request",
+   "options": "Radiology Request",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "requesting_practitioner",
+   "fieldtype": "Link",
+   "label": "Requesting Practitioner",
+   "options": "Healthcare Practitioner",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "examination",
+   "fieldtype": "Link",
+   "label": "Examination",
+   "options": "Radiology Examination",
+   "required": true
+  },
+  {
+   "fieldname": "modality",
+   "fieldtype": "Data",
+   "label": "Modality",
+   "read_only": true
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Routine",
+    "Urgent",
+    "STAT",
+    "Emergency"
+   ]
+  },
+  {
+   "fieldname": "examination_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Examination Details"
+  },
+  {
+   "fieldname": "examination_section",
+   "fieldtype": "Section Break",
+   "label": "Examination Performed"
+  },
+  {
+   "fieldname": "examination_performed_date",
+   "fieldtype": "Date",
+   "label": "Examination Performed Date"
+  },
+  {
+   "fieldname": "examination_performed_time",
+   "fieldtype": "Data",
+   "label": "Examination Performed Time"
+  },
+  {
+   "fieldname": "examination_duration",
+   "fieldtype": "Int",
+   "label": "Examination Duration (minutes)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "performing_technician",
+   "fieldtype": "Link",
+   "label": "Performing Technician",
+   "options": "Healthcare Practitioner",
+   "mandatory_depends_on": "eval:doc.docstatus==1 && !doc.partner_facility"
+  },
+  {
+   "fieldname": "supervising_radiologist",
+   "fieldtype": "Link",
+   "label": "Supervising Radiologist",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "examination_location",
+   "fieldtype": "Data",
+   "label": "Examination Location"
+  },
+  {
+   "fieldname": "protocol_tab",
+   "fieldtype": "Tab Break",
+   "label": "Protocol"
+  },
+  {
+   "fieldname": "protocol_section",
+   "fieldtype": "Section Break",
+   "label": "Protocol Used"
+  },
+  {
+   "fieldname": "protocol_used",
+   "fieldtype": "Text",
+   "label": "Protocol Used"
+  },
+  {
+   "fieldname": "imaging_parameters",
+   "fieldtype": "Text",
+   "label": "Imaging Parameters"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "contrast_used",
+   "fieldtype": "Check",
+   "label": "Contrast Used",
+   "default": 0
+  },
+  {
+   "fieldname": "contrast_agent",
+   "fieldtype": "Data",
+   "label": "Contrast Agent"
+  },
+  {
+   "fieldname": "contrast_volume",
+   "fieldtype": "Float",
+   "label": "Contrast Volume (ml)"
+  },
+  {
+   "fieldname": "contrast_route",
+   "fieldtype": "Select",
+   "label": "Contrast Route",
+   "options": [
+    "IV",
+    "Oral",
+    "Rectal",
+    "Intra-articular"
+   ]
+  },
+  {
+   "fieldname": "technical_tab",
+   "fieldtype": "Tab Break",
+   "label": "Technical Details"
+  },
+  {
+   "fieldname": "technical_section",
+   "fieldtype": "Section Break",
+   "label": "Technical Information"
+  },
+  {
+   "fieldname": "equipment_used",
+   "fieldtype": "Data",
+   "label": "Equipment Used"
+  },
+  {
+   "fieldname": "study_description",
+   "fieldtype": "Text",
+   "label": "Study Description"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "body_part_examined",
+   "fieldtype": "Link",
+   "label": "Body Part Examined",
+   "options": "Body Part"
+  },
+  {
+   "fieldname": "number_of_images",
+   "fieldtype": "Int",
+   "label": "Number of Images"
+  },
+  {
+   "fieldname": "series_count",
+   "fieldtype": "Int",
+   "label": "Series Count"
+  },
+  {
+   "fieldname": "quality_tab",
+   "fieldtype": "Tab Break",
+   "label": "Quality"
+  },
+  {
+   "fieldname": "quality_section",
+   "fieldtype": "Section Break",
+   "label": "Image Quality"
+  },
+  {
+   "fieldname": "image_quality",
+   "fieldtype": "Select",
+   "label": "Image Quality",
+   "options": [
+    "Excellent",
+    "Good",
+    "Adequate",
+    "Poor",
+    "Non-Diagnostic"
+   ]
+  },
+  {
+   "fieldname": "technical_quality",
+   "fieldtype": "Select",
+   "label": "Technical Quality",
+   "options": [
+    "Optimal",
+    "Acceptable",
+    "Suboptimal"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "artifacts_present",
+   "fieldtype": "Check",
+   "label": "Artifacts Present",
+   "default": 0
+  },
+  {
+   "fieldname": "artifact_description",
+   "fieldtype": "Text",
+   "label": "Artifact Description"
+  },
+  {
+   "fieldname": "repeat_required",
+   "fieldtype": "Check",
+   "label": "Repeat Required",
+   "default": 0
+  },
+  {
+   "fieldname": "radiation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Radiation Dose"
+  },
+  {
+   "fieldname": "radiation_section",
+   "fieldtype": "Section Break",
+   "label": "Radiation Dose Information"
+  },
+  {
+   "fieldname": "radiation_dose",
+   "fieldtype": "Float",
+   "label": "Radiation Dose (mSv)"
+  },
+  {
+   "fieldname": "dose_area_product",
+   "fieldtype": "Float",
+   "label": "Dose Area Product (DAP)"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ctdi_vol",
+   "fieldtype": "Float",
+   "label": "CTDIvol (mGy)"
+  },
+  {
+   "fieldname": "dlp",
+   "fieldtype": "Float",
+   "label": "DLP (mGy·cm)"
+  },
+  {
+   "fieldname": "images_tab",
+   "fieldtype": "Tab Break",
+   "label": "Images"
+  },
+  {
+   "fieldname": "images_section",
+   "fieldtype": "Section Break",
+   "label": "Image Management"
+  },
+  {
+   "fieldname": "images_acquired",
+   "fieldtype": "Int",
+   "label": "Images Acquired"
+  },
+  {
+   "fieldname": "images_stored",
+   "fieldtype": "Int",
+   "label": "Images Stored"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pacs_stored",
+   "fieldtype": "Check",
+   "label": "PACS Stored",
+   "default": 0
+  },
+  {
+   "fieldname": "pacs_study_uid",
+   "fieldtype": "Data",
+   "label": "PACS Study UID"
+  },
+  {
+   "fieldname": "dicom_images",
+   "fieldtype": "Text",
+   "label": "DICOM Images"
+  },
+  {
+   "fieldname": "reporting_tab",
+   "fieldtype": "Tab Break",
+   "label": "Reporting"
+  },
+  {
+   "fieldname": "reporting_section",
+   "fieldtype": "Section Break",
+   "label": "Reporting Status"
+  },
+  {
+   "fieldname": "ready_for_reporting",
+   "fieldtype": "Check",
+   "label": "Ready for Reporting",
+   "default": 0
+  },
+  {
+   "fieldname": "preliminary_findings",
+   "fieldtype": "Text",
+   "label": "Preliminary Findings"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "critical_findings",
+   "fieldtype": "Check",
+   "label": "Critical Findings",
+   "default": 0
+  },
+  {
+   "fieldname": "critical_finding_communicated",
+   "fieldtype": "Check",
+   "label": "Critical Finding Communicated",
+   "default": 0
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "technician_notes",
+   "fieldtype": "Text",
+   "label": "Technician Notes"
+  },
+  {
+   "fieldname": "examination_notes",
+   "fieldtype": "Text",
+   "label": "Examination Notes"
+  },
+  {
+   "fieldname": "examination_details_section",
+   "fieldtype": "Section Break",
+   "label": "Examination Details"
+  },
+  {
+   "fieldname": "examination_name",
+   "fieldtype": "Data",
+   "label": "Examination",
+   "read_only": true
+  },
+  {
+   "fieldname": "requesting_practitioner_name",
+   "fieldtype": "Data",
+   "label": "Requested By",
+   "read_only": true
+  },
+  {
+   "fieldname": "clinical_indication",
+   "fieldtype": "Text",
+   "label": "Clinical Indication",
+   "read_only": true
+  },
+  {
+   "fieldname": "uses_radiation",
+   "fieldtype": "Check",
+   "label": "Ionising Radiation",
+   "read_only": true
+  },
+  {
+   "fieldname": "turnaround_minutes",
+   "fieldtype": "Int",
+   "label": "Request to Study (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "turnaround_display",
+   "fieldtype": "Data",
+   "label": "Request to Study",
+   "read_only": true
+  },
+  {
+   "fieldname": "radiology_report",
+   "fieldtype": "Link",
+   "label": "Report",
+   "options": "Radiology Report",
+   "read_only": true
+  },
+  {
+   "fieldname": "image_series_section",
+   "fieldtype": "Section Break",
+   "label": "Image Series"
+  },
+  {
+   "fieldname": "image_series",
+   "fieldtype": "Table",
+   "label": "Image Series",
+   "options": "Radiology Image Series"
+  },
+  {
+   "fieldname": "performed_at_section",
+   "fieldtype": "Section Break",
+   "label": "Performed At"
+  },
+  {
+   "fieldname": "partner_facility",
+   "fieldtype": "Link",
+   "label": "Performed at (partner imaging centre)",
+   "options": "Partner Facility",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "timing_section",
+   "fieldtype": "Section Break",
+   "label": "Timing"
+  },
+  {
+   "fieldname": "study_datetime",
+   "fieldtype": "Datetime",
+   "label": "Study Start",
+   "read_only": true
+  },
+  {
+   "fieldname": "study_end_datetime",
+   "fieldtype": "Datetime",
+   "label": "Study End"
+  },
+  {
+   "fieldname": "acquisition_section",
+   "fieldtype": "Section Break",
+   "label": "Acquisition"
+  },
+  {
+   "fieldname": "kvp",
+   "fieldtype": "Float",
+   "label": "kVp (typical)"
+  }
+ ],
+ "autoname": "series:RSTUDY-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiology & Imaging Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Radiology & Imaging Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Radiology & Imaging Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Radiology & Imaging Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

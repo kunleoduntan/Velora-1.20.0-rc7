@@ -1,0 +1,109 @@
+{
+ "name": "Integrity Inspection",
+ "module": "EnergyOne",
+ "description": "Inspection and integrity condition observations.",
+ "track_changes": true,
+ "autoname": "series:II-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "inspection_title",
+   "label": "Inspection Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "integrity_profile",
+   "label": "Integrity Profile",
+   "fieldtype": "Link",
+   "options": "Operational Integrity Profile",
+   "required": true
+  },
+  {
+   "fieldname": "inspection_date",
+   "label": "Inspection Date",
+   "fieldtype": "Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "inspection_type",
+   "label": "Inspection Type",
+   "fieldtype": "Select",
+   "options": "Routine\nDetailed\nNon Destructive Testing\nPressure Test\nCorrosion Survey\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "inspection_method",
+   "label": "Inspection Method",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "condition_rating",
+   "label": "Condition Rating",
+   "fieldtype": "Select",
+   "options": "Good\nAcceptable\nWatch\nPoor\nUnsafe",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "findings",
+   "label": "Findings",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "recommendations",
+   "label": "Recommendations",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "next_inspection_due",
+   "label": "Next Inspection Due",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "inspector",
+   "label": "Inspector",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "reference_document",
+   "label": "Reference Document",
+   "fieldtype": "Data"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

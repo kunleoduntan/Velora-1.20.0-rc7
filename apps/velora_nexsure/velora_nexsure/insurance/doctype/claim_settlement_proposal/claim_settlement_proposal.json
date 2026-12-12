@@ -1,0 +1,94 @@
+{
+ "name": "Claim Settlement Proposal",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-STL-.#####",
+ "fields": [
+  {
+   "fieldname": "claim_assessment",
+   "label": "Claim Assessment",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Claim Assessment"
+  },
+  {
+   "fieldname": "settlement_date",
+   "label": "Settlement Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "proposed_amount",
+   "label": "Proposed Amount",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "settlement_type",
+   "label": "Settlement Type",
+   "fieldtype": "Select",
+   "required": true,
+   "options": "Partial\nFinal"
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "settlement_status",
+   "label": "Settlement Status",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Settlement And Recovery User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Settlement And Recovery Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

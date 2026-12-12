@@ -1,0 +1,24 @@
+{
+  "name": "Financial Control Exception Register",
+  "module": "Finance",
+  "type": "script",
+  "ref_doctype": "Financial Control Exception",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Administrator-only reconciliation evidence. No accounting entries created.",
+  "filters": [
+    {
+      "fieldname": "status",
+      "label": "Case Status",
+      "fieldtype": "Select",
+      "options": [
+        "All",
+        "Open",
+        "Not Observed",
+        "Reconciled"
+      ],
+      "default": "All"
+    }
+  ]
+}

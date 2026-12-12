@@ -1,0 +1,70 @@
+{
+  "name": "Clinical Documentation Section",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "section_order",
+      "fieldtype": "Int",
+      "label": "Section Order",
+      "required": true,
+      "in_list_view": true,
+      "description": "Order in which this section appears in the template"
+    },
+    {
+      "fieldname": "section_name",
+      "fieldtype": "Data",
+      "label": "Section Name",
+      "required": true,
+      "unique": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "section_type",
+      "fieldtype": "Select",
+      "label": "Section Type",
+      "options": [
+        "Text Editor",
+        "Table",
+        "Check List",
+        "Number",
+        "Date",
+        "Select"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_9wdbo",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "mandatory",
+      "fieldtype": "Check",
+      "label": "Mandatory",
+      "default": 0
+    },
+    {
+      "fieldname": "section_description",
+      "fieldtype": "Text",
+      "label": "Section Description"
+    },
+    {
+      "fieldname": "column_break_gzg8b",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "section_fields",
+      "fieldtype": "Text",
+      "label": "Section Fields",
+      "description": "Define fields if section type is Table or Check List"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

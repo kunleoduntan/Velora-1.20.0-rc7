@@ -1,0 +1,14 @@
+{
+  "name": "PMS Guest Resolution Register",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Guest Request Resolution",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

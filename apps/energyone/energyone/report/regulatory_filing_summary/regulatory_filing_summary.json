@@ -1,0 +1,17 @@
+{
+  "name": "Regulatory Filing Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Regulatory Filing",
+  "description": "Regulatory Filing operational summary.",
+  "group_by": [
+    "filing_status",
+    "regulatory_body"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Filings"
+    }
+  ]
+}

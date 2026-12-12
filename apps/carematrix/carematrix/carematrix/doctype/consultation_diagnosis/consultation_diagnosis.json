@@ -1,0 +1,80 @@
+{
+  "name": "Consultation Diagnosis",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "diagnosis",
+      "fieldtype": "Link",
+      "label": "Diagnosis",
+      "options": "Clinical Diagnosis",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "diagnosis_code",
+      "fieldtype": "Data",
+      "label": "ICD Code",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "diagnosis_type",
+      "fieldtype": "Select",
+      "label": "Type",
+      "options": [
+        "Primary",
+        "Secondary",
+        "Differential",
+        "Working"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "clinical_status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Active",
+        "Recurrence",
+        "Relapse",
+        "Inactive",
+        "Remission",
+        "Resolved"
+      ]
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": [
+        "Mild",
+        "Moderate",
+        "Severe"
+      ]
+    },
+    {
+      "fieldname": "onset_date",
+      "fieldtype": "Date",
+      "label": "Onset Date"
+    },
+    {
+      "fieldname": "body_site",
+      "fieldtype": "Link",
+      "label": "Body Site",
+      "options": "Body Part"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    },
+    {
+      "fieldname": "is_chronic",
+      "fieldtype": "Check",
+      "label": "Chronic Condition"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

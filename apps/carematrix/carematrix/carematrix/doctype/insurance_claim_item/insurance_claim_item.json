@@ -1,0 +1,109 @@
+{
+  "name": "Insurance Claim Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "healthcare_service",
+      "fieldtype": "Link",
+      "label": "Healthcare Service",
+      "options": "Healthcare Service",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_name",
+      "fieldtype": "Data",
+      "label": "Service Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_date",
+      "fieldtype": "Date",
+      "label": "Service Date"
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Qty"
+    },
+    {
+      "fieldname": "unit_price",
+      "fieldtype": "Currency",
+      "label": "Unit Price",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Claimed Amount",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "approved_amount",
+      "fieldtype": "Currency",
+      "label": "Approved Amount",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "patient_responsibility",
+      "fieldtype": "Currency",
+      "label": "Patient Pays"
+    },
+    {
+      "fieldname": "claim_status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Pending",
+        "Approved",
+        "Partially Approved",
+        "Denied"
+      ]
+    },
+    {
+      "fieldname": "kind",
+      "fieldtype": "Select",
+      "label": "Kind",
+      "options": [
+        "Consultation",
+        "Laboratory",
+        "Radiology",
+        "Pharmacy",
+        "Procedure",
+        "Room",
+        "Package",
+        "Other"
+      ]
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Data",
+      "label": "Description"
+    },
+    {
+      "fieldname": "item_code",
+      "fieldtype": "Data",
+      "label": "Item",
+      "description": "Optional ERP reference: Inventory Item. Validate in the active backend."
+    },
+    {
+      "fieldname": "patient_invoice_item",
+      "fieldtype": "Data",
+      "label": "Invoice Line",
+      "read_only": true
+    },
+    {
+      "fieldname": "denial_reason",
+      "fieldtype": "Data",
+      "label": "Reason Refused"
+    },
+    {
+      "fieldname": "authorization_code",
+      "fieldtype": "Data",
+      "label": "Authorization Code"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

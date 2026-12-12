@@ -1,0 +1,29 @@
+test_agreement (test_commercial.CommercialTests.test_agreement) ... ok
+test_allocation (test_commercial.CommercialTests.test_allocation) ... ok
+test_commission (test_commercial.CommercialTests.test_commission) ... ok
+test_committed (test_commercial.CommercialTests.test_committed) ... ok
+test_installments (test_commercial.CommercialTests.test_installments) ... ok
+test_lead (test_commercial.CommercialTests.test_lead) ... ok
+test_price (test_commercial.CommercialTests.test_price) ... ok
+test_quote (test_commercial.CommercialTests.test_quote) ... ok
+test_reservation (test_commercial.CommercialTests.test_reservation) ... ok
+test_unsupported_plan (test_commercial.CommercialTests.test_unsupported_plan) ... ok
+test_all_candidates (test_inventory.MigrationTests.test_all_candidates) ... ok
+test_child_references (test_inventory.MigrationTests.test_child_references) ... ok
+test_company_context (test_inventory.MigrationTests.test_company_context) ... ok
+test_counts (test_inventory.MigrationTests.test_counts) ... ok
+test_links (test_inventory.MigrationTests.test_links) ... ok
+test_schedule_inventory (test_inventory.MigrationTests.test_schedule_inventory) ... ok
+test_amount (test_portfolio.TestPortfolio.test_amount) ... ok
+test_handover (test_portfolio.TestPortfolio.test_handover) ... ok
+test_hierarchy (test_portfolio.TestPortfolio.test_hierarchy) ... ok
+test_periods (test_portfolio.TestPortfolio.test_periods) ... ok
+test_progress (test_portfolio.TestPortfolio.test_progress) ... ok
+test_summary (test_portfolio.TestPortfolio.test_summary) ... ok
+test_title (test_portfolio.TestPortfolio.test_title) ... ok
+test_valuation (test_portfolio.TestPortfolio.test_valuation) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.059s
+
+OK

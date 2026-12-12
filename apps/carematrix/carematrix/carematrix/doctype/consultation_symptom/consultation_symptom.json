@@ -1,0 +1,55 @@
+{
+  "name": "Consultation Symptom",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "symptom",
+      "fieldtype": "Link",
+      "label": "Symptom",
+      "options": "Clinical Symptom"
+    },
+    {
+      "fieldname": "symptom_name",
+      "fieldtype": "Data",
+      "label": "Symptom",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": [
+        "Mild",
+        "Moderate",
+        "Severe"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "duration",
+      "fieldtype": "Int",
+      "label": "Duration",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "duration_unit",
+      "fieldtype": "Select",
+      "label": "Unit",
+      "options": [
+        "Hours",
+        "Days",
+        "Weeks",
+        "Months"
+      ]
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

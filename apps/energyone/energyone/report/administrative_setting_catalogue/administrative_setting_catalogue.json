@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Administrative Setting Catalogue",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Administrative Setting",
+  "description": "Typed setting catalogue",
+  "type": "summary",
+  "group_by": [
+    "setting_scope",
+    "setting_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

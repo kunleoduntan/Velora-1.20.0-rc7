@@ -1,0 +1,89 @@
+{
+ "name": "Commitment Release",
+ "module": "GovernmentOne",
+ "fields": [
+  {
+   "fieldname": "fiscal_year",
+   "label": "Financial Year",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Financial Year"
+  },
+  {
+   "fieldname": "commitment",
+   "label": "Commitment",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Commitment"
+  },
+  {
+   "fieldname": "release_date",
+   "label": "Release Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "amount",
+   "label": "Release Amount",
+   "fieldtype": "Currency",
+   "required": true
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Text",
+   "required": true
+  }
+ ],
+ "autoname": "series:GOV-CR-.########",
+ "track_changes": true,
+ "is_submittable": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "GovernmentOne Budget Authority And Controls Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "GovernmentOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "GovernmentOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

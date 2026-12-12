@@ -1,0 +1,36 @@
+{
+  "name": "Appropriation Budget",
+  "module": "GovernmentOne",
+  "fields": [
+    {
+      "fieldname": "mda_budget",
+      "label": "MDA Budget",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "options": "MDA Budget",
+      "required": true
+    },
+    {
+      "fieldname": "mda",
+      "label": "MDA",
+      "fieldtype": "Link",
+      "in_list_view": 1,
+      "options": "MDA",
+      "read_only": true
+    },
+    {
+      "fieldname": "budget_type",
+      "label": "Budget Type",
+      "fieldtype": "Data",
+      "read_only": true
+    },
+    {
+      "fieldname": "total_amount",
+      "label": "Total Amount",
+      "fieldtype": "Currency",
+      "in_list_view": 1,
+      "read_only": true
+    }
+  ],
+  "istable": true
+}

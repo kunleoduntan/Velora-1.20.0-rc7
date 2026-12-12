@@ -1,0 +1,108 @@
+{
+  "name": "CareMatrix Stock Batch",
+  "module": "CareMatrix",
+  "autoname": "series:CM-.########",
+  "is_submittable": true,
+  "fields": [
+    {
+      "fieldname": "medication",
+      "label": "Medication",
+      "fieldtype": "Link",
+      "options": "Healthcare Medication",
+      "required": true
+    },
+    {
+      "fieldname": "warehouse",
+      "label": "Warehouse",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "batch_number",
+      "label": "Batch Number",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "expiry_date",
+      "label": "Expiry Date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "received_quantity",
+      "label": "Received Quantity",
+      "fieldtype": "Float",
+      "required": true
+    },
+    {
+      "fieldname": "receipt_date",
+      "label": "Receipt Date",
+      "fieldtype": "Date",
+      "required": true
+    },
+    {
+      "fieldname": "supplier_reference",
+      "label": "Supplier Reference",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "unit_cost",
+      "label": "Unit Cost",
+      "fieldtype": "Currency",
+      "required": true
+    },
+    {
+      "fieldname": "quarantined",
+      "label": "Quarantined",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "approval_status",
+      "label": "Approval Status",
+      "fieldtype": "Select",
+      "options": [
+        "Draft",
+        "Pending Approval",
+        "Approved",
+        "Rejected"
+      ],
+      "default": "Draft",
+      "read_only": true
+    },
+    {
+      "fieldname": "source_movement",
+      "label": "Source Stock Movement",
+      "fieldtype": "Data",
+      "read_only": true,
+      "description": "System-generated trace reference; lifecycle controlled by source document."
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "create": 1,
+      "write": 1,
+      "submit": 1,
+      "cancel": 1
+    },
+    {
+      "role": "Pharmacist",
+      "read": 1,
+      "create": 1,
+      "write": 1,
+      "submit": 1,
+      "cancel": 1
+    },
+    {
+      "role": "Storekeeper",
+      "read": 1,
+      "create": 1,
+      "write": 1,
+      "submit": 1,
+      "cancel": 1
+    }
+  ]
+}

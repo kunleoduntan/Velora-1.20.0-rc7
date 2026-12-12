@@ -1,0 +1,17 @@
+{
+  "doctype": "Report",
+  "name": "Integration Circuit Breaker Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "Integration Circuit Breaker",
+  "description": "Circuit breaker state distribution",
+  "type": "summary",
+  "group_by": [
+    "breaker_state"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

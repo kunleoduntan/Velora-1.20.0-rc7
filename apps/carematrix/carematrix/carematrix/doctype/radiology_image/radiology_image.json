@@ -1,0 +1,47 @@
+{
+  "name": "Radiology Image",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "image_file",
+      "fieldtype": "Data",
+      "label": "Image",
+      "required": true
+    },
+    {
+      "fieldname": "image_type",
+      "fieldtype": "Select",
+      "label": "Image Type",
+      "options": [
+        "DICOM",
+        "JPEG",
+        "PNG",
+        "TIFF"
+      ]
+    },
+    {
+      "fieldname": "view_position",
+      "fieldtype": "Data",
+      "label": "View/Position",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "acquisition_date",
+      "fieldtype": "Datetime",
+      "label": "Acquisition Date"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "dicom_uid",
+      "fieldtype": "Data",
+      "label": "DICOM UID"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

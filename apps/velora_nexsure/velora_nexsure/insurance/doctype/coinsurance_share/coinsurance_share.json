@@ -1,0 +1,30 @@
+{
+  "name": "Coinsurance Share",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "insurer_name",
+      "label": "Insurer Name",
+      "fieldtype": "Data",
+      "required": true
+    },
+    {
+      "fieldname": "share_percent",
+      "label": "Share Percent",
+      "fieldtype": "Currency",
+      "required": true
+    },
+    {
+      "fieldname": "allocated_premium",
+      "label": "Allocated Premium",
+      "fieldtype": "Currency",
+      "required": false,
+      "read_only": true
+    }
+  ],
+  "permissions": []
+}

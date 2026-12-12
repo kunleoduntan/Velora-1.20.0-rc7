@@ -1,0 +1,192 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Owner Statement",
+  "editable_grid": 0,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Naming Series",
+      "fieldtype": "Select",
+      "options": "OS-.YYYY.-",
+      "default": "OS-.YYYY.-"
+    },
+    {
+      "fieldname": "estate",
+      "label": "Estate",
+      "fieldtype": "Link",
+      "options": "Estate",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "column_break_1",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "generated_on",
+      "label": "Generated On",
+      "fieldtype": "Datetime",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_income",
+      "label": "Income (NGN)",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "rent_billed",
+      "label": "Rent Billed",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "rent_collected",
+      "label": "Rent Collected",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "column_break_2",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "service_charge_billed",
+      "label": "Service Charge Billed",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "service_charge_collected",
+      "label": "Service Charge Collected",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "column_break_3",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "sales_installment_billed",
+      "label": "Sales Installment Billed",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "sales_installment_collected",
+      "label": "Sales Installment Collected",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_expense",
+      "label": "Expenses (NGN)",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "total_expenditure",
+      "label": "Total Estate Expenditure",
+      "fieldtype": "Currency",
+      "read_only": 1
+    },
+    {
+      "fieldname": "section_break_totals",
+      "label": "Totals (NGN)",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "total_income_collected",
+      "label": "Total Income Collected",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "column_break_4",
+      "label": "",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "net_income",
+      "label": "Net Income",
+      "fieldtype": "Currency",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "section_break_note",
+      "label": "",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "collection_note",
+      "label": "Note",
+      "fieldtype": "Small Text",
+      "read_only": 1,
+      "default": "\"Collected\" figures reflect invoices marked Paid, driven by real ERPNext Payment Entry reconciliation (see nexestate_settings/payment_sync.py) for Rent Invoice, Service Charge Invoice, Utility Bill and Installment Schedule -- not a person manually flipping status. Utility income is not yet included in this statement's totals below (only rent, service charge and sales installments are) -- that's a reporting-scope gap, not a reconciliation gap."
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": [],
+  "permissions": [
+    {
+      "role": "Estate Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    },
+    {
+      "role": "Estate Accountant",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "report": 1,
+      "print": 1,
+      "email": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "report": 1,
+      "export": 1,
+      "print": 1,
+      "email": 1,
+      "share": 1
+    }
+  ]
+}

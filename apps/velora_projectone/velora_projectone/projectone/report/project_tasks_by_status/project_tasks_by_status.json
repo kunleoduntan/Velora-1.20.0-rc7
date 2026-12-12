@@ -1,0 +1,32 @@
+{
+ "name": "Project Tasks by Status",
+ "module": "Execution",
+ "type": "summary",
+ "ref_doctype": "Project Task",
+ "roles": [
+  "System Manager",
+  "ProjectOne Viewer",
+  "ProjectOne Administrator"
+ ],
+ "description": "Task progress per project.",
+ "group_by": [
+  "project",
+  "status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "estimated_hours",
+   "label": "Est. hours"
+  },
+  {
+   "fn": "sum",
+   "field": "actual_hours",
+   "label": "Actual hours"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ]
+}

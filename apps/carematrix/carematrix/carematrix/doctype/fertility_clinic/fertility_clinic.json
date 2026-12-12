@@ -1,0 +1,1033 @@
+{
+ "name": "Fertility Clinic",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Female Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true,
+   "fetch_from": "patient.patient_name"
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Int",
+   "label": "Patient Age",
+   "read_only": true,
+   "fetch_from": "patient.age"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "partner",
+   "fieldtype": "Link",
+   "label": "Male Partner",
+   "options": "Healthcare Patient"
+  },
+  {
+   "fieldname": "partner_name",
+   "fieldtype": "Data",
+   "label": "Partner Name",
+   "read_only": true,
+   "fetch_from": "partner.patient_name"
+  },
+  {
+   "fieldname": "partner_age",
+   "fieldtype": "Int",
+   "label": "Partner Age",
+   "read_only": true,
+   "fetch_from": "partner.age"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "consultation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consultation"
+  },
+  {
+   "fieldname": "consultation_section",
+   "fieldtype": "Section Break",
+   "label": "Consultation Details"
+  },
+  {
+   "fieldname": "consultation_date",
+   "fieldtype": "Date",
+   "label": "Consultation Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "consulting_doctor",
+   "fieldtype": "Link",
+   "label": "Consulting Doctor",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "consultation_type",
+   "fieldtype": "Select",
+   "label": "Consultation Type",
+   "options": [
+    "Initial Consultation",
+    "Follow-up",
+    "Cycle Monitoring",
+    "Post-Treatment Review"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "primary_diagnosis",
+   "fieldtype": "Link",
+   "label": "Primary Diagnosis",
+   "options": "Diagnosis"
+  },
+  {
+   "fieldname": "secondary_diagnosis",
+   "fieldtype": "Text",
+   "label": "Secondary Diagnosis"
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "medical_history_section",
+   "fieldtype": "Section Break",
+   "label": "Medical History"
+  },
+  {
+   "fieldname": "female_medical_history",
+   "fieldtype": "Text",
+   "label": "Female Medical History"
+  },
+  {
+   "fieldname": "male_medical_history",
+   "fieldtype": "Text",
+   "label": "Male Medical History"
+  },
+  {
+   "fieldname": "section_break_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "female_assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Female Assessment"
+  },
+  {
+   "fieldname": "female_age_at_consultation",
+   "fieldtype": "Int",
+   "label": "Age at Consultation"
+  },
+  {
+   "fieldname": "bmi",
+   "fieldtype": "Float",
+   "label": "BMI"
+  },
+  {
+   "fieldname": "menstrual_cycle_days",
+   "fieldtype": "Int",
+   "label": "Menstrual Cycle (Days)"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_pregnancies",
+   "fieldtype": "Int",
+   "label": "Previous Pregnancies (G)"
+  },
+  {
+   "fieldname": "live_births",
+   "fieldtype": "Int",
+   "label": "Live Births (P)"
+  },
+  {
+   "fieldname": "miscarriages",
+   "fieldtype": "Int",
+   "label": "Miscarriages (A)"
+  },
+  {
+   "fieldname": "ectopic_pregnancies",
+   "fieldtype": "Int",
+   "label": "Ectopic Pregnancies"
+  },
+  {
+   "fieldname": "section_break_7",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ovarian_reserve_section",
+   "fieldtype": "Section Break",
+   "label": "Ovarian Reserve Testing"
+  },
+  {
+   "fieldname": "amh_level",
+   "fieldtype": "Float",
+   "label": "AMH (ng/mL)"
+  },
+  {
+   "fieldname": "fsh_level",
+   "fieldtype": "Float",
+   "label": "FSH (mIU/mL)"
+  },
+  {
+   "fieldname": "lh_level",
+   "fieldtype": "Float",
+   "label": "LH (mIU/mL)"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "estradiol",
+   "fieldtype": "Float",
+   "label": "Estradiol (pg/mL)"
+  },
+  {
+   "fieldname": "antral_follicle_count",
+   "fieldtype": "Int",
+   "label": "Antral Follicle Count (AFC)"
+  },
+  {
+   "fieldname": "ovarian_volume",
+   "fieldtype": "Float",
+   "label": "Ovarian Volume (cm³)"
+  },
+  {
+   "fieldname": "section_break_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "male_assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Male Assessment"
+  },
+  {
+   "fieldname": "male_age_at_consultation",
+   "fieldtype": "Int",
+   "label": "Age at Consultation"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_semen_analysis",
+   "fieldtype": "Check",
+   "label": "Previous Semen Analysis Done",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_11",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "semen_analysis_section",
+   "fieldtype": "Section Break",
+   "label": "Semen Analysis"
+  },
+  {
+   "fieldname": "semen_analysis_date",
+   "fieldtype": "Date",
+   "label": "Analysis Date"
+  },
+  {
+   "fieldname": "sperm_count",
+   "fieldtype": "Float",
+   "label": "Sperm Count (million/mL)"
+  },
+  {
+   "fieldname": "sperm_motility",
+   "fieldtype": "Float",
+   "label": "Sperm Motility %"
+  },
+  {
+   "fieldname": "column_break_12",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sperm_morphology",
+   "fieldtype": "Float",
+   "label": "Normal Morphology %"
+  },
+  {
+   "fieldname": "semen_volume",
+   "fieldtype": "Float",
+   "label": "Semen Volume (mL)"
+  },
+  {
+   "fieldname": "section_break_13",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "investigations_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigations"
+  },
+  {
+   "fieldname": "investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Laboratory Tests"
+  },
+  {
+   "fieldname": "investigations_ordered",
+   "fieldtype": "Table",
+   "label": "Investigations Ordered",
+   "options": "Fertility Investigation"
+  },
+  {
+   "fieldname": "section_break_14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "imaging_section",
+   "fieldtype": "Section Break",
+   "label": "Imaging Studies"
+  },
+  {
+   "fieldname": "ultrasound_findings",
+   "fieldtype": "Text",
+   "label": "Ultrasound Findings"
+  },
+  {
+   "fieldname": "hsg_findings",
+   "fieldtype": "Text",
+   "label": "HSG (Hysterosalpingography) Findings"
+  },
+  {
+   "fieldname": "section_break_15",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "treatment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment Plan"
+  },
+  {
+   "fieldname": "treatment_plan_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Details"
+  },
+  {
+   "fieldname": "treatment_type",
+   "fieldtype": "Select",
+   "label": "Treatment Type",
+   "options": [
+    "Timed Intercourse",
+    "Ovulation Induction",
+    "IUI (Intrauterine Insemination)",
+    "IVF (In Vitro Fertilization)",
+    "ICSI (Intracytoplasmic Sperm Injection)",
+    "FET (Frozen Embryo Transfer)",
+    "Egg Donation",
+    "Sperm Donation",
+    "Surrogacy",
+    "Other"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "treatment_protocol",
+   "fieldtype": "Text",
+   "label": "Treatment Protocol"
+  },
+  {
+   "fieldname": "treatment_status",
+   "fieldtype": "Select",
+   "label": "Treatment Status",
+   "options": [
+    "Planned",
+    "Ongoing",
+    "Completed",
+    "Cancelled",
+    "On Hold"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "treatment_start_date",
+   "fieldtype": "Date",
+   "label": "Treatment Start Date"
+  },
+  {
+   "fieldname": "expected_completion_date",
+   "fieldtype": "Date",
+   "label": "Expected Completion Date"
+  },
+  {
+   "fieldname": "treatment_cycle_number",
+   "fieldtype": "Int",
+   "label": "Treatment Cycle Number"
+  },
+  {
+   "fieldname": "section_break_17",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ovulation_induction_section",
+   "fieldtype": "Section Break",
+   "label": "Ovulation Induction"
+  },
+  {
+   "fieldname": "stimulation_protocol",
+   "fieldtype": "Select",
+   "label": "Stimulation Protocol",
+   "options": [
+    "Natural Cycle",
+    "Clomiphene Citrate",
+    "Letrozole",
+    "Gonadotropins",
+    "Antagonist Protocol",
+    "Antagonist Protocol",
+    "Long Agonist Protocol",
+    "Short Agonist Protocol",
+    "Mild Stimulation"
+   ]
+  },
+  {
+   "fieldname": "medications_prescribed",
+   "fieldtype": "Table",
+   "label": "Medications Prescribed",
+   "options": "Fertility Medication"
+  },
+  {
+   "fieldname": "section_break_18",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "monitoring_section",
+   "fieldtype": "Section Break",
+   "label": "Cycle Monitoring"
+  },
+  {
+   "fieldname": "monitoring_schedule",
+   "fieldtype": "Table",
+   "label": "Monitoring Schedule",
+   "options": "Fertility Monitoring"
+  },
+  {
+   "fieldname": "section_break_19",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "iui_tab",
+   "fieldtype": "Tab Break",
+   "label": "IUI Details"
+  },
+  {
+   "fieldname": "iui_section",
+   "fieldtype": "Section Break",
+   "label": "IUI Procedure"
+  },
+  {
+   "fieldname": "iui_date",
+   "fieldtype": "Datetime",
+   "label": "IUI Date & Time"
+  },
+  {
+   "fieldname": "iui_type",
+   "fieldtype": "Select",
+   "label": "IUI Type",
+   "options": [
+    "Natural Cycle",
+    "Stimulated Cycle"
+   ]
+  },
+  {
+   "fieldname": "column_break_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sperm_preparation_method",
+   "fieldtype": "Select",
+   "label": "Sperm Preparation Method",
+   "options": [
+    "Swim-up",
+    "Density Gradient",
+    "Wash and Resuspension"
+   ]
+  },
+  {
+   "fieldname": "post_wash_count",
+   "fieldtype": "Float",
+   "label": "Post-Wash Count (million/mL)"
+  },
+  {
+   "fieldname": "section_break_21",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "ivf_icsi_tab",
+   "fieldtype": "Tab Break",
+   "label": "IVF/ICSI Details"
+  },
+  {
+   "fieldname": "cycle_details_section",
+   "fieldtype": "Section Break",
+   "label": "Cycle Details"
+  },
+  {
+   "fieldname": "ivf_protocol",
+   "fieldtype": "Select",
+   "label": "IVF Protocol",
+   "options": [
+    "Antagonist Protocol",
+    "Long Agonist Protocol",
+    "Short Agonist Protocol",
+    "Mild Stimulation",
+    "Natural Cycle IVF"
+   ]
+  },
+  {
+   "fieldname": "stimulation_start_date",
+   "fieldtype": "Date",
+   "label": "Stimulation Start Date"
+  },
+  {
+   "fieldname": "column_break_22",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trigger_date",
+   "fieldtype": "Date",
+   "label": "Trigger Date"
+  },
+  {
+   "fieldname": "trigger_medication",
+   "fieldtype": "Select",
+   "label": "Trigger Medication",
+   "options": [
+    "hCG",
+    "GnRH Agonist",
+    "Dual Trigger"
+   ]
+  },
+  {
+   "fieldname": "section_break_23",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "retrieval_section",
+   "fieldtype": "Section Break",
+   "label": "Egg Retrieval"
+  },
+  {
+   "fieldname": "egg_retrieval_date",
+   "fieldtype": "Date",
+   "label": "Egg Retrieval Date"
+  },
+  {
+   "fieldname": "eggs_retrieved",
+   "fieldtype": "Int",
+   "label": "Eggs Retrieved"
+  },
+  {
+   "fieldname": "column_break_24",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mature_eggs",
+   "fieldtype": "Int",
+   "label": "Mature Eggs (MII)"
+  },
+  {
+   "fieldname": "fertilization_method",
+   "fieldtype": "Select",
+   "label": "Fertilization Method",
+   "options": [
+    "Conventional IVF",
+    "ICSI",
+    "IMSI",
+    "PICSI"
+   ]
+  },
+  {
+   "fieldname": "section_break_25",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "fertilization_section",
+   "fieldtype": "Section Break",
+   "label": "Fertilization & Embryo Development"
+  },
+  {
+   "fieldname": "eggs_fertilized",
+   "fieldtype": "Int",
+   "label": "Eggs Fertilized (2PN)"
+  },
+  {
+   "fieldname": "fertilization_rate",
+   "fieldtype": "Float",
+   "label": "Fertilization Rate",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_26",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "embryos_day3",
+   "fieldtype": "Int",
+   "label": "Embryos Day 3"
+  },
+  {
+   "fieldname": "embryos_day5",
+   "fieldtype": "Int",
+   "label": "Blastocysts Day 5/6"
+  },
+  {
+   "fieldname": "section_break_27",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "transfer_section",
+   "fieldtype": "Section Break",
+   "label": "Embryo Transfer"
+  },
+  {
+   "fieldname": "embryo_transfer_date",
+   "fieldtype": "Date",
+   "label": "Embryo Transfer Date"
+  },
+  {
+   "fieldname": "embryos_transferred",
+   "fieldtype": "Int",
+   "label": "Embryos Transferred"
+  },
+  {
+   "fieldname": "embryo_grade",
+   "fieldtype": "Data",
+   "label": "Embryo Grade"
+  },
+  {
+   "fieldname": "column_break_28",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "transfer_type",
+   "fieldtype": "Select",
+   "label": "Transfer Type",
+   "options": [
+    "Fresh Transfer",
+    "Frozen Embryo Transfer (FET)"
+   ]
+  },
+  {
+   "fieldname": "endometrial_thickness",
+   "fieldtype": "Float",
+   "label": "Endometrial Thickness (mm)"
+  },
+  {
+   "fieldname": "section_break_29",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cryopreservation_section",
+   "fieldtype": "Section Break",
+   "label": "Cryopreservation"
+  },
+  {
+   "fieldname": "embryos_frozen",
+   "fieldtype": "Int",
+   "label": "Embryos Frozen"
+  },
+  {
+   "fieldname": "eggs_frozen",
+   "fieldtype": "Int",
+   "label": "Eggs Frozen"
+  },
+  {
+   "fieldname": "column_break_30",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sperm_frozen",
+   "fieldtype": "Check",
+   "label": "Sperm Frozen",
+   "default": 0
+  },
+  {
+   "fieldname": "storage_location",
+   "fieldtype": "Data",
+   "label": "Storage Location/Tank Number"
+  },
+  {
+   "fieldname": "section_break_31",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "outcome_tab",
+   "fieldtype": "Tab Break",
+   "label": "Outcome"
+  },
+  {
+   "fieldname": "outcome_section",
+   "fieldtype": "Section Break",
+   "label": "Pregnancy Test"
+  },
+  {
+   "fieldname": "pregnancy_test_date",
+   "fieldtype": "Date",
+   "label": "Pregnancy Test Date"
+  },
+  {
+   "fieldname": "pregnancy_test_result",
+   "fieldtype": "Select",
+   "label": "Pregnancy Test Result",
+   "options": [
+    "Positive",
+    "Negative",
+    "Pending"
+   ]
+  },
+  {
+   "fieldname": "beta_hcg_level",
+   "fieldtype": "Float",
+   "label": "Beta hCG Level (mIU/mL)"
+  },
+  {
+   "fieldname": "column_break_32",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "clinical_pregnancy",
+   "fieldtype": "Check",
+   "label": "Clinical Pregnancy Confirmed",
+   "default": 0
+  },
+  {
+   "fieldname": "gestational_sac",
+   "fieldtype": "Check",
+   "label": "Gestational Sac Visible",
+   "default": 0
+  },
+  {
+   "fieldname": "fetal_heartbeat",
+   "fieldtype": "Check",
+   "label": "Fetal Heartbeat Detected",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_33",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "pregnancy_outcome_section",
+   "fieldtype": "Section Break",
+   "label": "Pregnancy Outcome"
+  },
+  {
+   "fieldname": "outcome_status",
+   "fieldtype": "Select",
+   "label": "Outcome Status",
+   "options": [
+    "Ongoing Pregnancy",
+    "Live Birth",
+    "Miscarriage",
+    "Ectopic Pregnancy",
+    "Biochemical Pregnancy",
+    "Stillbirth"
+   ]
+  },
+  {
+   "fieldname": "delivery_date",
+   "fieldtype": "Date",
+   "label": "Delivery Date"
+  },
+  {
+   "fieldname": "number_of_babies",
+   "fieldtype": "Select",
+   "label": "Number of Babies",
+   "options": [
+    "1 (Singleton)",
+    "2 (Twins)",
+    "3 (Triplets)",
+    "4+"
+   ]
+  },
+  {
+   "fieldname": "column_break_34",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "pregnancy_complications",
+   "fieldtype": "Text",
+   "label": "Pregnancy Complications"
+  },
+  {
+   "fieldname": "section_break_35",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "financial_tab",
+   "fieldtype": "Tab Break",
+   "label": "Financial"
+  },
+  {
+   "fieldname": "cost_section",
+   "fieldtype": "Section Break",
+   "label": "Cost Details"
+  },
+  {
+   "fieldname": "estimated_cost",
+   "fieldtype": "Currency",
+   "label": "Estimated Cost"
+  },
+  {
+   "fieldname": "actual_cost",
+   "fieldtype": "Currency",
+   "label": "Actual Cost"
+  },
+  {
+   "fieldname": "column_break_36",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "insurance_coverage",
+   "fieldtype": "Currency",
+   "label": "Insurance Coverage"
+  },
+  {
+   "fieldname": "patient_payment",
+   "fieldtype": "Currency",
+   "label": "Patient Payment"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "label": "Payment Status",
+   "options": [
+    "Not Paid",
+    "Partially Paid",
+    "Fully Paid"
+   ]
+  },
+  {
+   "fieldname": "section_break_37",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "counseling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Counseling & Consent"
+  },
+  {
+   "fieldname": "counseling_section",
+   "fieldtype": "Section Break",
+   "label": "Counseling"
+  },
+  {
+   "fieldname": "pre_treatment_counseling",
+   "fieldtype": "Check",
+   "label": "Pre-Treatment Counseling Done",
+   "default": 0
+  },
+  {
+   "fieldname": "psychological_assessment",
+   "fieldtype": "Check",
+   "label": "Psychological Assessment Done",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_38",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consent_forms_signed",
+   "fieldtype": "Check",
+   "label": "Consent Forms Signed",
+   "default": 0
+  },
+  {
+   "fieldname": "genetic_counseling_required",
+   "fieldtype": "Check",
+   "label": "Genetic Counseling Required",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_39",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Notes"
+  },
+  {
+   "fieldname": "clinical_notes",
+   "fieldtype": "Text",
+   "label": "Clinical Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "section_break_40",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "series:FERT-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

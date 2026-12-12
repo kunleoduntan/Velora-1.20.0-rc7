@@ -1,0 +1,17 @@
+{
+  "name": "Production Allocation Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Production Allocation Record",
+  "description": "Operational production allocation quantities.",
+  "group_by": [
+    "stream",
+    "source_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

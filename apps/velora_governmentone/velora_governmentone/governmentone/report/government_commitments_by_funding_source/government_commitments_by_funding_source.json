@@ -1,0 +1,43 @@
+{
+ "name": "Government Commitments by Funding Source",
+ "module": "GovernmentOne",
+ "type": "summary",
+ "ref_doctype": "Commitment",
+ "roles": [
+  "System Manager",
+  "GovernmentOne Viewer",
+  "GovernmentOne Administrator"
+ ],
+ "description": "How commitments are funded.",
+ "group_by": [
+  "funding_source"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "amount",
+   "label": "Committed"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "commitment_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "commitment_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "commitment_date",
+   "op": "<="
+  }
+ ]
+}

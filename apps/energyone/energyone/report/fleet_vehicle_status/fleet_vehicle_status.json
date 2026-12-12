@@ -1,0 +1,22 @@
+{
+  "name": "Fleet Vehicle Status",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Fleet Vehicle Operational Profile",
+  "description": "Fleet Vehicle Operational Profile operational summary.",
+  "group_by": [
+    "vehicle_type",
+    "operational_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Vehicles"
+    },
+    {
+      "fn": "sum",
+      "field": "capacity",
+      "label": "Capacity"
+    }
+  ]
+}

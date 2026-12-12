@@ -1,0 +1,17 @@
+{
+  "name": "Integrity Risk Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Integrity Risk Register",
+  "description": "Integrity risk register summary.",
+  "group_by": [
+    "risk_band",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

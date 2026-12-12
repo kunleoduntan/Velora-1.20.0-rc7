@@ -1,0 +1,124 @@
+{
+ "name": "Financial Control Snapshot",
+ "module": "Finance",
+ "autoname": "field:snapshot_id",
+ "description": "Immutable scheduled or on-demand current-state scan. Administrator-only because it may contain sensitive balances.",
+ "track_changes": false,
+ "fields": [
+  {
+   "fieldname": "snapshot_id",
+   "fieldtype": "Data",
+   "label": "Snapshot Id",
+   "required": true,
+   "unique": true,
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "scan_date",
+   "fieldtype": "Date",
+   "label": "Scan Date",
+   "required": true,
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "captured_at",
+   "fieldtype": "Datetime",
+   "label": "Captured At",
+   "read_only": true
+  },
+  {
+   "fieldname": "scan_mode",
+   "fieldtype": "Select",
+   "label": "Scan Mode",
+   "options": [
+    "Scheduled",
+    "On Demand"
+   ],
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "requested_by",
+   "fieldtype": "Data",
+   "label": "Requested By",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Data",
+   "label": "Currency",
+   "read_only": true
+  },
+  {
+   "fieldname": "row_count",
+   "fieldtype": "Int",
+   "label": "Row Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "exception_count",
+   "fieldtype": "Int",
+   "label": "Exception Count",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "review_count",
+   "fieldtype": "Int",
+   "label": "Review Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "coverage_gap_count",
+   "fieldtype": "Int",
+   "label": "Coverage Gap Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "reconciled_count",
+   "fieldtype": "Int",
+   "label": "Reconciled Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "observations",
+   "fieldtype": "JSON",
+   "label": "Observations",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Accounting Documents Financial Control Reconciliation User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Accounting Documents Financial Control Reconciliation Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Accounting Documents Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Accounting Documents Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

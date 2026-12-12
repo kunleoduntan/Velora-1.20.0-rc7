@@ -1,0 +1,17 @@
+{
+  "name": "Gas Quality Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Gas Quality Measurement",
+  "description": "Gas Quality Summary midstream operational report.",
+  "group_by": [
+    "operational_facility",
+    "quality_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Measurements"
+    }
+  ]
+}

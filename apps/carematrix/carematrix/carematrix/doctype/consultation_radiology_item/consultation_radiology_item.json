@@ -1,0 +1,134 @@
+{
+ "name": "Consultation Radiology Item",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "radiology_exam",
+   "fieldtype": "Link",
+   "label": "Radiology Exam",
+   "options": "Radiology Examination",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "exam_name",
+   "fieldtype": "Data",
+   "label": "Exam Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "exam_code",
+   "fieldtype": "Data",
+   "label": "Exam Code",
+   "read_only": true
+  },
+  {
+   "fieldname": "body_part",
+   "fieldtype": "Link",
+   "label": "Body Part",
+   "options": "Body Part"
+  },
+  {
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "label": "Priority",
+   "options": [
+    "Routine",
+    "Urgent",
+    "STAT"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "clinical_indication",
+   "fieldtype": "Text",
+   "label": "Clinical Indication"
+  },
+  {
+   "fieldname": "instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Ordered",
+    "Scheduled",
+    "In Progress",
+    "Completed",
+    "Cancelled"
+   ]
+  },
+  {
+   "fieldname": "modality",
+   "fieldtype": "Data",
+   "label": "Modality",
+   "read_only": true
+  },
+  {
+   "fieldname": "price",
+   "fieldtype": "Currency",
+   "label": "Price"
+  },
+  {
+   "fieldname": "duration_minutes",
+   "fieldtype": "Int",
+   "label": "Duration (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "contrast_required",
+   "fieldtype": "Check",
+   "label": "Contrast",
+   "read_only": true
+  },
+  {
+   "fieldname": "uses_radiation",
+   "fieldtype": "Check",
+   "label": "Radiation",
+   "read_only": true
+  },
+  {
+   "fieldname": "fasting_required",
+   "fieldtype": "Check",
+   "label": "Fasting",
+   "read_only": true
+  },
+  {
+   "fieldname": "pregnancy_warning",
+   "fieldtype": "Check",
+   "label": "Pregnancy Warning",
+   "read_only": true
+  },
+  {
+   "fieldname": "implant_safety_check",
+   "fieldtype": "Check",
+   "label": "Implant Screening",
+   "read_only": true
+  },
+  {
+   "fieldname": "requires_sedation",
+   "fieldtype": "Check",
+   "label": "Sedation",
+   "read_only": true
+  },
+  {
+   "fieldname": "order_created",
+   "fieldtype": "Check",
+   "label": "Ordered",
+   "read_only": true
+  },
+  {
+   "fieldname": "radiology_request",
+   "fieldtype": "Data",
+   "label": "Radiology Request",
+   "read_only": 1
+  }
+ ],
+ "istable": true,
+ "sort_field": "modified",
+ "sort_order": "desc"
+}

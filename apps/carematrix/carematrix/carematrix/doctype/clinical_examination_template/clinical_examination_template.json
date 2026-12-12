@@ -1,0 +1,405 @@
+{
+ "name": "Clinical Examination Template",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "template_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Template Details"
+  },
+  {
+   "fieldname": "template_section",
+   "fieldtype": "Section Break",
+   "label": "Template Information"
+  },
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "label": "Template Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "examination_type",
+   "fieldtype": "Select",
+   "label": "Examination Type",
+   "options": [
+    "General Physical Examination",
+    "Cardiovascular Examination",
+    "Respiratory Examination",
+    "Abdominal Examination",
+    "Neurological Examination",
+    "Musculoskeletal Examination",
+    "ENT Examination",
+    "Ophthalmologic Examination",
+    "Dermatological Examination",
+    "Pediatric Examination",
+    "Gynecological Examination",
+    "Psychiatric Examination"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "body_system",
+   "fieldtype": "Select",
+   "label": "Body System",
+   "options": [
+    "General",
+    "Cardiovascular",
+    "Respiratory",
+    "Gastrointestinal",
+    "Neurological",
+    "Musculoskeletal",
+    "Integumentary",
+    "ENT",
+    "Ophthalmologic",
+    "Genitourinary",
+    "Endocrine"
+   ]
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "use_count",
+   "fieldtype": "Int",
+   "label": "Use Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "general_tab",
+   "fieldtype": "Tab Break",
+   "label": "General Examination"
+  },
+  {
+   "fieldname": "general_section",
+   "fieldtype": "Section Break",
+   "label": "General Examination Template"
+  },
+  {
+   "fieldname": "general_appearance_template",
+   "fieldtype": "Text",
+   "label": "General Appearance Template"
+  },
+  {
+   "fieldname": "vital_signs_template",
+   "fieldtype": "Text",
+   "label": "Vital Signs Template"
+  },
+  {
+   "fieldname": "systemic_tab",
+   "fieldtype": "Tab Break",
+   "label": "Systemic Examination"
+  },
+  {
+   "fieldname": "cardiovascular_section",
+   "fieldtype": "Section Break",
+   "label": "Cardiovascular"
+  },
+  {
+   "fieldname": "cardiovascular_examination",
+   "fieldtype": "Text",
+   "label": "Cardiovascular Examination Template"
+  },
+  {
+   "fieldname": "respiratory_section",
+   "fieldtype": "Section Break",
+   "label": "Respiratory"
+  },
+  {
+   "fieldname": "respiratory_examination",
+   "fieldtype": "Text",
+   "label": "Respiratory Examination Template"
+  },
+  {
+   "fieldname": "abdominal_section",
+   "fieldtype": "Section Break",
+   "label": "Abdominal"
+  },
+  {
+   "fieldname": "abdominal_examination",
+   "fieldtype": "Text",
+   "label": "Abdominal Examination Template"
+  },
+  {
+   "fieldname": "neurological_section",
+   "fieldtype": "Section Break",
+   "label": "Neurological"
+  },
+  {
+   "fieldname": "neurological_examination",
+   "fieldtype": "Text",
+   "label": "Neurological Examination Template"
+  },
+  {
+   "fieldname": "musculoskeletal_section",
+   "fieldtype": "Section Break",
+   "label": "Musculoskeletal"
+  },
+  {
+   "fieldname": "musculoskeletal_examination",
+   "fieldtype": "Text",
+   "label": "Musculoskeletal Examination Template"
+  },
+  {
+   "fieldname": "ent_section",
+   "fieldtype": "Section Break",
+   "label": "ENT"
+  },
+  {
+   "fieldname": "ent_examination",
+   "fieldtype": "Text",
+   "label": "ENT Examination Template"
+  },
+  {
+   "fieldname": "dermatological_section",
+   "fieldtype": "Section Break",
+   "label": "Dermatological"
+  },
+  {
+   "fieldname": "skin_examination",
+   "fieldtype": "Text",
+   "label": "Skin Examination Template"
+  },
+  {
+   "fieldname": "special_tests_tab",
+   "fieldtype": "Tab Break",
+   "label": "Special Tests"
+  },
+  {
+   "fieldname": "special_tests_section",
+   "fieldtype": "Section Break",
+   "label": "Special Tests & Maneuvers"
+  },
+  {
+   "fieldname": "special_tests_template",
+   "fieldtype": "Text",
+   "label": "Special Tests Template"
+  },
+  {
+   "fieldname": "diagnostic_maneuvers",
+   "fieldtype": "Text",
+   "label": "Diagnostic Maneuvers"
+  },
+  {
+   "fieldname": "findings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Findings"
+  },
+  {
+   "fieldname": "normal_findings_section",
+   "fieldtype": "Section Break",
+   "label": "Normal Findings"
+  },
+  {
+   "fieldname": "normal_findings",
+   "fieldtype": "Text",
+   "label": "Normal Findings Template"
+  },
+  {
+   "fieldname": "abnormal_findings_section",
+   "fieldtype": "Section Break",
+   "label": "Abnormal Findings"
+  },
+  {
+   "fieldname": "common_abnormal_findings",
+   "fieldtype": "Text",
+   "label": "Common Abnormal Findings"
+  },
+  {
+   "fieldname": "documentation_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documentation"
+  },
+  {
+   "fieldname": "documentation_section",
+   "fieldtype": "Section Break",
+   "label": "Documentation Template"
+  },
+  {
+   "fieldname": "documentation_template",
+   "fieldtype": "Text",
+   "label": "Complete Documentation Template"
+  },
+  {
+   "fieldname": "dictation_template",
+   "fieldtype": "Text",
+   "label": "Dictation Template"
+  },
+  {
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "section_count",
+   "fieldtype": "Int",
+   "label": "Sections Filled",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:template_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Pharmacist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Scientist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Radiographer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

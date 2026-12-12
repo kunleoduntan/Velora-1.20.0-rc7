@@ -1,0 +1,138 @@
+{
+ "name": "Telemetry Measurement Record",
+ "module": "EnergyOne",
+ "description": "Operational telemetry measurement capture with source, quality and range validation.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "data_point",
+   "fieldtype": "Link",
+   "label": "Data Point",
+   "options": "Telemetry Data Point",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "device",
+   "fieldtype": "Link",
+   "label": "Device",
+   "options": "Telemetry Device",
+   "required": true
+  },
+  {
+   "fieldname": "measured_at",
+   "fieldtype": "Datetime",
+   "label": "Measured At",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measured_value",
+   "fieldtype": "Float",
+   "label": "Measured Value",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "quality_status",
+   "fieldtype": "Select",
+   "label": "Quality Status",
+   "options": "Good\nSuspect\nBad\nUnavailable",
+   "required": true
+  },
+  {
+   "fieldname": "out_of_range",
+   "fieldtype": "Check",
+   "label": "Out of Range"
+  },
+  {
+   "fieldname": "source_reference",
+   "fieldtype": "Data",
+   "label": "Source Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Telemetry & Automation Telemetry User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Telemetry Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:TM-.YYYY.-.#####"
+}

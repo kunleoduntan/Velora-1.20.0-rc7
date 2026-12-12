@@ -1,0 +1,93 @@
+Qualification corrections — actual results
+
+Final targeted framework/recovery/deployment checks:
+.............................                                            [100%]
+29 passed in 10.22s
+
+Immutable ledger acceptance (expected blocking failures on current baseline):
+FF                                                                       [100%]
+=================================== FAILURES ===================================
+___ test_ordinary_receipt_cancellation_preserves_original_financial_evidence ___
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-1/test_ordinary_receipt_cancella0')
+
+    def test_ordinary_receipt_cancellation_preserves_original_financial_evidence(tmp_path):
+        accounts, customer, _ = setup_cash(tmp_path)
+        try:
+            inv = _sales_invoice(accounts, customer, 1000)
+            receipt = approve(_receipt(accounts, customer, [_line(accounts, customer, inv, 400)]))
+            before = _rows('Account Ledger Record', source_doctype='Receipt', source_name=receipt.name)
+            batches = _rows('Financial Posting Batch', source_doctype='Receipt', source_name=receipt.name)
+            # Compare ALL ledger rows, to allow future reversals with a distinct source type.
+            all_before = _rows('Account Ledger Record')
+            all_batches = _rows('Financial Posting Batch')
+            with session_as(APPROVER):
+                get_doc('Receipt', receipt.name).cancel(reason='Qualification correction')
+            assert get_doc('Receipt', receipt.name).docstatus == 2
+            assert get_account_balance(accounts['1000'].name) == D(0)
+            assert D(get_doc('Sales Invoice', inv.name).amount_settled) == 0
+>           new_rows = assert_preserved(all_before, _rows('Account Ledger Record'), 'Account Ledger Record')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/velora_erp/tests/qualification_immutable_ledger.py:66: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+before = [{'account': '1100', 'account_code_snapshot': '1100', 'account_group_snapshot': 'A', 'account_name_snapshot': 'Trade R...0', 'account_code_snapshot': '1100', 'account_group_snapshot': 'A', 'account_name_snapshot': 'Trade Receivables', ...}]
+after = [{'account': '1100', 'account_code_snapshot': '1100', 'account_group_snapshot': 'A', 'account_name_snapshot': 'Trade R... '4000', 'account_code_snapshot': '4000', 'account_group_snapshot': 'I', 'account_name_snapshot': 'Other Income', ...}]
+label = 'Account Ledger Record'
+
+    def assert_preserved(before, after, label):
+        assert before, f'{label}: test did not generate original evidence'
+        index = {row['name']: row for row in after}
+        missing = [row['name'] for row in before if row['name'] not in index]
+>       assert not missing, f'{label}: original records deleted: {missing}'
+E       AssertionError: Account Ledger Record: original records deleted: ['3d4fb89554f2e17d1c6b951f6413b9338a85a1d20a442ef00f9c55a8dbdd1829', 'fb773fb6c71811e307a2dc706b9cd73e6c42e81177a7f38b712326ef28a9fd9f']
+E       assert not ['3d4fb89554f2e17d1c6b951f6413b9338a85a1d20a442ef00f9c55a8dbdd1829', 'fb773fb6c71811e307a2dc706b9cd73e6c42e81177a7f38b712326ef28a9fd9f']
+
+apps/velora_erp/tests/qualification_immutable_ledger.py:30: AssertionError
+____ test_stock_cancellation_preserves_original_quantity_and_value_evidence ____
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-1/test_stock_cancellation_preser0')
+
+    def test_stock_cancellation_preserves_original_quantity_and_value_evidence(tmp_path):
+        item, warehouse, *_ = setup_inventory(tmp_path)
+        try:
+            with session_as(MAKER):
+                stock = new_doc('Stock Reconciliation', posting_date=date.today(), warehouse=warehouse.name,
+                                remarks='Qualification opening count', items=[{'item_code':item.name,'physical_qty':10,'proposed_rate':100}]).insert(ignore_permissions=True)
+            stock = approve_and_submit(stock)
+            before = _rows('Stock Ledger Record', item_code=item.name, warehouse=warehouse.name)
+            gl_before = _rows('Account Ledger Record')
+            batches_before = _rows('Financial Posting Batch')
+            assert D(get_stock_balance(item.name,warehouse.name)['qty']) == 10
+            with session_as(APPROVER):
+                get_doc('Stock Reconciliation', stock.name).cancel(reason='Qualification correction')
+            assert get_doc('Stock Reconciliation', stock.name).docstatus == 2
+            balance = get_stock_balance(item.name, warehouse.name)
+            assert D(balance['qty']) == D(balance['value']) == 0
+>           new_rows = assert_preserved(before, _rows('Stock Ledger Record', item_code=item.name, warehouse=warehouse.name), 'Stock Ledger Record')
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/velora_erp/tests/qualification_immutable_ledger.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+before = [{'actual_qty': 10.0, 'batch': None, 'creation': datetime.datetime(2026, 12, 5, 3, 19, 47, 840004), 'docstatus': 0, ...}]
+after = [], label = 'Stock Ledger Record'
+
+    def assert_preserved(before, after, label):
+        assert before, f'{label}: test did not generate original evidence'
+        index = {row['name']: row for row in after}
+        missing = [row['name'] for row in before if row['name'] not in index]
+>       assert not missing, f'{label}: original records deleted: {missing}'
+E       AssertionError: Stock Ledger Record: original records deleted: ['76e54ed125']
+E       assert not ['76e54ed125']
+
+apps/velora_erp/tests/qualification_immutable_ledger.py:30: AssertionError
+=========================== short test summary info ============================
+FAILED apps/velora_erp/tests/qualification_immutable_ledger.py::test_ordinary_receipt_cancellation_preserves_original_financial_evidence - AssertionError: Account Ledger Record: original records deleted: ['3d4fb89554f2e17d1c6b951f6413b9338a85a1d20a442ef00f9c55a8dbdd1829', 'fb773fb6c71811e307a2dc706b9cd73e6c42e81177a7f38b712326ef28a9fd9f']
+assert not ['3d4fb89554f2e17d1c6b951f6413b9338a85a1d20a442ef00f9c55a8dbdd1829', 'fb773fb6c71811e307a2dc706b9cd73e6c42e81177a7f38b712326ef28a9fd9f']
+FAILED apps/velora_erp/tests/qualification_immutable_ledger.py::test_stock_cancellation_preserves_original_quantity_and_value_evidence - AssertionError: Stock Ledger Record: original records deleted: ['76e54ed125']
+assert not ['76e54ed125']
+2 failed in 5.69s
+
+Other longer runs: timed out, no final result. npm ping: EAI_AGAIN. PostgreSQL: not run. Shell and Python syntax: passed.

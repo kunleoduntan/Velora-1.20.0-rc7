@@ -1,0 +1,393 @@
+{
+ "name": "Practitioner Schedule",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "schedule_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Schedule Details"
+  },
+  {
+   "fieldname": "schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Schedule Information"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "schedule_date",
+   "fieldtype": "Date",
+   "label": "Schedule Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "day_of_week",
+   "fieldtype": "Select",
+   "label": "Day of Week",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "schedule_type",
+   "fieldtype": "Select",
+   "label": "Schedule Type",
+   "options": [
+    "Regular",
+    "On-Call",
+    "Emergency",
+    "Special Clinic"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Cancelled",
+    "Completed"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "working_hours_tab",
+   "fieldtype": "Tab Break",
+   "label": "Working Hours"
+  },
+  {
+   "fieldname": "morning_section",
+   "fieldtype": "Section Break",
+   "label": "Morning Shift"
+  },
+  {
+   "fieldname": "morning_shift",
+   "fieldtype": "Check",
+   "label": "Morning Shift Available",
+   "default": 0
+  },
+  {
+   "fieldname": "morning_from_time",
+   "fieldtype": "Data",
+   "label": "From Time"
+  },
+  {
+   "fieldname": "morning_to_time",
+   "fieldtype": "Data",
+   "label": "To Time"
+  },
+  {
+   "fieldname": "afternoon_section",
+   "fieldtype": "Section Break",
+   "label": "Afternoon Shift"
+  },
+  {
+   "fieldname": "afternoon_shift",
+   "fieldtype": "Check",
+   "label": "Afternoon Shift Available",
+   "default": 0
+  },
+  {
+   "fieldname": "afternoon_from_time",
+   "fieldtype": "Data",
+   "label": "From Time"
+  },
+  {
+   "fieldname": "afternoon_to_time",
+   "fieldtype": "Data",
+   "label": "To Time"
+  },
+  {
+   "fieldname": "evening_section",
+   "fieldtype": "Section Break",
+   "label": "Evening Shift"
+  },
+  {
+   "fieldname": "evening_shift",
+   "fieldtype": "Check",
+   "label": "Evening Shift Available",
+   "default": 0
+  },
+  {
+   "fieldname": "evening_from_time",
+   "fieldtype": "Data",
+   "label": "From Time"
+  },
+  {
+   "fieldname": "evening_to_time",
+   "fieldtype": "Data",
+   "label": "To Time"
+  },
+  {
+   "fieldname": "appointment_slots_tab",
+   "fieldtype": "Tab Break",
+   "label": "Appointment Slots"
+  },
+  {
+   "fieldname": "slots_section",
+   "fieldtype": "Section Break",
+   "label": "Slot Configuration"
+  },
+  {
+   "fieldname": "slot_duration",
+   "fieldtype": "Int",
+   "label": "Slot Duration (minutes)"
+  },
+  {
+   "fieldname": "max_appointments",
+   "fieldtype": "Int",
+   "label": "Max Appointments"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "appointment_slots",
+   "fieldtype": "Table",
+   "label": "Appointment Slots",
+   "options": "Appointment Slot"
+  },
+  {
+   "fieldname": "service_unit_tab",
+   "fieldtype": "Tab Break",
+   "label": "Service Unit"
+  },
+  {
+   "fieldname": "service_section",
+   "fieldtype": "Section Break",
+   "label": "Service Unit Details"
+  },
+  {
+   "fieldname": "service_unit",
+   "fieldtype": "Link",
+   "label": "Service Unit",
+   "options": "Healthcare Service Unit"
+  },
+  {
+   "fieldname": "consultation_room",
+   "fieldtype": "Data",
+   "label": "Consultation Room"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "facility",
+   "fieldtype": "Data",
+   "label": "Facility"
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "label": "Location"
+  },
+  {
+   "fieldname": "exceptions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Exceptions"
+  },
+  {
+   "fieldname": "exceptions_section",
+   "fieldtype": "Section Break",
+   "label": "Schedule Exceptions"
+  },
+  {
+   "fieldname": "schedule_exceptions",
+   "fieldtype": "Table",
+   "label": "Schedule Exceptions",
+   "options": "Doctor Schedule Exception"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "read_only": true
+  },
+  {
+   "fieldname": "weekly_total_slots",
+   "fieldtype": "Int",
+   "label": "Slots in this Day's Schedule",
+   "read_only": true
+  },
+  {
+   "fieldname": "working_days_per_week",
+   "fieldtype": "Int",
+   "label": "Shifts Worked",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:SCH-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Front Desk Clinic Schedules User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Clinic Schedules Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "practitioner_name"
+}

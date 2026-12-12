@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Appropriation - Branded",
+  "doctype": "Appropriation",
+  "file": "print_formats/appropriation.html",
+  "default": true
+ },
+ {
+  "name": "Budget Release - Branded",
+  "doctype": "Budget Release",
+  "file": "print_formats/budget_release.html",
+  "default": true
+ },
+ {
+  "name": "Commitment - Branded",
+  "doctype": "Commitment",
+  "file": "print_formats/commitment.html",
+  "default": true
+ },
+ {
+  "name": "Revenue Receipt - Branded",
+  "doctype": "Revenue Receipt",
+  "file": "print_formats/revenue_receipt.html",
+  "default": true
+ },
+ {
+  "name": "Treasury Transfer - Branded",
+  "doctype": "Treasury Transfer",
+  "file": "print_formats/treasury_transfer.html",
+  "default": true
+ },
+ {
+  "name": "MDA Budget - Branded",
+  "doctype": "MDA Budget",
+  "file": "print_formats/mda_budget.html",
+  "default": true
+ }
+]

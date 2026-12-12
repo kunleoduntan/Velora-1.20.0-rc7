@@ -1,0 +1,64 @@
+{
+  "name": "Diet Order Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "meal_type",
+      "fieldtype": "Select",
+      "label": "Meal Type",
+      "options": [
+        "Breakfast",
+        "Lunch",
+        "Dinner",
+        "Snack"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "diet_type",
+      "fieldtype": "Select",
+      "label": "Diet Type",
+      "options": [
+        "Regular",
+        "Diabetic",
+        "Renal",
+        "Cardiac",
+        "Low Sodium",
+        "Low Fat",
+        "High Protein",
+        "Vegetarian",
+        "Vegan",
+        "Gluten Free",
+        "NPO"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "consistency",
+      "fieldtype": "Select",
+      "label": "Consistency",
+      "options": [
+        "Regular",
+        "Soft",
+        "Mechanical Soft",
+        "Puree",
+        "Liquid",
+        "Clear Liquid",
+        "Full Liquid"
+      ]
+    },
+    {
+      "fieldname": "restrictions",
+      "fieldtype": "Text",
+      "label": "Dietary Restrictions"
+    },
+    {
+      "fieldname": "special_instructions",
+      "fieldtype": "Text",
+      "label": "Special Instructions"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

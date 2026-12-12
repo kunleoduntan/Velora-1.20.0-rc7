@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Intelligence Rule Status",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Intelligence Rule",
+  "description": "Batch 32 intelligence automation report",
+  "type": "summary",
+  "group_by": [
+    "rule_code",
+    "rule_name"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

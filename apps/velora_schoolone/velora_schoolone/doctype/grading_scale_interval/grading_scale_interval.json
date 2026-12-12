@@ -1,0 +1,47 @@
+{
+  "name": "Grading Scale Interval",
+  "module": "SchoolOne",
+  "track_changes": true,
+  "istable": true,
+  "is_submittable": false,
+  "fields": [
+    {
+      "fieldname": "grade_letter",
+      "fieldtype": "Data",
+      "label": "Grade",
+      "in_list_view": 1,
+      "description": "e.g. A, B, C or Distinction, Credit, Pass",
+      "required": true
+    },
+    {
+      "fieldname": "min_score",
+      "fieldtype": "Float",
+      "label": "Min Score",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "max_score",
+      "fieldtype": "Float",
+      "label": "Max Score",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "grade_point",
+      "fieldtype": "Float",
+      "label": "Grade Point",
+      "in_list_view": 1,
+      "description": "For GPA-based systems; leave 0 where not used."
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Data",
+      "label": "Description",
+      "description": "e.g. Excellent, Very Good, Fail"
+    }
+  ],
+  "permissions": [],
+  "sort_order": "desc",
+  "autoname": "hash"
+}

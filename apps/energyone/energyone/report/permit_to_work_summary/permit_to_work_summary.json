@@ -1,0 +1,17 @@
+{
+  "name": "Permit to Work Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Permit to Work",
+  "description": "Permit to Work Summary operational report.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Permits"
+    }
+  ]
+}

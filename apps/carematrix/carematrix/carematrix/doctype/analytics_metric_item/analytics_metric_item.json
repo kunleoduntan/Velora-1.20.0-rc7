@@ -1,0 +1,66 @@
+{
+  "name": "Analytics Metric Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "metric_name",
+      "fieldtype": "Data",
+      "label": "Metric Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "metric_category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": [
+        "Clinical",
+        "Operational",
+        "Financial",
+        "Quality",
+        "Safety",
+        "Satisfaction"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "current_value",
+      "fieldtype": "Float",
+      "label": "Current Value",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "previous_value",
+      "fieldtype": "Float",
+      "label": "Previous Value",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "variance",
+      "fieldtype": "Float",
+      "label": "Variance",
+      "read_only": true
+    },
+    {
+      "fieldname": "variance_percentage",
+      "fieldtype": "Float",
+      "label": "Variance %",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "trend",
+      "fieldtype": "Select",
+      "label": "Trend",
+      "options": [
+        "Improving",
+        "Stable",
+        "Declining"
+      ],
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

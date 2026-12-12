@@ -1,0 +1,645 @@
+{
+ "name": "Patient Immunization Record",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "immunization_date",
+   "fieldtype": "Date",
+   "label": "Immunization Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "administered_by",
+   "fieldtype": "Link",
+   "label": "Administered By",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "healthcare_facility",
+   "fieldtype": "Data",
+   "label": "Healthcare Facility"
+  },
+  {
+   "fieldname": "vaccine_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Vaccine Details"
+  },
+  {
+   "fieldname": "vaccine_section",
+   "fieldtype": "Section Break",
+   "label": "Vaccine Information"
+  },
+  {
+   "fieldname": "vaccine",
+   "fieldtype": "Link",
+   "label": "Vaccine",
+   "options": "Healthcare Medication",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "vaccine_name",
+   "fieldtype": "Data",
+   "label": "Vaccine Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "vaccine_type",
+   "fieldtype": "Select",
+   "label": "Vaccine Type",
+   "options": [
+    "Live Attenuated",
+    "Inactivated",
+    "Subunit",
+    "Toxoid",
+    "Conjugate",
+    "mRNA",
+    "Viral Vector"
+   ]
+  },
+  {
+   "fieldname": "disease_targeted",
+   "fieldtype": "Data",
+   "label": "Disease Targeted"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Data",
+   "label": "Manufacturer"
+  },
+  {
+   "fieldname": "batch_number",
+   "fieldtype": "Data",
+   "label": "Batch Number",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiry Date"
+  },
+  {
+   "fieldname": "lot_number",
+   "fieldtype": "Data",
+   "label": "Lot Number"
+  },
+  {
+   "fieldname": "administration_tab",
+   "fieldtype": "Tab Break",
+   "label": "Administration"
+  },
+  {
+   "fieldname": "administration_section",
+   "fieldtype": "Section Break",
+   "label": "Administration Details"
+  },
+  {
+   "fieldname": "dose_number",
+   "fieldtype": "Int",
+   "label": "Dose Number",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "total_doses_required",
+   "fieldtype": "Int",
+   "label": "Total Doses Required"
+  },
+  {
+   "fieldname": "dose_quantity",
+   "fieldtype": "Float",
+   "label": "Dose Quantity"
+  },
+  {
+   "fieldname": "dose_unit",
+   "fieldtype": "Data",
+   "label": "Unit",
+   "description": "Optional ERP reference: Unit of Measure. Validate in the active backend."
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "route",
+   "fieldtype": "Link",
+   "label": "Route of Administration",
+   "options": "Route of Administration",
+   "required": true
+  },
+  {
+   "fieldname": "site",
+   "fieldtype": "Select",
+   "label": "Site",
+   "options": [
+    "Left Deltoid",
+    "Right Deltoid",
+    "Left Thigh",
+    "Right Thigh",
+    "Left Gluteal",
+    "Right Gluteal",
+    "Oral",
+    "Intranasal"
+   ]
+  },
+  {
+   "fieldname": "anatomical_location",
+   "fieldtype": "Link",
+   "label": "Anatomical Location",
+   "options": "Body Part"
+  },
+  {
+   "fieldname": "scheduling_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scheduling"
+  },
+  {
+   "fieldname": "schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Vaccination Schedule"
+  },
+  {
+   "fieldname": "vaccination_schedule",
+   "fieldtype": "Data",
+   "label": "Vaccination Schedule"
+  },
+  {
+   "fieldname": "age_at_vaccination",
+   "fieldtype": "Data",
+   "label": "Age at Vaccination",
+   "read_only": true
+  },
+  {
+   "fieldname": "overdue",
+   "fieldtype": "Check",
+   "label": "Overdue",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "next_dose_date",
+   "fieldtype": "Date",
+   "label": "Next Dose Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "next_dose_due",
+   "fieldtype": "Data",
+   "label": "Next Dose Due",
+   "read_only": true
+  },
+  {
+   "fieldname": "completion_status",
+   "fieldtype": "Select",
+   "label": "Completion Status",
+   "options": [
+    "Incomplete",
+    "Complete",
+    "Booster Required"
+   ],
+   "read_only": true
+  },
+  {
+   "fieldname": "reactions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Adverse Reactions"
+  },
+  {
+   "fieldname": "reaction_section",
+   "fieldtype": "Section Break",
+   "label": "Adverse Reaction Details"
+  },
+  {
+   "fieldname": "adverse_reaction",
+   "fieldtype": "Check",
+   "label": "Adverse Reaction Occurred",
+   "default": 0
+  },
+  {
+   "fieldname": "reaction_severity",
+   "fieldtype": "Select",
+   "label": "Reaction Severity",
+   "options": [
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Life-threatening"
+   ]
+  },
+  {
+   "fieldname": "reaction_details",
+   "fieldtype": "Text",
+   "label": "Reaction Details"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reaction_onset_time",
+   "fieldtype": "Datetime",
+   "label": "Reaction Onset Time"
+  },
+  {
+   "fieldname": "treatment_given",
+   "fieldtype": "Text",
+   "label": "Treatment Given"
+  },
+  {
+   "fieldname": "reported_to_authority",
+   "fieldtype": "Check",
+   "label": "Reported to Health Authority",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_tab",
+   "fieldtype": "Tab Break",
+   "label": "Consent"
+  },
+  {
+   "fieldname": "consent_section",
+   "fieldtype": "Section Break",
+   "label": "Consent Information"
+  },
+  {
+   "fieldname": "consent_obtained",
+   "fieldtype": "Check",
+   "label": "Consent Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "consent_given_by",
+   "fieldtype": "Data",
+   "label": "Consent Given By"
+  },
+  {
+   "fieldname": "relationship_to_patient",
+   "fieldtype": "Select",
+   "label": "Relationship to Patient",
+   "options": [
+    "Self",
+    "Parent",
+    "Guardian",
+    "Spouse",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consent_date",
+   "fieldtype": "Date",
+   "label": "Consent Date"
+  },
+  {
+   "fieldname": "consent_document",
+   "fieldtype": "Data",
+   "label": "Consent Document"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "additional_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "contraindications",
+   "fieldtype": "Text",
+   "label": "Contraindications Checked"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "series_section",
+   "fieldtype": "Section Break",
+   "label": "Series"
+  },
+  {
+   "fieldname": "interval_days",
+   "fieldtype": "Int",
+   "label": "Days to Next Dose",
+   "description": "Leave blank for the last dose of a series"
+  },
+  {
+   "fieldname": "minimum_interval_days",
+   "fieldtype": "Int",
+   "label": "Minimum Days Since Previous Dose"
+  },
+  {
+   "fieldname": "minimum_age_weeks",
+   "fieldtype": "Int",
+   "label": "Minimum Age (weeks)"
+  },
+  {
+   "fieldname": "series_complete",
+   "fieldtype": "Check",
+   "label": "Series Complete",
+   "read_only": true
+  },
+  {
+   "fieldname": "reminder_sent",
+   "fieldtype": "Check",
+   "label": "Reminder Sent",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_age_years",
+   "fieldtype": "Int",
+   "label": "Age (years)",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_dob",
+   "fieldtype": "Date",
+   "label": "Date of Birth",
+   "read_only": true
+  },
+  {
+   "fieldname": "stock_batch",
+   "fieldtype": "Data",
+   "label": "Batch",
+   "read_only": true,
+   "description": "Optional ERP reference: Batch. Validate in the active backend."
+  },
+  {
+   "fieldname": "stock_deducted",
+   "fieldtype": "Check",
+   "label": "Taken from Stock",
+   "read_only": true
+  },
+  {
+   "fieldname": "delivery_note",
+   "fieldtype": "Data",
+   "label": "Delivery Note (stock out)",
+   "read_only": true,
+   "no_copy": true,
+   "description": "Optional ERP reference: Delivery Note. Validate in the active backend."
+  },
+  {
+   "fieldname": "free_of_charge",
+   "fieldtype": "Check",
+   "label": "Free of Charge",
+   "description": "Given out without a sale: no bill; the stock leaves through one ERP Stock Entry."
+  },
+  {
+   "fieldname": "free_issue_reason",
+   "fieldtype": "Select",
+   "label": "Reason for Free Issue",
+   "options": [
+    "Charity",
+    "Staff Benefit",
+    "Sample",
+    "Programme (Government or NGO)",
+    "Donation Given",
+    "Hospital Use",
+    "Other"
+   ],
+   "depends_on": "free_of_charge"
+  },
+  {
+   "fieldname": "free_issue_account",
+   "fieldtype": "Data",
+   "label": "Free Issue Account (override)",
+   "depends_on": "free_of_charge",
+   "description": "Leave blank to use the account in CareMatrix Settings. Optional ERP reference: Account. Validate in the active backend."
+  },
+  {
+   "fieldname": "stock_entry",
+   "fieldtype": "Data",
+   "label": "Stock Entry (ERP)",
+   "read_only": 1,
+   "description": "Optional ERP reference: Stock Entry. Validate in the active backend."
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:IMM-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Quality Assurance Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Clinical & Outpatient Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Clinical & Outpatient Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Clinical & Outpatient Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

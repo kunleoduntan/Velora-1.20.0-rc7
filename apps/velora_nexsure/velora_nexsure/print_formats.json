@@ -1,0 +1,86 @@
+[
+ {
+  "name": "Underwriting Quotation - Branded",
+  "doctype": "Underwriting Quotation",
+  "file": "print_formats/underwriting_quotation.html",
+  "default": true
+ },
+ {
+  "name": "Policy Contract - Branded",
+  "doctype": "Policy Contract",
+  "file": "print_formats/policy_contract.html",
+  "default": true
+ },
+ {
+  "name": "Policy Amendment - Branded",
+  "doctype": "Policy Amendment",
+  "file": "print_formats/policy_amendment.html",
+  "default": true
+ },
+ {
+  "name": "Loss Notification - Branded",
+  "doctype": "Loss Notification",
+  "file": "print_formats/loss_notification.html",
+  "default": true
+ },
+ {
+  "name": "Loss Claim - Branded",
+  "doctype": "Loss Claim",
+  "file": "print_formats/loss_claim.html",
+  "default": true
+ },
+ {
+  "name": "Claim Assessment - Branded",
+  "doctype": "Claim Assessment",
+  "file": "print_formats/claim_assessment.html",
+  "default": true
+ },
+ {
+  "name": "Claim Settlement Proposal - Branded",
+  "doctype": "Claim Settlement Proposal",
+  "file": "print_formats/claim_settlement_proposal.html",
+  "default": true
+ },
+ {
+  "name": "Claim Admission - Branded",
+  "doctype": "Claim Admission",
+  "file": "print_formats/claim_admission.html",
+  "default": true
+ },
+ {
+  "name": "Claim Disbursement - Branded",
+  "doctype": "Claim Disbursement",
+  "file": "print_formats/claim_disbursement.html",
+  "default": true
+ },
+ {
+  "name": "Premium Advance Collection - Branded",
+  "doctype": "Premium Advance Collection",
+  "file": "print_formats/premium_advance_collection.html",
+  "default": true
+ },
+ {
+  "name": "Policy Premium Refund - Branded",
+  "doctype": "Policy Premium Refund",
+  "file": "print_formats/policy_premium_refund.html",
+  "default": true
+ },
+ {
+  "name": "Reinsurance Agreement - Branded",
+  "doctype": "Reinsurance Agreement",
+  "file": "print_formats/reinsurance_agreement.html",
+  "default": true
+ },
+ {
+  "name": "Premium Schedule - Branded",
+  "doctype": "Premium Schedule",
+  "file": "print_formats/premium_schedule.html",
+  "default": true
+ },
+ {
+  "name": "Insurer Regulatory Return - Branded",
+  "doctype": "Insurer Regulatory Return",
+  "file": "print_formats/insurer_regulatory_return.html",
+  "default": true
+ }
+]

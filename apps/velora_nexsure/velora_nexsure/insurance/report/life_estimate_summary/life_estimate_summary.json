@@ -1,0 +1,20 @@
+{
+  "name": "Life Estimate Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Life Premium Estimate",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "currency",
+    "processing_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Scenarios",
+      "alias": "scenario_count"
+    }
+  ]
+}

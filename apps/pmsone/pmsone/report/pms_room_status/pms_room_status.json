@@ -1,0 +1,16 @@
+{
+  "name": "PMS Room Status",
+  "module": "PMSOne",
+  "type": "summary",
+  "ref_doctype": "Room",
+  "group_by": [
+    "property",
+    "housekeeping_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

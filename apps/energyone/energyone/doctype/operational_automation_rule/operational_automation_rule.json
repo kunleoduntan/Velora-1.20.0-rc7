@@ -1,0 +1,178 @@
+{
+ "name": "Operational Automation Rule",
+ "module": "EnergyOne",
+ "description": "Configurable operational triggers and actions. Does not replace or duplicate the framework workflow/approval engine.",
+ "track_changes": true,
+ "autoname": "series:OAR-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "rule_name",
+   "label": "Rule Name",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "enabled",
+   "label": "Enabled",
+   "fieldtype": "Check",
+   "in_list_view": true,
+   "default": 1
+  },
+  {
+   "fieldname": "trigger_domain",
+   "label": "Trigger Domain",
+   "fieldtype": "Select",
+   "options": "Operational\nHSE\nMaintenance\nProduction\nPipeline\nTerminal\nFleet\nCompliance\nTelemetry\nIntegration\nEnvironmental\nOther",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "trigger_event",
+   "label": "Trigger Event",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "trigger_doctype",
+   "label": "Trigger DocType",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "condition_json",
+   "label": "Condition JSON",
+   "fieldtype": "JSON",
+   "default": "{}"
+  },
+  {
+   "fieldname": "action_type",
+   "label": "Action Type",
+   "fieldtype": "Select",
+   "options": "Create Operational Exception\nCreate Follow-up Record\nCreate Notification\nInvoke Framework Workflow",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "action_config_json",
+   "label": "Action Configuration JSON",
+   "fieldtype": "JSON",
+   "required": true,
+   "default": "{}"
+  },
+  {
+   "fieldname": "priority",
+   "label": "Priority",
+   "fieldtype": "Select",
+   "options": "Low\nNormal\nHigh\nCritical",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "cooldown_minutes",
+   "label": "Cooldown Minutes",
+   "fieldtype": "Int",
+   "default": 0
+  },
+  {
+   "fieldname": "max_attempts",
+   "label": "Maximum Attempts",
+   "fieldtype": "Int",
+   "default": 3
+  },
+  {
+   "fieldname": "idempotency_strategy",
+   "label": "Idempotency Strategy",
+   "fieldtype": "Select",
+   "options": "Source Record\nSource Event\nCustom Key",
+   "required": true
+  },
+  {
+   "fieldname": "custom_key_expression",
+   "label": "Custom Key Expression",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "framework_workflow_reference",
+   "label": "Framework Workflow Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "write": false,
+   "create": false,
+   "delete": false,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Automation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry & Automation Automation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Telemetry & Automation Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Telemetry & Automation Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

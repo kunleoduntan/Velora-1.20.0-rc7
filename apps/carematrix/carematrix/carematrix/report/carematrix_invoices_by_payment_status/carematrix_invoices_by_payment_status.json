@@ -1,0 +1,43 @@
+{
+ "name": "CareMatrix Invoices by Payment Status",
+ "module": "CareMatrix",
+ "type": "summary",
+ "ref_doctype": "Patient Invoice",
+ "roles": [
+  "System Manager",
+  "Front Desk Viewer",
+  "Front Desk Administrator"
+ ],
+ "description": "Invoices by payment status.",
+ "group_by": [
+  "payment_status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "total_amount",
+   "label": "Amount"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "invoice_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "invoice_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "invoice_date",
+   "op": "<="
+  }
+ ]
+}

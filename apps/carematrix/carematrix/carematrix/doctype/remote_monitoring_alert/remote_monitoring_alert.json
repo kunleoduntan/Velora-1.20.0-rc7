@@ -1,0 +1,185 @@
+{
+ "name": "Remote Monitoring Alert",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "alert_time",
+   "fieldtype": "Datetime",
+   "label": "Alert Time",
+   "required": true,
+   "in_list_view": true,
+   "description": "Date and time the alert was triggered"
+  },
+  {
+   "fieldname": "vital_type",
+   "fieldtype": "Select",
+   "label": "Vital Type",
+   "options": [
+    "Temperature",
+    "Pulse",
+    "Respiration Rate",
+    "Blood Pressure Systolic",
+    "Blood Pressure Diastolic",
+    "SpO2",
+    "Weight",
+    "Height",
+    "BMI",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "measured_value",
+   "fieldtype": "Data",
+   "label": "Measured Value",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "threshold",
+   "fieldtype": "Data",
+   "label": "Threshold Value",
+   "description": "The value that triggered the alert"
+  },
+  {
+   "fieldname": "alert_level",
+   "fieldtype": "Select",
+   "label": "Alert Level",
+   "options": [
+    "Normal",
+    "Warning",
+    "Critical"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "alert_description",
+   "fieldtype": "Text",
+   "label": "Alert Description",
+   "description": "Details about why this alert was triggered"
+  },
+  {
+   "fieldname": "action_taken",
+   "fieldtype": "Text",
+   "label": "Action Taken",
+   "description": "Any intervention or follow-up performed"
+  },
+  {
+   "fieldname": "recorded_by",
+   "fieldtype": "Link",
+   "label": "Recorded By",
+   "options": "Healthcare Practitioner"
+  }
+ ],
+ "autoname": "series:RMA-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

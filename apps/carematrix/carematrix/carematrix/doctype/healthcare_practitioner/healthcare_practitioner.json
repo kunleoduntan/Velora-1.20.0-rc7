@@ -1,0 +1,707 @@
+{
+ "name": "Healthcare Practitioner",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "basic_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "basic_section",
+   "fieldtype": "Section Break",
+   "label": "Personal Details"
+  },
+  {
+   "fieldname": "practitioner_id",
+   "fieldtype": "Data",
+   "label": "Practitioner ID",
+   "unique": true,
+   "read_only": true,
+   "in_list_view": true,
+   "description": "Generated on registration"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gender",
+   "fieldtype": "Select",
+   "label": "Gender",
+   "options": [
+    "Male",
+    "Female",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "date_of_birth",
+   "fieldtype": "Date",
+   "label": "Date of Birth"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Data",
+   "label": "User Account",
+   "description": "Each user can be linked to one practitioner only: this is what lets them sign records"
+  },
+  {
+   "fieldname": "practitioner_type",
+   "fieldtype": "Select",
+   "label": "Practitioner Type",
+   "options": [
+    "Physician",
+    "Surgeon",
+    "Nurse",
+    "Nurse Practitioner",
+    "Physician Assistant",
+    "Therapist",
+    "Pharmacist",
+    "Lab Technician",
+    "Radiologist",
+    "Anesthesiologist",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Active",
+    "Inactive",
+    "On Leave",
+    "Suspended",
+    "Retired"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "contact_tab",
+   "fieldtype": "Tab Break",
+   "label": "Contact Information"
+  },
+  {
+   "fieldname": "contact_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "Mobile",
+   "required": true
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email",
+   "required": true
+  },
+  {
+   "fieldname": "emergency_contact",
+   "fieldtype": "Data",
+   "label": "Emergency Contact"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "address_line1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "address_line2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State"
+  },
+  {
+   "fieldname": "country",
+   "fieldtype": "Data",
+   "label": "Country"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "professional_tab",
+   "fieldtype": "Tab Break",
+   "label": "Professional Details"
+  },
+  {
+   "fieldname": "professional_section",
+   "fieldtype": "Section Break",
+   "label": "Professional Information"
+  },
+  {
+   "fieldname": "primary_specialty",
+   "fieldtype": "Link",
+   "label": "Primary Specialty",
+   "options": "Medical Specialty",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "sub_specialties",
+   "fieldtype": "Text",
+   "label": "Sub-Specialties"
+  },
+  {
+   "fieldname": "qualifications",
+   "fieldtype": "Text",
+   "label": "Qualifications"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "years_of_experience",
+   "fieldtype": "Int",
+   "label": "Years of Experience",
+   "read_only": true
+  },
+  {
+   "fieldname": "languages_spoken",
+   "fieldtype": "Text",
+   "label": "Languages Spoken"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "licensing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Licensing & Registration"
+  },
+  {
+   "fieldname": "licensing_section",
+   "fieldtype": "Section Break",
+   "label": "Medical License"
+  },
+  {
+   "fieldname": "medical_license_number",
+   "fieldtype": "Data",
+   "label": "Medical License Number",
+   "required": true
+  },
+  {
+   "fieldname": "license_issuing_authority",
+   "fieldtype": "Data",
+   "label": "Issuing Authority"
+  },
+  {
+   "fieldname": "license_issue_date",
+   "fieldtype": "Date",
+   "label": "License Issue Date"
+  },
+  {
+   "fieldname": "license_expiry_date",
+   "fieldtype": "Date",
+   "label": "License Expiry Date"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "registration_number",
+   "fieldtype": "Data",
+   "label": "Registration Number"
+  },
+  {
+   "fieldname": "registration_council",
+   "fieldtype": "Data",
+   "label": "Registration Council"
+  },
+  {
+   "fieldname": "registration_expiry",
+   "fieldtype": "Date",
+   "label": "Registration Expiry"
+  },
+  {
+   "fieldname": "certifications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Certifications & Training"
+  },
+  {
+   "fieldname": "certifications_section",
+   "fieldtype": "Section Break",
+   "label": "Certifications"
+  },
+  {
+   "fieldname": "board_certifications",
+   "fieldtype": "Text",
+   "label": "Board Certifications"
+  },
+  {
+   "fieldname": "additional_certifications",
+   "fieldtype": "Text",
+   "label": "Additional Certifications"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cme_credits",
+   "fieldtype": "Int",
+   "label": "CME Credits"
+  },
+  {
+   "fieldname": "last_cme_date",
+   "fieldtype": "Date",
+   "label": "Last CME Date"
+  },
+  {
+   "fieldname": "employment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Employment"
+  },
+  {
+   "fieldname": "employment_section",
+   "fieldtype": "Section Break",
+   "label": "Employment Details"
+  },
+  {
+   "fieldname": "employment_type",
+   "fieldtype": "Select",
+   "label": "Employment Type",
+   "options": [
+    "Full-time",
+    "Part-time",
+    "Contract",
+    "Consultant",
+    "Visiting"
+   ]
+  },
+  {
+   "fieldname": "date_of_joining",
+   "fieldtype": "Date",
+   "label": "Date of Joining"
+  },
+  {
+   "fieldname": "employment_status",
+   "fieldtype": "Select",
+   "label": "Employment Status",
+   "options": [
+    "Active",
+    "On Notice",
+    "Resigned",
+    "Terminated"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reporting_to",
+   "fieldtype": "Link",
+   "label": "Reporting To",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "work_location",
+   "fieldtype": "Data",
+   "label": "Work Location"
+  },
+  {
+   "fieldname": "shift_pattern",
+   "fieldtype": "Select",
+   "label": "Shift Pattern",
+   "options": [
+    "Day Shift",
+    "Night Shift",
+    "Rotating",
+    "Flexible"
+   ]
+  },
+  {
+   "fieldname": "schedule_tab",
+   "fieldtype": "Tab Break",
+   "label": "Schedule & Availability"
+  },
+  {
+   "fieldname": "schedule_section",
+   "fieldtype": "Section Break",
+   "label": "Schedule Settings"
+  },
+  {
+   "fieldname": "consultation_duration",
+   "fieldtype": "Int",
+   "label": "Consultation Duration (minutes)"
+  },
+  {
+   "fieldname": "max_appointments_per_day",
+   "fieldtype": "Int",
+   "label": "Max Appointments Per Day"
+  },
+  {
+   "fieldname": "accepting_new_patients",
+   "fieldtype": "Check",
+   "label": "Accepting New Patients",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "telemedicine_enabled",
+   "fieldtype": "Check",
+   "label": "Telemedicine Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "home_visit_enabled",
+   "fieldtype": "Check",
+   "label": "Home Visit Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "emergency_on_call",
+   "fieldtype": "Check",
+   "label": "Emergency On-Call",
+   "default": 0
+  },
+  {
+   "fieldname": "services_tab",
+   "fieldtype": "Tab Break",
+   "label": "Services"
+  },
+  {
+   "fieldname": "services_section",
+   "fieldtype": "Section Break",
+   "label": "Services & Procedures"
+  },
+  {
+   "fieldname": "services_offered",
+   "fieldtype": "Text",
+   "label": "Services Offered"
+  },
+  {
+   "fieldname": "procedures_performed",
+   "fieldtype": "Text",
+   "label": "Procedures Performed"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Fee Structure"
+  },
+  {
+   "fieldname": "consultation_fee",
+   "fieldtype": "Currency",
+   "label": "Consultation Fee"
+  },
+  {
+   "fieldname": "follow_up_fee",
+   "fieldtype": "Currency",
+   "label": "Follow-up Fee"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "commission_applicable",
+   "fieldtype": "Check",
+   "label": "Commission Applicable",
+   "default": 0
+  },
+  {
+   "fieldname": "commission_percentage",
+   "fieldtype": "Float",
+   "label": "Commission Percentage"
+  },
+  {
+   "fieldname": "profile_tab",
+   "fieldtype": "Tab Break",
+   "label": "Profile"
+  },
+  {
+   "fieldname": "profile_section",
+   "fieldtype": "Section Break",
+   "label": "Public Profile"
+  },
+  {
+   "fieldname": "profile_photo",
+   "fieldtype": "Data",
+   "label": "Profile Photo"
+  },
+  {
+   "fieldname": "biography",
+   "fieldtype": "Text",
+   "label": "Biography"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "awards_recognition",
+   "fieldtype": "Text",
+   "label": "Awards & Recognition"
+  },
+  {
+   "fieldname": "research_publications",
+   "fieldtype": "Text",
+   "label": "Research & Publications"
+  },
+  {
+   "fieldname": "settings_tab",
+   "fieldtype": "Tab Break",
+   "label": "Settings"
+  },
+  {
+   "fieldname": "settings_section",
+   "fieldtype": "Section Break",
+   "label": "Notification Settings"
+  },
+  {
+   "fieldname": "email_notifications",
+   "fieldtype": "Check",
+   "label": "Email Notifications",
+   "default": 0
+  },
+  {
+   "fieldname": "sms_notifications",
+   "fieldtype": "Check",
+   "label": "SMS Notifications",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "signature",
+   "fieldtype": "Data",
+   "label": "Digital Signature"
+  },
+  {
+   "fieldname": "stamp",
+   "fieldtype": "Data",
+   "label": "Digital Stamp"
+  },
+  {
+   "fieldname": "display_section",
+   "fieldtype": "Section Break",
+   "label": "Display"
+  },
+  {
+   "fieldname": "name_prefix",
+   "fieldtype": "Select",
+   "label": "Title",
+   "options": [
+    "Dr.",
+    "Prof.",
+    "Mr.",
+    "Mrs.",
+    "Ms.",
+    "Nurse",
+    "Pharm."
+   ],
+   "default": "Dr."
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "full_name_with_title",
+   "fieldtype": "Data",
+   "label": "Name with Designation",
+   "read_only": true
+  },
+  {
+   "fieldname": "start_of_practice",
+   "fieldtype": "Date",
+   "label": "Started Practising"
+  },
+  {
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "read_only": true
+  },
+  {
+   "fieldname": "total_consultations",
+   "fieldtype": "Int",
+   "label": "Consultations This Month",
+   "read_only": true
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "field:practitioner_id",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Staff & Rosters Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Staff & Rosters Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Staff & Rosters Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Staff & Rosters Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "full_name"
+}

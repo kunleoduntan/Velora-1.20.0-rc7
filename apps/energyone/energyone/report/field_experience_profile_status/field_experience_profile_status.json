@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Field Experience Profile Status",
+  "module": "EnergyOne",
+  "ref_doctype": "Field Experience Profile",
+  "description": "Batch 36 profile status",
+  "type": "summary",
+  "group_by": [
+    "field_domain",
+    "offline_policy"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

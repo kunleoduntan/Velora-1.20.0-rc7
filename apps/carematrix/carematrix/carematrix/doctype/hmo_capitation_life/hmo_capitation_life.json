@@ -1,0 +1,57 @@
+{
+  "name": "HMO Capitation Life",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "health_insurance_policy",
+      "fieldtype": "Link",
+      "label": "Policy",
+      "options": "Health Insurance Policy",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "patient",
+      "fieldtype": "Link",
+      "label": "Patient",
+      "options": "Healthcare Patient",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "enrollee_id",
+      "fieldtype": "Data",
+      "label": "Enrollee ID",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "enrollee_type",
+      "fieldtype": "Data",
+      "label": "Type",
+      "read_only": true
+    },
+    {
+      "fieldname": "included",
+      "fieldtype": "Check",
+      "label": "Include",
+      "in_list_view": true,
+      "default": 1
+    },
+    {
+      "fieldname": "exclusion_reason",
+      "fieldtype": "Data",
+      "label": "Why Left Out"
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Capitation",
+      "read_only": true,
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

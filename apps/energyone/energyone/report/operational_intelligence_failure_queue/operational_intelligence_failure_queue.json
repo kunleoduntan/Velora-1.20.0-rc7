@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Operational Intelligence Failure Queue",
+  "module": "EnergyOne",
+  "ref_doctype": "Operational Intelligence Execution",
+  "description": "Batch 32 intelligence automation report",
+  "type": "summary",
+  "group_by": [
+    "rule",
+    "trigger_key"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

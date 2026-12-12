@@ -1,0 +1,73 @@
+{
+ "name": "Insurer Profile",
+ "module": "NexSure",
+ "autoname": "field:profile_name",
+ "track_changes": true,
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Insurance Configuration User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Insurance Configuration Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "fields": [
+  {
+   "fieldname": "profile_name",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true
+  },
+  {
+   "fieldname": "business_type",
+   "fieldtype": "Select",
+   "options": "General Insurance\nLife Assurance\nReinsurance\nComposite Insurance",
+   "required": true
+  },
+  {
+   "fieldname": "licence_reference",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text"
+  }
+ ]
+}

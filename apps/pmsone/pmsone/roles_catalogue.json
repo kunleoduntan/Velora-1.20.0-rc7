@@ -1,0 +1,214 @@
+[
+ {
+  "name": "PMSOne Hospitality Management Operations Console User",
+  "description": "Can work with operations console in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Operations Console Manager",
+  "description": "Can manage and approve operations console in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Front Office User",
+  "description": "Can work with front office in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Front Office Manager",
+  "description": "Can manage and approve front office in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Configuration And Availability User",
+  "description": "Can work with configuration and availability in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Configuration And Availability Manager",
+  "description": "Can manage and approve configuration and availability in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Financial Operations User",
+  "description": "Can work with financial operations in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Financial Operations Manager",
+  "description": "Can manage and approve financial operations in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Front Office Actions User",
+  "description": "Can work with front office actions in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Front Office Actions Manager",
+  "description": "Can manage and approve front office actions in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Service Operations User",
+  "description": "Can work with service operations in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Service Operations Manager",
+  "description": "Can manage and approve service operations in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Housekeeping User",
+  "description": "Can work with housekeeping in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Housekeeping Manager",
+  "description": "Can manage and approve housekeeping in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Guest Services User",
+  "description": "Can work with guest services in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Guest Services Manager",
+  "description": "Can manage and approve guest services in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Events User",
+  "description": "Can work with events in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Events Manager",
+  "description": "Can manage and approve events in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Restaurant Room Service User",
+  "description": "Can work with restaurant & room service in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Restaurant Room Service Manager",
+  "description": "Can manage and approve restaurant & room service in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Group Bookings And Extensions User",
+  "description": "Can work with group bookings and extensions in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Group Bookings And Extensions Manager",
+  "description": "Can manage and approve group bookings and extensions in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Cash And Correction Controls User",
+  "description": "Can work with cash and correction controls in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Cash And Correction Controls Manager",
+  "description": "Can manage and approve cash and correction controls in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Kitchen And Maintenance User",
+  "description": "Can work with kitchen and maintenance in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Kitchen And Maintenance Manager",
+  "description": "Can manage and approve kitchen and maintenance in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Appointments And Channel Configuration User",
+  "description": "Can work with appointments and channel configuration in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Appointments And Channel Configuration Manager",
+  "description": "Can manage and approve appointments and channel configuration in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Kitchen Costing And Erp Inventory User",
+  "description": "Can work with kitchen costing and erp inventory in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Kitchen Costing And Erp Inventory Manager",
+  "description": "Can manage and approve kitchen costing and erp inventory in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Cash Reconciliation Evidence User",
+  "description": "Can work with cash reconciliation evidence in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Cash Reconciliation Evidence Manager",
+  "description": "Can manage and approve cash reconciliation evidence in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Dining And Linen Custody User",
+  "description": "Can work with dining and linen custody in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Dining And Linen Custody Manager",
+  "description": "Can manage and approve dining and linen custody in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Guest Service Completion And Security User",
+  "description": "Can work with guest service completion and security in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Guest Service Completion And Security Manager",
+  "description": "Can manage and approve guest service completion and security in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Operational Controls And Migration User",
+  "description": "Can work with operational controls and migration in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Operational Controls And Migration Manager",
+  "description": "Can manage and approve operational controls and migration in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Financial And Operational Closure User",
+  "description": "Can work with financial and operational closure in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Financial And Operational Closure Manager",
+  "description": "Can manage and approve financial and operational closure in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Walk In Dining And Operational Worklists User",
+  "description": "Can work with walk-in dining and operational worklists in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Walk In Dining And Operational Worklists Manager",
+  "description": "Can manage and approve walk-in dining and operational worklists in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Tender And Linen Cost Control User",
+  "description": "Can work with tender and linen cost control in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Tender And Linen Cost Control Manager",
+  "description": "Can manage and approve tender and linen cost control in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Management Intelligence User",
+  "description": "Can work with management intelligence in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Management Intelligence Manager",
+  "description": "Can manage and approve management intelligence in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Commercial And Guest Intelligence User",
+  "description": "Can work with commercial and guest intelligence in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Commercial And Guest Intelligence Manager",
+  "description": "Can manage and approve commercial and guest intelligence in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Viewer",
+  "description": "Read-only access to everything in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Hospitality Management Administrator",
+  "description": "Full access to everything in PMSOne Hospitality Management"
+ },
+ {
+  "name": "PMSOne Auditor",
+  "description": "Role used by pmsone permissions"
+ },
+ {
+  "name": "PMSOne Front Desk",
+  "description": "Role used by pmsone permissions"
+ },
+ {
+  "name": "PMSOne Manager",
+  "description": "Role used by pmsone permissions"
+ }
+]

@@ -1,0 +1,2107 @@
+[
+  {
+    "id": "executive",
+    "title": "Executive Command Centre",
+    "blurb": "Operational command, event triage and shift coordination",
+    "icon": "activity",
+    "color": "#164e63",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Command & control",
+        "doctypes": [
+          "Operational Control Centre Event",
+          "Operational Control Centre Shift Handover",
+          "Operational Control Centre Snapshot",
+          "Operational Exception Record"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Command & control Reports",
+        "doctypes": [],
+        "reports": [
+          "Operational Control Centre Event Summary",
+          "Operational Control Centre Shift Handover",
+          "Operational Exceptions by Facility",
+          "Operational Exception Severity",
+          "Operational Exception Status",
+          "Operational Exception Type Summary"
+        ]
+      },
+      {
+        "name": "Plans & schedules",
+        "doctypes": [
+          "Operational Plan",
+          "Operational Plan Item",
+          "Operational Schedule Review"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Plans & schedules Reports",
+        "doctypes": [],
+        "reports": [
+          "Operational Plan Status",
+          "Operational Schedule Summary",
+          "Schedule Review Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Operational Exception Record",
+        "label": "Operational Exception Record records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Operational Control Centre Event",
+        "label": "Operational Control Centre Event records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Operational Plan",
+        "label": "Operational Plan records"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Operational Exceptions by Facility",
+        "label": "Operational Exceptions by Facility"
+      },
+      {
+        "id": "metric-critical",
+        "kind": "metric",
+        "target": "Operational Exception Record",
+        "label": "Critical unresolved exceptions",
+        "operation": "count",
+        "unit": "records",
+        "description": "Critical severity; open, acknowledged or in progress.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "severity",
+            "=",
+            "Critical"
+          ],
+          [
+            "exception_status",
+            "in",
+            [
+              "Open",
+              "Acknowledged",
+              "In Progress"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "upstream",
+    "title": "Upstream Operations",
+    "blurb": "Well production, drilling and allocation",
+    "icon": "activity",
+    "color": "#0f766e",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Well operations",
+        "doctypes": [
+          "Well Operational Profile",
+          "Well Production Daily Report",
+          "Well Test Record"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Well operations Reports",
+        "doctypes": [],
+        "reports": [
+          "Operational Production by Facility",
+          "Well Daily Production Summary",
+          "Well Production Exceptions",
+          "Well Profile Summary",
+          "Well Test Summary",
+          "Well Operating Availability"
+        ]
+      },
+      {
+        "name": "Drilling",
+        "doctypes": [
+          "Drilling Daily Report",
+          "Drilling Operation"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Drilling Reports",
+        "doctypes": [],
+        "reports": [
+          "Drilling Daily Progress",
+          "Drilling Downtime Summary",
+          "Drilling Operation Summary"
+        ]
+      },
+      {
+        "name": "Production allocation",
+        "doctypes": [
+          "Production Allocation Period",
+          "Production Allocation Reconciliation",
+          "Production Allocation Record"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Production allocation Reports",
+        "doctypes": [],
+        "reports": [
+          "Allocation Period Status",
+          "Allocation Reconciliation Summary",
+          "Production Allocation Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Well Operational Profile",
+        "label": "Well Operational Profile records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Well Production Daily Report",
+        "label": "Well Production Daily Report records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Drilling Operation",
+        "label": "Drilling Operation records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Well Production Daily Report",
+        "label": "Well Production Daily Report by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Well Production Exceptions",
+        "label": "Well Production Exceptions"
+      },
+      {
+        "id": "metric-oil-bbl",
+        "kind": "metric",
+        "target": "Well Production Daily Report",
+        "label": "Oil production (bbl)",
+        "operation": "sum",
+        "unit": "bbl",
+        "description": "Oil volume in recorded unit only.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "oil_volume_unit",
+            "=",
+            "bbl"
+          ]
+        ],
+        "field": "oil_volume",
+        "date_field": "production_date"
+      },
+      {
+        "id": "metric-oil-m3",
+        "kind": "metric",
+        "target": "Well Production Daily Report",
+        "label": "Oil production (m3)",
+        "operation": "sum",
+        "unit": "m3",
+        "description": "Oil volume in recorded unit only.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "oil_volume_unit",
+            "=",
+            "m3"
+          ]
+        ],
+        "field": "oil_volume",
+        "date_field": "production_date"
+      },
+      {
+        "id": "metric-gas-sm3",
+        "kind": "metric",
+        "target": "Well Production Daily Report",
+        "label": "Gas production (Sm3)",
+        "operation": "sum",
+        "unit": "Sm3",
+        "description": "Gas volume in standard cubic metres only.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "gas_volume_unit",
+            "=",
+            "Sm3"
+          ]
+        ],
+        "field": "gas_volume",
+        "date_field": "production_date"
+      },
+      {
+        "id": "metric-downtime",
+        "kind": "metric",
+        "target": "Well Production Daily Report",
+        "label": "Well downtime",
+        "operation": "sum",
+        "unit": "well-hours",
+        "description": "Sum of reported well downtime; not elapsed facility downtime.",
+        "submitted_only": true,
+        "filters": [],
+        "field": "hours_down",
+        "date_field": "production_date"
+      }
+    ]
+  },
+  {
+    "id": "midstream",
+    "title": "Midstream Operations",
+    "blurb": "Pipeline transport and marine transfer operations",
+    "icon": "box",
+    "color": "#0369a1",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Pipeline operations",
+        "doctypes": [
+          "Pipeline Integrity Inspection",
+          "Pipeline Operational Log",
+          "Pipeline Segment Operational Profile"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Pipeline operations Reports",
+        "doctypes": [],
+        "reports": [
+          "Facility Pipeline Flow Summary",
+          "Pipeline Exceptions",
+          "Pipeline Integrity Inspection Summary",
+          "Pipeline Operational Log Summary",
+          "Pipeline Segment Summary"
+        ]
+      },
+      {
+        "name": "Marine terminals",
+        "doctypes": [
+          "Marine Terminal Berth",
+          "Marine Transfer Operation",
+          "Marine Vessel Port Call"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Marine terminals Reports",
+        "doctypes": [],
+        "reports": [
+          "Marine Terminal Berth Summary",
+          "Marine Vessel Port Call Summary",
+          "Marine Safety Readiness Summary",
+          "Marine Transfer Operations Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Pipeline Segment Operational Profile",
+        "label": "Pipeline Segment Operational Profile records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Pipeline Operational Log",
+        "label": "Pipeline Operational Log records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Pipeline Integrity Inspection",
+        "label": "Pipeline Integrity Inspection records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Pipeline Integrity Inspection",
+        "label": "Pipeline Integrity Inspection by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Pipeline Exceptions",
+        "label": "Pipeline Exceptions"
+      },
+      {
+        "id": "metric-flow-m3",
+        "kind": "metric",
+        "target": "Pipeline Operational Log",
+        "label": "Forward pipeline volume (m3)",
+        "operation": "sum",
+        "unit": "m3",
+        "description": "Forward log volume in recorded unit; may include multiple segments.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "flow_unit",
+            "=",
+            "m3"
+          ],
+          [
+            "flow_direction",
+            "=",
+            "Forward"
+          ]
+        ],
+        "field": "flow_volume",
+        "date_field": "operation_date"
+      },
+      {
+        "id": "metric-flow-bbl",
+        "kind": "metric",
+        "target": "Pipeline Operational Log",
+        "label": "Forward pipeline volume (bbl)",
+        "operation": "sum",
+        "unit": "bbl",
+        "description": "Forward log volume in recorded unit; may include multiple segments.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "flow_unit",
+            "=",
+            "bbl"
+          ],
+          [
+            "flow_direction",
+            "=",
+            "Forward"
+          ]
+        ],
+        "field": "flow_volume",
+        "date_field": "operation_date"
+      },
+      {
+        "id": "metric-critical-inspections",
+        "kind": "metric",
+        "target": "Pipeline Integrity Inspection",
+        "label": "Critical pipeline inspections",
+        "operation": "count",
+        "unit": "records",
+        "description": "Inspections classified Critical.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "severity",
+            "=",
+            "Critical"
+          ]
+        ],
+        "date_field": "inspection_date"
+      }
+    ]
+  },
+  {
+    "id": "downstream",
+    "title": "Downstream & Refining",
+    "blurb": "Refinery processing and product yield",
+    "icon": "box",
+    "color": "#1d4ed8",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Refining",
+        "doctypes": [
+          "Refinery Daily Operations Report",
+          "Refinery Process Unit"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Refining Reports",
+        "doctypes": [],
+        "reports": [
+          "Refinery Daily Operations Summary",
+          "Refinery Process Unit Summary",
+          "Refinery Throughput Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Refinery Process Unit",
+        "label": "Refinery Process Unit records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Refinery Daily Operations Report",
+        "label": "Refinery Daily Operations Report records"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Refinery Throughput Summary",
+        "label": "Refinery Throughput Summary"
+      },
+      {
+        "id": "metric-processed-bbl",
+        "kind": "metric",
+        "target": "Refinery Daily Operations Report",
+        "label": "Refinery processed volume (bbl)",
+        "operation": "sum",
+        "unit": "bbl",
+        "description": "Processed volume in recorded unit only; not consolidated refinery output.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "processed_unit",
+            "=",
+            "bbl"
+          ]
+        ],
+        "field": "processed_volume",
+        "date_field": "report_date"
+      },
+      {
+        "id": "metric-processed-m3",
+        "kind": "metric",
+        "target": "Refinery Daily Operations Report",
+        "label": "Refinery processed volume (m3)",
+        "operation": "sum",
+        "unit": "m3",
+        "description": "Processed volume in recorded unit only; not consolidated refinery output.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "processed_unit",
+            "=",
+            "m3"
+          ]
+        ],
+        "field": "processed_volume",
+        "date_field": "report_date"
+      },
+      {
+        "id": "metric-processed-tonnes",
+        "kind": "metric",
+        "target": "Refinery Daily Operations Report",
+        "label": "Refinery processed volume (tonnes)",
+        "operation": "sum",
+        "unit": "tonnes",
+        "description": "Processed volume in recorded unit only; not consolidated refinery output.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "processed_unit",
+            "=",
+            "tonnes"
+          ]
+        ],
+        "field": "processed_volume",
+        "date_field": "report_date"
+      },
+      {
+        "id": "metric-downtime",
+        "kind": "metric",
+        "target": "Refinery Daily Operations Report",
+        "label": "Refinery downtime",
+        "operation": "sum",
+        "unit": "reported hours",
+        "description": "Sum of reported unit/shift downtime hours.",
+        "submitted_only": true,
+        "filters": [],
+        "field": "downtime_hours",
+        "date_field": "report_date"
+      }
+    ]
+  },
+  {
+    "id": "terminal",
+    "title": "Terminal & Depot",
+    "blurb": "Bulk storage, loading and tank operations",
+    "icon": "box",
+    "color": "#475569",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Terminal & depot",
+        "doctypes": [
+          "Depot",
+          "Terminal Loading Bay",
+          "Terminal Loading Operation",
+          "Terminal Meter Reading",
+          "Terminal Operational Log",
+          "Terminal Operations Profile"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Terminal & depot Reports",
+        "doctypes": [],
+        "reports": [
+          "Loading Bay Availability",
+          "Loading Volume by Bay",
+          "Terminal Operational Events",
+          "Terminal Facilities by Classification and Status",
+          "Terminal Loading Operations",
+          "Terminal Loading Performance",
+          "Terminal Meter Reading Summary"
+        ]
+      },
+      {
+        "name": "Tank operations",
+        "doctypes": [
+          "Tank",
+          "Tank Dip",
+          "Tank Operational Measurement",
+          "Tank Transfer Operation"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Tank operations Reports",
+        "doctypes": [],
+        "reports": [
+          "Tank Calibration Status",
+          "Tank Measurement History",
+          "Tank Operational Capacity by Facility",
+          "Tank Measurement Status",
+          "Tank Transfer Operations",
+          "Tank Transfer Variance"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Depot",
+        "label": "Depot records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Tank",
+        "label": "Tank records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Tank Transfer Operation",
+        "label": "Tank Transfer Operation records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Tank Transfer Operation",
+        "label": "Tank Transfer Operation by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Terminal Operational Events",
+        "label": "Terminal Operational Events"
+      },
+      {
+        "id": "metric-loaded-m3",
+        "kind": "metric",
+        "target": "Terminal Loading Operation",
+        "label": "Completed loading (m3)",
+        "operation": "sum",
+        "unit": "m3",
+        "description": "Completed loading records with matching volume unit.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "volume_unit",
+            "=",
+            "m3"
+          ],
+          [
+            "operation_status",
+            "=",
+            "Completed"
+          ]
+        ],
+        "field": "measured_volume",
+        "date_field": "operation_date"
+      },
+      {
+        "id": "metric-loaded-bbl",
+        "kind": "metric",
+        "target": "Terminal Loading Operation",
+        "label": "Completed loading (bbl)",
+        "operation": "sum",
+        "unit": "bbl",
+        "description": "Completed loading records with matching volume unit.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "volume_unit",
+            "=",
+            "bbl"
+          ],
+          [
+            "operation_status",
+            "=",
+            "Completed"
+          ]
+        ],
+        "field": "measured_volume",
+        "date_field": "operation_date"
+      },
+      {
+        "id": "metric-transfer-exception",
+        "kind": "metric",
+        "target": "Tank Transfer Operation",
+        "label": "Tank transfer exceptions",
+        "operation": "count",
+        "unit": "records",
+        "description": "Transfers recorded with Exception status.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "status",
+            "=",
+            "Exception"
+          ]
+        ],
+        "date_field": "transfer_date"
+      }
+    ]
+  },
+  {
+    "id": "retail",
+    "title": "Retail & Forecourt",
+    "blurb": "Station operations, pump and nozzle readings",
+    "icon": "cart",
+    "color": "#b45309",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Forecourt masters",
+        "doctypes": [
+          "Fuel Station",
+          "Nozzle",
+          "Pump"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Shift operations",
+        "doctypes": [
+          "Meter Reading",
+          "Station Shift"
+        ],
+        "reports": []
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Fuel Station",
+        "label": "Fuel Station records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Station Shift",
+        "label": "Station Shift records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Meter Reading",
+        "label": "Meter Reading records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Station Shift",
+        "label": "Station Shift by status"
+      },
+      {
+        "id": "metric-closed-shifts",
+        "kind": "metric",
+        "target": "Station Shift",
+        "label": "Closed or reconciled shifts",
+        "operation": "count",
+        "unit": "records",
+        "description": "Submitted shifts with Closed or Reconciled status.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "status",
+            "in",
+            [
+              "Closed",
+              "Reconciled"
+            ]
+          ]
+        ],
+        "date_field": "shift_date"
+      },
+      {
+        "id": "metric-reading-count",
+        "kind": "metric",
+        "target": "Meter Reading",
+        "label": "Submitted meter readings",
+        "operation": "count",
+        "unit": "records",
+        "description": "All-date submitted meter reading count; reading date is on linked shift, not this record.",
+        "submitted_only": true,
+        "filters": []
+      }
+    ]
+  },
+  {
+    "id": "gas",
+    "title": "Gas, LNG & LPG",
+    "blurb": "Gas processing and liquefied gas operations",
+    "icon": "activity",
+    "color": "#0e7490",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Gas processing",
+        "doctypes": [
+          "Gas Processing Daily Report",
+          "Gas Processing Train"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Gas processing Reports",
+        "doctypes": [],
+        "reports": [
+          "Gas Processing Daily Summary",
+          "Gas Processing Exceptions",
+          "Gas Processing Train Summary"
+        ]
+      },
+      {
+        "name": "LNG operations",
+        "doctypes": [
+          "LNG Daily Operations Report",
+          "LNG Facility Profile",
+          "LNG Process Train"
+        ],
+        "reports": []
+      },
+      {
+        "name": "LNG operations Reports",
+        "doctypes": [],
+        "reports": [
+          "LNG Daily Operations Summary",
+          "LNG Facility Summary",
+          "LNG Process Train Summary"
+        ]
+      },
+      {
+        "name": "LPG operations",
+        "doctypes": [
+          "LPG Cylinder Inspection",
+          "LPG Cylinder Operational Profile",
+          "LPG Daily Operations Report",
+          "LPG Filling Operation",
+          "LPG Operational Plant Profile",
+          "LPG Plant"
+        ],
+        "reports": []
+      },
+      {
+        "name": "LPG operations Reports",
+        "doctypes": [],
+        "reports": [
+          "LPG Cylinder Inspection Summary",
+          "LPG Daily Operations Summary",
+          "LPG Filling Operations",
+          "LPG Plant Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Gas Processing Train",
+        "label": "Gas Processing Train records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "LNG Facility Profile",
+        "label": "LNG Facility Profile records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "LPG Plant",
+        "label": "LPG Plant records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "LPG Plant",
+        "label": "LPG Plant by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Gas Processing Exceptions",
+        "label": "Gas Processing Exceptions"
+      },
+      {
+        "id": "metric-processed-sm3",
+        "kind": "metric",
+        "target": "Gas Processing Daily Report",
+        "label": "Gas processed (Sm3)",
+        "operation": "sum",
+        "unit": "Sm3",
+        "description": "Processed gas in standard cubic metres only.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "gas_volume_unit",
+            "=",
+            "Sm3"
+          ]
+        ],
+        "field": "gas_processed_volume",
+        "date_field": "report_date"
+      },
+      {
+        "id": "metric-processed-scf",
+        "kind": "metric",
+        "target": "Gas Processing Daily Report",
+        "label": "Gas processed (scf)",
+        "operation": "sum",
+        "unit": "scf",
+        "description": "Processed gas in standard cubic feet only.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "gas_volume_unit",
+            "=",
+            "scf"
+          ]
+        ],
+        "field": "gas_processed_volume",
+        "date_field": "report_date"
+      },
+      {
+        "id": "metric-downtime",
+        "kind": "metric",
+        "target": "Gas Processing Daily Report",
+        "label": "Gas train downtime",
+        "operation": "sum",
+        "unit": "reported hours",
+        "description": "Sum of reported downtime hours.",
+        "submitted_only": true,
+        "filters": [],
+        "field": "downtime_hours",
+        "date_field": "report_date"
+      }
+    ]
+  },
+  {
+    "id": "distribution",
+    "title": "Supply & Distribution",
+    "blurb": "Fleet movement and distribution execution",
+    "icon": "cart",
+    "color": "#4338ca",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Fleet & trips",
+        "doctypes": [
+          "Fleet Trip Event",
+          "Fleet Trip Operation",
+          "Fleet Vehicle Inspection",
+          "Fleet Vehicle Operational Profile"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Fleet & trips Reports",
+        "doctypes": [],
+        "reports": [
+          "Fleet Inspection Summary",
+          "Fleet Trip Events",
+          "Fleet Trip Summary",
+          "Fleet Vehicle Status"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Fleet Trip Operation",
+        "label": "Fleet Trip Operation records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Fleet Vehicle Operational Profile",
+        "label": "Fleet Vehicle Operational Profile records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Fleet Vehicle Inspection",
+        "label": "Fleet Vehicle Inspection records"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Fleet Trip Summary",
+        "label": "Fleet Trip Summary"
+      },
+      {
+        "id": "metric-completed",
+        "kind": "metric",
+        "target": "Fleet Trip Operation",
+        "label": "Completed trips",
+        "operation": "count",
+        "unit": "records",
+        "description": "Completed submitted trips.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "trip_status",
+            "=",
+            "Completed"
+          ]
+        ],
+        "date_field": "trip_date"
+      },
+      {
+        "id": "metric-distance",
+        "kind": "metric",
+        "target": "Fleet Trip Operation",
+        "label": "Completed trip distance (km)",
+        "operation": "sum",
+        "unit": "km",
+        "description": "Distance recorded in km only.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "distance_unit",
+            "=",
+            "km"
+          ],
+          [
+            "trip_status",
+            "=",
+            "Completed"
+          ]
+        ],
+        "field": "distance",
+        "date_field": "trip_date"
+      },
+      {
+        "id": "metric-delays",
+        "kind": "metric",
+        "target": "Fleet Trip Operation",
+        "label": "Delayed or exception trips",
+        "operation": "count",
+        "unit": "records",
+        "description": "Current delayed or exception status in selected trip dates.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "trip_status",
+            "in",
+            [
+              "Delayed",
+              "Exception"
+            ]
+          ]
+        ],
+        "date_field": "trip_date"
+      }
+    ]
+  },
+  {
+    "id": "integrity",
+    "title": "Maintenance & Asset Integrity",
+    "blurb": "Equipment inspection, maintenance and integrity risk",
+    "icon": "box",
+    "color": "#64748b",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Maintenance",
+        "doctypes": [
+          "Operational Maintenance Request",
+          "Maintenance Work Order",
+          "Operational Equipment Inspection"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Maintenance Reports",
+        "doctypes": [],
+        "reports": [
+          "Equipment Inspection Summary",
+          "Maintenance Downtime Summary",
+          "Maintenance Request Summary",
+          "Maintenance Work Order Summary",
+          "Operational Downtime Summary"
+        ]
+      },
+      {
+        "name": "Integrity",
+        "doctypes": [
+          "Integrity Criticality Assessment",
+          "Integrity Failure Analysis",
+          "Integrity Inspection",
+          "Integrity Risk Register",
+          "Operational Integrity Profile"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Integrity Reports",
+        "doctypes": [],
+        "reports": [
+          "Failure Analysis Summary",
+          "Integrity Inspection Summary",
+          "Integrity Profile Status",
+          "Integrity Risk Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Operational Maintenance Request",
+        "label": "Operational Maintenance Request records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Maintenance Work Order",
+        "label": "Maintenance Work Order records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Integrity Risk Register",
+        "label": "Integrity Risk Register records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Integrity Risk Register",
+        "label": "Integrity Risk Register by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Maintenance Downtime Summary",
+        "label": "Maintenance Downtime Summary"
+      },
+      {
+        "id": "metric-downtime",
+        "kind": "metric",
+        "target": "Integrity Failure Analysis",
+        "label": "Recorded integrity downtime",
+        "operation": "sum",
+        "unit": "reported hours",
+        "description": "Failure analysis downtime; includes all recorded analyses, not a unique outage measure.",
+        "submitted_only": false,
+        "filters": [],
+        "field": "downtime_hours",
+        "date_field": "failure_date"
+      },
+      {
+        "id": "metric-urgent",
+        "kind": "metric",
+        "target": "Maintenance Work Order",
+        "label": "Urgent unfinished work orders",
+        "operation": "count",
+        "unit": "records",
+        "description": "Urgent work orders not completed or cancelled; includes draft records.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "priority",
+            "=",
+            "Urgent"
+          ],
+          [
+            "status",
+            "in",
+            [
+              "Planned",
+              "Scheduled",
+              "In Progress",
+              "On Hold"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hse",
+    "title": "Health, Safety & Environment",
+    "blurb": "Incident prevention, permits and environmental monitoring",
+    "icon": "activity",
+    "color": "#15803d",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Safety & permits",
+        "doctypes": [
+          "HSE Hazard Register",
+          "HSE Incident",
+          "Permit to Work",
+          "Safety Observation"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Safety & permits Reports",
+        "doctypes": [],
+        "reports": [
+          "Hazard Register Summary",
+          "HSE Incident Summary",
+          "HSE Incident Trend",
+          "Permit to Work Summary",
+          "Safety Observation Summary"
+        ]
+      },
+      {
+        "name": "Emergency response",
+        "doctypes": [
+          "Emergency Response Drill",
+          "Emergency Response Plan",
+          "Emergency Response Team"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Emergency response Reports",
+        "doctypes": [],
+        "reports": [
+          "Emergency Drill Lessons",
+          "Emergency Drill Summary",
+          "Emergency Plan Status",
+          "Emergency Team Readiness"
+        ]
+      },
+      {
+        "name": "Environment",
+        "doctypes": [
+          "Environmental Incident Record",
+          "Environmental Measurement Record",
+          "Environmental Waste Record"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Environment Reports",
+        "doctypes": [],
+        "reports": [
+          "Environmental Exceedance Summary",
+          "Environmental Incident Summary",
+          "Environmental Measurement Summary",
+          "Environmental Waste Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "HSE Incident",
+        "label": "HSE Incident records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Permit to Work",
+        "label": "Permit to Work records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Safety Observation",
+        "label": "Safety Observation records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Safety Observation",
+        "label": "Safety Observation by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "HSE Incident Trend",
+        "label": "HSE Incident Trend"
+      },
+      {
+        "id": "metric-incidents",
+        "kind": "metric",
+        "target": "HSE Incident",
+        "label": "Reported incidents",
+        "operation": "count",
+        "unit": "records",
+        "description": "Submitted incident records by incident date.",
+        "submitted_only": true,
+        "filters": [],
+        "date_field": "incident_date"
+      },
+      {
+        "id": "metric-high-incidents",
+        "kind": "metric",
+        "target": "HSE Incident",
+        "label": "High or critical incidents",
+        "operation": "count",
+        "unit": "records",
+        "description": "Submitted incidents with High or Critical severity.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "severity",
+            "in",
+            [
+              "High",
+              "Critical"
+            ]
+          ]
+        ],
+        "date_field": "incident_date"
+      },
+      {
+        "id": "metric-open-observations",
+        "kind": "metric",
+        "target": "Safety Observation",
+        "label": "Unclosed high-risk observations",
+        "operation": "count",
+        "unit": "records",
+        "description": "High or Critical risk; open or action pending.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "risk_level",
+            "in",
+            [
+              "High",
+              "Critical"
+            ]
+          ],
+          [
+            "status",
+            "in",
+            [
+              "Open",
+              "Action Pending"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "compliance",
+    "title": "Regulatory Compliance",
+    "blurb": "Obligations, filings, inspections and evidence",
+    "icon": "sheet",
+    "color": "#854d0e",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Compliance",
+        "doctypes": [
+          "Compliance Evidence Record",
+          "Compliance Obligation",
+          "Regulatory Body",
+          "Regulatory Filing",
+          "Regulatory Inspection"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Compliance Reports",
+        "doctypes": [],
+        "reports": [
+          "Compliance Evidence Summary",
+          "Compliance Obligation Summary",
+          "Regulatory Filing Summary",
+          "Regulatory Inspection Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Compliance Obligation",
+        "label": "Compliance Obligation records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Regulatory Filing",
+        "label": "Regulatory Filing records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Regulatory Inspection",
+        "label": "Regulatory Inspection records"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Compliance Obligation Summary",
+        "label": "Compliance Obligation Summary"
+      },
+      {
+        "id": "metric-overdue",
+        "kind": "metric",
+        "target": "Compliance Obligation",
+        "label": "Obligations marked overdue",
+        "operation": "count",
+        "unit": "records",
+        "description": "Recorded Overdue status, not a recalculated due-date assessment.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "compliance_status",
+            "=",
+            "Overdue"
+          ]
+        ]
+      },
+      {
+        "id": "metric-filings",
+        "kind": "metric",
+        "target": "Regulatory Filing",
+        "label": "Filings marked overdue or rejected",
+        "operation": "count",
+        "unit": "records",
+        "description": "Recorded Overdue or Rejected status.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "filing_status",
+            "in",
+            [
+              "Overdue",
+              "Rejected"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "finance",
+    "title": "Commercial & Finance Integration",
+    "blurb": "Operational interfaces with the existing ERP ledger",
+    "icon": "bank",
+    "color": "#075985",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "ERP integration",
+        "doctypes": [
+          "ERP Integration Health Snapshot",
+          "ERP Integration Mapping",
+          "ERP Integration Outbox"
+        ],
+        "reports": [
+          "ERP Integration Voucher Status"
+        ]
+      },
+      {
+        "name": "ERP integration Reports",
+        "doctypes": [],
+        "reports": [
+          "Integration Backlog Summary",
+          "Integration Health Status",
+          "Integration Reconciliation Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "ERP Integration Outbox",
+        "label": "ERP Integration Outbox records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "ERP Integration Mapping",
+        "label": "ERP Integration Mapping records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "ERP Integration Health Snapshot",
+        "label": "ERP Integration Health Snapshot records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "ERP Integration Outbox",
+        "label": "ERP Integration Outbox by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Integration Backlog Summary",
+        "label": "Integration Backlog Summary"
+      },
+      {
+        "id": "metric-failed",
+        "kind": "metric",
+        "target": "ERP Integration Outbox",
+        "label": "Failed ERP integration events",
+        "operation": "count",
+        "unit": "records",
+        "description": "Current failed outbox records.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "status",
+            "=",
+            "Failed"
+          ]
+        ]
+      },
+      {
+        "id": "metric-pending",
+        "kind": "metric",
+        "target": "ERP Integration Outbox",
+        "label": "Pending ERP integration events",
+        "operation": "count",
+        "unit": "records",
+        "description": "Pending or processing outbox records.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "status",
+            "in",
+            [
+              "Pending",
+              "Processing"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "measurement",
+    "title": "Measurement & Product Quality",
+    "blurb": "Metering, calibration and product specifications",
+    "icon": "activity",
+    "color": "#047857",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Meter & calibration",
+        "doctypes": [
+          "Operational Meter Point",
+          "Tank Calibration Record"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Quality measurement",
+        "doctypes": [
+          "Gas Quality Measurement",
+          "LNG Quality Measurement",
+          "Refinery Product Quality Measurement"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Quality measurement Reports",
+        "doctypes": [],
+        "reports": [
+          "Gas Quality Summary",
+          "LNG Quality Exceptions",
+          "Refinery Quality Exceptions"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Operational Meter Point",
+        "label": "Operational Meter Point records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Tank Calibration Record",
+        "label": "Tank Calibration Record records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Gas Quality Measurement",
+        "label": "Gas Quality Measurement records"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Refinery Quality Exceptions",
+        "label": "Refinery Quality Exceptions"
+      },
+      {
+        "id": "metric-outside",
+        "kind": "metric",
+        "target": "Refinery Product Quality Measurement",
+        "label": "Refinery out-of-spec samples",
+        "operation": "count",
+        "unit": "records",
+        "description": "Submitted samples outside specification.",
+        "submitted_only": true,
+        "filters": [
+          [
+            "result",
+            "=",
+            "Out of Specification"
+          ]
+        ],
+        "date_field": "measurement_date"
+      }
+    ]
+  },
+  {
+    "id": "telemetry",
+    "title": "Telemetry & Automation",
+    "blurb": "Telemetry, operational automation and execution queues",
+    "icon": "activity",
+    "color": "#6d28d9",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Telemetry",
+        "doctypes": [
+          "Telemetry Alert Event",
+          "Telemetry Alert Rule",
+          "Telemetry Data Point",
+          "Telemetry Device",
+          "Telemetry Measurement Record"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Telemetry Reports",
+        "doctypes": [],
+        "reports": [
+          "Telemetry Alert Event Summary",
+          "Telemetry Alert Rule Summary",
+          "Telemetry Data Point Summary",
+          "Telemetry Device Status",
+          "Telemetry Measurement Summary",
+          "Telemetry Quality Summary"
+        ]
+      },
+      {
+        "name": "Automation",
+        "doctypes": [
+          "Operational Automation Execution",
+          "Operational Automation Rule",
+          "Operational Automation Schedule",
+          "Operational Job Execution",
+          "Operational Job Retry Policy",
+          "Runtime Job Dispatch",
+          "Runtime Job Heartbeat",
+          "Runtime Job Monitor"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Automation Reports",
+        "doctypes": [],
+        "reports": [
+          "Operational Automation Execution Summary",
+          "Operational Automation Failure Queue",
+          "Operational Automation Rule Status",
+          "Operational Automation Schedule Status",
+          "Operational Job Execution Summary",
+          "Operational Job Retry Queue",
+          "Runtime Job Dispatch Summary",
+          "Runtime Job Monitor Summary",
+          "Runtime Worker Heartbeat Summary"
+        ]
+      },
+      {
+        "name": "Integration monitoring",
+        "doctypes": [
+          "Integration Circuit Breaker",
+          "Integration Event Queue",
+          "Integration Health Monitor",
+          "Integration Retry Queue"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Integration monitoring Reports",
+        "doctypes": [],
+        "reports": [
+          "Integration Circuit Breaker Summary",
+          "Integration Health Summary",
+          "Integration Retry Queue Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Telemetry Device",
+        "label": "Telemetry Device records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Telemetry Alert Event",
+        "label": "Telemetry Alert Event records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Operational Job Execution",
+        "label": "Operational Job Execution records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Operational Job Execution",
+        "label": "Operational Job Execution by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Operational Automation Failure Queue",
+        "label": "Operational Automation Failure Queue"
+      },
+      {
+        "id": "metric-critical",
+        "kind": "metric",
+        "target": "Telemetry Alert Event",
+        "label": "Critical unresolved telemetry alerts",
+        "operation": "count",
+        "unit": "records",
+        "description": "Critical severity; open, acknowledged or in progress.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "severity",
+            "=",
+            "Critical"
+          ],
+          [
+            "event_status",
+            "in",
+            [
+              "Open",
+              "Acknowledged",
+              "In Progress"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intelligence",
+    "title": "Operational Intelligence",
+    "blurb": "Analytics, KPI management and anomaly investigation",
+    "icon": "chart",
+    "color": "#7e22ce",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Analytics & KPIs",
+        "doctypes": [
+          "Operational Dashboard Profile",
+          "Operational Dashboard Snapshot",
+          "Operational Dashboard Widget",
+          "Operational KPI Definition",
+          "Operational KPI Result",
+          "Operational KPI Review",
+          "Operational Report Catalogue",
+          "Operational Report Delivery",
+          "Operational Report Request"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Analytics & KPIs Reports",
+        "doctypes": [],
+        "reports": [
+          "KPI Review Actions",
+          "Operational Dashboard Profile Status",
+          "Operational Dashboard Snapshot Summary",
+          "Operational Dashboard Widget Catalogue",
+          "Operational KPI Scorecard",
+          "Operational KPI Trend",
+          "Operational Report Catalogue Status",
+          "Operational Report Delivery Summary",
+          "Operational Report Request Summary",
+          "Workbench Widget Catalogue"
+        ]
+      },
+      {
+        "name": "Intelligence & anomalies",
+        "doctypes": [
+          "Operational Anomaly Event",
+          "Operational Anomaly Model",
+          "Operational Anomaly Review",
+          "Operational Intelligence Action",
+          "Operational Intelligence Execution",
+          "Operational Intelligence Rule"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Intelligence & anomalies Reports",
+        "doctypes": [],
+        "reports": [
+          "Operational Anomaly Event Summary",
+          "Operational Anomaly Review Summary",
+          "Operational Intelligence Execution Summary",
+          "Operational Intelligence Failure Queue",
+          "Operational Intelligence Rule Status"
+        ]
+      },
+      {
+        "name": "Data exchange",
+        "doctypes": [
+          "Operational Data Exchange Contract",
+          "Operational Data Exchange Error",
+          "Operational Data Exchange Run"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Data exchange Reports",
+        "doctypes": [],
+        "reports": [
+          "Operational Data Exchange Contract Status",
+          "Operational Data Exchange Error Queue",
+          "Operational Data Exchange Run Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Operational KPI Result",
+        "label": "Operational KPI Result records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Operational Anomaly Event",
+        "label": "Operational Anomaly Event records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Operational Data Exchange Run",
+        "label": "Operational Data Exchange Run records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Operational Data Exchange Run",
+        "label": "Operational Data Exchange Run by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Operational Data Exchange Error Queue",
+        "label": "Operational Data Exchange Error Queue"
+      },
+      {
+        "id": "metric-rejected",
+        "kind": "metric",
+        "target": "Operational Data Exchange Run",
+        "label": "Rejected exchange records",
+        "operation": "sum",
+        "unit": "records",
+        "description": "Rejected record count in exchange runs; includes retries.",
+        "submitted_only": false,
+        "filters": [],
+        "field": "records_rejected",
+        "date_field": "started_at"
+      }
+    ]
+  },
+  {
+    "id": "field",
+    "title": "Digital Field Operations",
+    "blurb": "Mobile operations, offline synchronization and field task execution",
+    "icon": "person",
+    "color": "#0f766e",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Field operations",
+        "doctypes": [
+          "Digital Field Operation Session",
+          "Field Experience Checklist",
+          "Field Experience Profile",
+          "Field Task Assignment",
+          "Mobile Field Capture Record",
+          "Mobile Field Operations Task",
+          "Mobile Field Sync Batch"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Field operations Reports",
+        "doctypes": [],
+        "reports": [
+          "Digital Field Session Status",
+          "Field Checklist Catalogue",
+          "Field Experience Profile Status",
+          "Field Task Assignment Status",
+          "Mobile Field Capture Sync Status",
+          "Mobile Field Task Status"
+        ]
+      },
+      {
+        "name": "Offline synchronization",
+        "doctypes": [
+          "Offline Field Data Package",
+          "Offline Field Sync Conflict",
+          "Offline Mobile Device",
+          "Offline Sync Batch Summary",
+          "Offline Sync Device Health",
+          "Offline Sync Transaction"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Offline synchronization Reports",
+        "doctypes": [],
+        "reports": [
+          "Offline Package Audit",
+          "Offline Sync Batch Summary",
+          "Offline Sync Conflict Queue",
+          "Offline Sync Device Health Summary",
+          "Offline Sync Transaction Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Field Task Assignment",
+        "label": "Field Task Assignment records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Offline Mobile Device",
+        "label": "Offline Mobile Device records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "Offline Field Sync Conflict",
+        "label": "Offline Field Sync Conflict records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "Offline Mobile Device",
+        "label": "Offline Mobile Device by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Offline Sync Conflict Queue",
+        "label": "Offline Sync Conflict Queue"
+      },
+      {
+        "id": "metric-rejected",
+        "kind": "metric",
+        "target": "Mobile Field Sync Batch",
+        "label": "Rejected mobile sync records",
+        "operation": "sum",
+        "unit": "records",
+        "description": "Sum of rejected records by batch receipt date.",
+        "submitted_only": false,
+        "filters": [],
+        "field": "rejected_count",
+        "date_field": "batch_received_at"
+      }
+    ]
+  },
+  {
+    "id": "setup",
+    "title": "Administration & Configuration",
+    "blurb": "Facility setup, application configuration and release assurance",
+    "icon": "folder",
+    "color": "#475569",
+    "new_tab": true,
+    "groups": [
+      {
+        "name": "Facility setup",
+        "doctypes": [
+          "Facility Type",
+          "Oil & Gas Sector",
+          "Operational Facility",
+          "Region"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Application setup",
+        "doctypes": [
+          "EnergyOne Administrative Setting",
+          "EnergyOne Audit Retention Policy",
+          "EnergyOne Configuration Change",
+          "EnergyOne Deployment Profile",
+          "EnergyOne Deployment Readiness Check",
+          "EnergyOne Integration Test Case",
+          "EnergyOne Navigation Profile",
+          "EnergyOne Operational Audit Event",
+          "EnergyOne Operational Trace",
+          "EnergyOne Release Evidence",
+          "EnergyOne Release Verification",
+          "EnergyOne Role Workspace Profile",
+          "EnergyOne Security Review",
+          "EnergyOne Settings",
+          "EnergyOne Workbench Activity",
+          "EnergyOne Workbench Execution",
+          "EnergyOne Workbench Profile",
+          "EnergyOne Workbench Widget Assignment"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Application setup Reports",
+        "doctypes": [],
+        "reports": [
+          "Administrative Setting Catalogue",
+          "Audit Retention Policy Status",
+          "Configuration Change Audit",
+          "EnergyOne Deployment Profile Status",
+          "EnergyOne Deployment Readiness Summary",
+          "EnergyOne Security Review Summary",
+          "Integration Test Case Status",
+          "Navigation Profile Status",
+          "Operational Audit Event Summary",
+          "Operational Trace Summary",
+          "Release Evidence Catalogue",
+          "Release Verification Summary",
+          "Role Workspace Profile Status",
+          "Workbench Activity Summary",
+          "Workbench Execution Summary",
+          "Workbench Profile Status",
+          "Workbench Widget Assignment Status"
+        ]
+      },
+      {
+        "name": "Release & assurance",
+        "doctypes": [
+          "Backup Restore Verification",
+          "Deployment Environment Verification",
+          "Upgrade Execution Step"
+        ],
+        "reports": []
+      },
+      {
+        "name": "Release & assurance Reports",
+        "doctypes": [],
+        "reports": [
+          "Backup Restore Verification Summary",
+          "Deployment Verification Summary",
+          "Upgrade Execution Step Summary"
+        ]
+      }
+    ],
+    "overview": [
+      {
+        "id": "count-1",
+        "kind": "count",
+        "target": "Operational Facility",
+        "label": "Operational Facility records"
+      },
+      {
+        "id": "count-2",
+        "kind": "count",
+        "target": "Facility Type",
+        "label": "Facility Type records"
+      },
+      {
+        "id": "count-3",
+        "kind": "count",
+        "target": "EnergyOne Deployment Readiness Check",
+        "label": "EnergyOne Deployment Readiness Check records"
+      },
+      {
+        "id": "status",
+        "kind": "status",
+        "target": "EnergyOne Deployment Readiness Check",
+        "label": "EnergyOne Deployment Readiness Check by status"
+      },
+      {
+        "id": "priority-report",
+        "kind": "report",
+        "target": "Configuration Change Audit",
+        "label": "Configuration Change Audit"
+      },
+      {
+        "id": "metric-failed",
+        "kind": "metric",
+        "target": "EnergyOne Deployment Readiness Check",
+        "label": "Failed readiness checks",
+        "operation": "count",
+        "unit": "records",
+        "description": "Checks recorded as Fail in selected dates.",
+        "submitted_only": false,
+        "filters": [
+          [
+            "status",
+            "=",
+            "Fail"
+          ]
+        ],
+        "date_field": "check_date"
+      }
+    ]
+  }
+]

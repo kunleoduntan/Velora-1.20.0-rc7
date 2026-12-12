@@ -1,0 +1,485 @@
+{
+ "name": "Ward",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "overview_tab",
+   "fieldtype": "Tab Break",
+   "label": "Overview"
+  },
+  {
+   "fieldname": "ward_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Ward Details"
+  },
+  {
+   "fieldname": "ward_section",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "ward_name",
+   "fieldtype": "Data",
+   "label": "Ward Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "ward_code",
+   "fieldtype": "Data",
+   "label": "Ward Code",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "ward_type",
+   "fieldtype": "Select",
+   "label": "Ward Type",
+   "options": [
+    "General",
+    "ICU",
+    "HDU",
+    "Pediatric",
+    "Maternity",
+    "Surgical",
+    "Medical",
+    "Orthopedic",
+    "Cardiac",
+    "Neuro",
+    "Isolation",
+    "Psychiatric",
+    "NICU",
+    "Oncology",
+    "Burns"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "capacity_tab",
+   "fieldtype": "Tab Break",
+   "label": "Capacity"
+  },
+  {
+   "fieldname": "capacity_section",
+   "fieldtype": "Section Break",
+   "label": "Bed Capacity"
+  },
+  {
+   "fieldname": "total_beds",
+   "fieldtype": "Int",
+   "label": "Total Beds",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "occupied_beds",
+   "fieldtype": "Int",
+   "label": "Occupied Beds",
+   "read_only": true
+  },
+  {
+   "fieldname": "available_beds",
+   "fieldtype": "Int",
+   "label": "Available Beds",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "male_beds",
+   "fieldtype": "Int",
+   "label": "Male Beds"
+  },
+  {
+   "fieldname": "female_beds",
+   "fieldtype": "Int",
+   "label": "Female Beds"
+  },
+  {
+   "fieldname": "pediatric_beds",
+   "fieldtype": "Int",
+   "label": "Pediatric Beds"
+  },
+  {
+   "fieldname": "location_tab",
+   "fieldtype": "Tab Break",
+   "label": "Location"
+  },
+  {
+   "fieldname": "location_section",
+   "fieldtype": "Section Break",
+   "label": "Ward Location"
+  },
+  {
+   "fieldname": "building",
+   "fieldtype": "Data",
+   "label": "Building"
+  },
+  {
+   "fieldname": "floor",
+   "fieldtype": "Data",
+   "label": "Floor"
+  },
+  {
+   "fieldname": "wing",
+   "fieldtype": "Data",
+   "label": "Wing"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "physical_location",
+   "fieldtype": "Data",
+   "label": "Physical Location"
+  },
+  {
+   "fieldname": "nursing_stations",
+   "fieldtype": "Int",
+   "label": "Number of Nursing Stations"
+  },
+  {
+   "fieldname": "staff_tab",
+   "fieldtype": "Tab Break",
+   "label": "Staff"
+  },
+  {
+   "fieldname": "staff_section",
+   "fieldtype": "Section Break",
+   "label": "Ward Staff"
+  },
+  {
+   "fieldname": "head_nurse",
+   "fieldtype": "Link",
+   "label": "Head Nurse",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "ward_manager",
+   "fieldtype": "Data",
+   "label": "Ward Manager"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "physicians_assigned",
+   "fieldtype": "Text",
+   "label": "Physicians Assigned"
+  },
+  {
+   "fieldname": "typical_staff_ratio",
+   "fieldtype": "Data",
+   "label": "Typical Staff:Patient Ratio"
+  },
+  {
+   "fieldname": "features_tab",
+   "fieldtype": "Tab Break",
+   "label": "Features"
+  },
+  {
+   "fieldname": "features_section",
+   "fieldtype": "Section Break",
+   "label": "Ward Features"
+  },
+  {
+   "fieldname": "ward_features",
+   "fieldtype": "Text",
+   "label": "Ward Features"
+  },
+  {
+   "fieldname": "equipment_available",
+   "fieldtype": "Text",
+   "label": "Equipment Available"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "isolation_rooms",
+   "fieldtype": "Int",
+   "label": "Isolation Rooms"
+  },
+  {
+   "fieldname": "private_rooms",
+   "fieldtype": "Int",
+   "label": "Private Rooms"
+  },
+  {
+   "fieldname": "semi_private_rooms",
+   "fieldtype": "Int",
+   "label": "Semi-Private Rooms"
+  },
+  {
+   "fieldname": "general_beds",
+   "fieldtype": "Int",
+   "label": "General Ward Beds"
+  },
+  {
+   "fieldname": "billing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Billing"
+  },
+  {
+   "fieldname": "billing_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Rates"
+  },
+  {
+   "fieldname": "standard_daily_rate",
+   "fieldtype": "Currency",
+   "label": "Standard Daily Rate"
+  },
+  {
+   "fieldname": "private_room_rate",
+   "fieldtype": "Currency",
+   "label": "Private Room Rate"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "semi_private_rate",
+   "fieldtype": "Currency",
+   "label": "Semi-Private Rate"
+  },
+  {
+   "fieldname": "isolation_rate",
+   "fieldtype": "Currency",
+   "label": "Isolation Room Rate"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "ward_description",
+   "fieldtype": "Text",
+   "label": "Ward Description"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "occupancy_section",
+   "fieldtype": "Section Break",
+   "label": "Occupancy"
+  },
+  {
+   "fieldname": "reserved_beds",
+   "fieldtype": "Int",
+   "label": "Reserved Beds",
+   "read_only": true
+  },
+  {
+   "fieldname": "occupancy_rate",
+   "fieldtype": "Float",
+   "label": "Occupancy %",
+   "read_only": true
+  },
+  {
+   "fieldname": "maximum_capacity",
+   "fieldtype": "Int",
+   "label": "Maximum Capacity (surge)"
+  },
+  {
+   "fieldname": "admission_policy_section",
+   "fieldtype": "Section Break",
+   "label": "Admission Policy & Staffing"
+  },
+  {
+   "fieldname": "accepts_emergency",
+   "fieldtype": "Check",
+   "label": "Accepts Emergency",
+   "default": 1
+  },
+  {
+   "fieldname": "accepts_elective",
+   "fieldtype": "Check",
+   "label": "Accepts Elective",
+   "default": 1
+  },
+  {
+   "fieldname": "age_restrictions",
+   "fieldtype": "Data",
+   "label": "Age Restrictions"
+  },
+  {
+   "fieldname": "gender_restrictions",
+   "fieldtype": "Select",
+   "label": "Gender Restrictions",
+   "options": [
+    "None",
+    "Male Only",
+    "Female Only"
+   ],
+   "default": "None"
+  },
+  {
+   "fieldname": "cb_pol",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "nursing_staff_count",
+   "fieldtype": "Int",
+   "label": "Nursing Staff"
+  },
+  {
+   "fieldname": "support_staff_count",
+   "fieldtype": "Int",
+   "label": "Support Staff"
+  },
+  {
+   "fieldname": "services_provided",
+   "fieldtype": "Text",
+   "label": "Services Provided"
+  },
+  {
+   "fieldname": "specializations",
+   "fieldtype": "Text",
+   "label": "Specializations"
+  }
+ ],
+ "autoname": "field:ward_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Inpatient, Wards & Nursing Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "ward_name"
+}

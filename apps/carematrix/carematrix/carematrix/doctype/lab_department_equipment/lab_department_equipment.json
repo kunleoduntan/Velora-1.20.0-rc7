@@ -1,0 +1,121 @@
+{
+  "name": "Lab Department Equipment",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "equipment_name",
+      "fieldtype": "Data",
+      "label": "Equipment Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "equipment_code",
+      "fieldtype": "Data",
+      "label": "Equipment Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "manufacturer",
+      "fieldtype": "Data",
+      "label": "Manufacturer"
+    },
+    {
+      "fieldname": "model_number",
+      "fieldtype": "Data",
+      "label": "Model Number"
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "serial_number",
+      "fieldtype": "Data",
+      "label": "Serial Number",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "purchase_date",
+      "fieldtype": "Date",
+      "label": "Purchase Date"
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "warranty_expiry",
+      "fieldtype": "Date",
+      "label": "Warranty Expiry"
+    },
+    {
+      "fieldname": "last_maintenance_date",
+      "fieldtype": "Date",
+      "label": "Last Maintenance Date"
+    },
+    {
+      "fieldname": "next_maintenance_date",
+      "fieldtype": "Date",
+      "label": "Next Maintenance Date"
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "equipment_status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Operational",
+        "Under Maintenance",
+        "Out of Service",
+        "Calibration Needed",
+        "Retired"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "calibration_status",
+      "fieldtype": "Select",
+      "label": "Calibration Status",
+      "options": [
+        "Calibrated",
+        "Due for Calibration",
+        "Overdue",
+        "Not Required"
+      ]
+    },
+    {
+      "fieldname": "column_break_5",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "location",
+      "fieldtype": "Data",
+      "label": "Location/Room"
+    },
+    {
+      "fieldname": "responsible_person",
+      "fieldtype": "Data",
+      "label": "Responsible Person"
+    },
+    {
+      "fieldname": "section_break_6",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

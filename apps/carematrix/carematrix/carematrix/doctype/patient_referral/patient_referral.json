@@ -1,0 +1,570 @@
+{
+ "name": "Patient Referral",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "referral_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Referral Details"
+  },
+  {
+   "fieldname": "referral_section",
+   "fieldtype": "Section Break",
+   "label": "Referral Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "referral_date",
+   "fieldtype": "Date",
+   "label": "Referral Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "referral_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Draft",
+    "Submitted",
+    "Pending Authorization",
+    "Authorized",
+    "Appointment Scheduled",
+    "Completed",
+    "Cancelled",
+    "Rejected"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "referral_type",
+   "fieldtype": "Select",
+   "label": "Referral Type",
+   "options": [
+    "Specialist Consultation",
+    "Diagnostic Testing",
+    "Therapy",
+    "Surgery",
+    "Second Opinion",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "urgency",
+   "fieldtype": "Select",
+   "label": "Urgency",
+   "options": [
+    "Routine",
+    "Urgent",
+    "Emergent"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "referring_tab",
+   "fieldtype": "Tab Break",
+   "label": "Referring"
+  },
+  {
+   "fieldname": "referring_section",
+   "fieldtype": "Section Break",
+   "label": "Referring Provider"
+  },
+  {
+   "fieldname": "referring_physician",
+   "fieldtype": "Link",
+   "label": "Referring Physician",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "referring_department",
+   "fieldtype": "Link",
+   "label": "Referring Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "referring_facility",
+   "fieldtype": "Data",
+   "label": "Referring Facility"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "referring_contact",
+   "fieldtype": "Data",
+   "label": "Referring Contact Person"
+  },
+  {
+   "fieldname": "referring_phone",
+   "fieldtype": "Data",
+   "label": "Referring Phone"
+  },
+  {
+   "fieldname": "referring_email",
+   "fieldtype": "Data",
+   "label": "Referring Email"
+  },
+  {
+   "fieldname": "referred_to_tab",
+   "fieldtype": "Tab Break",
+   "label": "Referred To"
+  },
+  {
+   "fieldname": "referred_section",
+   "fieldtype": "Section Break",
+   "label": "Referred To Provider"
+  },
+  {
+   "fieldname": "referred_to_physician",
+   "fieldtype": "Link",
+   "label": "Referred To Physician",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "referred_to_specialty",
+   "fieldtype": "Link",
+   "label": "Referred To Specialty",
+   "options": "Medical Specialty",
+   "required": true
+  },
+  {
+   "fieldname": "referred_to_department",
+   "fieldtype": "Link",
+   "label": "Referred To Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "referred_to_facility",
+   "fieldtype": "Data",
+   "label": "Referred To Facility"
+  },
+  {
+   "fieldname": "referred_to_contact",
+   "fieldtype": "Data",
+   "label": "Referred To Contact"
+  },
+  {
+   "fieldname": "referred_to_phone",
+   "fieldtype": "Data",
+   "label": "Referred To Phone"
+  },
+  {
+   "fieldname": "clinical_info_tab",
+   "fieldtype": "Tab Break",
+   "label": "Clinical Information"
+  },
+  {
+   "fieldname": "clinical_section",
+   "fieldtype": "Section Break",
+   "label": "Clinical Details"
+  },
+  {
+   "fieldname": "reason_for_referral",
+   "fieldtype": "Text",
+   "label": "Reason for Referral",
+   "required": true
+  },
+  {
+   "fieldname": "clinical_summary",
+   "fieldtype": "Text",
+   "label": "Clinical Summary"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "current_diagnosis",
+   "fieldtype": "Link",
+   "label": "Current Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "relevant_history",
+   "fieldtype": "Text",
+   "label": "Relevant Medical History"
+  },
+  {
+   "fieldname": "current_medications",
+   "fieldtype": "Text",
+   "label": "Current Medications"
+  },
+  {
+   "fieldname": "investigations_tab",
+   "fieldtype": "Tab Break",
+   "label": "Investigations"
+  },
+  {
+   "fieldname": "investigations_section",
+   "fieldtype": "Section Break",
+   "label": "Relevant Investigations"
+  },
+  {
+   "fieldname": "relevant_investigations",
+   "fieldtype": "Text",
+   "label": "Relevant Investigations"
+  },
+  {
+   "fieldname": "lab_results",
+   "fieldtype": "Text",
+   "label": "Lab Results"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "imaging_results",
+   "fieldtype": "Text",
+   "label": "Imaging Results"
+  },
+  {
+   "fieldname": "other_reports",
+   "fieldtype": "Text",
+   "label": "Other Reports"
+  },
+  {
+   "fieldname": "treatment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment"
+  },
+  {
+   "fieldname": "treatment_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Information"
+  },
+  {
+   "fieldname": "current_treatment",
+   "fieldtype": "Text",
+   "label": "Current Treatment"
+  },
+  {
+   "fieldname": "treatment_response",
+   "fieldtype": "Text",
+   "label": "Treatment Response"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "specific_questions",
+   "fieldtype": "Text",
+   "label": "Specific Questions for Specialist"
+  },
+  {
+   "fieldname": "expected_outcome",
+   "fieldtype": "Text",
+   "label": "Expected Outcome"
+  },
+  {
+   "fieldname": "authorization_tab",
+   "fieldtype": "Tab Break",
+   "label": "Authorization"
+  },
+  {
+   "fieldname": "authorization_section",
+   "fieldtype": "Section Break",
+   "label": "Insurance Authorization"
+  },
+  {
+   "fieldname": "authorization_required",
+   "fieldtype": "Check",
+   "label": "Authorization Required",
+   "default": 0
+  },
+  {
+   "fieldname": "authorization_number",
+   "fieldtype": "Data",
+   "label": "Authorization Number"
+  },
+  {
+   "fieldname": "authorization_date",
+   "fieldtype": "Date",
+   "label": "Authorization Date"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "authorized_by",
+   "fieldtype": "Data",
+   "label": "Authorized By"
+  },
+  {
+   "fieldname": "authorization_expiry",
+   "fieldtype": "Date",
+   "label": "Authorization Expiry"
+  },
+  {
+   "fieldname": "appointment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Appointment"
+  },
+  {
+   "fieldname": "appointment_section",
+   "fieldtype": "Section Break",
+   "label": "Appointment Details"
+  },
+  {
+   "fieldname": "appointment_scheduled",
+   "fieldtype": "Check",
+   "label": "Appointment Scheduled",
+   "default": 0
+  },
+  {
+   "fieldname": "appointment_date",
+   "fieldtype": "Date",
+   "label": "Appointment Date"
+  },
+  {
+   "fieldname": "appointment_time",
+   "fieldtype": "Data",
+   "label": "Appointment Time"
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "appointment_confirmed",
+   "fieldtype": "Check",
+   "label": "Appointment Confirmed",
+   "default": 0
+  },
+  {
+   "fieldname": "appointment",
+   "fieldtype": "Link",
+   "label": "Appointment",
+   "options": "Patient Appointment"
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Consultation Follow-up"
+  },
+  {
+   "fieldname": "consultation_completed",
+   "fieldtype": "Check",
+   "label": "Consultation Completed",
+   "default": 0
+  },
+  {
+   "fieldname": "consultation_date",
+   "fieldtype": "Date",
+   "label": "Consultation Date"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "feedback_received",
+   "fieldtype": "Check",
+   "label": "Feedback Received",
+   "default": 0
+  },
+  {
+   "fieldname": "feedback_date",
+   "fieldtype": "Date",
+   "label": "Feedback Date"
+  },
+  {
+   "fieldname": "consultation_outcome",
+   "fieldtype": "Text",
+   "label": "Consultation Outcome"
+  },
+  {
+   "fieldname": "communication_tab",
+   "fieldtype": "Tab Break",
+   "label": "Communication"
+  },
+  {
+   "fieldname": "communication_section",
+   "fieldtype": "Section Break",
+   "label": "Communication Status"
+  },
+  {
+   "fieldname": "patient_informed",
+   "fieldtype": "Check",
+   "label": "Patient Informed",
+   "default": 0
+  },
+  {
+   "fieldname": "patient_consent",
+   "fieldtype": "Check",
+   "label": "Patient Consent Obtained",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "referral_letter_sent",
+   "fieldtype": "Check",
+   "label": "Referral Letter Sent",
+   "default": 0
+  },
+  {
+   "fieldname": "reports_sent",
+   "fieldtype": "Check",
+   "label": "Reports Sent",
+   "default": 0
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "referral_notes",
+   "fieldtype": "Text",
+   "label": "Referral Notes"
+  },
+  {
+   "fieldname": "feedback_notes",
+   "fieldtype": "Text",
+   "label": "Feedback Notes"
+  }
+ ],
+ "autoname": "series:REF-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Front Desk Register Book User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Register Book Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

@@ -1,0 +1,118 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Control Centre Snapshot",
+ "module": "EnergyOne",
+ "description": "Operational control centre captured snapshots of operational status.",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "snapshot_datetime",
+   "label": "Snapshot Date Time",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "scope_type",
+   "label": "Scope Type",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Facility\nSector\nEnterprise"
+  },
+  {
+   "fieldname": "scope_reference",
+   "label": "Scope Reference",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "operating_status",
+   "label": "Operating Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Normal\nWatch\nDegraded\nCritical"
+  },
+  {
+   "fieldname": "production_summary",
+   "label": "Production Summary",
+   "fieldtype": "Text",
+   "reqd": 0
+  },
+  {
+   "fieldname": "active_alert_count",
+   "label": "Active Alerts",
+   "fieldtype": "Int",
+   "reqd": 1
+  },
+  {
+   "fieldname": "critical_alert_count",
+   "label": "Critical Alerts",
+   "fieldtype": "Int",
+   "reqd": 0
+  },
+  {
+   "fieldname": "downtime_summary",
+   "label": "Downtime Summary",
+   "fieldtype": "Text",
+   "reqd": 0
+  },
+  {
+   "fieldname": "response_summary",
+   "label": "Response Summary",
+   "fieldtype": "Text",
+   "reqd": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Executive Command Centre Command Control User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Executive Command Centre Command Control Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Executive Command Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "name": "School Fee Bill",
+ "module": "SchoolOne",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "school",
+   "fieldtype": "Link",
+   "label": "School",
+   "required": false,
+   "options": "School"
+  },
+  {
+   "fieldname": "student_fee_structure",
+   "fieldtype": "Link",
+   "label": "Student Fee Structure",
+   "required": true,
+   "options": "Student Fee Structure"
+  },
+  {
+   "fieldname": "academic_term",
+   "fieldtype": "Link",
+   "label": "Academic Term",
+   "required": true,
+   "options": "Academic Term"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "required": false,
+   "options": "School Fee Bill Item"
+  },
+  {
+   "fieldname": "total_amount",
+   "fieldtype": "Currency",
+   "label": "Total Amount",
+   "required": false,
+   "default": 0
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "required": true,
+   "options": "Draft\nSubmitted\nCancelled",
+   "default": "Draft",
+   "read_only": true
+  },
+  {
+   "fieldname": "approval_state",
+   "label": "Approval State",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "invoice_date",
+   "label": "ERP Invoice Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "due_date",
+   "label": "ERP Due Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "tax_review_reason",
+   "label": "Reviewed No-Tax Evidence",
+   "fieldtype": "Text",
+   "description": "Required for this restricted integration path. Taxable supplies require a future qualified tax-rule path."
+  },
+  {
+   "fieldname": "erp_customer",
+   "label": "ERP Customer",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Billing Currency",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "approved_concession",
+   "fieldtype": "Data",
+   "label": "Approved Concession",
+   "read_only": true,
+   "description": "Historical reference to submitted concession; not a reverse dependency link."
+  },
+  {
+   "fieldname": "concession_amount",
+   "fieldtype": "Currency",
+   "label": "Concession Amount",
+   "read_only": true,
+   "default": 0
+  },
+  {
+   "fieldname": "net_amount",
+   "fieldtype": "Currency",
+   "label": "Net Amount",
+   "read_only": true,
+   "default": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "SchoolOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "SchoolOne Fees And Billing User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "SchoolOne Fees And Billing Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "SchoolOne Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ],
+ "autoname": "series:SCH-SCHOOL-FEE-BILL.#####"
+}

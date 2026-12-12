@@ -1,0 +1,97 @@
+{
+  "name": "NexEstate Security Incident",
+  "module": "NexEstate",
+  "autoname": "series:NEX-SECURITY_INCIDENT.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "fieldtype": "Select",
+      "label": "Naming Series",
+      "options": "SEC-INC-.YYYY.-",
+      "default": "SEC-INC-.YYYY.-"
+    },
+    {
+      "fieldname": "incident_type",
+      "fieldtype": "Select",
+      "label": "Incident Type",
+      "options": "Theft\nFire\nAccident\nSuspicious Activity\nAssault\nOther",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "estate",
+      "fieldtype": "Link",
+      "label": "Estate",
+      "options": "Estate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "label": "Property",
+      "options": "Property"
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": "Low\nMedium\nHigh\nCritical",
+      "in_list_view": true,
+      "default": "Medium"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Reported\nInvestigating\nResolved\nClosed",
+      "in_list_view": true,
+      "default": "Reported"
+    },
+    {
+      "fieldname": "incident_datetime",
+      "fieldtype": "Datetime",
+      "label": "Incident Date/Time",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "reported_by",
+      "fieldtype": "Data",
+      "label": "Reported By",
+      "read_only": true
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Details"
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description",
+      "required": true
+    },
+    {
+      "fieldname": "resolution_notes",
+      "fieldtype": "Text",
+      "label": "Resolution Notes"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

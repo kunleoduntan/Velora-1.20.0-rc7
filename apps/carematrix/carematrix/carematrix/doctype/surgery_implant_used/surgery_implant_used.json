@@ -1,0 +1,62 @@
+{
+  "name": "Surgery Implant Used",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "implant_name",
+      "fieldtype": "Data",
+      "label": "Implant / Device",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Qty",
+      "required": true,
+      "in_list_view": true,
+      "default": 1.0
+    },
+    {
+      "fieldname": "unit_cost",
+      "fieldtype": "Currency",
+      "label": "Unit Cost",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "manufacturer",
+      "fieldtype": "Data",
+      "label": "Manufacturer"
+    },
+    {
+      "fieldname": "model_number",
+      "fieldtype": "Data",
+      "label": "Model No."
+    },
+    {
+      "fieldname": "serial_number",
+      "fieldtype": "Data",
+      "label": "Serial No."
+    },
+    {
+      "fieldname": "lot_number",
+      "fieldtype": "Data",
+      "label": "Lot / Batch No."
+    },
+    {
+      "fieldname": "implant_site",
+      "fieldtype": "Data",
+      "label": "Site"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

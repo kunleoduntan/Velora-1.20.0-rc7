@@ -1,0 +1,53 @@
+{
+  "name": "Appointment Slot",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "from_time",
+      "fieldtype": "Data",
+      "label": "From Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "to_time",
+      "fieldtype": "Data",
+      "label": "To Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "duration",
+      "fieldtype": "Int",
+      "label": "Duration (mins)",
+      "read_only": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Available",
+        "Booked",
+        "Blocked",
+        "Cancelled"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "patient",
+      "fieldtype": "Link",
+      "label": "Patient",
+      "options": "Healthcare Patient"
+    },
+    {
+      "fieldname": "appointment",
+      "fieldtype": "Link",
+      "label": "Appointment",
+      "options": "Patient Appointment"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

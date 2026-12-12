@@ -1,0 +1,17 @@
+{
+  "name": "Telemetry Alert Rule Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Telemetry Alert Rule",
+  "description": "Telemetry Alert Rule operational summary.",
+  "group_by": [
+    "severity",
+    "enabled"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Rules"
+    }
+  ]
+}

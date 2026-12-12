@@ -1,0 +1,111 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Control Centre Shift Handover",
+ "module": "EnergyOne",
+ "description": "Operational shift handover record.",
+ "autoname": "hash",
+ "fields": [
+  {
+   "fieldname": "handover_datetime",
+   "label": "Handover Date Time",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "facility",
+   "label": "Facility",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "outgoing_shift",
+   "label": "Outgoing Shift",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "incoming_shift",
+   "label": "Incoming Shift",
+   "fieldtype": "Data",
+   "reqd": 0
+  },
+  {
+   "fieldname": "open_events",
+   "label": "Open Events",
+   "fieldtype": "Text",
+   "reqd": 0
+  },
+  {
+   "fieldname": "operational_notes",
+   "label": "Operational Notes",
+   "fieldtype": "Text",
+   "reqd": 0
+  },
+  {
+   "fieldname": "handover_status",
+   "label": "Handover Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Draft\nSubmitted\nAcknowledged"
+  },
+  {
+   "fieldname": "acknowledged_by",
+   "label": "Acknowledged By",
+   "fieldtype": "Data",
+   "reqd": 0
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "EnergyOne Operator",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "Executive Command Centre Command Control User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Executive Command Centre Command Control Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Executive Command Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Executive Command Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

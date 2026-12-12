@@ -1,0 +1,31 @@
+{
+  "name": "Buyer KYC Document",
+  "module": "NexEstate",
+  "autoname": "hash",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "document_type",
+      "fieldtype": "Select",
+      "label": "Document Type",
+      "options": "National ID\nPassport\nTIN\nProof of Address\nOther",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "attachment",
+      "fieldtype": "Text",
+      "label": "Attachment",
+      "required": true
+    },
+    {
+      "fieldname": "expiry_date",
+      "fieldtype": "Date",
+      "label": "Expiry Date"
+    }
+  ],
+  "permissions": []
+}

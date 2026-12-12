@@ -1,0 +1,17 @@
+{
+  "name": "Backup Restore Verification Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Backup Restore Verification",
+  "description": "Batch 45\u201347 operational summary for Backup Restore Verification.",
+  "group_by": [
+    "restore_test_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "field": "restore_test_status",
+      "label": "Record Count"
+    }
+  ]
+}

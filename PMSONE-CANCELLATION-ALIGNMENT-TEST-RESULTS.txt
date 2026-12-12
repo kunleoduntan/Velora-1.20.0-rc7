@@ -1,0 +1,45 @@
+PMSOne cancellation alignment — completed test evidence
+SQLite environment.
+
+Native cancellation contract and installation gate:
+.....                                                                    [100%]
+5 passed in 5.36s
+
+PMSOne targeted regression: initial run (24 passed; one test assertion failed):
+..........F..............                                                [100%]
+=================================== FAILURES ===================================
+____________ test_cancelled_reservation_excluded_from_active_views _____________
+
+hotel = ('PMS-PROP-00001', ['PMS-ROOM-00001', 'PMS-ROOM-00002', 'PMS-ROOM-00003'], 'PMS-GUEST-00001', 'PMS-RATE-00001')
+
+    def test_cancelled_reservation_excluded_from_active_views(hotel):
+        from pmsone.hospitality import visible_records
+        from velora.reporting.runner import run_report
+        h=hotel;b=book(h);other=book(h,(1,));b.cancel(reason='QA cancellation')
+        assert get_doc('Reservation',b.name).docstatus==2
+        assert not slots(reservation=b.name)
+        assert [x.name for x in visible_records('Reservation',h[0])]==[other.name]
+        summary=run_report('PMS Reservation Register')
+>       assert sum(r.values['m_0'] for r in summary.rows)==1
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+apps/pmsone/tests/test_front_office.py:124: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = <list_iterator object at 0x7fc1217b26b0>
+
+>   assert sum(r.values['m_0'] for r in summary.rows)==1
+               ^^^^^^^^^^^^^^^
+E   KeyError: 'm_0'
+
+apps/pmsone/tests/test_front_office.py:124: KeyError
+=========================== short test summary info ============================
+FAILED apps/pmsone/tests/test_front_office.py::test_cancelled_reservation_excluded_from_active_views - KeyError: 'm_0'
+1 failed, 24 passed in 20.35s
+
+Corrected assertion rerun:
+.                                                                        [100%]
+1 passed in 0.89s
+
+Final count: 25 distinct PMSOne tests passed, 5 native acceptance/gate tests passed.
+Wider ERP test invocation timed out; incomplete progress, not a verified pass.

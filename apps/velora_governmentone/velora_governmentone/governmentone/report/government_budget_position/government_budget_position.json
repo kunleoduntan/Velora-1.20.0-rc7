@@ -1,0 +1,25 @@
+{
+  "name": "Government Budget Position",
+  "module": "GovernmentOne",
+  "type": "script",
+  "ref_doctype": "Appropriation",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Current active budget source position; excludes cancelled documents. Administrator only during alpha. Not a GL report.",
+  "filters": [
+    {
+      "fieldname": "fiscal_year",
+      "label": "Financial Year",
+      "fieldtype": "Link",
+      "options": "Financial Year",
+      "required": true
+    },
+    {
+      "fieldname": "mda",
+      "label": "MDA",
+      "fieldtype": "Link",
+      "options": "MDA"
+    }
+  ]
+}

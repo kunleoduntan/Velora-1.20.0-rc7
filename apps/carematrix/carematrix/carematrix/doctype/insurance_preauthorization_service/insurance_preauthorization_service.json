@@ -1,0 +1,52 @@
+{
+  "name": "Insurance Preauthorization Service",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "healthcare_service",
+      "fieldtype": "Link",
+      "label": "Healthcare Service",
+      "options": "Healthcare Service",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "service_name",
+      "fieldtype": "Data",
+      "label": "Service Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "quantity",
+      "fieldtype": "Float",
+      "label": "Quantity"
+    },
+    {
+      "fieldname": "estimated_cost",
+      "fieldtype": "Currency",
+      "label": "Estimated Cost",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "justification",
+      "fieldtype": "Text",
+      "label": "Medical Justification"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Pending",
+        "Approved",
+        "Denied",
+        "More Info Needed"
+      ],
+      "in_list_view": true
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Patient Immunization Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "vaccine",
+      "fieldtype": "Link",
+      "label": "Vaccine",
+      "options": "Healthcare Medication",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "vaccine_name",
+      "fieldtype": "Data",
+      "label": "Vaccine Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "date_administered",
+      "fieldtype": "Date",
+      "label": "Date Administered",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "dose_number",
+      "fieldtype": "Data",
+      "label": "Dose Number"
+    },
+    {
+      "fieldname": "batch_number",
+      "fieldtype": "Data",
+      "label": "Batch Number",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "administered_by",
+      "fieldtype": "Link",
+      "label": "Administered By",
+      "options": "Healthcare Practitioner"
+    },
+    {
+      "fieldname": "next_dose_date",
+      "fieldtype": "Date",
+      "label": "Next Dose Date"
+    },
+    {
+      "fieldname": "site",
+      "fieldtype": "Data",
+      "label": "Site"
+    },
+    {
+      "fieldname": "route",
+      "fieldtype": "Link",
+      "label": "Route",
+      "options": "Route of Administration"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

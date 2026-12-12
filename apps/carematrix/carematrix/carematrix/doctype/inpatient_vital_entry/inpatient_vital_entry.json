@@ -1,0 +1,69 @@
+{
+  "name": "Inpatient Vital Entry",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "recorded_datetime",
+      "fieldtype": "Datetime",
+      "label": "Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "temperature",
+      "fieldtype": "Float",
+      "label": "Temp \u00b0C",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "pulse_rate",
+      "fieldtype": "Int",
+      "label": "Pulse",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "systolic_bp",
+      "fieldtype": "Int",
+      "label": "SBP",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "diastolic_bp",
+      "fieldtype": "Int",
+      "label": "DBP"
+    },
+    {
+      "fieldname": "spo2",
+      "fieldtype": "Float",
+      "label": "SpO2 %"
+    },
+    {
+      "fieldname": "respiratory_rate",
+      "fieldtype": "Int",
+      "label": "RR"
+    },
+    {
+      "fieldname": "gcs_score",
+      "fieldtype": "Int",
+      "label": "GCS (3-15)"
+    },
+    {
+      "fieldname": "recorded_by",
+      "fieldtype": "Data",
+      "label": "Recorded By"
+    },
+    {
+      "fieldname": "blood_glucose",
+      "fieldtype": "Float",
+      "label": "Glucose mmol/L"
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

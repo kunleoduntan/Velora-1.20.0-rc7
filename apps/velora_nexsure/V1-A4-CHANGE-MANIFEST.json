@@ -1,0 +1,43 @@
+{
+  "baseline": "NexSure-v1.0.0a3-operational-closure-source.zip",
+  "baseline_sha256": "22e668380447b69d256d505705119c1822c361e2077a112f24f0f59cdf85a624",
+  "added": [
+    "V1-A4-RETURN-PREMIUM-RELEASE.md",
+    "qualification/a4-extended-erp-regression.txt",
+    "qualification/a4-extended-run-incomplete-summary.txt",
+    "qualification/a4-narrow-selection-fixture-failure.txt",
+    "qualification/a4-shared-source-preflight.txt",
+    "qualification/a4-wheel-assets.txt",
+    "qualification/a4-wheel-build.txt",
+    "velora_nexsure/insurance/doctype/return_premium/__init__.py",
+    "velora_nexsure/insurance/doctype/return_premium/return_premium.json",
+    "velora_nexsure/insurance/doctype/return_premium/return_premium.py",
+    "velora_nexsure/insurance/report/return_premium_register/__init__.py",
+    "velora_nexsure/insurance/report/return_premium_register/return_premium_register.json",
+    "velora_nexsure/insurance/report/return_premium_register/return_premium_register.py",
+    "velora_nexsure/insurance/report/return_premium_settlement_summary/__init__.py",
+    "velora_nexsure/insurance/report/return_premium_settlement_summary/return_premium_settlement_summary.json",
+    "velora_nexsure/insurance/report/return_premium_settlement_summary/return_premium_settlement_summary.py",
+    "velora_nexsure/print_formats/accounting.html",
+    "velora_nexsure/print_formats/calculation.html",
+    "velora_nexsure/print_formats/credit_note.html",
+    "velora_nexsure/print_formats/endorsement.html",
+    "velora_nexsure/print_formats/refund_advice.html",
+    "velora_nexsure/print_setup.py",
+    "velora_nexsure/return_premium.py",
+    "velora_nexsure/return_premium_reports.py"
+  ],
+  "modified": [
+    "NAME-CHECK-RESULTS.txt",
+    "README.md",
+    "TEST-RESULTS.txt",
+    "pyproject.toml",
+    "tests/test_foundation.py",
+    "velora_nexsure/claims.py",
+    "velora_nexsure/hooks.py",
+    "velora_nexsure/policy.py",
+    "velora_nexsure/transaction_closure.py"
+  ],
+  "removed": [],
+  "shared_app_changes": []
+}

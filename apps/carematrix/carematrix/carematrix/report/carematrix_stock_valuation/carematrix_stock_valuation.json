@@ -1,0 +1,19 @@
+{
+  "name": "CareMatrix Stock Valuation",
+  "module": "CareMatrix",
+  "type": "script",
+  "ref_doctype": "CareMatrix Stock Batch",
+  "roles": [
+    "System Manager",
+    "Storekeeper",
+    "Pharmacist"
+  ],
+  "description": "Current standalone batch acquisition cost; excludes GL and historical balances. Includes quarantined and expired inventory.",
+  "filters": [
+    {
+      "fieldname": "warehouse",
+      "label": "Warehouse",
+      "fieldtype": "Data"
+    }
+  ]
+}

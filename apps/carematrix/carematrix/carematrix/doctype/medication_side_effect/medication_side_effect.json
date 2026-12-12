@@ -1,0 +1,44 @@
+{
+  "name": "Medication Side Effect",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "side_effect",
+      "fieldtype": "Data",
+      "label": "Side Effect",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Select",
+      "label": "Frequency",
+      "options": [
+        "Very Common (>10%)",
+        "Common (1-10%)",
+        "Uncommon (0.1-1%)",
+        "Rare (<0.1%)"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": [
+        "Mild",
+        "Moderate",
+        "Severe"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

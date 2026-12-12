@@ -1,0 +1,279 @@
+{
+ "name": "HMO Verification",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "health_insurance_policy",
+   "fieldtype": "Link",
+   "label": "Policy",
+   "options": "Health Insurance Policy",
+   "required": true
+  },
+  {
+   "fieldname": "hmo",
+   "fieldtype": "Link",
+   "label": "HMO",
+   "options": "Healthcare Insurance Company",
+   "read_only": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "enrollee_id",
+   "fieldtype": "Data",
+   "label": "Enrollee ID",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "verification_datetime",
+   "fieldtype": "Datetime",
+   "label": "Verified At",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "verified_by",
+   "fieldtype": "Data",
+   "label": "Verified By",
+   "read_only": true
+  },
+  {
+   "fieldname": "method",
+   "fieldtype": "Select",
+   "label": "How",
+   "options": [
+    "Portal",
+    "Phone",
+    "Email",
+    "Card and ID Check",
+    "API",
+    "Letter of Guarantee"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "result",
+   "fieldtype": "Select",
+   "label": "Result",
+   "options": [
+    "Eligible",
+    "Eligible with Limits",
+    "Not Eligible",
+    "Pending"
+   ],
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "details_sec",
+   "fieldtype": "Section Break",
+   "label": "What the HMO Said"
+  },
+  {
+   "fieldname": "hmo_reference",
+   "fieldtype": "Data",
+   "label": "HMO Reference / Verification Code"
+  },
+  {
+   "fieldname": "plan_confirmed",
+   "fieldtype": "Link",
+   "label": "Plan Confirmed",
+   "options": "HMO Plan"
+  },
+  {
+   "fieldname": "benefit_balance_reported",
+   "fieldtype": "Currency",
+   "label": "Balance the HMO Reported"
+  },
+  {
+   "fieldname": "valid_until",
+   "fieldtype": "Datetime",
+   "label": "Valid Until",
+   "description": "Defaults to the end of the day"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "photo_checked",
+   "fieldtype": "Check",
+   "label": "Identity Checked Against Card or Photo"
+  },
+  {
+   "fieldname": "referral_code",
+   "fieldtype": "Data",
+   "label": "Referral Code (from the Primary Care Provider)"
+  },
+  {
+   "fieldname": "referral_valid_until",
+   "fieldtype": "Date",
+   "label": "Referral Valid Until"
+  },
+  {
+   "fieldname": "ctx_sec",
+   "fieldtype": "Section Break",
+   "label": "Visit"
+  },
+  {
+   "fieldname": "encounter",
+   "fieldtype": "Link",
+   "label": "Visit",
+   "options": "Patient Encounter"
+  },
+  {
+   "fieldname": "admission",
+   "fieldtype": "Link",
+   "label": "Admission",
+   "options": "Patient Admission"
+  },
+  {
+   "fieldname": "appointment",
+   "fieldtype": "Link",
+   "label": "Appointment",
+   "options": "Patient Appointment"
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  }
+ ],
+ "autoname": "series:VER-.#####",
+ "track_changes": true,
+ "title_field": "patient_name",
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Insurance & HMO Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Insurance & HMO Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

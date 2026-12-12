@@ -1,0 +1,51 @@
+{
+  "name": "Patient Family History Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "relationship",
+      "fieldtype": "Select",
+      "label": "Relationship",
+      "options": [
+        "Father",
+        "Mother",
+        "Sibling",
+        "Grandparent",
+        "Aunt/Uncle",
+        "Child",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "condition",
+      "fieldtype": "Data",
+      "label": "Medical Condition",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "age_of_onset",
+      "fieldtype": "Int",
+      "label": "Age of Onset"
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Alive",
+        "Deceased"
+      ]
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

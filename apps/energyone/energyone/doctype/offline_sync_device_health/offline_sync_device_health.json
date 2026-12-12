@@ -1,0 +1,103 @@
+{
+ "doctype": "DocType",
+ "name": "Offline Sync Device Health",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Offline field device sync-health monitoring.",
+ "fields": [
+  {
+   "fieldname": "device_reference",
+   "label": "Device Reference",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "last_sync_at",
+   "label": "Last Sync",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "device_status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "reqd": 1,
+   "options": "Healthy\nStale\nBlocked\nDisabled"
+  },
+  {
+   "fieldname": "pending_transaction_count",
+   "label": "Pending Transactions",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "last_package_version",
+   "label": "Last Package Version",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "last_error",
+   "label": "Last Error",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "health_checked_at",
+   "label": "Health Checked At",
+   "fieldtype": "Datetime"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Digital Field Operations Offline Synchronization Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Digital Field Operations Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Digital Field Operations Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Radiology Protocol Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "protocol_name",
+      "fieldtype": "Data",
+      "label": "Protocol Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "imaging_parameters",
+      "fieldtype": "Text",
+      "label": "Imaging Parameters",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "contrast_required",
+      "fieldtype": "Check",
+      "label": "Contrast Required",
+      "default": 0
+    },
+    {
+      "fieldname": "contrast_volume",
+      "fieldtype": "Data",
+      "label": "Contrast Volume (ml)"
+    },
+    {
+      "fieldname": "special_instructions",
+      "fieldtype": "Text",
+      "label": "Special Instructions"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

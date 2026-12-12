@@ -1,0 +1,66 @@
+{
+  "name": "Healthcare Price List Radiology Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "radiology_exam",
+      "fieldtype": "Link",
+      "label": "Radiology Exam",
+      "options": "Radiology Examination",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "exam_code",
+      "fieldtype": "Data",
+      "label": "Exam Code",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "modality",
+      "fieldtype": "Select",
+      "label": "Modality",
+      "options": [
+        "X-Ray",
+        "CT",
+        "MRI",
+        "Ultrasound",
+        "Mammography",
+        "PET Scan",
+        "Nuclear Medicine"
+      ]
+    },
+    {
+      "fieldname": "standard_rate",
+      "fieldtype": "Currency",
+      "label": "Standard Rate",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "discounted_rate",
+      "fieldtype": "Currency",
+      "label": "Discounted Rate",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "with_contrast_rate",
+      "fieldtype": "Currency",
+      "label": "With Contrast Rate"
+    },
+    {
+      "fieldname": "urgent_rate",
+      "fieldtype": "Currency",
+      "label": "Urgent/STAT Rate"
+    },
+    {
+      "fieldname": "is_active",
+      "fieldtype": "Check",
+      "label": "Is Active",
+      "default": 0
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

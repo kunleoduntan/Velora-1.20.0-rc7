@@ -1,0 +1,152 @@
+{
+ "name": "LNG Process Train",
+ "module": "EnergyOne",
+ "description": "LNG process train profile and capacity/status.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "lng_facility_profile",
+   "fieldtype": "Link",
+   "label": "LNG Facility Profile",
+   "options": "LNG Facility Profile",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "train_code",
+   "fieldtype": "Data",
+   "label": "Train Code",
+   "required": true
+  },
+  {
+   "fieldname": "train_name",
+   "fieldtype": "Data",
+   "label": "Train Name",
+   "required": true
+  },
+  {
+   "fieldname": "process_type",
+   "fieldtype": "Select",
+   "label": "Process Type",
+   "options": "Liquefaction\nPre-treatment\nRefrigeration\nStorage\nLoading\nRegasification\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Float",
+   "label": "Nominal Capacity",
+   "precision": 3
+  },
+  {
+   "fieldname": "capacity_unit",
+   "fieldtype": "Select",
+   "label": "Capacity Unit",
+   "options": "Tonnes/day\nMT/day\nm3/day\nMMscf/day"
+  },
+  {
+   "fieldname": "operational_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Active\nStandby\nUnder Maintenance\nOut of Service",
+   "default": "Active",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "equipment_reference",
+   "fieldtype": "Data",
+   "label": "Equipment / ERP Asset Reference"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Operational Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Gas, LNG & LPG Lng Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Gas, LNG & LPG Lng Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Gas, LNG & LPG Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Gas, LNG & LPG Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:LNGT-.YYYY.-.#####"
+}

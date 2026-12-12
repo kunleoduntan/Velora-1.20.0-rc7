@@ -1,0 +1,15 @@
+{
+  "velora/controlplane/identity.py": "dbf88e769c2d00e98ed637ab1cd0b07ec9a1d1f712c4d8f0242e5c2905a6b430",
+  "velora/api/platform.py": "b5a285efc3f23aadfcfa70d02ca75880dd0c3220d6499065a41db99ad155d422",
+  "tests/test_company_selector_access.py": "c300b448e8128d8086eaf945f03f0dee573250876a646bb8ce7bd6e7909c5842",
+  "frontend/src/App.tsx": "d294ec402bde561e939199a50e4cdd13441a0852cd4faf34fca4fe0d93e558d3",
+  "frontend/src/components/CompanySwitcher.tsx": "0c71a47245bd9521d4ec0ccbcfd4a2d22982eb6aaf9c33fbb2eb6fcf6417d212",
+  "frontend/src/components/ShortcutHub.tsx": "4f30f8bb03b94bc7223aec00758a489b943d9362c130b5b4db33b657b553efa6",
+  "frontend/src/shortcuts.ts": "a3ce6473d682302b3e7229e6e23246614e052494bfc271b13e83a8ba9d987e69",
+  "frontend/src/styles.css": "c76f69e841e59fe113b6b130bbbb77da101e2e032683acaf1c9a937e9ac5422c",
+  "frontend/src/tests/CompanySwitcher.test.tsx": "f934e769cc406102d54906a710e1ac688651683cfa2a2ab71964b116aa4c3fd0",
+  "frontend/src/tests/Centres.test.tsx": "3dc7d41ca64437c6d5826c1f536b8a24e95f0ee1737e3418f5ea617386df566b",
+  "frontend/src/tests/ShortcutHubPolish.test.tsx": "7d681f4fcdb2d1e6b4ac7e649477735d1a3f6975f0c489dc2783825b963c532d",
+  "RELEASE-NOTES-RC7-UI-POLISH.md": "2cd7d46fe2ec3c919f68598bb3b2644a0ff78715de813ba04d709df95b94758f",
+  "QUALIFICATION-RC7-UI-POLISH.txt": "0375aa28ac9294d06d09a6ed369ca6760d108d0469ed6eeb8713f5233de8c4a9"
+}

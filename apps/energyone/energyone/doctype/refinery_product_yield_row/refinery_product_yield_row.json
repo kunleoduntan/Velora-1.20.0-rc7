@@ -1,0 +1,38 @@
+{
+  "name": "Refinery Product Yield Row",
+  "module": "EnergyOne",
+  "description": "Child row for operational product yields.",
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "product_stream",
+      "fieldtype": "Data",
+      "label": "Product / Stream",
+      "required": true
+    },
+    {
+      "fieldname": "volume",
+      "fieldtype": "Float",
+      "label": "Volume / Quantity",
+      "precision": 3,
+      "required": true
+    },
+    {
+      "fieldname": "unit",
+      "fieldtype": "Select",
+      "label": "Unit",
+      "required": true,
+      "options": "m3\nbbl\ntonnes\nMT\nkg"
+    },
+    {
+      "fieldname": "yield_percent",
+      "fieldtype": "Float",
+      "label": "Yield %",
+      "precision": 3
+    }
+  ],
+  "permissions": [],
+  "is_submittable": false,
+  "autoname": "hash",
+  "istable": true
+}

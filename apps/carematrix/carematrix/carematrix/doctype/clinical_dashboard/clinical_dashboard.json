@@ -1,0 +1,353 @@
+{
+ "name": "Clinical Dashboard",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "dashboard_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Dashboard Details"
+  },
+  {
+   "fieldname": "dashboard_section",
+   "fieldtype": "Section Break",
+   "label": "Dashboard Information"
+  },
+  {
+   "fieldname": "dashboard_name",
+   "fieldtype": "Data",
+   "label": "Dashboard Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "dashboard_type",
+   "fieldtype": "Select",
+   "label": "Dashboard Type",
+   "options": [
+    "Clinical Overview",
+    "Patient Census",
+    "Quality Metrics",
+    "Operational Metrics",
+    "Financial Metrics",
+    "Department Dashboard",
+    "Executive Dashboard",
+    "Custom"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  },
+  {
+   "fieldname": "scope_tab",
+   "fieldtype": "Tab Break",
+   "label": "Scope"
+  },
+  {
+   "fieldname": "scope_section",
+   "fieldtype": "Section Break",
+   "label": "Dashboard Scope"
+  },
+  {
+   "fieldname": "dashboard_scope",
+   "fieldtype": "Select",
+   "label": "Scope",
+   "options": [
+    "Hospital-wide",
+    "Department",
+    "Specialty",
+    "Practitioner",
+    "Custom"
+   ]
+  },
+  {
+   "fieldname": "user_role",
+   "fieldtype": "Select",
+   "label": "User Role",
+   "options": [
+    "Healthcare Administrator",
+    "Physician",
+    "Nurse",
+    "Department Head",
+    "Executive",
+    "Quality Manager"
+   ]
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "visible_to",
+   "fieldtype": "Text",
+   "label": "Visible To"
+  },
+  {
+   "fieldname": "default_dashboard",
+   "fieldtype": "Check",
+   "label": "Default Dashboard",
+   "default": 0
+  },
+  {
+   "fieldname": "metrics_tab",
+   "fieldtype": "Tab Break",
+   "label": "Metrics"
+  },
+  {
+   "fieldname": "metrics_section",
+   "fieldtype": "Section Break",
+   "label": "Key Performance Metrics"
+  },
+  {
+   "fieldname": "key_metrics",
+   "fieldtype": "Text",
+   "label": "Key Metrics"
+  },
+  {
+   "fieldname": "widgets_tab",
+   "fieldtype": "Tab Break",
+   "label": "Widgets"
+  },
+  {
+   "fieldname": "widgets_section",
+   "fieldtype": "Section Break",
+   "label": "Dashboard Widgets"
+  },
+  {
+   "fieldname": "dashboard_widgets",
+   "fieldtype": "Table",
+   "label": "Dashboard Widgets",
+   "options": "Dashboard Widget Item"
+  },
+  {
+   "fieldname": "filters_tab",
+   "fieldtype": "Tab Break",
+   "label": "Filters"
+  },
+  {
+   "fieldname": "filters_section",
+   "fieldtype": "Section Break",
+   "label": "Default Filters"
+  },
+  {
+   "fieldname": "date_range",
+   "fieldtype": "Select",
+   "label": "Date Range",
+   "options": [
+    "Today",
+    "This Week",
+    "This Month",
+    "This Quarter",
+    "This Year",
+    "Last 7 Days",
+    "Last 30 Days",
+    "Last 90 Days",
+    "Custom"
+   ]
+  },
+  {
+   "fieldname": "department_filter",
+   "fieldtype": "Link",
+   "label": "Department Filter",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "practitioner_filter",
+   "fieldtype": "Link",
+   "label": "Practitioner Filter",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "custom_filters",
+   "fieldtype": "Text",
+   "label": "Custom Filters"
+  },
+  {
+   "fieldname": "refresh_tab",
+   "fieldtype": "Tab Break",
+   "label": "Refresh"
+  },
+  {
+   "fieldname": "refresh_section",
+   "fieldtype": "Section Break",
+   "label": "Auto Refresh Settings"
+  },
+  {
+   "fieldname": "auto_refresh",
+   "fieldtype": "Check",
+   "label": "Auto Refresh Enabled",
+   "default": 0
+  },
+  {
+   "fieldname": "refresh_interval",
+   "fieldtype": "Select",
+   "label": "Refresh Interval",
+   "options": [
+    "1 Minute",
+    "5 Minutes",
+    "15 Minutes",
+    "30 Minutes",
+    "1 Hour"
+   ]
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_refreshed",
+   "fieldtype": "Datetime",
+   "label": "Last Refreshed",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Dashboard Notes"
+  },
+  {
+   "fieldname": "dashboard_notes",
+   "fieldtype": "Text",
+   "label": "Dashboard Notes"
+  }
+ ],
+ "autoname": "field:dashboard_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Analytics & Administration Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Analytics & Administration Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Analytics & Administration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Analytics & Administration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

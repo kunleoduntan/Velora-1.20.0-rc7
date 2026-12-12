@@ -1,0 +1,30 @@
+[
+ {
+  "name": "Company Secretary",
+  "description": "Role used by velora_governance permissions"
+ },
+ {
+  "name": "Compliance Officer",
+  "description": "Role used by velora_governance permissions"
+ },
+ {
+  "name": "Governance Administrator",
+  "description": "Role used by velora_governance permissions"
+ },
+ {
+  "name": "Governance Officer",
+  "description": "Role used by velora_governance permissions"
+ },
+ {
+  "name": "Internal Auditor",
+  "description": "Role used by velora_governance permissions"
+ },
+ {
+  "name": "Sustainability Officer",
+  "description": "Role used by velora_governance permissions"
+ },
+ {
+  "name": "Governance Viewer",
+  "description": "Read-only access to everything in Governance"
+ }
+]

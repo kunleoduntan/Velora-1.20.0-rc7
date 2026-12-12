@@ -1,0 +1,41 @@
+{
+  "name": "School Clinic Visit Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Clinic Visit",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "description": "Clinic visit record counts by month; no diagnosis, medication or confidential notes.",
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "field": "visit_date",
+      "op": ">="
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "field": "visit_date",
+      "op": "<="
+    }
+  ],
+  "group_by": [
+    "visit_date"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ],
+  "date_field": "visit_date",
+  "date_bucket": "month"
+}

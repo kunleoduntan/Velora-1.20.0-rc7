@@ -1,0 +1,19 @@
+{
+  "name": "Underwriting Product Configuration Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Underwriting Product",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "product_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Configured products",
+      "alias": "product_count"
+    }
+  ]
+}

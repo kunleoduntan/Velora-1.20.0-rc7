@@ -1,0 +1,208 @@
+{
+ "name": "Facility Type",
+ "module": "EnergyOne",
+ "track_changes": true,
+ "description": "Configurable facility types across upstream, midstream, downstream and shared operations.",
+ "fields": [
+  {
+   "fieldname": "type_code",
+   "label": "Type Code",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "type_name",
+   "label": "Facility Type",
+   "fieldtype": "Data",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "sector",
+   "label": "Sector",
+   "fieldtype": "Link",
+   "options": "Oil & Gas Sector",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "description",
+   "label": "Description",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "requires_parent_facility",
+   "label": "Requires Parent Facility",
+   "fieldtype": "Check",
+   "default": 0
+  },
+  {
+   "fieldname": "is_operational",
+   "label": "Operational Type",
+   "fieldtype": "Check",
+   "default": 1
+  },
+  {
+   "fieldname": "disabled",
+   "label": "Disabled",
+   "fieldtype": "Check",
+   "default": 0,
+   "in_list_view": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "import_": true,
+   "email": true,
+   "share": true,
+   "import": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "import_": true,
+   "email": true,
+   "share": true,
+   "import": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Station Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Depot Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "LPG Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Fleet Dispatcher",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "HSE Officer",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Compliance Officer",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Maintenance Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Telemetry Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Administration & Configuration Facility Setup User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Administration & Configuration Facility Setup Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Administration & Configuration Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Administration & Configuration Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "autoname": "field:type_code",
+ "title_field": "type_name"
+}

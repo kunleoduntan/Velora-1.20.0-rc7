@@ -1,0 +1,48 @@
+{
+ "name": "ERP Open Purchase Orders",
+ "module": "Finance",
+ "type": "summary",
+ "ref_doctype": "Purchase Order",
+ "roles": [
+  "System Manager",
+  "Accounting Documents Viewer",
+  "Accounting Documents Administrator"
+ ],
+ "description": "Purchase orders by status.",
+ "group_by": [
+  "document_status"
+ ],
+ "measures": [
+  {
+   "fn": "sum",
+   "field": "grand_total",
+   "label": "Value"
+  },
+  {
+   "fn": "avg",
+   "field": "per_received",
+   "label": "Avg % received"
+  },
+  {
+   "fn": "count",
+   "label": "Records"
+  }
+ ],
+ "date_field": "document_date",
+ "filters": [
+  {
+   "fieldname": "from_date",
+   "label": "From",
+   "fieldtype": "Date",
+   "field": "document_date",
+   "op": ">="
+  },
+  {
+   "fieldname": "to_date",
+   "label": "To",
+   "fieldtype": "Date",
+   "field": "document_date",
+   "op": "<="
+  }
+ ]
+}

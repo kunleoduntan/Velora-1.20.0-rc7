@@ -1,0 +1,10 @@
+{
+  "name": "Accounting Mapping Readiness",
+  "module": "NexSure",
+  "type": "script",
+  "ref_doctype": "Underwriting Accounting Settings",
+  "roles": [
+    "System Manager"
+  ],
+  "filters": []
+}

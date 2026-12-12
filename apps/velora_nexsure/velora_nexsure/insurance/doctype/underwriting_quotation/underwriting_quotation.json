@@ -1,0 +1,114 @@
+{
+ "name": "Underwriting Quotation",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": false,
+ "track_changes": true,
+ "autoname": "series:NS-QUO-.#####",
+ "fields": [
+  {
+   "fieldname": "prospect_name",
+   "label": "Prospect Name",
+   "fieldtype": "Data",
+   "required": true
+  },
+  {
+   "fieldname": "product_version",
+   "label": "Product Version",
+   "fieldtype": "Link",
+   "required": true,
+   "options": "Underwriting Product Version"
+  },
+  {
+   "fieldname": "quotation_date",
+   "label": "Quotation Date",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "valid_till",
+   "label": "Valid Till",
+   "fieldtype": "Date",
+   "required": true
+  },
+  {
+   "fieldname": "covers",
+   "label": "Covers",
+   "fieldtype": "Table",
+   "required": true,
+   "options": "Quotation Coverage"
+  },
+  {
+   "fieldname": "selected_factors",
+   "label": "Selected Factors",
+   "fieldtype": "Table",
+   "required": false,
+   "options": "Quotation Rating Factor"
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "gross_premium",
+   "label": "Gross Premium",
+   "fieldtype": "Currency",
+   "required": false,
+   "read_only": true
+  },
+  {
+   "fieldname": "calculation_basis",
+   "label": "Calculation Basis",
+   "fieldtype": "Text",
+   "required": false,
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "delete": true,
+   "print": true
+  },
+  {
+   "role": "NexSure Underwriting Preparation User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "NexSure Underwriting Preparation Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "NexSure Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "NexSure Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

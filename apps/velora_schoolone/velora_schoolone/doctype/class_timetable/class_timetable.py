@@ -1,0 +1,1 @@
+from velora_schoolone.academics import ClassTimetable

@@ -1,0 +1,18 @@
+{
+  "doctype": "Report",
+  "name": "Workbench Activity Summary",
+  "module": "EnergyOne",
+  "ref_doctype": "EnergyOne Workbench Activity",
+  "description": "Workbench activity by profile and activity.",
+  "type": "summary",
+  "group_by": [
+    "profile_reference",
+    "activity_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

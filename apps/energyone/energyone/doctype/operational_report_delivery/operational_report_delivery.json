@@ -1,0 +1,107 @@
+{
+ "doctype": "DocType",
+ "name": "Operational Report Delivery",
+ "module": "EnergyOne",
+ "autoname": "hash",
+ "description": "Report delivery configuration and delivery attempt audit",
+ "fields": [
+  {
+   "fieldname": "report_request",
+   "label": "Report Request",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "delivery_method",
+   "label": "Delivery Method",
+   "fieldtype": "Select",
+   "options": "Download\nNotification\nEmail Reference\nExternal Reference"
+  },
+  {
+   "fieldname": "recipient_reference",
+   "label": "Recipient Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "requested_at",
+   "label": "Requested At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "delivered_at",
+   "label": "Delivered At",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Pending\nDelivered\nFailed\nCancelled"
+  },
+  {
+   "fieldname": "delivery_reference",
+   "label": "Delivery Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "failure_reason",
+   "label": "Failure Reason",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "EnergyOne Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "EnergyOne Operations User",
+   "read": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Operational Intelligence Analytics Kpis Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Operational Intelligence Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Operational Intelligence Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

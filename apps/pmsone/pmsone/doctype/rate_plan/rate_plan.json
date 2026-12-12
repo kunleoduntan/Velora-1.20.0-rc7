@@ -1,0 +1,135 @@
+{
+ "name": "Rate Plan",
+ "module": "PMSOne",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "property",
+   "fieldtype": "Link",
+   "label": "Property",
+   "required": true,
+   "in_list_view": true,
+   "options": "Hospitality Property"
+  },
+  {
+   "fieldname": "room_type",
+   "fieldtype": "Link",
+   "label": "Room Type",
+   "required": true,
+   "in_list_view": true,
+   "options": "Room Type"
+  },
+  {
+   "fieldname": "rate_plan_name",
+   "fieldtype": "Data",
+   "label": "Rate Plan Name",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 1
+  },
+  {
+   "fieldname": "base_rate",
+   "fieldtype": "Currency",
+   "label": "Base Rate",
+   "required": true
+  },
+  {
+   "fieldname": "min_stay",
+   "fieldtype": "Int",
+   "label": "Min Stay",
+   "required": true,
+   "default": 1
+  },
+  {
+   "fieldname": "max_stay",
+   "fieldtype": "Int",
+   "label": "Max Stay"
+  },
+  {
+   "fieldname": "seasons",
+   "fieldtype": "Table",
+   "label": "Seasons",
+   "options": "Rate Plan Season"
+  },
+  {
+   "fieldname": "corporate_customer",
+   "fieldtype": "Data",
+   "label": "Restricted Corporate Customer",
+   "description": "Optional ERP Customer code. Leave blank for public rates. Restricted plans require a submitted guest rate agreement. Cannot change after creation."
+  }
+ ],
+ "permissions": [
+  {
+   "role": "PMSOne Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "import": true
+  },
+  {
+   "role": "PMSOne Front Desk",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Configuration And Availability User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Configuration And Availability Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "PMSOne Hospitality Management Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "istable": false,
+ "is_submittable": false,
+ "hide_from_menu": false,
+ "autoname": "series:PMS-RATE-.#####"
+}

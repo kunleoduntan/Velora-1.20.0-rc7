@@ -1,0 +1,64 @@
+{
+  "name": "Intraoperative Event",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "event_time",
+      "fieldtype": "Datetime",
+      "label": "Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "event_type",
+      "fieldtype": "Select",
+      "label": "Event",
+      "options": [
+        "Hemorrhage",
+        "Hypotension",
+        "Cardiac Arrhythmia",
+        "Cardiac Arrest",
+        "Airway Difficulty",
+        "Anaphylaxis",
+        "Organ Injury",
+        "Equipment Failure",
+        "Conversion to Open",
+        "Unplanned Procedure",
+        "Other"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "event_severity",
+      "fieldtype": "Select",
+      "label": "Severity",
+      "options": [
+        "Minor",
+        "Moderate",
+        "Major",
+        "Critical"
+      ],
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "description",
+      "fieldtype": "Text",
+      "label": "Description"
+    },
+    {
+      "fieldname": "action_taken",
+      "fieldtype": "Text",
+      "label": "Action Taken"
+    },
+    {
+      "fieldname": "outcome",
+      "fieldtype": "Data",
+      "label": "Outcome"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

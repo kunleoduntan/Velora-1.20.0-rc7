@@ -1,0 +1,19 @@
+{
+  "name": "Loss Notification Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Loss Notification",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "eligibility_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Notifications",
+      "alias": "notification_count"
+    }
+  ]
+}

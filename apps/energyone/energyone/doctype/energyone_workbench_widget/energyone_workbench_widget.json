@@ -1,0 +1,54 @@
+{
+  "doctype": "DocType",
+  "name": "EnergyOne Workbench Widget",
+  "module": "EnergyOne",
+  "autoname": "hash",
+  "description": "Workbench widget configuration child table",
+  "fields": [
+    {
+      "fieldname": "widget_code",
+      "label": "Widget Code",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "widget_type",
+      "label": "Widget Type",
+      "fieldtype": "Select",
+      "options": "Number Card\nChart\nReport List\nAlert List\nShortcut Group\nActivity Feed",
+      "reqd": 1
+    },
+    {
+      "fieldname": "source_reference",
+      "label": "Source Reference",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "layout_width",
+      "label": "Layout Width",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "sequence",
+      "label": "Sequence",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "filters_json",
+      "label": "Filters JSON",
+      "fieldtype": "Text"
+    },
+    {
+      "fieldname": "enabled",
+      "label": "Enabled",
+      "fieldtype": "Check"
+    }
+  ],
+  "permissions": [],
+  "istable": true
+}

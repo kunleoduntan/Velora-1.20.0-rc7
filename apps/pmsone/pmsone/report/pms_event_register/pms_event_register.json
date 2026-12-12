@@ -1,0 +1,16 @@
+{
+  "name": "PMS Event Register",
+  "module": "PMSOne",
+  "type": "summary",
+  "ref_doctype": "Event Booking",
+  "group_by": [
+    "property",
+    "docstatus"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ]
+}

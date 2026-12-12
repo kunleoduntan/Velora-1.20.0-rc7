@@ -1,0 +1,396 @@
+{
+ "name": "Surgical Team",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "team_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Team Details"
+  },
+  {
+   "fieldname": "team_section",
+   "fieldtype": "Section Break",
+   "label": "Team Information"
+  },
+  {
+   "fieldname": "team_name",
+   "fieldtype": "Data",
+   "label": "Team Name",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "surgery",
+   "fieldtype": "Link",
+   "label": "Surgery",
+   "options": "Surgery",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "ot_booking",
+   "fieldtype": "Link",
+   "label": "OT Booking",
+   "options": "OT Booking"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "team_type",
+   "fieldtype": "Select",
+   "label": "Team Type",
+   "options": [
+    "General Surgery",
+    "Orthopedic",
+    "Cardiac",
+    "Neuro",
+    "Pediatric",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "specialty",
+   "fieldtype": "Link",
+   "label": "Specialty",
+   "options": "Medical Specialty"
+  },
+  {
+   "fieldname": "surgeons_tab",
+   "fieldtype": "Tab Break",
+   "label": "Surgeons"
+  },
+  {
+   "fieldname": "surgeons_section",
+   "fieldtype": "Section Break",
+   "label": "Surgical Team"
+  },
+  {
+   "fieldname": "primary_surgeon",
+   "fieldtype": "Link",
+   "label": "Primary Surgeon",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "first_assistant",
+   "fieldtype": "Link",
+   "label": "First Assistant",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "second_assistant",
+   "fieldtype": "Link",
+   "label": "Second Assistant",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "resident_surgeon",
+   "fieldtype": "Link",
+   "label": "Resident Surgeon",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "anesthesia_tab",
+   "fieldtype": "Tab Break",
+   "label": "Anesthesia"
+  },
+  {
+   "fieldname": "anesthesia_section",
+   "fieldtype": "Section Break",
+   "label": "Anesthesia Team"
+  },
+  {
+   "fieldname": "anesthesiologist",
+   "fieldtype": "Link",
+   "label": "Anesthesiologist",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "anesthesia_assistant",
+   "fieldtype": "Link",
+   "label": "Anesthesia Assistant",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "nursing_tab",
+   "fieldtype": "Tab Break",
+   "label": "Nursing"
+  },
+  {
+   "fieldname": "nursing_section",
+   "fieldtype": "Section Break",
+   "label": "Nursing Team"
+  },
+  {
+   "fieldname": "scrub_nurse",
+   "fieldtype": "Link",
+   "label": "Scrub Nurse",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "circulating_nurse",
+   "fieldtype": "Link",
+   "label": "Circulating Nurse",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assistant_nurse",
+   "fieldtype": "Link",
+   "label": "Assistant Nurse",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "support_tab",
+   "fieldtype": "Tab Break",
+   "label": "Support Staff"
+  },
+  {
+   "fieldname": "support_section",
+   "fieldtype": "Section Break",
+   "label": "Support Team"
+  },
+  {
+   "fieldname": "perfusionist",
+   "fieldtype": "Link",
+   "label": "Perfusionist",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "radiographer",
+   "fieldtype": "Link",
+   "label": "Radiographer",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lab_technician",
+   "fieldtype": "Link",
+   "label": "Lab Technician",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "other_team_members",
+   "fieldtype": "Text",
+   "label": "Other Team Members"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Team Notes"
+  },
+  {
+   "fieldname": "team_notes",
+   "fieldtype": "Text",
+   "label": "Team Notes"
+  },
+  {
+   "fieldname": "surgery_details_section",
+   "fieldtype": "Section Break",
+   "label": "Surgery Details"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true
+  },
+  {
+   "fieldname": "operation_theatre",
+   "fieldtype": "Link",
+   "label": "Operation Theatre",
+   "options": "Operation Theatre",
+   "read_only": true
+  },
+  {
+   "fieldname": "surgery_date",
+   "fieldtype": "Date",
+   "label": "Surgery Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "team_summary_section",
+   "fieldtype": "Section Break",
+   "label": "Team Summary"
+  },
+  {
+   "fieldname": "total_team_members",
+   "fieldtype": "Int",
+   "label": "Total Team Members",
+   "read_only": true
+  },
+  {
+   "fieldname": "surgeon_count",
+   "fieldtype": "Int",
+   "label": "Surgeons",
+   "read_only": true
+  },
+  {
+   "fieldname": "nursing_count",
+   "fieldtype": "Int",
+   "label": "Nursing",
+   "read_only": true
+  },
+  {
+   "fieldname": "anesthesia_count",
+   "fieldtype": "Int",
+   "label": "Anesthesia",
+   "read_only": true
+  },
+  {
+   "fieldname": "team_board_section",
+   "fieldtype": "Section Break",
+   "label": "Team Board"
+  }
+ ],
+ "autoname": "series:STEAM-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Theatre & Surgery Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre & Surgery Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Theatre & Surgery Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Theatre & Surgery Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "title_field": "patient_name"
+}

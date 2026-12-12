@@ -1,0 +1,116 @@
+{
+ "name": "Operational Integrity Profile",
+ "module": "EnergyOne",
+ "description": "Operational integrity profile for physical operational equipment; ERP asset reference is opaque and optional.",
+ "track_changes": true,
+ "autoname": "series:OIP-.YYYY.-.#####",
+ "fields": [
+  {
+   "fieldname": "profile_title",
+   "label": "Profile Title",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "facility",
+   "label": "Operational Facility",
+   "fieldtype": "Link",
+   "options": "Operational Facility"
+  },
+  {
+   "fieldname": "operational_equipment_type",
+   "label": "Equipment Type",
+   "fieldtype": "Select",
+   "options": "Well Equipment\nPipeline\nTank\nPressure Vessel\nPump\nCompressor\nValve\nElectrical\nOther",
+   "required": true
+  },
+  {
+   "fieldname": "operational_equipment_reference",
+   "label": "Equipment Reference",
+   "fieldtype": "Data",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "erp_asset_reference",
+   "label": "ERP Asset Reference (Opaque)",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "criticality",
+   "label": "Criticality",
+   "fieldtype": "Select",
+   "options": "Low\nMedium\nHigh\nCritical",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "integrity_status",
+   "label": "Integrity Status",
+   "fieldtype": "Select",
+   "options": "Unknown\nHealthy\nWatch\nDegraded\nUnsafe\nOut of Service",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "integrity_basis",
+   "label": "Integrity Basis",
+   "fieldtype": "Text"
+  },
+  {
+   "fieldname": "last_inspection_date",
+   "label": "Last Inspection",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "next_inspection_due",
+   "label": "Next Inspection Due",
+   "fieldtype": "Date",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "profile_owner",
+   "label": "Profile Owner",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Text"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity User",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Integrity Manager",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Maintenance & Asset Integrity Administrator",
+   "read": true,
+   "report": true,
+   "export": true
+  }
+ ]
+}

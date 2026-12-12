@@ -1,0 +1,585 @@
+{
+ "name": "Surgical Table",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "table_name",
+   "fieldtype": "Data",
+   "label": "Table Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "table_code",
+   "fieldtype": "Data",
+   "label": "Table Code",
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "default": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "operation_theatre",
+   "fieldtype": "Link",
+   "label": "Operation Theatre",
+   "options": "Operation Theatre",
+   "required": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "table_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Available",
+    "In Use",
+    "Under Maintenance",
+    "Out of Service",
+    "Reserved"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "Table Details"
+  },
+  {
+   "fieldname": "table_type",
+   "fieldtype": "Select",
+   "label": "Table Type",
+   "options": [
+    "General Surgery",
+    "Orthopedic",
+    "Cardiac",
+    "Neurosurgery",
+    "Ophthalmology",
+    "ENT",
+    "Gynecology",
+    "Urology",
+    "Bariatric",
+    "Pediatric",
+    "C-Arm Compatible",
+    "Multi-Purpose"
+   ]
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Data",
+   "label": "Manufacturer"
+  },
+  {
+   "fieldname": "model",
+   "fieldtype": "Data",
+   "label": "Model"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "serial_number",
+   "fieldtype": "Data",
+   "label": "Serial Number"
+  },
+  {
+   "fieldname": "purchase_date",
+   "fieldtype": "Date",
+   "label": "Purchase Date"
+  },
+  {
+   "fieldname": "warranty_expiry",
+   "fieldtype": "Date",
+   "label": "Warranty Expiry"
+  },
+  {
+   "fieldname": "section_break_4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "specifications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Specifications"
+  },
+  {
+   "fieldname": "specifications_section",
+   "fieldtype": "Section Break",
+   "label": "Physical Specifications"
+  },
+  {
+   "fieldname": "table_length",
+   "fieldtype": "Data",
+   "label": "Table Length (cm)"
+  },
+  {
+   "fieldname": "table_width",
+   "fieldtype": "Data",
+   "label": "Table Width (cm)"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weight_capacity",
+   "fieldtype": "Data",
+   "label": "Weight Capacity (kg)"
+  },
+  {
+   "fieldname": "height_adjustable",
+   "fieldtype": "Check",
+   "label": "Height Adjustable",
+   "default": 1
+  },
+  {
+   "fieldname": "section_break_6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "features_section",
+   "fieldtype": "Section Break",
+   "label": "Features"
+  },
+  {
+   "fieldname": "electric_controls",
+   "fieldtype": "Check",
+   "label": "Electric Controls",
+   "default": 0
+  },
+  {
+   "fieldname": "hydraulic_system",
+   "fieldtype": "Check",
+   "label": "Hydraulic System",
+   "default": 0
+  },
+  {
+   "fieldname": "radiolucent_top",
+   "fieldtype": "Check",
+   "label": "Radiolucent Top",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trendelenburg_capable",
+   "fieldtype": "Check",
+   "label": "Trendelenburg Position",
+   "default": 0
+  },
+  {
+   "fieldname": "reverse_trendelenburg",
+   "fieldtype": "Check",
+   "label": "Reverse Trendelenburg",
+   "default": 0
+  },
+  {
+   "fieldname": "lateral_tilt",
+   "fieldtype": "Check",
+   "label": "Lateral Tilt Capability",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_8",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "positioning_section",
+   "fieldtype": "Section Break",
+   "label": "Positioning Features"
+  },
+  {
+   "fieldname": "head_section_movable",
+   "fieldtype": "Check",
+   "label": "Head Section Movable",
+   "default": 0
+  },
+  {
+   "fieldname": "leg_section_movable",
+   "fieldtype": "Check",
+   "label": "Leg Section Movable",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "arm_boards",
+   "fieldtype": "Check",
+   "label": "Arm Boards Available",
+   "default": 0
+  },
+  {
+   "fieldname": "shoulder_supports",
+   "fieldtype": "Check",
+   "label": "Shoulder Supports",
+   "default": 0
+  },
+  {
+   "fieldname": "stirrups",
+   "fieldtype": "Check",
+   "label": "Stirrups Available",
+   "default": 0
+  },
+  {
+   "fieldname": "section_break_10",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "accessories_tab",
+   "fieldtype": "Tab Break",
+   "label": "Accessories"
+  },
+  {
+   "fieldname": "accessories_section",
+   "fieldtype": "Section Break",
+   "label": "Accessories"
+  },
+  {
+   "fieldname": "standard_accessories",
+   "fieldtype": "Text",
+   "label": "Standard Accessories"
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "optional_accessories",
+   "fieldtype": "Text",
+   "label": "Optional Accessories"
+  },
+  {
+   "fieldname": "section_break_12",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "maintenance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Maintenance"
+  },
+  {
+   "fieldname": "maintenance_section",
+   "fieldtype": "Section Break",
+   "label": "Maintenance Schedule"
+  },
+  {
+   "fieldname": "last_service_date",
+   "fieldtype": "Date",
+   "label": "Last Service Date"
+  },
+  {
+   "fieldname": "next_service_date",
+   "fieldtype": "Date",
+   "label": "Next Service Date"
+  },
+  {
+   "fieldname": "service_frequency",
+   "fieldtype": "Select",
+   "label": "Service Frequency",
+   "options": [
+    "Monthly",
+    "Quarterly",
+    "Semi-Annual",
+    "Annual"
+   ]
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "last_calibration_date",
+   "fieldtype": "Date",
+   "label": "Last Calibration Date"
+  },
+  {
+   "fieldname": "calibration_due_date",
+   "fieldtype": "Date",
+   "label": "Calibration Due Date"
+  },
+  {
+   "fieldname": "section_break_14",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "usage_tab",
+   "fieldtype": "Tab Break",
+   "label": "Usage"
+  },
+  {
+   "fieldname": "usage_section",
+   "fieldtype": "Section Break",
+   "label": "Usage Tracking"
+  },
+  {
+   "fieldname": "total_procedures",
+   "fieldtype": "Int",
+   "label": "Total Procedures Count",
+   "read_only": true
+  },
+  {
+   "fieldname": "last_used_date",
+   "fieldtype": "Datetime",
+   "label": "Last Used Date",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_15",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "current_booking",
+   "fieldtype": "Link",
+   "label": "Current Booking",
+   "options": "Surgery Booking",
+   "read_only": true
+  },
+  {
+   "fieldname": "next_scheduled_procedure",
+   "fieldtype": "Link",
+   "label": "Next Scheduled Procedure",
+   "options": "Surgery Booking",
+   "read_only": true
+  },
+  {
+   "fieldname": "section_break_16",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "safety_tab",
+   "fieldtype": "Tab Break",
+   "label": "Safety"
+  },
+  {
+   "fieldname": "safety_section",
+   "fieldtype": "Section Break",
+   "label": "Safety Information"
+  },
+  {
+   "fieldname": "safety_inspection_date",
+   "fieldtype": "Date",
+   "label": "Last Safety Inspection"
+  },
+  {
+   "fieldname": "electrical_safety_test",
+   "fieldtype": "Date",
+   "label": "Last Electrical Safety Test"
+  },
+  {
+   "fieldname": "column_break_17",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "safety_status",
+   "fieldtype": "Select",
+   "label": "Safety Status",
+   "options": [
+    "Passed",
+    "Failed",
+    "Pending Inspection",
+    "Out of Service"
+   ]
+  },
+  {
+   "fieldname": "safety_notes",
+   "fieldtype": "Text",
+   "label": "Safety Notes"
+  },
+  {
+   "fieldname": "section_break_18",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "financial_tab",
+   "fieldtype": "Tab Break",
+   "label": "Financial"
+  },
+  {
+   "fieldname": "financial_section",
+   "fieldtype": "Section Break",
+   "label": "Financial Information"
+  },
+  {
+   "fieldname": "purchase_cost",
+   "fieldtype": "Currency",
+   "label": "Purchase Cost"
+  },
+  {
+   "fieldname": "depreciation_value",
+   "fieldtype": "Currency",
+   "label": "Current Depreciation Value",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "annual_maintenance_cost",
+   "fieldtype": "Currency",
+   "label": "Annual Maintenance Cost"
+  },
+  {
+   "fieldname": "replacement_cost",
+   "fieldtype": "Currency",
+   "label": "Estimated Replacement Cost"
+  },
+  {
+   "fieldname": "section_break_20",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Instructions & Notes"
+  },
+  {
+   "fieldname": "operating_instructions",
+   "fieldtype": "Text",
+   "label": "Operating Instructions"
+  },
+  {
+   "fieldname": "special_notes",
+   "fieldtype": "Text",
+   "label": "Special Notes"
+  },
+  {
+   "fieldname": "section_break_21",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "autoname": "field:table_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Theatre & Surgery Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre & Surgery Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Theatre & Surgery Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Theatre & Surgery Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

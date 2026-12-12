@@ -1,0 +1,86 @@
+{
+  "name": "Error Equipment Detail",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "equipment_name",
+      "fieldtype": "Data",
+      "label": "Equipment Name",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "equipment_type",
+      "fieldtype": "Select",
+      "label": "Equipment Type",
+      "options": [
+        "Infusion Pump",
+        "Ventilator",
+        "Patient Monitor",
+        "Defibrillator",
+        "Surgical Instrument",
+        "Electrosurgical Unit",
+        "Anesthesia Machine",
+        "Imaging Equipment",
+        "Lab Equipment",
+        "Patient Bed",
+        "Wheelchair",
+        "Stretcher",
+        "Thermometer",
+        "BP Monitor",
+        "Glucometer",
+        "Other"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "serial_number",
+      "fieldtype": "Data",
+      "label": "Serial Number"
+    },
+    {
+      "fieldname": "asset_number",
+      "fieldtype": "Data",
+      "label": "Asset / Inventory Number"
+    },
+    {
+      "fieldname": "manufacturer",
+      "fieldtype": "Data",
+      "label": "Manufacturer"
+    },
+    {
+      "fieldname": "model",
+      "fieldtype": "Data",
+      "label": "Model"
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "involvement_description",
+      "fieldtype": "Text",
+      "label": "Involvement Description"
+    },
+    {
+      "fieldname": "malfunction_reported",
+      "fieldtype": "Check",
+      "label": "Malfunction Reported",
+      "default": 0
+    },
+    {
+      "fieldname": "maintenance_history_reviewed",
+      "fieldtype": "Check",
+      "label": "Maintenance History Reviewed",
+      "default": 0
+    },
+    {
+      "fieldname": "investigation_findings",
+      "fieldtype": "Text",
+      "label": "Investigation Findings"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

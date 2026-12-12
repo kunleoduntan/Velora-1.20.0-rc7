@@ -1,0 +1,77 @@
+{
+  "name": "Preventive Maintenance Schedule",
+  "module": "NexEstate",
+  "autoname": "series:NEX-PREVENTIVE_MAINTEN.#####",
+  "istable": false,
+  "is_submittable": false,
+  "track_changes": true,
+  "hide_from_menu": true,
+  "fields": [
+    {
+      "fieldname": "facility",
+      "fieldtype": "Link",
+      "label": "Facility",
+      "options": "NexEstate Facility",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "frequency",
+      "fieldtype": "Select",
+      "label": "Frequency",
+      "options": "Weekly\nMonthly\nQuarterly\nBiannual\nAnnual",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break",
+      "label": ""
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": "Active\nInactive",
+      "in_list_view": true,
+      "default": "Active"
+    },
+    {
+      "fieldname": "assigned_to",
+      "fieldtype": "Data",
+      "label": "Assigned To"
+    },
+    {
+      "fieldname": "section_break_1",
+      "fieldtype": "Section Break",
+      "label": "Scheduling"
+    },
+    {
+      "fieldname": "next_due_date",
+      "fieldtype": "Date",
+      "label": "Next Due Date",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "last_completed_date",
+      "fieldtype": "Date",
+      "label": "Last Completed Date",
+      "read_only": true
+    },
+    {
+      "fieldname": "checklist_template",
+      "fieldtype": "Link",
+      "label": "Checklist Template",
+      "options": "Inspection Checklist Template"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": true,
+      "report": true,
+      "export": true
+    }
+  ]
+}

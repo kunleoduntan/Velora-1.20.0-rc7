@@ -1,0 +1,42 @@
+{
+  "name": "Premium Rating Factor",
+  "module": "NexSure",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "factor_name",
+      "label": "Factor Name",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "description": "e.g. Age Band, Vehicle Type, Location Zone",
+      "required": true
+    },
+    {
+      "fieldname": "factor_value",
+      "label": "Factor Value",
+      "fieldtype": "Data",
+      "in_list_view": 1,
+      "required": true
+    },
+    {
+      "fieldname": "rate_adjustment_type",
+      "label": "Adjustment Type",
+      "fieldtype": "Select",
+      "options": "Loading\nDiscount",
+      "default": "Loading",
+      "in_list_view": 1,
+      "required": false
+    },
+    {
+      "fieldname": "rate_adjustment_percent",
+      "label": "Adjustment %",
+      "fieldtype": "Currency",
+      "in_list_view": 1,
+      "required": true
+    }
+  ],
+  "permissions": []
+}

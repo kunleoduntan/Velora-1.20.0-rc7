@@ -1,0 +1,50 @@
+{
+  "name": "School Fee Bill Item",
+  "module": "SchoolOne",
+  "istable": true,
+  "is_submittable": false,
+  "track_changes": true,
+  "fields": [
+    {
+      "fieldname": "fee_category",
+      "fieldtype": "Link",
+      "label": "Fee Category",
+      "required": true,
+      "options": "Fee Category"
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Currency",
+      "label": "Amount",
+      "required": true,
+      "default": 0
+    },
+    {
+      "fieldname": "erp_revenue_account",
+      "label": "ERP Revenue Account",
+      "fieldtype": "Data",
+      "read_only": true
+    },
+    {
+      "fieldname": "billing_description",
+      "label": "Billing Description",
+      "fieldtype": "Data",
+      "read_only": true
+    },
+    {
+      "fieldname": "concession_amount",
+      "fieldtype": "Currency",
+      "label": "Concession Amount",
+      "read_only": true,
+      "default": 0
+    },
+    {
+      "fieldname": "net_amount",
+      "fieldtype": "Currency",
+      "label": "Net Amount",
+      "read_only": true,
+      "default": 0
+    }
+  ],
+  "permissions": []
+}

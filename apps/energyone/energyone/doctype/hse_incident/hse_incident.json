@@ -1,0 +1,204 @@
+{
+ "name": "HSE Incident",
+ "module": "EnergyOne",
+ "description": "HSE Incident operational HSE record; no ERP accounting or inventory transaction.",
+ "track_changes": true,
+ "fields": [
+  {
+   "fieldname": "operational_facility",
+   "fieldtype": "Link",
+   "label": "Operational Facility",
+   "options": "Operational Facility",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "incident_date",
+   "fieldtype": "Date",
+   "label": "Incident Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "incident_time",
+   "fieldtype": "Data",
+   "label": "Incident Time"
+  },
+  {
+   "fieldname": "incident_type",
+   "fieldtype": "Select",
+   "label": "Incident Type",
+   "required": true,
+   "options": "Injury\nNear Miss\nEnvironmental\nFire\nProperty Damage\nProcess Safety\nSecurity\nOther"
+  },
+  {
+   "fieldname": "severity",
+   "fieldtype": "Select",
+   "label": "Severity",
+   "required": true,
+   "options": "Low\nModerate\nHigh\nCritical"
+  },
+  {
+   "fieldname": "location_detail",
+   "fieldtype": "Data",
+   "label": "Location Detail"
+  },
+  {
+   "fieldname": "person_reference",
+   "fieldtype": "Data",
+   "label": "Affected Person / External Employee Reference"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Incident Description",
+   "required": true
+  },
+  {
+   "fieldname": "immediate_action",
+   "fieldtype": "Text",
+   "label": "Immediate Action"
+  },
+  {
+   "fieldname": "investigation_required",
+   "fieldtype": "Check",
+   "label": "Investigation Required",
+   "default": 1
+  },
+  {
+   "fieldname": "investigation_findings",
+   "fieldtype": "Text",
+   "label": "Investigation Findings"
+  },
+  {
+   "fieldname": "root_cause",
+   "fieldtype": "Text",
+   "label": "Root Cause"
+  },
+  {
+   "fieldname": "corrective_action",
+   "fieldtype": "Text",
+   "label": "Corrective Action"
+  },
+  {
+   "fieldname": "action_owner_reference",
+   "fieldtype": "Data",
+   "label": "Action Owner Reference"
+  },
+  {
+   "fieldname": "action_due_date",
+   "fieldtype": "Date",
+   "label": "Action Due Date"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Reported\nUnder Investigation\nAction Pending\nClosed",
+   "default": "Reported",
+   "in_list_view": true
+  },
+  {
+   "fieldname": "closure_date",
+   "fieldtype": "Date",
+   "label": "Closure Date"
+  },
+  {
+   "fieldname": "closure_notes",
+   "fieldtype": "Text",
+   "label": "Closure Notes"
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Energy Operations Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "HSE Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "EnergyOne Auditor",
+   "read": true,
+   "report": true,
+   "export": true,
+   "print": true
+  },
+  {
+   "role": "Health, Safety & Environment Safety Permits User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Health, Safety & Environment Safety Permits Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Health, Safety & Environment Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Health, Safety & Environment Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ],
+ "is_submittable": true,
+ "autoname": "series:HSE-.YYYY.-.#####"
+}

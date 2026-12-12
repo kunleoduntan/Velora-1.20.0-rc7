@@ -1,0 +1,9 @@
+SchoolOne v0.9.8 final code regression (three disjoint SQLite groups)
+......................................                                   [100%]
+38 passed, 7 deselected in 23.42s
+...                                                                      [100%]
+3 passed, 38 deselected in 11.45s
+....                                                                     [100%]
+4 passed, 41 deselected in 15.22s
+
+45 tests passed, zero failed. Frontend source logic and syntax checks only; production build blocked by incomplete npm offline cache. Version metadata updated after regression. See qualification/evidence.

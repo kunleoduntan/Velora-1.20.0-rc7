@@ -1,0 +1,39 @@
+{
+  "name": "School Hostel Allocation Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Hostel Allocation",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "group_by": [
+    "hostel_room"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "field": "check_in_date",
+      "op": ">="
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "field": "check_in_date",
+      "op": "<="
+    }
+  ],
+  "description": "Allocation records by room; not current occupancy."
+}

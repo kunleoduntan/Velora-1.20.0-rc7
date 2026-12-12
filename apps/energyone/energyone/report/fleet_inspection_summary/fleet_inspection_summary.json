@@ -1,0 +1,17 @@
+{
+  "name": "Fleet Inspection Summary",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Fleet Vehicle Inspection",
+  "description": "Fleet Vehicle Inspection operational summary.",
+  "group_by": [
+    "readiness",
+    "inspection_type"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Inspections"
+    }
+  ]
+}

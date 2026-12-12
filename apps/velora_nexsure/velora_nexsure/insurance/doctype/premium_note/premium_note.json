@@ -1,0 +1,156 @@
+{
+ "name": "Premium Note",
+ "module": "NexSure",
+ "istable": false,
+ "is_submittable": true,
+ "track_changes": true,
+ "autoname": "series:NS-PN-.#####",
+ "fields": [
+  {
+   "fieldname": "note_type",
+   "label": "Note Type",
+   "fieldtype": "Select",
+   "options": "Original Debit Note\nReturn Premium Credit Note",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "policy_contract",
+   "label": "Policy Contract",
+   "fieldtype": "Link",
+   "options": "Policy Contract",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "transaction_date",
+   "label": "Issue Date",
+   "fieldtype": "Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "return_premium",
+   "label": "Return Premium",
+   "fieldtype": "Link",
+   "options": "Return Premium"
+  },
+  {
+   "fieldname": "confirm_direct_untaxed",
+   "label": "Confirm Direct Untaxed Terms",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "evidence_reference",
+   "label": "Supporting Evidence",
+   "fieldtype": "Text",
+   "required": true
+  },
+  {
+   "fieldname": "workflow_state",
+   "label": "Workflow State",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "insurer_name",
+   "label": "Insurer",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurer_licence_reference",
+   "label": "Licence Reference",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "policyholder",
+   "label": "Policyholder",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "quotation",
+   "label": "Quotation",
+   "fieldtype": "Link",
+   "options": "Underwriting Quotation",
+   "read_only": true
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Data",
+   "read_only": true
+  },
+  {
+   "fieldname": "amount",
+   "label": "Commercial Note Amount",
+   "fieldtype": "Currency",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "original_debit_note",
+   "label": "Original Debit Note",
+   "fieldtype": "Link",
+   "options": "Premium Note",
+   "read_only": true
+  },
+  {
+   "fieldname": "financial_reference",
+   "label": "Source Posting Batch",
+   "fieldtype": "Data",
+   "read_only": true
+  }
+ ],
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "report": true,
+   "export": true,
+   "print": true,
+   "delete": true
+  },
+  {
+   "role": "Premium Notes Centre Premium Notes User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Premium Notes Centre Premium Notes Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Premium Notes Centre Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Premium Notes Centre Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "name": "Occupational Therapy Session",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "session_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Session Details"
+  },
+  {
+   "fieldname": "session_section",
+   "fieldtype": "Section Break",
+   "label": "Session Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "session_date",
+   "fieldtype": "Date",
+   "label": "Session Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "session_number",
+   "fieldtype": "Int",
+   "label": "Session Number",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "total_sessions_planned",
+   "fieldtype": "Int",
+   "label": "Total Sessions Planned"
+  },
+  {
+   "fieldname": "session_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Scheduled",
+    "Completed",
+    "Cancelled",
+    "No Show"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "condition_tab",
+   "fieldtype": "Tab Break",
+   "label": "Condition"
+  },
+  {
+   "fieldname": "condition_section",
+   "fieldtype": "Section Break",
+   "label": "Condition Details"
+  },
+  {
+   "fieldname": "diagnosis",
+   "fieldtype": "Link",
+   "label": "Diagnosis",
+   "options": "Clinical Diagnosis"
+  },
+  {
+   "fieldname": "condition_treated",
+   "fieldtype": "Data",
+   "label": "Condition Treated",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "functional_limitation",
+   "fieldtype": "Text",
+   "label": "Functional Limitation"
+  },
+  {
+   "fieldname": "treatment_goal",
+   "fieldtype": "Text",
+   "label": "Treatment Goal"
+  },
+  {
+   "fieldname": "assessment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Assessment"
+  },
+  {
+   "fieldname": "assessment_section",
+   "fieldtype": "Section Break",
+   "label": "Functional Assessment"
+  },
+  {
+   "fieldname": "adl_assessment",
+   "fieldtype": "Text",
+   "label": "ADL Assessment (Activities of Daily Living)"
+  },
+  {
+   "fieldname": "iadl_assessment",
+   "fieldtype": "Text",
+   "label": "IADL Assessment (Instrumental ADL)"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cognitive_assessment",
+   "fieldtype": "Text",
+   "label": "Cognitive Assessment"
+  },
+  {
+   "fieldname": "sensory_assessment",
+   "fieldtype": "Text",
+   "label": "Sensory Assessment"
+  },
+  {
+   "fieldname": "treatment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Treatment"
+  },
+  {
+   "fieldname": "treatment_section",
+   "fieldtype": "Section Break",
+   "label": "Treatment Provided"
+  },
+  {
+   "fieldname": "treatment_plan",
+   "fieldtype": "Text",
+   "label": "Treatment Plan"
+  },
+  {
+   "fieldname": "interventions_performed",
+   "fieldtype": "Text",
+   "label": "Interventions Performed",
+   "required": true
+  },
+  {
+   "fieldname": "activities_tab",
+   "fieldtype": "Tab Break",
+   "label": "Activities"
+  },
+  {
+   "fieldname": "activities_section",
+   "fieldtype": "Section Break",
+   "label": "Therapeutic Activities"
+  },
+  {
+   "fieldname": "therapeutic_activities",
+   "fieldtype": "Text",
+   "label": "Therapeutic Activities"
+  },
+  {
+   "fieldname": "fine_motor_activities",
+   "fieldtype": "Text",
+   "label": "Fine Motor Activities"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gross_motor_activities",
+   "fieldtype": "Text",
+   "label": "Gross Motor Activities"
+  },
+  {
+   "fieldname": "cognitive_activities",
+   "fieldtype": "Text",
+   "label": "Cognitive Activities"
+  },
+  {
+   "fieldname": "adaptive_equipment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Adaptive Equipment"
+  },
+  {
+   "fieldname": "equipment_section",
+   "fieldtype": "Section Break",
+   "label": "Adaptive Equipment"
+  },
+  {
+   "fieldname": "adaptive_equipment_recommended",
+   "fieldtype": "Text",
+   "label": "Adaptive Equipment Recommended"
+  },
+  {
+   "fieldname": "equipment_training",
+   "fieldtype": "Text",
+   "label": "Equipment Training Provided"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "environmental_modifications",
+   "fieldtype": "Text",
+   "label": "Environmental Modifications"
+  },
+  {
+   "fieldname": "progress_tab",
+   "fieldtype": "Tab Break",
+   "label": "Progress"
+  },
+  {
+   "fieldname": "progress_section",
+   "fieldtype": "Section Break",
+   "label": "Session Progress"
+  },
+  {
+   "fieldname": "functional_progress",
+   "fieldtype": "Text",
+   "label": "Functional Progress"
+  },
+  {
+   "fieldname": "patient_response",
+   "fieldtype": "Select",
+   "label": "Patient Response",
+   "options": [
+    "Excellent",
+    "Good",
+    "Fair",
+    "Poor"
+   ]
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "goal_achievement",
+   "fieldtype": "Select",
+   "label": "Goal Achievement",
+   "options": [
+    "Goal Met",
+    "Significant Progress",
+    "Moderate Progress",
+    "Minimal Progress",
+    "No Progress"
+   ]
+  },
+  {
+   "fieldname": "progress_notes",
+   "fieldtype": "Text",
+   "label": "Progress Notes"
+  },
+  {
+   "fieldname": "home_program_tab",
+   "fieldtype": "Tab Break",
+   "label": "Home Program"
+  },
+  {
+   "fieldname": "home_section",
+   "fieldtype": "Section Break",
+   "label": "Home Activities & Training"
+  },
+  {
+   "fieldname": "home_activities",
+   "fieldtype": "Text",
+   "label": "Home Activities"
+  },
+  {
+   "fieldname": "caregiver_training",
+   "fieldtype": "Text",
+   "label": "Caregiver Training"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "safety_recommendations",
+   "fieldtype": "Text",
+   "label": "Safety Recommendations"
+  },
+  {
+   "fieldname": "next_session_plan",
+   "fieldtype": "Text",
+   "label": "Next Session Plan"
+  },
+  {
+   "fieldname": "staff_tab",
+   "fieldtype": "Tab Break",
+   "label": "Staff"
+  },
+  {
+   "fieldname": "staff_section",
+   "fieldtype": "Section Break",
+   "label": "Staff Information"
+  },
+  {
+   "fieldname": "occupational_therapist",
+   "fieldtype": "Link",
+   "label": "Occupational Therapist",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "supervising_therapist",
+   "fieldtype": "Link",
+   "label": "Supervising Therapist",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Session Notes"
+  },
+  {
+   "fieldname": "session_notes",
+   "fieldtype": "Text",
+   "label": "Session Notes"
+  },
+  {
+   "fieldname": "next_session_date",
+   "fieldtype": "Date",
+   "label": "Next Scheduled Session"
+  }
+ ],
+ "autoname": "series:OT-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Specialty & Remote Care Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Specialty & Remote Care Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Specialty & Remote Care Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

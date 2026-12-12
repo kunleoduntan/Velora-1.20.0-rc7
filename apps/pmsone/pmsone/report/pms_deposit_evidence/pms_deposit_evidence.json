@@ -1,0 +1,14 @@
+{
+  "name": "PMS Deposit Evidence",
+  "module": "PMSOne",
+  "type": "script",
+  "ref_doctype": "PMS Guest Deposit",
+  "filters": [
+    {
+      "fieldname": "property",
+      "fieldtype": "Link",
+      "options": "Hospitality Property",
+      "required": true
+    }
+  ]
+}

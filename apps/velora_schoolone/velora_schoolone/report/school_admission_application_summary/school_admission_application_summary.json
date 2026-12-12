@@ -1,0 +1,53 @@
+{
+  "name": "School Admission Application Summary",
+  "module": "SchoolOne",
+  "type": "summary",
+  "ref_doctype": "Admission Application",
+  "roles": [
+    "SchoolOne Administrator"
+  ],
+  "group_by": [
+    "applying_for_grade",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records"
+    }
+  ],
+  "filters": [
+    {
+      "fieldname": "school",
+      "fieldtype": "Link",
+      "options": "School",
+      "required": true
+    },
+    {
+      "fieldname": "academic_session",
+      "fieldtype": "Link",
+      "options": "Academic Session",
+      "required": false
+    },
+    {
+      "fieldname": "from_date",
+      "fieldtype": "Date",
+      "field": "application_date",
+      "op": ">="
+    },
+    {
+      "fieldname": "to_date",
+      "fieldtype": "Date",
+      "field": "application_date",
+      "op": "<="
+    },
+    {
+      "fieldname": "campus",
+      "fieldtype": "Link",
+      "options": "Campus",
+      "required": false,
+      "field": "campus_preference"
+    }
+  ],
+  "description": ""
+}

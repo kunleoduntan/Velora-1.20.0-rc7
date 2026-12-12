@@ -1,0 +1,53 @@
+{
+  "name": "Admission Procedure",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "procedure",
+      "fieldtype": "Link",
+      "label": "Procedure",
+      "options": "Medical Procedure",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "procedure_name",
+      "fieldtype": "Data",
+      "label": "Procedure Name",
+      "read_only": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "date_time",
+      "fieldtype": "Datetime",
+      "label": "Date & Time",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "performed_by",
+      "fieldtype": "Link",
+      "label": "Performed By",
+      "options": "Healthcare Practitioner"
+    },
+    {
+      "fieldname": "outcome",
+      "fieldtype": "Select",
+      "label": "Outcome",
+      "options": [
+        "Successful",
+        "Partial",
+        "Failed",
+        "Complicated"
+      ]
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

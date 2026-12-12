@@ -1,0 +1,20 @@
+{
+  "name": "Reinsurance Estimate Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Reinsurance Cession Estimate",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "currency",
+    "processing_status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Scenarios",
+      "alias": "scenario_count"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+ "name": "Sample Type",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "sample_type_name",
+   "fieldtype": "Data",
+   "label": "Sample Type Name",
+   "required": true,
+   "unique": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "sample_category",
+   "fieldtype": "Select",
+   "label": "Sample Category",
+   "options": [
+    "Blood",
+    "Urine",
+    "Stool",
+    "Tissue",
+    "Body Fluid",
+    "Swab",
+    "Other"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "collection_method",
+   "fieldtype": "Data",
+   "label": "Collection Method"
+  },
+  {
+   "fieldname": "container_type",
+   "fieldtype": "Data",
+   "label": "Container Type"
+  },
+  {
+   "fieldname": "storage_temperature",
+   "fieldtype": "Select",
+   "label": "Storage Temperature",
+   "options": [
+    "Room Temperature",
+    "Refrigerated (2-8°C)",
+    "Frozen (-20°C)",
+    "Deep Frozen (-80°C)"
+   ]
+  },
+  {
+   "fieldname": "stability_duration",
+   "fieldtype": "Data",
+   "label": "Stability Duration"
+  },
+  {
+   "fieldname": "special_handling",
+   "fieldtype": "Text",
+   "label": "Special Handling Instructions"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Is Active",
+   "default": 0
+  }
+ ],
+ "autoname": "field:sample_type_name",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Midwife",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Laboratory Setup Reference User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Laboratory Setup Reference Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Laboratory Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Laboratory Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ]
+}

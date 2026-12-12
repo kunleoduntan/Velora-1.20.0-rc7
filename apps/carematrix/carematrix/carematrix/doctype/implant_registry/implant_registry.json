@@ -1,0 +1,677 @@
+{
+ "name": "Implant Registry",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "registry_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Registry Details"
+  },
+  {
+   "fieldname": "patient_section",
+   "fieldtype": "Section Break",
+   "label": "Patient Information"
+  },
+  {
+   "fieldname": "patient",
+   "fieldtype": "Link",
+   "label": "Patient",
+   "options": "Healthcare Patient",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_name",
+   "fieldtype": "Data",
+   "label": "Patient Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "patient_age",
+   "fieldtype": "Data",
+   "label": "Age at Implantation",
+   "read_only": true
+  },
+  {
+   "fieldname": "patient_gender",
+   "fieldtype": "Data",
+   "label": "Gender",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "implant_date",
+   "fieldtype": "Date",
+   "label": "Implant Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "registry_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Implanted",
+    "Functioning",
+    "Complications",
+    "Revision Required",
+    "Removed"
+   ],
+   "in_list_view": true
+  },
+  {
+   "fieldname": "implant_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Implant Details"
+  },
+  {
+   "fieldname": "implant_section",
+   "fieldtype": "Section Break",
+   "label": "Implant Information"
+  },
+  {
+   "fieldname": "implant_type",
+   "fieldtype": "Select",
+   "label": "Implant Type",
+   "options": [
+    "Orthopedic Implant",
+    "Cardiac Implant",
+    "Dental Implant",
+    "Breast Implant",
+    "Cochlear Implant",
+    "Intraocular Lens",
+    "Neurostimulator",
+    "Pacemaker",
+    "Defibrillator",
+    "Stent",
+    "Mesh",
+    "Prosthesis",
+    "Other"
+   ],
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "implant_category",
+   "fieldtype": "Select",
+   "label": "Implant Category",
+   "options": [
+    "Joint Replacement",
+    "Spinal Implant",
+    "Trauma Fixation",
+    "Cardiovascular Device",
+    "Neurological Device",
+    "Dental Device",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "medical_supply",
+   "fieldtype": "Data",
+   "label": "Inventory Item",
+   "description": "Optional ERP reference: Inventory Item. Validate in the active backend."
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Data",
+   "label": "Manufacturer",
+   "required": true
+  },
+  {
+   "fieldname": "model_number",
+   "fieldtype": "Data",
+   "label": "Model Number",
+   "required": true
+  },
+  {
+   "fieldname": "serial_number",
+   "fieldtype": "Data",
+   "label": "Serial Number",
+   "unique": true
+  },
+  {
+   "fieldname": "lot_number",
+   "fieldtype": "Data",
+   "label": "Lot Number"
+  },
+  {
+   "fieldname": "specifications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Specifications"
+  },
+  {
+   "fieldname": "specifications_section",
+   "fieldtype": "Section Break",
+   "label": "Implant Specifications"
+  },
+  {
+   "fieldname": "implant_description",
+   "fieldtype": "Text",
+   "label": "Implant Description"
+  },
+  {
+   "fieldname": "size",
+   "fieldtype": "Data",
+   "label": "Size"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "material",
+   "fieldtype": "Data",
+   "label": "Material"
+  },
+  {
+   "fieldname": "specifications",
+   "fieldtype": "Text",
+   "label": "Technical Specifications"
+  },
+  {
+   "fieldname": "surgery_tab",
+   "fieldtype": "Tab Break",
+   "label": "Surgery"
+  },
+  {
+   "fieldname": "surgery_section",
+   "fieldtype": "Section Break",
+   "label": "Surgical Details"
+  },
+  {
+   "fieldname": "surgery",
+   "fieldtype": "Link",
+   "label": "Surgery",
+   "options": "Surgery"
+  },
+  {
+   "fieldname": "procedure",
+   "fieldtype": "Link",
+   "label": "Procedure",
+   "options": "Medical Procedure"
+  },
+  {
+   "fieldname": "surgeon",
+   "fieldtype": "Link",
+   "label": "Surgeon",
+   "options": "Healthcare Practitioner",
+   "required": true
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "operation_theatre",
+   "fieldtype": "Link",
+   "label": "Operation Theatre",
+   "options": "Operation Theatre"
+  },
+  {
+   "fieldname": "surgical_approach",
+   "fieldtype": "Data",
+   "label": "Surgical Approach"
+  },
+  {
+   "fieldname": "implant_location",
+   "fieldtype": "Data",
+   "label": "Implant Location"
+  },
+  {
+   "fieldname": "laterality",
+   "fieldtype": "Select",
+   "label": "Laterality",
+   "options": [
+    "Left",
+    "Right",
+    "Bilateral",
+    "Midline",
+    "Not Applicable"
+   ]
+  },
+  {
+   "fieldname": "anatomical_location_tab",
+   "fieldtype": "Tab Break",
+   "label": "Anatomical Location"
+  },
+  {
+   "fieldname": "anatomical_section",
+   "fieldtype": "Section Break",
+   "label": "Anatomical Details"
+  },
+  {
+   "fieldname": "body_site",
+   "fieldtype": "Data",
+   "label": "Body Site"
+  },
+  {
+   "fieldname": "anatomical_description",
+   "fieldtype": "Text",
+   "label": "Anatomical Description"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "implant_position",
+   "fieldtype": "Data",
+   "label": "Implant Position"
+  },
+  {
+   "fieldname": "fixation_method",
+   "fieldtype": "Select",
+   "label": "Fixation Method",
+   "options": [
+    "Cemented",
+    "Press-fit",
+    "Screw Fixation",
+    "Wire Fixation",
+    "Adhesive",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "tracking_tab",
+   "fieldtype": "Tab Break",
+   "label": "Tracking"
+  },
+  {
+   "fieldname": "tracking_section",
+   "fieldtype": "Section Break",
+   "label": "Tracking Information"
+  },
+  {
+   "fieldname": "udi_code",
+   "fieldtype": "Data",
+   "label": "UDI Code (Unique Device Identifier)"
+  },
+  {
+   "fieldname": "batch_number",
+   "fieldtype": "Data",
+   "label": "Batch Number"
+  },
+  {
+   "fieldname": "expiry_date",
+   "fieldtype": "Date",
+   "label": "Expiry Date"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "erp_stock_entry",
+   "fieldtype": "Data",
+   "label": "ERPNext Stock Entry",
+   "description": "Optional ERP reference: Stock Entry. Validate in the active backend."
+  },
+  {
+   "fieldname": "erp_batch",
+   "fieldtype": "Data",
+   "label": "ERPNext Batch",
+   "description": "Optional ERP reference: Batch. Validate in the active backend."
+  },
+  {
+   "fieldname": "cost_tab",
+   "fieldtype": "Tab Break",
+   "label": "Cost"
+  },
+  {
+   "fieldname": "cost_section",
+   "fieldtype": "Section Break",
+   "label": "Cost Information"
+  },
+  {
+   "fieldname": "implant_cost",
+   "fieldtype": "Currency",
+   "label": "Implant Cost"
+  },
+  {
+   "fieldname": "surgical_cost",
+   "fieldtype": "Currency",
+   "label": "Surgical Cost"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_cost",
+   "fieldtype": "Currency",
+   "label": "Total Cost",
+   "read_only": true
+  },
+  {
+   "fieldname": "insurance_covered",
+   "fieldtype": "Check",
+   "label": "Insurance Covered",
+   "default": 0
+  },
+  {
+   "fieldname": "insurance_claim",
+   "fieldtype": "Link",
+   "label": "Insurance Claim",
+   "options": "Insurance Claim"
+  },
+  {
+   "fieldname": "regulatory_tab",
+   "fieldtype": "Tab Break",
+   "label": "Regulatory"
+  },
+  {
+   "fieldname": "regulatory_section",
+   "fieldtype": "Section Break",
+   "label": "Regulatory Compliance"
+  },
+  {
+   "fieldname": "fda_approved",
+   "fieldtype": "Check",
+   "label": "FDA Approved",
+   "default": 0
+  },
+  {
+   "fieldname": "fda_device_number",
+   "fieldtype": "Data",
+   "label": "FDA Device Number"
+  },
+  {
+   "fieldname": "ce_marked",
+   "fieldtype": "Check",
+   "label": "CE Marked",
+   "default": 0
+  },
+  {
+   "fieldname": "column_break_8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "recall_status",
+   "fieldtype": "Select",
+   "label": "Recall Status",
+   "options": [
+    "No Recall",
+    "Voluntary Recall",
+    "Mandatory Recall"
+   ]
+  },
+  {
+   "fieldname": "recall_date",
+   "fieldtype": "Date",
+   "label": "Recall Date"
+  },
+  {
+   "fieldname": "recall_reason",
+   "fieldtype": "Text",
+   "label": "Recall Reason"
+  },
+  {
+   "fieldname": "follow_up_tab",
+   "fieldtype": "Tab Break",
+   "label": "Follow-up"
+  },
+  {
+   "fieldname": "follow_up_section",
+   "fieldtype": "Section Break",
+   "label": "Follow-up Schedule"
+  },
+  {
+   "fieldname": "follow_up_required",
+   "fieldtype": "Check",
+   "label": "Follow-up Required",
+   "default": 0
+  },
+  {
+   "fieldname": "next_follow_up_date",
+   "fieldtype": "Date",
+   "label": "Next Follow-up Date"
+  },
+  {
+   "fieldname": "follow_up_frequency",
+   "fieldtype": "Select",
+   "label": "Follow-up Frequency",
+   "options": [
+    "1 Month",
+    "3 Months",
+    "6 Months",
+    "Annually",
+    "As Needed"
+   ]
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "imaging_required",
+   "fieldtype": "Check",
+   "label": "Imaging Required",
+   "default": 0
+  },
+  {
+   "fieldname": "last_imaging_date",
+   "fieldtype": "Date",
+   "label": "Last Imaging Date"
+  },
+  {
+   "fieldname": "complications_tab",
+   "fieldtype": "Tab Break",
+   "label": "Complications"
+  },
+  {
+   "fieldname": "complications_section",
+   "fieldtype": "Section Break",
+   "label": "Complications & Adverse Events"
+  },
+  {
+   "fieldname": "complications_occurred",
+   "fieldtype": "Check",
+   "label": "Complications Occurred",
+   "default": 0
+  },
+  {
+   "fieldname": "complication_details",
+   "fieldtype": "Text",
+   "label": "Complication Details"
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "revision_required",
+   "fieldtype": "Check",
+   "label": "Revision Required",
+   "default": 0
+  },
+  {
+   "fieldname": "revision_date",
+   "fieldtype": "Date",
+   "label": "Revision Date"
+  },
+  {
+   "fieldname": "removal_tab",
+   "fieldtype": "Tab Break",
+   "label": "Removal"
+  },
+  {
+   "fieldname": "removal_section",
+   "fieldtype": "Section Break",
+   "label": "Implant Removal"
+  },
+  {
+   "fieldname": "implant_removed",
+   "fieldtype": "Check",
+   "label": "Implant Removed",
+   "default": 0
+  },
+  {
+   "fieldname": "removal_date",
+   "fieldtype": "Date",
+   "label": "Removal Date"
+  },
+  {
+   "fieldname": "removal_reason",
+   "fieldtype": "Select",
+   "label": "Removal Reason",
+   "options": [
+    "Infection",
+    "Mechanical Failure",
+    "Loosening",
+    "Patient Request",
+    "End of Life",
+    "Complications",
+    "Other"
+   ]
+  },
+  {
+   "fieldname": "column_break_11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "removed_by",
+   "fieldtype": "Link",
+   "label": "Removed By",
+   "options": "Healthcare Practitioner"
+  },
+  {
+   "fieldname": "explant_analysis",
+   "fieldtype": "Text",
+   "label": "Explant Analysis"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Notes"
+  },
+  {
+   "fieldname": "implant_notes",
+   "fieldtype": "Text",
+   "label": "Implant Notes"
+  },
+  {
+   "fieldname": "clinical_outcomes",
+   "fieldtype": "Text",
+   "label": "Clinical Outcomes"
+  }
+ ],
+ "autoname": "series:IMPL-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Theatre Staff",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Theatre & Surgery Records User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Theatre & Surgery Records Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Theatre & Surgery Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Theatre & Surgery Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "patient_name"
+}

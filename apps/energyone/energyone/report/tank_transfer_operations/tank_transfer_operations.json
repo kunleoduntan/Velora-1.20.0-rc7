@@ -1,0 +1,22 @@
+{
+  "name": "Tank Transfer Operations",
+  "module": "EnergyOne",
+  "type": "summary",
+  "ref_doctype": "Tank Transfer Operation",
+  "description": "Tank Transfer Operations \u2014 operational measurement reporting only.",
+  "group_by": [
+    "operational_facility",
+    "status"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Transfer Operations"
+    },
+    {
+      "fn": "sum",
+      "field": "measured_volume",
+      "label": "Transferred Volume"
+    }
+  ]
+}

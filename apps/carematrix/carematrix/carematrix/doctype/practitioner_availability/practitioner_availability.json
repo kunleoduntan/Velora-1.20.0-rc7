@@ -1,0 +1,380 @@
+{
+ "name": "Practitioner Availability",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "availability_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Availability Details"
+  },
+  {
+   "fieldname": "availability_section",
+   "fieldtype": "Section Break",
+   "label": "Availability Information"
+  },
+  {
+   "fieldname": "practitioner",
+   "fieldtype": "Link",
+   "label": "Practitioner",
+   "options": "Healthcare Practitioner",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "practitioner_name",
+   "fieldtype": "Data",
+   "label": "Practitioner Name",
+   "read_only": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "label": "Department",
+   "options": "Medical Department"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "availability_date",
+   "fieldtype": "Date",
+   "label": "Availability Date",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "availability_status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": [
+    "Available",
+    "Partially Available",
+    "Unavailable",
+    "On Leave",
+    "Emergency Only"
+   ],
+   "in_list_view": true,
+   "in_standard_filter": true,
+   "description": "Available / Partially Available are worked out from the bookings; set Unavailable, On Leave or Emergency Only yourself"
+  },
+  {
+   "fieldname": "availability_type",
+   "fieldtype": "Select",
+   "label": "Availability Type",
+   "options": [
+    "Regular",
+    "Extended Hours",
+    "On-Call",
+    "Emergency",
+    "Special Clinic"
+   ]
+  },
+  {
+   "fieldname": "time_slots_tab",
+   "fieldtype": "Tab Break",
+   "label": "Time Slots"
+  },
+  {
+   "fieldname": "slots_section",
+   "fieldtype": "Section Break",
+   "label": "Time Slot Details"
+  },
+  {
+   "fieldname": "from_time",
+   "fieldtype": "Data",
+   "label": "From Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "to_time",
+   "fieldtype": "Data",
+   "label": "To Time",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "total_slots",
+   "fieldtype": "Int",
+   "label": "Total Slots",
+   "read_only": true
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "available_slots",
+   "fieldtype": "Int",
+   "label": "Available Slots",
+   "read_only": true
+  },
+  {
+   "fieldname": "booked_slots",
+   "fieldtype": "Int",
+   "label": "Booked Slots",
+   "read_only": true
+  },
+  {
+   "fieldname": "blocked_slots",
+   "fieldtype": "Int",
+   "label": "Blocked Slots",
+   "read_only": true
+  },
+  {
+   "fieldname": "service_tab",
+   "fieldtype": "Tab Break",
+   "label": "Service Details"
+  },
+  {
+   "fieldname": "service_section",
+   "fieldtype": "Section Break",
+   "label": "Service Information"
+  },
+  {
+   "fieldname": "service_unit",
+   "fieldtype": "Link",
+   "label": "Service Unit",
+   "options": "Healthcare Service Unit"
+  },
+  {
+   "fieldname": "consultation_type",
+   "fieldtype": "Select",
+   "label": "Consultation Type",
+   "options": [
+    "New Patient",
+    "Follow-up",
+    "Both"
+   ]
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "consultation_mode",
+   "fieldtype": "Select",
+   "label": "Consultation Mode",
+   "options": [
+    "In-Person",
+    "Telehealth",
+    "Home Visit",
+    "All"
+   ]
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "label": "Location"
+  },
+  {
+   "fieldname": "restrictions_tab",
+   "fieldtype": "Tab Break",
+   "label": "Restrictions"
+  },
+  {
+   "fieldname": "restrictions_section",
+   "fieldtype": "Section Break",
+   "label": "Availability Restrictions"
+  },
+  {
+   "fieldname": "patient_type_restrictions",
+   "fieldtype": "Select",
+   "label": "Patient Type",
+   "options": [
+    "All Patients",
+    "New Patients Only",
+    "Existing Patients Only",
+    "Referral Only"
+   ]
+  },
+  {
+   "fieldname": "age_restrictions",
+   "fieldtype": "Data",
+   "label": "Age Restrictions"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gender_restrictions",
+   "fieldtype": "Select",
+   "label": "Gender Restrictions",
+   "options": [
+    "All",
+    "Male Only",
+    "Female Only"
+   ]
+  },
+  {
+   "fieldname": "insurance_restrictions",
+   "fieldtype": "Text",
+   "label": "Insurance Restrictions"
+  },
+  {
+   "fieldname": "notes_tab",
+   "fieldtype": "Tab Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "notes_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "availability_notes",
+   "fieldtype": "Text",
+   "label": "Availability Notes"
+  },
+  {
+   "fieldname": "special_instructions",
+   "fieldtype": "Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "appointment_duration",
+   "fieldtype": "Int",
+   "label": "Appointment Duration (min)"
+  },
+  {
+   "fieldname": "total_duration_minutes",
+   "fieldtype": "Int",
+   "label": "Window (min)",
+   "read_only": true
+  },
+  {
+   "fieldname": "block_reason",
+   "fieldtype": "Text",
+   "label": "Reason (when unavailable)",
+   "depends_on": "eval:[\"Unavailable\",\"On Leave\"].includes(doc.availability_status)"
+  },
+  {
+   "fieldname": "overview_panels_section",
+   "fieldtype": "Section Break",
+   "label": "Overview"
+  }
+ ],
+ "autoname": "series:AVL-.#####",
+ "track_changes": true,
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Receptionist",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Doctor",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Nurse",
+   "read": true,
+   "write": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Records Officer",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Consultant",
+   "read": true,
+   "write": true,
+   "create": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Front Desk Clinic Schedules User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Front Desk Clinic Schedules Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  },
+  {
+   "role": "Front Desk Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Front Desk Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true
+  }
+ ],
+ "title_field": "practitioner_name"
+}

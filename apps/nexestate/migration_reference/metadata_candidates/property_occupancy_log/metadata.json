@@ -1,0 +1,43 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "creation": "2026-08-27 00:00:00.000000",
+  "doctype": "DocType",
+  "module": "NexEstate",
+  "name": "Property Occupancy Log",
+  "editable_grid": 1,
+  "fields": [
+    {
+      "fieldname": "occupant_name",
+      "label": "Occupant",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "occupant_type",
+      "label": "Type",
+      "fieldtype": "Select",
+      "options": "Owner\nTenant"
+    },
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date"
+    }
+  ],
+  "index_web_pages_for_search": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "is_submittable": 0,
+  "links": [],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "states": []
+}

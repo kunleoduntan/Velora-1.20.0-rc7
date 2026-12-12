@@ -1,0 +1,741 @@
+{
+  "names": {
+    "NexEstate Settings": "NexEstate Settings",
+    "Facility": "NexEstate Facility",
+    "Delivery Authorization": "Delivery Authorization",
+    "Estate Role Profile": "Estate Role Profile",
+    "Poll Response": "Poll Response",
+    "Gas Refill Log": "Gas Refill Log",
+    "Estate Street": "Estate Street",
+    "Property": "Property",
+    "Legal Notice": "Legal Notice",
+    "Purchase Agreement": "Purchase Agreement",
+    "Property Classification": "Property Classification",
+    "Rent Escalation Rule": "Rent Escalation Rule",
+    "Preventive Maintenance Schedule": "Preventive Maintenance Schedule",
+    "Owner Statement": "Owner Statement",
+    "Property Buyer": "Property Buyer",
+    "Tenant": "Tenant",
+    "Service Charge Category": "Service Charge Category",
+    "Property Offer Letter": "Property Offer Letter",
+    "Insurance Claim": "NexEstate Insurance Claim",
+    "Security Incident": "NexEstate Security Incident",
+    "Vehicle Access Log": "Vehicle Access Log",
+    "Landlord Statement": "Landlord Statement",
+    "Maintenance Failure Prediction": "Maintenance Failure Prediction",
+    "Lead Source": "Lead Source",
+    "Sales Commission Structure": "Sales Commission Structure",
+    "Estate Expenditure": "Estate Expenditure",
+    "Emergency Incident": "Emergency Incident",
+    "Property Reservation": "Property Reservation",
+    "Property Document": "Property Document",
+    "Facility Asset Link": "Facility Asset Link",
+    "Legal Case": "Legal Case",
+    "Service Charge Invoice": "Service Charge Invoice",
+    "Visitor Pass": "Visitor Pass",
+    "Smart Meter Reading Log": "Smart Meter Reading Log",
+    "Move Out Damage Item": "Move Out Damage Item",
+    "Lease Renewal": "Lease Renewal",
+    "Cash Flow Forecast": "Cash Flow Forecast",
+    "Installment Schedule": "Installment Schedule",
+    "Lease Agreement": "Lease Agreement",
+    "Rent Schedule": "Rent Schedule",
+    "Facility Booking Type": "Facility Booking Type",
+    "Property Lead": "Property Lead",
+    "Collection Reminder Log": "Collection Reminder Log",
+    "Work Order Material": "Work Order Material",
+    "Estate Floor": "Estate Floor",
+    "Estate Poll": "Estate Poll",
+    "Landlord Settlement": "Landlord Settlement",
+    "Estate Payment Plan": "Estate Payment Plan",
+    "Gate Log": "Gate Log",
+    "Smart Alert Log": "Smart Alert Log",
+    "Property Ownership Log": "Property Ownership Log",
+    "Estate Announcement": "Estate Announcement",
+    "Inspection Checklist Template Item": "Inspection Checklist Template Item",
+    "Utility Tariff": "Utility Tariff",
+    "Access Card": "NexEstate Access Card",
+    "Estate Building": "Estate Building",
+    "Debt Collection Case": "Debt Collection Case",
+    "Estate Phase Link": "Estate Phase Link",
+    "Utility Type": "Utility Type",
+    "Maintenance Request": "NexEstate Maintenance Request",
+    "Property Inspection": "Property Inspection",
+    "Facility Booking": "Facility Booking",
+    "Service Charge Budget Item": "Service Charge Budget Item",
+    "Estate": "Estate",
+    "Smart Alert Rule": "Smart Alert Rule",
+    "IoT Device": "IoT Device",
+    "Security Deposit": "Security Deposit",
+    "Estate Budget": "Estate Budget",
+    "Utility Meter": "Utility Meter",
+    "Utility Tariff Band": "Utility Tariff Band",
+    "Visitor": "NexEstate Visitor",
+    "Landlord": "Landlord",
+    "Service Charge Allocation Rule": "Service Charge Allocation Rule",
+    "Estate Phase": "Estate Phase",
+    "Landlord Statement Detail": "Landlord Statement Detail",
+    "Work Order": "Work Order",
+    "Property Type": "Property Type",
+    "Estate Zone": "Estate Zone",
+    "Move In Inventory Item": "Move In Inventory Item",
+    "Meter Reading": "NexEstate Meter Reading",
+    "Tenant Guarantor": "Tenant Guarantor",
+    "Utility Bill": "Utility Bill",
+    "Inspection Checklist Template": "Inspection Checklist Template",
+    "Property Valuation": "Property Valuation",
+    "Rent Invoice": "Rent Invoice",
+    "Complaint": "Complaint",
+    "Insurance Policy": "Insurance Policy",
+    "Sales Agreement": "Sales Agreement",
+    "AI Assistant Query Log": "AI Assistant Query Log",
+    "Property Inspection Item": "Property Inspection Item",
+    "Gas Tank": "Gas Tank",
+    "Parking Allocation": "Parking Allocation",
+    "Sales Commission Entry": "Sales Commission Entry",
+    "Service Charge Budget": "Service Charge Budget",
+    "AI Prediction Log": "AI Prediction Log",
+    "Communication Log": "Communication Log",
+    "Buyer KYC Document": "Buyer KYC Document",
+    "Move In Checklist": "Move In Checklist",
+    "Property Quotation": "Property Quotation",
+    "Tenant Reference Check": "Tenant Reference Check",
+    "Estate Event": "Estate Event",
+    "Property Occupancy Log": "Property Occupancy Log",
+    "Rent Restructuring Request": "Rent Restructuring Request",
+    "Move Out Checklist": "Move Out Checklist",
+    "Vehicle": "NexEstate Vehicle",
+    "Poll Option": "Poll Option",
+    "Rent Waiver": "Rent Waiver",
+    "Complaint Category": "Complaint Category",
+    "Property Allocation": "Property Allocation",
+    "Rent Price Prediction": "Rent Price Prediction",
+    "Tenant Application": "Tenant Application"
+  },
+  "field_changes": [
+    [
+      "Access Card",
+      "holder",
+      "staged Dynamic Link"
+    ],
+    [
+      "AI Assistant Query Log",
+      "asked_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "AI Assistant Query Log",
+      "response_text",
+      "staged Small Text"
+    ],
+    [
+      "AI Prediction Log",
+      "reference_doctype",
+      "external reference staged as Data: DocType"
+    ],
+    [
+      "AI Prediction Log",
+      "reference_name",
+      "staged Dynamic Link"
+    ],
+    [
+      "AI Prediction Log",
+      "created_by_user",
+      "external reference staged as Data: User"
+    ],
+    [
+      "AI Prediction Log",
+      "input_summary",
+      "staged Small Text"
+    ],
+    [
+      "AI Prediction Log",
+      "output_summary",
+      "staged Small Text"
+    ],
+    [
+      "Buyer KYC Document",
+      "attachment",
+      "staged Attach"
+    ],
+    [
+      "Cash Flow Forecast",
+      "basis",
+      "staged Small Text"
+    ],
+    [
+      "Collection Reminder Log",
+      "sent_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Collection Reminder Log",
+      "message_summary",
+      "staged Small Text"
+    ],
+    [
+      "Communication Log",
+      "reference_doctype",
+      "external reference staged as Data: DocType"
+    ],
+    [
+      "Communication Log",
+      "reference_name",
+      "staged Dynamic Link"
+    ],
+    [
+      "Communication Log",
+      "sent_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Communication Log",
+      "message",
+      "staged Small Text"
+    ],
+    [
+      "Complaint",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Complaint",
+      "resolution_notes",
+      "staged Small Text"
+    ],
+    [
+      "Debt Collection Case",
+      "source_name",
+      "staged Dynamic Link"
+    ],
+    [
+      "Debt Collection Case",
+      "debtor",
+      "staged Dynamic Link"
+    ],
+    [
+      "Emergency Incident",
+      "reported_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Emergency Incident",
+      "response_notes",
+      "staged Small Text"
+    ],
+    [
+      "Estate",
+      "address_line",
+      "staged Small Text"
+    ],
+    [
+      "Estate",
+      "country",
+      "external reference staged as Data: Country"
+    ],
+    [
+      "Estate",
+      "estate_manager",
+      "external reference staged as Data: Employee"
+    ],
+    [
+      "Estate",
+      "holding_company",
+      "external reference staged as Data: Company"
+    ],
+    [
+      "Estate Announcement",
+      "message",
+      "staged Small Text"
+    ],
+    [
+      "Estate Event",
+      "start_time",
+      "staged Time"
+    ],
+    [
+      "Estate Event",
+      "end_time",
+      "staged Time"
+    ],
+    [
+      "Estate Event",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Estate Expenditure",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Estate Expenditure",
+      "supplier",
+      "external reference staged as Data: Supplier"
+    ],
+    [
+      "Estate Expenditure",
+      "purchase_invoice",
+      "external reference staged as Data: Purchase Invoice"
+    ],
+    [
+      "Estate Role Profile",
+      "user",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Facility Asset Link",
+      "asset",
+      "external reference staged as Data: Asset"
+    ],
+    [
+      "Facility Booking",
+      "booked_by",
+      "staged Dynamic Link"
+    ],
+    [
+      "Facility Booking",
+      "start_time",
+      "staged Time"
+    ],
+    [
+      "Facility Booking",
+      "end_time",
+      "staged Time"
+    ],
+    [
+      "Facility Booking",
+      "cancellation_reason",
+      "staged Small Text"
+    ],
+    [
+      "Facility Booking Type",
+      "available_from_time",
+      "staged Time"
+    ],
+    [
+      "Facility Booking Type",
+      "available_to_time",
+      "staged Time"
+    ],
+    [
+      "Gas Refill Log",
+      "supplier",
+      "external reference staged as Data: Supplier"
+    ],
+    [
+      "Gate Log",
+      "reference_name",
+      "staged Dynamic Link"
+    ],
+    [
+      "Gate Log",
+      "logged_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Gate Log",
+      "remarks",
+      "staged Small Text"
+    ],
+    [
+      "Installment Schedule",
+      "sales_invoice",
+      "external reference staged as Data: Sales Invoice"
+    ],
+    [
+      "Landlord",
+      "portal_user",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Landlord",
+      "address",
+      "staged Small Text"
+    ],
+    [
+      "Landlord",
+      "management_fee_percent",
+      "staged Percent"
+    ],
+    [
+      "Landlord",
+      "agency_commission_percent",
+      "staged Percent"
+    ],
+    [
+      "Landlord Statement",
+      "statement_pdf",
+      "staged Attach"
+    ],
+    [
+      "Lease Renewal",
+      "escalation_applied_percent",
+      "staged Percent"
+    ],
+    [
+      "Legal Case",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Legal Case",
+      "outcome_notes",
+      "staged Small Text"
+    ],
+    [
+      "Legal Notice",
+      "notice_document",
+      "staged Attach"
+    ],
+    [
+      "Maintenance Failure Prediction",
+      "basis",
+      "staged Small Text"
+    ],
+    [
+      "Maintenance Request",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Maintenance Request",
+      "photo",
+      "staged Attach Image"
+    ],
+    [
+      "Move In Checklist",
+      "inspected_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Move In Checklist",
+      "inspection_notes",
+      "staged Small Text"
+    ],
+    [
+      "Move In Checklist",
+      "tenant_signature",
+      "staged Signature"
+    ],
+    [
+      "Move Out Checklist",
+      "inspected_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Move Out Checklist",
+      "inspection_notes",
+      "staged Small Text"
+    ],
+    [
+      "NexEstate Settings",
+      "default_country",
+      "external reference staged as Data: Country"
+    ],
+    [
+      "Owner Statement",
+      "collection_note",
+      "staged Small Text"
+    ],
+    [
+      "Estate Payment Plan",
+      "down_payment_percent",
+      "staged Percent"
+    ],
+    [
+      "Estate Payment Plan",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Poll Response",
+      "respondent",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Preventive Maintenance Schedule",
+      "assigned_to",
+      "external reference staged as Data: Employee"
+    ],
+    [
+      "Property",
+      "property_photo",
+      "staged Attach Image"
+    ],
+    [
+      "Property",
+      "floor_plan",
+      "staged Attach"
+    ],
+    [
+      "Property",
+      "current_owner",
+      "staged Dynamic Link"
+    ],
+    [
+      "Property Allocation",
+      "allocation_certificate",
+      "staged Attach"
+    ],
+    [
+      "Property Buyer",
+      "portal_user",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Property Buyer",
+      "address",
+      "staged Small Text"
+    ],
+    [
+      "Property Classification",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Property Document",
+      "attachment",
+      "staged Attach"
+    ],
+    [
+      "Property Inspection",
+      "inspected_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Property Inspection",
+      "signature",
+      "staged Signature"
+    ],
+    [
+      "Property Inspection Item",
+      "photo",
+      "staged Attach Image"
+    ],
+    [
+      "Property Lead",
+      "assigned_to",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Property Lead",
+      "notes",
+      "staged Small Text"
+    ],
+    [
+      "Property Type",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Property Valuation",
+      "remarks",
+      "staged Small Text"
+    ],
+    [
+      "Purchase Agreement",
+      "buyer_signature",
+      "staged Signature"
+    ],
+    [
+      "Rent Escalation Rule",
+      "escalation_percent",
+      "staged Percent"
+    ],
+    [
+      "Rent Invoice",
+      "sales_invoice",
+      "external reference staged as Data: Sales Invoice"
+    ],
+    [
+      "Rent Price Prediction",
+      "basis",
+      "staged Small Text"
+    ],
+    [
+      "Rent Restructuring Request",
+      "reason",
+      "staged Small Text"
+    ],
+    [
+      "Rent Waiver",
+      "approved_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Rent Waiver",
+      "reason",
+      "staged Small Text"
+    ],
+    [
+      "Sales Commission Entry",
+      "agent",
+      "external reference staged as Data: Employee"
+    ],
+    [
+      "Sales Commission Structure",
+      "commission_percent",
+      "staged Percent"
+    ],
+    [
+      "Security Deposit",
+      "forfeiture_reason",
+      "staged Small Text"
+    ],
+    [
+      "Security Incident",
+      "reported_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Security Incident",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Security Incident",
+      "resolution_notes",
+      "staged Small Text"
+    ],
+    [
+      "Service Charge Category",
+      "description",
+      "staged Small Text"
+    ],
+    [
+      "Service Charge Invoice",
+      "sales_invoice",
+      "external reference staged as Data: Sales Invoice"
+    ],
+    [
+      "Smart Alert Log",
+      "message",
+      "staged Small Text"
+    ],
+    [
+      "Smart Alert Log",
+      "resolved_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Smart Alert Rule",
+      "notify_role",
+      "external reference staged as Data: Role"
+    ],
+    [
+      "Tenant",
+      "portal_user",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Tenant Application",
+      "rejection_reason",
+      "staged Small Text"
+    ],
+    [
+      "Tenant Guarantor",
+      "address",
+      "staged Small Text"
+    ],
+    [
+      "Tenant Guarantor",
+      "id_document",
+      "staged Attach"
+    ],
+    [
+      "Tenant Reference Check",
+      "remarks",
+      "staged Small Text"
+    ],
+    [
+      "Tenant Reference Check",
+      "verified_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Utility Bill",
+      "sales_invoice",
+      "external reference staged as Data: Sales Invoice"
+    ],
+    [
+      "Utility Tariff",
+      "tax_percent",
+      "staged Percent"
+    ],
+    [
+      "Vehicle",
+      "owner",
+      "renamed to vehicle_owner"
+    ],
+    [
+      "Vehicle",
+      "owner",
+      "staged Dynamic Link"
+    ],
+    [
+      "Vehicle",
+      "blacklist_reason",
+      "staged Small Text"
+    ],
+    [
+      "Vehicle Access Log",
+      "logged_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Visitor",
+      "id_document",
+      "staged Attach"
+    ],
+    [
+      "Visitor Pass",
+      "approved_by",
+      "external reference staged as Data: User"
+    ],
+    [
+      "Work Order",
+      "technician",
+      "external reference staged as Data: Employee"
+    ],
+    [
+      "Work Order",
+      "warehouse",
+      "external reference staged as Data: Warehouse"
+    ],
+    [
+      "Work Order",
+      "work_notes",
+      "staged Small Text"
+    ],
+    [
+      "Work Order",
+      "stock_entry",
+      "external reference staged as Data: Stock Entry"
+    ],
+    [
+      "Work Order Material",
+      "item_code",
+      "external reference staged as Data: Item"
+    ]
+  ],
+  "active": [
+    "Estate",
+    "Estate Building",
+    "Estate Floor",
+    "Estate Phase",
+    "Estate Street",
+    "Estate Zone",
+    "Property",
+    "Property Classification",
+    "Property Type",
+    "Landlord",
+    "Tenant",
+    "Property Buyer",
+    "Property Lead",
+    "Utility Type",
+    "Complaint Category",
+    "Service Charge Category",
+    "Lead Source"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "name": "Blastocyst Grading",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "embryo_id",
+      "fieldtype": "Data",
+      "label": "Embryo ID",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "day",
+      "fieldtype": "Select",
+      "label": "Day",
+      "options": [
+        "Day 5",
+        "Day 6",
+        "Day 7"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "column_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "expansion_stage",
+      "fieldtype": "Select",
+      "label": "Expansion Stage",
+      "options": [
+        "1 (Early blastocyst)",
+        "2 (Blastocyst)",
+        "3 (Full blastocyst)",
+        "4 (Expanded blastocyst)",
+        "5 (Hatching blastocyst)",
+        "6 (Hatched blastocyst)"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "icm_grade",
+      "fieldtype": "Select",
+      "label": "ICM Grade (Inner Cell Mass)",
+      "options": [
+        "A (Many cells, tightly packed)",
+        "B (Several cells, loosely grouped)",
+        "C (Few cells)"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "te_grade",
+      "fieldtype": "Select",
+      "label": "TE Grade (Trophectoderm)",
+      "options": [
+        "A (Many cells, cohesive epithelium)",
+        "B (Few cells, loose epithelium)",
+        "C (Very few large cells)"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "section_break_2",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "overall_grade",
+      "fieldtype": "Data",
+      "label": "Overall Grade (e.g., 5AA, 4AB)",
+      "read_only": true
+    },
+    {
+      "fieldname": "gardner_classification",
+      "fieldtype": "Data",
+      "label": "Gardner Classification",
+      "read_only": true
+    },
+    {
+      "fieldname": "column_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "hatching_status",
+      "fieldtype": "Select",
+      "label": "Hatching Status",
+      "options": [
+        "Not Hatching",
+        "Starting to Hatch",
+        "Partially Hatched",
+        "Fully Hatched"
+      ]
+    },
+    {
+      "fieldname": "section_break_4",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "suitable_for_transfer",
+      "fieldtype": "Check",
+      "label": "Suitable for Transfer",
+      "default": 0
+    },
+    {
+      "fieldname": "suitable_for_freezing",
+      "fieldtype": "Check",
+      "label": "Suitable for Freezing",
+      "default": 0
+    },
+    {
+      "fieldname": "suitable_for_biopsy",
+      "fieldtype": "Check",
+      "label": "Suitable for PGT Biopsy",
+      "default": 0
+    },
+    {
+      "fieldname": "section_break_5",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "action_taken",
+      "fieldtype": "Select",
+      "label": "Action Taken",
+      "options": [
+        "Continue Culture",
+        "Transferred",
+        "Frozen",
+        "Biopsied",
+        "Discarded"
+      ]
+    },
+    {
+      "fieldname": "notes",
+      "fieldtype": "Text",
+      "label": "Notes"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

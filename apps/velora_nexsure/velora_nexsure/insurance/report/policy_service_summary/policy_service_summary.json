@@ -1,0 +1,19 @@
+{
+  "name": "Policy Service Summary",
+  "module": "NexSure",
+  "type": "summary",
+  "ref_doctype": "Policy Service Request",
+  "roles": [
+    "System Manager"
+  ],
+  "group_by": [
+    "request_category"
+  ],
+  "measures": [
+    {
+      "fn": "count",
+      "label": "Records",
+      "alias": "record_count"
+    }
+  ]
+}

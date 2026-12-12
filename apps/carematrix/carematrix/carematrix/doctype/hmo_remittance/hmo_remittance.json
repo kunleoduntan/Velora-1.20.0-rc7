@@ -1,0 +1,239 @@
+{
+ "name": "HMO Remittance",
+ "module": "CareMatrix",
+ "fields": [
+  {
+   "fieldname": "hmo",
+   "fieldtype": "Link",
+   "label": "HMO",
+   "options": "Healthcare Insurance Company",
+   "required": true,
+   "in_list_view": true,
+   "in_standard_filter": true
+  },
+  {
+   "fieldname": "remittance_date",
+   "fieldtype": "Date",
+   "label": "Date Received",
+   "required": true,
+   "in_list_view": true
+  },
+  {
+   "fieldname": "payment_reference",
+   "fieldtype": "Data",
+   "label": "HMO Payment Reference / Advice No.",
+   "required": true
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Select",
+   "label": "Received Into",
+   "options": [
+    "Cash",
+    "Bank Transfer",
+    "Cheque",
+    "Card",
+    "Mobile Money",
+    "Direct Debit",
+    "Other"
+   ],
+   "required": true
+  },
+  {
+   "fieldname": "amount_received",
+   "fieldtype": "Currency",
+   "label": "Amount Received",
+   "required": true,
+   "in_list_view": true,
+   "description": "The money that reached the bank"
+  },
+  {
+   "fieldname": "withholding_tax",
+   "fieldtype": "Currency",
+   "label": "Withholding Tax Deducted",
+   "description": "Total the HMO withheld (a tax credit for us)"
+  },
+  {
+   "fieldname": "items_sec",
+   "fieldtype": "Section Break",
+   "label": "What It Pays"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Claims and Capitation",
+   "options": "HMO Remittance Item",
+   "required": true
+  },
+  {
+   "fieldname": "rec_sec",
+   "fieldtype": "Section Break",
+   "label": "Reconciliation"
+  },
+  {
+   "fieldname": "allocated_cash",
+   "fieldtype": "Currency",
+   "label": "Cash Allocated",
+   "read_only": true
+  },
+  {
+   "fieldname": "allocated_wht",
+   "fieldtype": "Currency",
+   "label": "Tax Allocated",
+   "read_only": true
+  },
+  {
+   "fieldname": "allocated_disallowed",
+   "fieldtype": "Currency",
+   "label": "Disallowed",
+   "read_only": true
+  },
+  {
+   "fieldname": "difference",
+   "fieldtype": "Currency",
+   "label": "Unallocated Cash",
+   "read_only": true
+  },
+  {
+   "fieldname": "notes",
+   "fieldtype": "Text",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "approval_status",
+   "label": "Approval Status",
+   "fieldtype": "Select",
+   "options": [
+    "Draft",
+    "Pending Approval",
+    "Approved",
+    "Rejected"
+   ],
+   "default": "Draft",
+   "read_only": true
+  }
+ ],
+ "autoname": "series:REM-.#####",
+ "is_submittable": true,
+ "track_changes": true,
+ "title_field": "hmo",
+ "sort_field": "modified",
+ "sort_order": "desc",
+ "permissions": [
+  {
+   "role": "HMO Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Billing Officer",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Hospital Administrator",
+   "read": true,
+   "write": true,
+   "create": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Internal Auditor",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Medical Director",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "Cashier",
+   "read": true,
+   "report": true,
+   "print": true
+  },
+  {
+   "role": "System Manager",
+   "read": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true,
+   "amend": true,
+   "report": true,
+   "export": true,
+   "share": true,
+   "print": true,
+   "email": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations User",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true
+  },
+  {
+   "role": "Insurance & HMO Daily Operations Manager",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  },
+  {
+   "role": "Insurance & HMO Viewer",
+   "read": true,
+   "report": true,
+   "export": true
+  },
+  {
+   "role": "Insurance & HMO Administrator",
+   "read": true,
+   "report": true,
+   "export": true,
+   "write": true,
+   "create": true,
+   "delete": true,
+   "submit": true,
+   "cancel": true
+  }
+ ]
+}

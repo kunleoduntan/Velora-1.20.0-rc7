@@ -1,0 +1,198 @@
+[
+ {
+  "doctype": "Property Type",
+  "key": "property_type_name",
+  "records": [
+   {
+    "property_type_name": "Flat / Apartment",
+    "category": "Residential"
+   },
+   {
+    "property_type_name": "Terrace House",
+    "category": "Residential"
+   },
+   {
+    "property_type_name": "Semi-Detached Duplex",
+    "category": "Residential"
+   },
+   {
+    "property_type_name": "Detached Duplex",
+    "category": "Residential"
+   },
+   {
+    "property_type_name": "Bungalow",
+    "category": "Residential"
+   },
+   {
+    "property_type_name": "Mini Flat",
+    "category": "Residential"
+   },
+   {
+    "property_type_name": "Penthouse",
+    "category": "Residential"
+   },
+   {
+    "property_type_name": "Residential Land",
+    "category": "Land"
+   },
+   {
+    "property_type_name": "Commercial Land",
+    "category": "Land"
+   },
+   {
+    "property_type_name": "Shop",
+    "category": "Commercial"
+   },
+   {
+    "property_type_name": "Office Space",
+    "category": "Commercial"
+   },
+   {
+    "property_type_name": "Warehouse",
+    "category": "Industrial"
+   },
+   {
+    "property_type_name": "Short-let Apartment",
+    "category": "Short-let"
+   }
+  ]
+ },
+ {
+  "doctype": "Utility Type",
+  "key": "utility_type_name",
+  "records": [
+   {
+    "utility_type_name": "Electricity",
+    "unit_of_measure": "kWh"
+   },
+   {
+    "utility_type_name": "Water",
+    "unit_of_measure": "m3"
+   },
+   {
+    "utility_type_name": "Gas",
+    "unit_of_measure": "m3"
+   }
+  ]
+ },
+ {
+  "doctype": "Service Charge Category",
+  "key": "category_name",
+  "records": [
+   {
+    "category_name": "Security"
+   },
+   {
+    "category_name": "Cleaning and Waste Disposal"
+   },
+   {
+    "category_name": "Generator and Power"
+   },
+   {
+    "category_name": "Water Supply"
+   },
+   {
+    "category_name": "Landscaping"
+   },
+   {
+    "category_name": "Lift Maintenance"
+   },
+   {
+    "category_name": "Common Area Lighting"
+   },
+   {
+    "category_name": "Insurance"
+   },
+   {
+    "category_name": "Management Fee"
+   },
+   {
+    "category_name": "Sinking Fund"
+   }
+  ]
+ },
+ {
+  "doctype": "Complaint Category",
+  "key": "category_name",
+  "records": [
+   {
+    "category_name": "Plumbing"
+   },
+   {
+    "category_name": "Electrical"
+   },
+   {
+    "category_name": "Security"
+   },
+   {
+    "category_name": "Noise"
+   },
+   {
+    "category_name": "Waste"
+   },
+   {
+    "category_name": "Parking"
+   },
+   {
+    "category_name": "Structural"
+   },
+   {
+    "category_name": "Neighbour Dispute"
+   },
+   {
+    "category_name": "Billing"
+   },
+   {
+    "category_name": "Other"
+   }
+  ]
+ },
+ {
+  "doctype": "Lead Source",
+  "key": "source_name",
+  "records": [
+   {
+    "source_name": "Walk-in"
+   },
+   {
+    "source_name": "Website"
+   },
+   {
+    "source_name": "Referral"
+   },
+   {
+    "source_name": "Social Media"
+   },
+   {
+    "source_name": "Property Portal"
+   },
+   {
+    "source_name": "Billboard"
+   },
+   {
+    "source_name": "Agent"
+   },
+   {
+    "source_name": "Email Campaign"
+   }
+  ]
+ },
+ {
+  "doctype": "Property Classification",
+  "key": "classification_name",
+  "records": [
+   {
+    "classification_name": "Premium"
+   },
+   {
+    "classification_name": "Standard"
+   },
+   {
+    "classification_name": "Affordable"
+   },
+   {
+    "classification_name": "Luxury"
+   }
+  ]
+ }
+]

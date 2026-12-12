@@ -1,0 +1,91 @@
+{
+  "name": "Care Plan Goal Item",
+  "module": "CareMatrix",
+  "fields": [
+    {
+      "fieldname": "goal_description",
+      "fieldtype": "Text",
+      "label": "Goal Description",
+      "required": true,
+      "in_list_view": true
+    },
+    {
+      "fieldname": "goal_category",
+      "fieldtype": "Select",
+      "label": "Category",
+      "options": [
+        "Clinical",
+        "Functional",
+        "Behavioral",
+        "Psychosocial",
+        "Educational"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "target_date",
+      "fieldtype": "Date",
+      "label": "Target Date",
+      "in_list_view": true
+    },
+    {
+      "fieldname": "priority",
+      "fieldtype": "Select",
+      "label": "Priority",
+      "options": [
+        "Low",
+        "Medium",
+        "High"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "options": [
+        "Not Started",
+        "In Progress",
+        "Achieved",
+        "Not Achieved",
+        "Revised"
+      ],
+      "in_list_view": true
+    },
+    {
+      "fieldname": "progress",
+      "fieldtype": "Float",
+      "label": "Progress (%)",
+      "read_only": true
+    },
+    {
+      "fieldname": "measure",
+      "fieldtype": "Data",
+      "label": "Measure",
+      "description": "What is measured, e.g. systolic BP, HbA1c, weight"
+    },
+    {
+      "fieldname": "baseline_value",
+      "fieldtype": "Float",
+      "label": "Baseline"
+    },
+    {
+      "fieldname": "target_value",
+      "fieldtype": "Float",
+      "label": "Target"
+    },
+    {
+      "fieldname": "current_value",
+      "fieldtype": "Float",
+      "label": "Current"
+    },
+    {
+      "fieldname": "outcome_note",
+      "fieldtype": "Text",
+      "label": "Note"
+    }
+  ],
+  "istable": true,
+  "sort_field": "modified",
+  "sort_order": "desc"
+}

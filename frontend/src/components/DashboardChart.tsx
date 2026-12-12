@@ -1,0 +1,16 @@
+import {dashboardProjection, type DashboardDatum} from "../dashboardProjection";
+import {lineSegments} from "../executiveIntelligence";
+const PALETTE=["var(--brand,#3867d6)","#0f9d78","#d97706","#8b5cf6","#db547b","#0891b2"];
+export default function DashboardChart({data,kind="bar"}:{data:DashboardDatum[];kind?:string}){
+ const p=dashboardProjection(data,kind),{rows,series,max,signed}=p;
+ const color=(i:number)=>PALETTE[i%PALETTE.length];
+ const show=(v:number|null)=>v===null?"Not available":v.toLocaleString();
+ const point=(i:number,v:number)=>[rows.length<2?50:8+i*84/(rows.length-1),signed?50-v/max*40:92-v/max*82];
+ const legend=<div className="chart-legend">{series.map((key,j)=><span key={key}><i style={{background:color(j)}}/>{key}</span>)}</div>;
+ if(!rows.length||!rows.some(r=>r.values.some(v=>v!==null))) return <p className="muted">No numeric values available.</p>;
+ if(p.kind==="pie"||p.kind==="doughnut"){
+  let offset=0;
+  return <div className="dashboard-chart-wrap"><svg className="dash-chart" viewBox="0 0 100 100" role="img" aria-label={p.kind+" chart"}><circle cx="50" cy="50" r={p.kind==="pie"?23:32} fill="none" stroke="var(--line)" strokeWidth={p.kind==="pie"?46:24}/>{rows.map((r,i)=>{const share=(r.values[0]??0)/p.total*100;const start=offset;offset+=share;return share>0?<circle key={i} cx="50" cy="50" r={p.kind==="pie"?23:32} fill="none" stroke={color(i)} strokeWidth={p.kind==="pie"?46:24} pathLength="100" strokeDasharray={`${share} ${100-share}`} strokeDashoffset={-start} transform="rotate(-90 50 50)"><title>{r.label}: {show(r.values[0])}</title></circle>:null;})}</svg><p className="muted">Share of returned categories, not necessarily the entire register.</p><div className="chart-legend">{rows.map((r,i)=><span key={i}><i style={{background:color(i)}}/>{r.label}: {show(r.values[0])}</span>)}</div></div>;
+ }
+ return <div className="dashboard-chart-wrap">{p.fallback&&<p className="muted">A pie requires one complete, non-negative series. Showing separate bars instead.</p>}{rows.length<p.totalRows&&<p className="muted">First {rows.length} of {p.totalRows} returned categories.</p>}{legend}{p.kind==="line"&&<svg className="dash-chart" viewBox="0 0 100 100" role="img" aria-label="Line chart"><line x1="8" x2="92" y1={signed?50:92} y2={signed?50:92} stroke="var(--muted)"/>{series.map((key,j)=><g key={key}>{lineSegments(rows.map(r=>r.values[j])).map((segment,i)=><polyline key={i} points={segment.map(v=>point(v.index,v.value).join(",")).join(" ")} fill="none" stroke={color(j)} strokeWidth="2" vectorEffect="non-scaling-stroke"/>)}{rows.map((r,i)=>{const v=r.values[j];if(v===null)return null;const [x,y]=point(i,v);return <circle key={i} cx={x} cy={y} r="2" fill={color(j)}><title>{r.label} · {key}: {show(v)}</title></circle>;})}</g>)}</svg>}{rows.map((r,i)=><div className="viz-chart-row" key={i}><strong>{r.label}</strong><div>{r.values.map((v,j)=><div className="viz-series-row" key={j}><div className={`viz-bar-track${signed?" signed":""}`}><i style={{background:color(j),left:`${signed?(v!==null&&v<0?50-Math.abs(v)/max*50:50):0}%`,width:`${v===null?0:Math.abs(v)/max*(signed?50:100)}%`}}/></div><span title={series[j]}>{show(v)}</span></div>)}</div></div>)}</div>;
+}

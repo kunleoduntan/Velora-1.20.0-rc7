@@ -1,0 +1,19 @@
+{
+  "name": "Government Financial Performance",
+  "module": "GovernmentOne",
+  "type": "script",
+  "ref_doctype": "Government",
+  "roles": [
+    "System Manager"
+  ],
+  "description": "Preliminary whole-database financial statement from native GL.",
+  "filters": [
+    {
+      "fieldname": "fiscal_year",
+      "label": "Financial Year",
+      "fieldtype": "Link",
+      "options": "Financial Year",
+      "required": true
+    }
+  ]
+}

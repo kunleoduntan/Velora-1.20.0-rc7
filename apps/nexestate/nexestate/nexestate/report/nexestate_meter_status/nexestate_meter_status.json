@@ -1,0 +1,1 @@
+{"name": "NexEstate Meter Status", "module": "NexEstate", "type": "summary", "ref_doctype": "Utility Meter", "roles": ["System Manager"], "group_by": ["status"], "measures": [{"fn": "count", "label": "Meters", "alias": "meter_count"}]}
